@@ -38,8 +38,15 @@
 
 <section class="card" aria-labelledby="choose">
   <h2 id="choose">选择一篇拆解</h2>
-  <p class="muted">下面十篇都会直接显示。搜索和筛选只是辅助，不是入口。</p>
+  <p class="muted">下面十一篇都会直接显示。搜索和筛选只是辅助，不是入口。</p>
   <div class="cards" style="margin-top:8px">
+    <a class="proj-card" href="llm-asm.html" data-tags="llm inference assembly" data-hay="llm.asm alesha-pro nasm assembly qwen3 bare-metal minigpt 推理 汇编 裸机 avx2 零依赖 libc">
+      <div class="badge-row"><span class="pill">LLM 推理</span><span class="pill purple">Assembly</span><span class="pill">9389c88</span></div>
+      <h2>llm.asm</h2>
+      <p class="hl">最大亮点：推理运行时的权威数据是一份被 mmap 进来的自定义 .asmbin 权重；从 _start 起就不链接 C 或 libc，数学和 Q8_0 矩阵乘都是手写 AVX2 内核。</p>
+      <p style="margin-top:10px">适合：想在有 AVX2 的 x86-64 Linux 上用尽量少的用户态依赖跑 Qwen3-0.6B，或阅读一套完整的手写推理 / 裸机 / 小训练器实现。</p>
+      <p class="cta">阅读拆解 →</p>
+    </a>
     <a class="proj-card" href="nod.html" data-tags="agent computer-use desktop" data-hay="nod n8n 个人助手 电脑使用 sandbox browser 批准 vault pi telegram whatsapp 沙箱 浏览器">
       <div class="badge-row"><span class="pill">个人助手</span><span class="pill purple">TypeScript</span><span class="pill">nod-v0.9.7</span></div>
       <h2>Nod</h2>
@@ -128,6 +135,7 @@
       <button type="button" data-filter-tag="harness" aria-pressed="false">Agent 运行时</button>
       <button type="button" data-filter-tag="team" aria-pressed="false">多智能体</button>
       <button type="button" data-filter-tag="im" aria-pressed="false">聊天接入</button>
+      <button type="button" data-filter-tag="llm" aria-pressed="false">LLM 推理</button>
       <button type="button" data-filter-tag="computer-use" aria-pressed="false">个人助手</button>
     </div>
   </div>

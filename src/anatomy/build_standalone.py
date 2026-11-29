@@ -95,7 +95,7 @@ def set_script_src(html: str, hashes: list[str]) -> str:
 
 def rewrite_links(html: str) -> str:
     html = html.replace('href="index.html"', f'href="{ANAT}index.html"')
-    for name in ("ai-memory.html", "weknora.html", "git-twig.html", "motlab.html", "pybot.html", "rust-anything.html", "borg.html", "mas-office.html", "mingle.html", "nod.html"):
+    for name in ("ai-memory.html", "weknora.html", "git-twig.html", "motlab.html", "pybot.html", "rust-anything.html", "borg.html", "mas-office.html", "mingle.html", "nod.html", "llm-asm.html"):
         html = html.replace(f'href="{name}"', f'href="{ANAT}{name}"')
     html = html.replace('href="exports/', f'href="{ANAT}exports/')
     html = html.replace('href="../', f'href="{SITE}')
@@ -173,6 +173,7 @@ def main(argv: list[str] | None = None) -> int:
         "mas-office.html": HERE / "exports" / "mas-office.standalone.html",
         "mingle.html": HERE / "exports" / "mingle.standalone.html",
         "nod.html": HERE / "exports" / "nod.standalone.html",
+        "llm-asm.html": HERE / "exports" / "llm-asm.standalone.html",
     }
     if args.check:
         failed = 0
