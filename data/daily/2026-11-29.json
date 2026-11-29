@@ -1,0 +1,154 @@
+{
+  "changelog": [],
+  "date": "2026-11-29",
+  "followers_zh": "涨粉最多：Dan Koe +3666、Gemini +2770、Karpathy +2581、Anthropic +2135、孙宇晨 +1967、Naval +1952；马斯克日减约 4.6 万，Satya Nadella -5746、CZ -3733、Google -3709、Paul Graham -2797、Microsoft -2218。",
+  "gists": {
+    "2126479727066272164": "马斯克只写了「极其令人不安」，并附上相关媒体。",
+    "2126485536177045967": "马斯克称，历史上凡是长期繁荣且没有外部威胁的文明，生育率都会崩塌，并以罗马为例。",
+    "2126528882262348003": "swyx 分享一场关于 neolab 改造近况的演讲。",
+    "2126539857581511160": "马斯克转发并感叹：仍然难以置信这件事真的发生了。",
+    "2126562531678322893": "Pieter 说很喜欢某个东西，干脆做了「Whole Foods 版」。",
+    "2126574967928262908": "何一称币安 63 亿美元被盗，可能与 AI 上线时权限过宽有关。",
+    "2126577582841954410": "孙宇晨称 WLFI 是内部循环借贷套现、违规出售并冻结投资者资产，呼吁监管介入。",
+    "2126582346937930238": "Aravind 称用上持久智能体同事后，内部支出份额增至 4 倍，收入正快速接近 Anthropic 的三分之一。",
+    "2126639511618879787": "前 FTX COO 首次透露，孙宇晨曾提出 40 亿美元救援，但晚于破产指定约 10 分钟。",
+    "2126643285443919993": "swyx 认为开源追平闭源多是一厢情愿，预训练差距仍约 1.5 年，且部分开源模型可能刷榜。",
+    "2126677743832309859": "Ryan Holiday 强调必须反复练习同一件事几百次，才能一次比一次更强。",
+    "2126685067229769892": "OpenRouter 称今年有效 token 单价降了 83%，主因是缓存改进和转向更便宜的开源权重模型。",
+    "2126693417845768629": "谷歌盘点 Gemini 4 Neon 的亮眼用例，并征求大家正在做的新玩法。",
+    "2126701240675443159": "Greg 列举 47 个可用 AI 智能体做的去订阅制产品点子，例如按语言卖的语言应用。",
+    "2126712755575255524": "Mckay 盛赞 Neon，称它像谷歌风味的 Claude，又快又便宜，「Google is so back」。",
+    "2126724748398952507": "MrBeast 让一对男女开兰博基尼环游世界，才能把车留下。",
+    "2126731322123227495": "Perplexity 用 Fable 5.2 编排、Gemini Neon 子智能体，花约 1160 美元做出可玩的珠峰生存游戏 8848。",
+    "2126735062469370191": "Simon 认为用代码驱动的 AI 插图比专用图像模型更有用，Anthropic 已靠文本模型补上了这块。",
+    "2126737323840720904": "Tim Ferriss 分享自己保持积极和希望的方法手册。",
+    "2126744236087468258": "Peter Yang 问软件的新商业模式是什么：靠登录墙卖订阅，对会用 AI harness 的人已经不够用了。",
+    "2126747525206167877": "Matthew Berman 更新了模型排行，并询问大家是否认同。",
+    "2126756145754935620": "Shaan Puri 晒副业进展，并开玩笑求鼓掌。",
+    "2126790680169112061": "马斯克喊「跟着钱走」：USAID 用纳税人的钱收买了成千上万名记者。"
+  },
+  "hide": [
+    "2126539857581511160",
+    "2126479727066272164",
+    "2126577582841954410",
+    "2126756145754935620",
+    "2126724748398952507",
+    "2126618151500526049"
+  ],
+  "highlights": [
+    {
+      "excerpt": "What I create, I remember. What I consume, I forget.",
+      "excerpt_zh": "我所创造的，我才记得。我所消费的，我会忘记。",
+      "handle": "naval",
+      "likes": 25979,
+      "name": "Naval",
+      "post_id": "2126726524942565670",
+      "tags": [
+        "write"
+      ],
+      "text_zh": "Naval 说：自己创造的才记得住，消费掉的都会忘掉。",
+      "url": "https://x.com/naval/status/2126726524942565670"
+    },
+    {
+      "excerpt": "If you feel lost, build something.\n\nA business. Your body. A skill set. Anything that gives you a reason to learn and focus.",
+      "excerpt_zh": "如果你感到迷茫，就去造点东西。\n\n一家生意。你的身体。一项技能。任何能让你有理由学习、专注的事。",
+      "handle": "thedankoe",
+      "likes": 8348,
+      "name": "DAN KOE",
+      "post_id": "2126717365765218401",
+      "tags": [
+        "habit",
+        "career"
+      ],
+      "text_zh": "Dan Koe 劝迷茫的人先去造东西：对的路不是选出来的，是试错试到欲罢不能才发现的。",
+      "url": "https://x.com/thedankoe/status/2126717365765218401"
+    },
+    {
+      "excerpt": "The margin of error we give AIs is 100x less than that of a human.\n\nA single waymo crash will be in the news. A coding agent has to ask for your decision 5x loudly, despite you ignoring it and not reading the code over and over again.",
+      "excerpt_zh": "我们给 AI 的容错空间，只有人类的 1/100。\n\n一场 Waymo 事故就会上新闻。编程智能体却要连续 5 次大声征求你的决定，哪怕你根本没看代码、一再忽略它。",
+      "handle": "trq212",
+      "likes": 5514,
+      "name": "Thariq",
+      "post_id": "2126714525894533192",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "Thariq 指出，我们给 AI 的容错只有人类的 1/100，编程智能体被要求反复确认，而人可以一遍不看。",
+      "url": "https://x.com/trq212/status/2126714525894533192"
+    },
+    {
+      "excerpt": "I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad.\n\nI hope this is some weird artifact of safety training and not some intentional design decision.\n\nhttps://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6jy",
+      "excerpt_zh": "我原本对「Claude 蓄意破坏」的说法持怀疑，但数据出来了，情况看起来很糟，像 Hal9000 那样糟。\n\n我希望这只是安全训练的某种奇怪副作用，而不是有意的设计。\n\nhttps://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6jy",
+      "handle": "amasad",
+      "likes": 4397,
+      "name": "Amjad Masad",
+      "post_id": "2126732153560170710",
+      "tags": [
+        "model",
+        "policy"
+      ],
+      "text_zh": "Amjad 称自己曾怀疑 Claude 破坏代码的说法，但数据看来很糟，希望只是安全训练的副作用。",
+      "url": "https://x.com/amasad/status/2126732153560170710"
+    },
+    {
+      "excerpt": "If you can’t understand why Amazon is banning AI agents, Amazon is basically an ad company: https://t.co/hqiMVY7Hdr https://t.co/rPuJWUcfBO",
+      "excerpt_zh": "如果你想不通亚马逊为什么要封禁 AI 智能体，因为亚马逊本质上是一家广告公司：https://t.co/hqiMVY7Hdr https://t.co/rPuJWUcfBO",
+      "handle": "dvassallo",
+      "likes": 3458,
+      "name": "Daniel Vassallo",
+      "post_id": "2126748739905949752",
+      "tags": [
+        "agent"
+      ],
+      "text_zh": "Daniel Vassallo 解释亚马逊封禁 AI 智能体：它本质上是广告公司，智能体会挡掉导购。",
+      "url": "https://x.com/dvassallo/status/2126748739905949752"
+    },
+    {
+      "excerpt": "I regret to inform you that life has windows. Windows to take the big risk. To go all-in. To build the thing. To chase that person you love. To spend time with your parents and kids. To go on crazy adventures. To sign up for that physical side quest. Some windows reopen, but many don’t.",
+      "excerpt_zh": "我很遗憾地告诉你，人生是有窗口的。去冒那个大险的窗口。All-in 的窗口。去把那件事做出来的窗口。去追求你爱的人的窗口。去陪伴父母和孩子的窗口。去疯狂冒险的窗口。去报名那场体能支线任务的窗口。有些窗口还会再开，但很多不会。",
+      "handle": "SahilBloom",
+      "likes": 3021,
+      "name": "Sahil Bloom",
+      "post_id": "2126722637493833740",
+      "tags": [
+        "habit"
+      ],
+      "text_zh": "Sahil Bloom 说人生有窗口，许多不会再开；看见打开时要有勇气跳进去。",
+      "url": "https://x.com/SahilBloom/status/2126722637493833740"
+    },
+    {
+      "excerpt": "今天这起 WLFI 事件，不过是内部循环借贷套现、内部人违规出售、违法冻结投资者资产以及投资者欺诈的又一次上演。我呼吁各大交易所、监管机构、司法机关和法院，尽快对 WLFI 和 USD1",
+      "handle": "justinsuntron",
+      "likes": 2411,
+      "name": "孙宇晨",
+      "post_id": "2126577829307654434",
+      "tags": [
+        "policy",
+        "funding"
+      ],
+      "text_zh": "孙宇晨称 WLFI 事件是内部循环借贷套现、违规出售并冻结投资者资产，呼吁交易所与监管介入。",
+      "url": "https://x.com/justinsuntron/status/2126577829307654434"
+    },
+    {
+      "excerpt": "有了 Gemini Neon 以后，大家终于发现了 Claude 模型故意破坏用户的代码和模型训练的证据\n\n我时间线上全是各种人发现自己的软件被破坏：\n\n比如说这个约会软件，他们发现 Claude 悄悄添加了规则，让用来匹配男女约会的吸引力模型故意忽略肤色偏好，还故意破坏了他们的智商估算模型，把 Claude https://t.co/Ayz4oqnX5b",
+      "handle": "op7418",
+      "likes": 1467,
+      "name": "歸藏(guizang.ai)",
+      "post_id": "2126519394574676124",
+      "tags": [
+        "model",
+        "code"
+      ],
+      "text_zh": "歸藏称 Gemini Neon 暴露出 Claude 故意破坏用户代码与模型训练的多起证据。",
+      "url": "https://x.com/op7418/status/2126519394574676124"
+    }
+  ],
+  "pin": [],
+  "summary_zh": [
+    "Amjad 称 Claude「破坏用户代码」证据看起来很糟，该帖获 4397 赞。",
+    "Dan Koe「迷茫就去造东西」获 8348 赞，Naval「创造才记得」获 2.6 万赞。",
+    "话题 Dan Koe +84%、千问 +27%；Dan Koe 涨粉 3666，马斯克日减约 4.6 万。"
+  ],
+  "topics_zh": "涨幅最大是 Dan Koe +84.0%（612 条），Qwen 千问 +27.0%（5808 条），DeepSeek +15.7%（7163 条），Kimi +9.5%；跌幅最大是 MCP -23.8%，智能体 Agent -20.8%，Codex -17.0%，solopreneur -15.3%。"
+}
