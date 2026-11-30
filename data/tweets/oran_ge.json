@@ -2,6 +2,20 @@
   "handle": "oran_ge",
   "tweets": [
     {
+      "created_at": "2026-11-29T08:21:41.000Z",
+      "id": "2126954737736327549",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 11,
+        "impression": 9856,
+        "like": 65,
+        "quote": 2,
+        "reply": 1,
+        "retweet": 3
+      },
+      "url": "https://x.com/oran_ge/status/2126954737736327549"
+    },
+    {
       "created_at": "2026-11-28T21:46:22.000Z",
       "id": "2126794855838048394",
       "lang": "zh",
@@ -2786,20 +2800,6 @@
         "retweet": 1
       },
       "url": "https://x.com/oran_ge/status/2110020524088934754"
-    },
-    {
-      "created_at": "2026-10-13T14:26:19.000Z",
-      "id": "2110014271170170963",
-      "lang": "",
-      "metrics": {
-        "bookmark": 6,
-        "impression": 8084,
-        "like": 7,
-        "quote": 0,
-        "reply": 4,
-        "retweet": 0
-      },
-      "url": "https://x.com/oran_ge/status/2110014271170170963"
     }
   ],
   "user_id": "6782882"

@@ -2,6 +2,20 @@
   "handle": "tibo_maker",
   "tweets": [
     {
+      "created_at": "2026-11-29T16:07:15.000Z",
+      "id": "2127071903361704155",
+      "lang": "",
+      "metrics": {
+        "bookmark": 9,
+        "impression": 5273,
+        "like": 39,
+        "quote": 1,
+        "reply": 18,
+        "retweet": 0
+      },
+      "url": "https://x.com/tibo_maker/status/2127071903361704155"
+    },
+    {
       "created_at": "2026-11-28T10:31:08.000Z",
       "id": "2126624930603098613",
       "lang": "",
@@ -2786,20 +2800,6 @@
         "retweet": 8
       },
       "url": "https://x.com/tibo_maker/status/2109665151590728187"
-    },
-    {
-      "created_at": "2026-10-12T10:15:08.000Z",
-      "id": "2109588671661768989",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 48,
-        "impression": 21950,
-        "like": 260,
-        "quote": 5,
-        "reply": 88,
-        "retweet": 7
-      },
-      "url": "https://x.com/tibo_maker/status/2109588671661768989"
     }
   ],
   "user_id": "470129898"

@@ -2,6 +2,62 @@
   "handle": "gorden_sun",
   "tweets": [
     {
+      "created_at": "2026-11-29T23:28:14.000Z",
+      "id": "2127182882087260667",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 567,
+        "like": 1,
+        "quote": 0,
+        "reply": 4,
+        "retweet": 0
+      },
+      "url": "https://x.com/Gorden_Sun/status/2127182882087260667"
+    },
+    {
+      "created_at": "2026-11-29T14:11:27.000Z",
+      "id": "2127042762533183776",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 39,
+        "impression": 2996,
+        "like": 34,
+        "quote": 0,
+        "reply": 9,
+        "retweet": 5
+      },
+      "url": "https://x.com/Gorden_Sun/status/2127042762533183776"
+    },
+    {
+      "created_at": "2026-11-29T12:24:15.000Z",
+      "id": "2127015783083671705",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 75,
+        "impression": 9717,
+        "like": 79,
+        "quote": 2,
+        "reply": 27,
+        "retweet": 2
+      },
+      "url": "https://x.com/Gorden_Sun/status/2127015783083671705"
+    },
+    {
+      "created_at": "2026-11-29T09:22:37.000Z",
+      "id": "2126970072220774696",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 15,
+        "impression": 3583,
+        "like": 62,
+        "quote": 0,
+        "reply": 7,
+        "retweet": 6
+      },
+      "url": "https://x.com/Gorden_Sun/status/2126970072220774696"
+    },
+    {
       "created_at": "2026-11-28T08:57:52.000Z",
       "id": "2126601456413511907",
       "lang": "",
@@ -2744,62 +2800,6 @@
         "retweet": 2
       },
       "url": "https://x.com/Gorden_Sun/status/2116156348002095341"
-    },
-    {
-      "created_at": "2026-10-30T13:00:17.000Z",
-      "id": "2116153217537151001",
-      "lang": "",
-      "metrics": {
-        "bookmark": 16,
-        "impression": 1905,
-        "like": 22,
-        "quote": 1,
-        "reply": 6,
-        "retweet": 2
-      },
-      "url": "https://x.com/Gorden_Sun/status/2116153217537151001"
-    },
-    {
-      "created_at": "2026-10-30T12:29:50.000Z",
-      "id": "2116145550672490873",
-      "lang": "",
-      "metrics": {
-        "bookmark": 66,
-        "impression": 3905,
-        "like": 56,
-        "quote": 0,
-        "reply": 17,
-        "retweet": 9
-      },
-      "url": "https://x.com/Gorden_Sun/status/2116145550672490873"
-    },
-    {
-      "created_at": "2026-10-30T12:17:27.000Z",
-      "id": "2116142436078780846",
-      "lang": "",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 1479,
-        "like": 7,
-        "quote": 0,
-        "reply": 10,
-        "retweet": 0
-      },
-      "url": "https://x.com/Gorden_Sun/status/2116142436078780846"
-    },
-    {
-      "created_at": "2026-10-29T22:50:43.000Z",
-      "id": "2115939413683495077",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 3070,
-        "like": 12,
-        "quote": 0,
-        "reply": 17,
-        "retweet": 0
-      },
-      "url": "https://x.com/Gorden_Sun/status/2115939413683495077"
     }
   ],
   "user_id": "1657474831"
