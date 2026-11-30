@@ -2,6 +2,34 @@
   "handle": "elonmusk",
   "tweets": [
     {
+      "created_at": "2026-11-30T06:52:26.000Z",
+      "id": "2127294666638839825",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 213,
+        "impression": 1017572,
+        "like": 2725,
+        "quote": 64,
+        "reply": 803,
+        "retweet": 346
+      },
+      "url": "https://x.com/elonmusk/status/2127294666638839825"
+    },
+    {
+      "created_at": "2026-11-30T04:58:49.000Z",
+      "id": "2127266074580426900",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 2011,
+        "impression": 2600791,
+        "like": 17451,
+        "quote": 75,
+        "reply": 946,
+        "retweet": 1001
+      },
+      "url": "https://x.com/elonmusk/status/2127266074580426900"
+    },
+    {
       "created_at": "2026-11-29T23:54:27.000Z",
       "id": "2127189476095262942",
       "lang": "en",
@@ -2772,34 +2800,6 @@
         "retweet": 705
       },
       "url": "https://x.com/elonmusk/status/2122511154455134253"
-    },
-    {
-      "created_at": "2026-11-17T01:04:50.000Z",
-      "id": "2122496146538946784",
-      "lang": "art",
-      "metrics": {
-        "bookmark": 388,
-        "impression": 1341496,
-        "like": 9528,
-        "quote": 81,
-        "reply": 735,
-        "retweet": 795
-      },
-      "url": "https://x.com/elonmusk/status/2122496146538946784"
-    },
-    {
-      "created_at": "2026-11-16T23:30:15.000Z",
-      "id": "2122472344052531640",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 1017,
-        "impression": 1365998,
-        "like": 19474,
-        "quote": 173,
-        "reply": 1500,
-        "retweet": 2130
-      },
-      "url": "https://x.com/elonmusk/status/2122472344052531640"
     }
   ],
   "user_id": "44196397"
