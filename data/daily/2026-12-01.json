@@ -1,0 +1,152 @@
+{
+  "changelog": [],
+  "date": "2026-12-01",
+  "followers_zh": "涨粉最多的是 Dario Amodei +8872、Dan Koe +7496、Logan Kilpatrick +4916；马斯克日减约 19.6 万，CZ −5927。",
+  "gists": {
+    "2127194407069729042": "Matt Shumer：今年会在几十个领域看到类似变化，年底会很不一样，但扩散仍然缓慢。",
+    "2127200261739618540": "Simon Willison 分享一期对谈：编码智能体、Deep Blue、vibe 做游戏与 AI 辅助安全研究。",
+    "2127205055732285816": "Tim Ferriss 引用鲍勃·迪伦：英雄明白自由所伴随的责任有多重。",
+    "2127205101341442452": "Mollick：实验室很擅长预测 AI 技术进展，但未必更会预测它对社会与工作的影响。",
+    "2127331135294484885": "Chainlink 于 11 月 30 日起停止对 Zora、Abstract、Core 等 11 条链的 CCIP 支持。",
+    "2127335657353969688": "Qwen 发布全双工实时语音模型 Qwen-Audio-3.1-Live，可对接自有后端与业务智能体。",
+    "2127401765150884304": "Ryan Holiday：你没自己想的那么好，也还没想明白一切，保持专注。",
+    "2127405079850271079": "Mistral 发布 12 亿参数开源多模态嵌入模型 Clipstral，统一图、视频与多语文本。",
+    "2127410878655909903": "Codie：讨厌你的人只有两种，一种做得不如你，一种怕你做得比他们更多。",
+    "2127435993674641499": "Aravind：用 Perplexity 多智体模式做成类 Quake 3 的浏览器射击游戏 Aphelion Station。",
+    "2127438618348146891": "Hugging Face 发布面向 Pi 环境适配的 Inkling-2-Mini，同等分数用时从 60 分钟降到 25 分钟。",
+    "2127441545783660659": "Sam Parr 介绍 130 年家族企业 Lodge：CEO 想做「永不卖身」的独立乐队式公司。",
+    "2127445477880979782": "马斯克称 USAID 把 25 亿美元纳税人资金送给了塔利班。",
+    "2127453677564633090": "Mollick：许多领域里 AI 还不会自发做出有趣工作，但在人的指导下能做出非常有意思的工作。",
+    "2127471358028521492": "ChatGPT 官方发帖纪念上线 4 年。",
+    "2127474022829216009": "Greg Brockman 提议增加一项标准：超级智能相对人类可以有多聪明，应有动态上限。",
+    "2127474840118702200": "OpenAI：人必须保持对未来的控制；提出在继续做更聪明 AI 的同时限制超级智能。",
+    "2127475421830852976": "Altman 主张对超级智能相对人类的聪明程度设可随时间上调的上限，以确保人保持控制。",
+    "2127481992514334902": "Mckay 认为 Cursor 并入 Grok Build 是失误，本可继续做模型无关的一流产品公司。",
+    "2127482295690870940": "GaryVee：免费持续输出内容，每天亲自做事，让你给出的价值大于你索取的。",
+    "2127487956827131922": "Hassan（nutlope）开源内部智能体评测框架，用来改进 API 与文档对智能体的友好度。",
+    "2127518604203864384": "Steinberger 觉得 Cursor 改名 Grok Build 令人费解，Grok 品牌不像严肃的企业产品。",
+    "2127529461818040792": "Paul Graham：模仿者分不清哪些特征是本质，总会一并抄上许多无关细节，这正是仿作的痕迹。",
+    "2127535412822659537": "Codex Cloud 现可用浏览器和桌面来构建、测试功能或复现 bug，支持私有预览或 SSH。"
+  },
+  "hide": [
+    "2127375209691025778",
+    "2127234557850292558"
+  ],
+  "highlights": [
+    {
+      "excerpt": "USAID caused great harm in Africa https://t.co/QfkfUmmtEL",
+      "excerpt_zh": "USAID 在非洲造成了巨大伤害 https://t.co/QfkfUmmtEL",
+      "handle": "elonmusk",
+      "likes": 78459,
+      "name": "Elon Musk",
+      "post_id": "2127427450988892245",
+      "tags": [
+        "policy"
+      ],
+      "text_zh": "马斯克称 USAID 在非洲造成了巨大伤害。",
+      "url": "https://x.com/elonmusk/status/2127427450988892245"
+    },
+    {
+      "excerpt": "Today, Cursor becomes Grok Build.\n\nWe also rewrote it from scratch. It’s 3-10x faster and uses less memory. https://t.co/RhEnATsj6i",
+      "excerpt_zh": "今天，Cursor 成为 Grok Build。\n\n我们还从零重写了它。它快 3-10 倍，而且更省内存。 https://t.co/RhEnATsj6i",
+      "handle": "cursor_ai",
+      "likes": 22847,
+      "name": "Cursor",
+      "post_id": "2127470300136964424",
+      "tags": [
+        "product",
+        "code"
+      ],
+      "text_zh": "Cursor 宣布更名为 Grok Build，并称从零重写后快 3–10 倍、更省内存。",
+      "url": "https://x.com/cursor_ai/status/2127470300136964424"
+    },
+    {
+      "excerpt": "Thank you for raising this. Confirming it was automated account security signals, not Antigravity usage, that caused this temporary account lockdown. Glad it’s resolved.",
+      "excerpt_zh": "感谢你提出这一点。确认这次临时封号是由自动化的账号安全信号触发，不是因为使用 Antigravity。很高兴已经解决。",
+      "handle": "sundarpichai",
+      "likes": 14571,
+      "name": "Sundar Pichai",
+      "post_id": "2127253022636130380",
+      "tags": [
+        "product"
+      ],
+      "text_zh": "皮查伊确认封号来自自动安全信号，与 Antigravity 无关，并将扩大短信自助解封。",
+      "url": "https://x.com/sundarpichai/status/2127253022636130380"
+    },
+    {
+      "excerpt": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.",
+      "excerpt_zh": "在《We Must Pace the Frontier》一文中，我主张需要把 AI 进展的速度放慢到安全措施跟得上的程度。我现在写了第二部分，提出 AI 立法的五项原则，其中包括对递归自我改进设置速度上限，以确保人类始终处于 AI 发展的闭环之中。",
+      "handle": "DarioAmodei",
+      "likes": 14035,
+      "name": "Dario Amodei",
+      "post_id": "2127395811915145423",
+      "tags": [
+        "policy",
+        "research"
+      ],
+      "text_zh": "Dario 提出 AI 立法五原则，含递归自我改进限速，并已推迟预训练至少 6 周。",
+      "url": "https://x.com/DarioAmodei/status/2127395811915145423"
+    },
+    {
+      "excerpt": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. https://t.co/F0uWRIdNmi",
+      "excerpt_zh": "就在今天，ChatGPT 上线满 4 年。\n\n从当年那个笨拙的预览版起，AI 已经进步得令人惊叹。社会得到了某种真正了不起的东西。\n\n我对接下来的 4 年同样感到兴奋，但保留会更多。我们必须带着一些限制前进，确保人始终保持控制。 https://t.co/F0uWRIdNmi",
+      "handle": "sama",
+      "likes": 13640,
+      "name": "Sam Altman",
+      "post_id": "2127481816756216165",
+      "tags": [
+        "product",
+        "policy"
+      ],
+      "text_zh": "ChatGPT 上线满 4 年；Altman 称接下来会带着更多保留前进，并强调人要保持控制。",
+      "url": "https://x.com/sama/status/2127481816756216165"
+    },
+    {
+      "excerpt": "Today, we released a set of theoretical papers on lattice cryptography—a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making cryptographic security harder to attack.",
+      "excerpt_zh": "今天，我们发布了一系列关于格密码学（lattice cryptography）的理论论文——这是一种用被认为连量子计算机也无法求解的数学问题，来为数据提供极高强度加密的方法。这是我们持续评估自身模型、并让密码安全更难被攻破的工作的一部分。",
+      "handle": "AnthropicAI",
+      "likes": 10384,
+      "name": "Anthropic",
+      "post_id": "2127538548119339339",
+      "tags": [
+        "research"
+      ],
+      "text_zh": "Anthropic 发布格密码学论文：对超大密钥有理论加速，但不构成对现网的实际威胁。",
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339"
+    },
+    {
+      "excerpt": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. https://t.co/KrYDjPeH9Z",
+      "excerpt_zh": "Projects 现已在 Team 和 Enterprise 方案进入测试。\n\n把一项大任务交给 Claude，例如回答 RFP 或做代码迁移，它会把工作拆成多个线程并行执行。 https://t.co/KrYDjPeH9Z",
+      "handle": "claudeai",
+      "likes": 4570,
+      "name": "Claude",
+      "post_id": "2127510153205608636",
+      "tags": [
+        "product",
+        "agent"
+      ],
+      "text_zh": "Claude Projects 在 Team/Enterprise 进入测试：大任务可拆成多线程并行。",
+      "url": "https://x.com/claudeai/status/2127510153205608636"
+    },
+    {
+      "excerpt": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026.\n\nGoogle was also the top model maker by total spend across the platform.\n\nIf you'd like to try Gemini 4 Neon, you can get started here: https://t.co/TQuTeATVbi https://t.co/jXflLSwNuT",
+      "excerpt_zh": "昨天，OpenRouter 用户在谷歌模型上的花费自 2026 年以来首次超过 Anthropic。\n\n按平台总花费计算，谷歌也成为第一大模型厂商。\n\n如果你想试试 Gemini 4 Neon，可以从这里开始： https://t.co/TQuTeATVbi https://t.co/jXflLSwNuT",
+      "handle": "OpenRouter",
+      "likes": 3803,
+      "name": "OpenRouter",
+      "post_id": "2127441848339988867",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "OpenRouter：2026 年首次出现用户在谷歌模型上的花费超过 Anthropic。",
+      "url": "https://x.com/OpenRouter/status/2127441848339988867"
+    }
+  ],
+  "pin": [],
+  "summary_zh": [
+    "Cursor 宣布更名为 Grok Build，并称从零重写后快 3–10 倍、更省内存，该帖获 2.3 万赞。",
+    "ChatGPT 上线满 4 年；Dario 提出 AI 立法五原则，并称已推迟下一代模型预训练至少 6 周。",
+    "Dan Koe +82%、千问 +51%、智谱 +48%；Dario 粉丝 +8872，马斯克日减约 19.6 万。"
+  ],
+  "topics_zh": "涨最快的是 Dan Koe +82%、千问 +51%、智谱 +48%；Kimi −14%，Opus 5.5 −4%，Codex −2%。"
+}

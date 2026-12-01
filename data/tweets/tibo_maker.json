@@ -2,6 +2,62 @@
   "handle": "tibo_maker",
   "tweets": [
     {
+      "created_at": "2026-11-30T15:32:53.000Z",
+      "id": "2127425643038015645",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 7,
+        "impression": 8389,
+        "like": 87,
+        "quote": 1,
+        "reply": 35,
+        "retweet": 1
+      },
+      "url": "https://x.com/tibo_maker/status/2127425643038015645"
+    },
+    {
+      "created_at": "2026-11-30T13:15:02.000Z",
+      "id": "2127390951232467236",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 14,
+        "impression": 5347,
+        "like": 28,
+        "quote": 0,
+        "reply": 26,
+        "retweet": 0
+      },
+      "url": "https://x.com/tibo_maker/status/2127390951232467236"
+    },
+    {
+      "created_at": "2026-11-30T12:11:46.000Z",
+      "id": "2127375030069653689",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 2752,
+        "like": 3,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/tibo_maker/status/2127375030069653689"
+    },
+    {
+      "created_at": "2026-11-30T10:30:03.000Z",
+      "id": "2127349433666773318",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 19,
+        "impression": 34841,
+        "like": 156,
+        "quote": 2,
+        "reply": 82,
+        "retweet": 6
+      },
+      "url": "https://x.com/tibo_maker/status/2127349433666773318"
+    },
+    {
       "created_at": "2026-11-29T16:07:15.000Z",
       "id": "2127071903361704155",
       "lang": "",
@@ -2744,62 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/tibo_maker/status/2109977894017548728"
-    },
-    {
-      "created_at": "2026-10-13T09:30:18.000Z",
-      "id": "2109939777403306444",
-      "lang": "",
-      "metrics": {
-        "bookmark": 3,
-        "impression": 1280,
-        "like": 3,
-        "quote": 0,
-        "reply": 3,
-        "retweet": 0
-      },
-      "url": "https://x.com/tibo_maker/status/2109939777403306444"
-    },
-    {
-      "created_at": "2026-10-13T09:30:17.000Z",
-      "id": "2109939775121637600",
-      "lang": "",
-      "metrics": {
-        "bookmark": 80,
-        "impression": 5057,
-        "like": 62,
-        "quote": 2,
-        "reply": 33,
-        "retweet": 3
-      },
-      "url": "https://x.com/tibo_maker/status/2109939775121637600"
-    },
-    {
-      "created_at": "2026-10-12T16:05:02.000Z",
-      "id": "2109676726057836778",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1014,
-        "like": 2,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/tibo_maker/status/2109676726057836778"
-    },
-    {
-      "created_at": "2026-10-12T15:19:02.000Z",
-      "id": "2109665151590728187",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 33,
-        "impression": 6185,
-        "like": 67,
-        "quote": 1,
-        "reply": 31,
-        "retweet": 8
-      },
-      "url": "https://x.com/tibo_maker/status/2109665151590728187"
     }
   ],
   "user_id": "470129898"

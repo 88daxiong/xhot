@@ -2,6 +2,48 @@
   "handle": "cursor_ai",
   "tweets": [
     {
+      "created_at": "2026-11-30T18:30:23.000Z",
+      "id": "2127470312220676455",
+      "lang": "",
+      "metrics": {
+        "bookmark": 68,
+        "impression": 101617,
+        "like": 1207,
+        "quote": 3,
+        "reply": 20,
+        "retweet": 18
+      },
+      "url": "https://x.com/build/status/2127470312220676455"
+    },
+    {
+      "created_at": "2026-11-30T18:30:22.000Z",
+      "id": "2127470306210312323",
+      "lang": "",
+      "metrics": {
+        "bookmark": 81,
+        "impression": 144729,
+        "like": 1874,
+        "quote": 11,
+        "reply": 33,
+        "retweet": 53
+      },
+      "url": "https://x.com/build/status/2127470306210312323"
+    },
+    {
+      "created_at": "2026-11-30T18:30:20.000Z",
+      "id": "2127470300136964424",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3700,
+        "impression": 2321163,
+        "like": 22847,
+        "quote": 1985,
+        "reply": 1572,
+        "retweet": 2032
+      },
+      "url": "https://x.com/build/status/2127470300136964424"
+    },
+    {
       "created_at": "2026-11-18T23:35:10.000Z",
       "id": "2123198359309853169",
       "lang": "",
