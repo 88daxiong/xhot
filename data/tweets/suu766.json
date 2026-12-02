@@ -2,6 +2,34 @@
   "handle": "suu766",
   "tweets": [
     {
+      "created_at": "2026-12-01T13:53:57.000Z",
+      "id": "2127763132252922237",
+      "lang": "",
+      "metrics": {
+        "bookmark": 20,
+        "impression": 3917,
+        "like": 17,
+        "quote": 0,
+        "reply": 11,
+        "retweet": 2
+      },
+      "url": "https://x.com/Suu766/status/2127763132252922237"
+    },
+    {
+      "created_at": "2026-12-01T12:30:50.000Z",
+      "id": "2127742215988621676",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1951,
+        "like": 4,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/Suu766/status/2127742215988621676"
+    },
+    {
       "created_at": "2026-12-01T11:02:20.000Z",
       "id": "2127719942808322401",
       "lang": "",
@@ -2772,34 +2800,6 @@
         "retweet": 1
       },
       "url": "https://x.com/Suu766/status/2122965251130069376"
-    },
-    {
-      "created_at": "2026-11-18T05:20:55.000Z",
-      "id": "2122922982381346935",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 6299,
-        "like": 4,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 0
-      },
-      "url": "https://x.com/Suu766/status/2122922982381346935"
-    },
-    {
-      "created_at": "2026-11-18T03:58:43.000Z",
-      "id": "2122902293763010833",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1145,
-        "like": 4,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 0
-      },
-      "url": "https://x.com/Suu766/status/2122902293763010833"
     }
   ],
   "user_id": "1875420384247640064"

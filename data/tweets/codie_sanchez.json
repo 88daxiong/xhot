@@ -2,6 +2,34 @@
   "handle": "codie_sanchez",
   "tweets": [
     {
+      "created_at": "2026-12-01T20:28:11.000Z",
+      "id": "2127862344675963258",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 88,
+        "impression": 36572,
+        "like": 1279,
+        "quote": 11,
+        "reply": 97,
+        "retweet": 103
+      },
+      "url": "https://x.com/Codie_Sanchez/status/2127862344675963258"
+    },
+    {
+      "created_at": "2026-12-01T14:34:07.000Z",
+      "id": "2127773241053675525",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 387,
+        "impression": 45972,
+        "like": 1595,
+        "quote": 21,
+        "reply": 166,
+        "retweet": 166
+      },
+      "url": "https://x.com/Codie_Sanchez/status/2127773241053675525"
+    },
+    {
       "created_at": "2026-11-30T20:28:25.000Z",
       "id": "2127500015639650341",
       "lang": "en",
@@ -2772,34 +2800,6 @@
         "retweet": 76
       },
       "url": "https://x.com/Codie_Sanchez/status/2109304856859079148"
-    },
-    {
-      "created_at": "2026-10-11T13:32:00.000Z",
-      "id": "2109275828013936720",
-      "lang": "",
-      "metrics": {
-        "bookmark": 389,
-        "impression": 44918,
-        "like": 643,
-        "quote": 6,
-        "reply": 58,
-        "retweet": 43
-      },
-      "url": "https://x.com/Codie_Sanchez/status/2109275828013936720"
-    },
-    {
-      "created_at": "2026-10-10T22:31:07.000Z",
-      "id": "2109049113522143641",
-      "lang": "",
-      "metrics": {
-        "bookmark": 44,
-        "impression": 26678,
-        "like": 727,
-        "quote": 7,
-        "reply": 75,
-        "retweet": 39
-      },
-      "url": "https://x.com/Codie_Sanchez/status/2109049113522143641"
     }
   ],
   "user_id": "258512916"

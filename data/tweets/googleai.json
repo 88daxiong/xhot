@@ -2,6 +2,34 @@
   "handle": "googleai",
   "tweets": [
     {
+      "created_at": "2026-12-01T17:01:54.000Z",
+      "id": "2127810433360810245",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 20,
+        "impression": 12895,
+        "like": 145,
+        "quote": 4,
+        "reply": 1,
+        "retweet": 10
+      },
+      "url": "https://x.com/GoogleAI/status/2127810433360810245"
+    },
+    {
+      "created_at": "2026-12-01T17:01:54.000Z",
+      "id": "2127810430361862307",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 755,
+        "impression": 123991,
+        "like": 3482,
+        "quote": 98,
+        "reply": 106,
+        "retweet": 452
+      },
+      "url": "https://x.com/GoogleAI/status/2127810430361862307"
+    },
+    {
       "created_at": "2026-11-25T19:13:21.000Z",
       "id": "2125669184503709789",
       "lang": "zxx",
