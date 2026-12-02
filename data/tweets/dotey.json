@@ -2,6 +2,90 @@
   "handle": "dotey",
   "tweets": [
     {
+      "created_at": "2026-12-02T05:02:54.000Z",
+      "id": "2127991876347375636",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 17402,
+        "like": 40,
+        "quote": 2,
+        "reply": 23,
+        "retweet": 0
+      },
+      "url": "https://x.com/dotey/status/2127991876347375636"
+    },
+    {
+      "created_at": "2026-12-02T05:02:12.000Z",
+      "id": "2127991700505104446",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 19747,
+        "like": 49,
+        "quote": 1,
+        "reply": 69,
+        "retweet": 0
+      },
+      "url": "https://x.com/dotey/status/2127991700505104446"
+    },
+    {
+      "created_at": "2026-12-02T04:52:36.000Z",
+      "id": "2127989283994661287",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 33,
+        "impression": 24773,
+        "like": 45,
+        "quote": 4,
+        "reply": 11,
+        "retweet": 8
+      },
+      "url": "https://x.com/dotey/status/2127989283994661287"
+    },
+    {
+      "created_at": "2026-12-02T03:41:44.000Z",
+      "id": "2127971451253018759",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 84,
+        "impression": 27472,
+        "like": 126,
+        "quote": 3,
+        "reply": 34,
+        "retweet": 5
+      },
+      "url": "https://x.com/dotey/status/2127971451253018759"
+    },
+    {
+      "created_at": "2026-12-02T02:02:29.000Z",
+      "id": "2127946475652968733",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 20,
+        "impression": 23512,
+        "like": 79,
+        "quote": 5,
+        "reply": 66,
+        "retweet": 3
+      },
+      "url": "https://x.com/dotey/status/2127946475652968733"
+    },
+    {
+      "created_at": "2026-12-02T01:50:19.000Z",
+      "id": "2127943411755839738",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 86,
+        "impression": 53743,
+        "like": 180,
+        "quote": 19,
+        "reply": 92,
+        "retweet": 15
+      },
+      "url": "https://x.com/dotey/status/2127943411755839738"
+    },
+    {
       "created_at": "2026-12-01T21:58:57.000Z",
       "id": "2127885185647579533",
       "lang": "",
@@ -2716,90 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/dotey/status/2118790959341441289"
-    },
-    {
-      "created_at": "2026-11-06T18:33:11.000Z",
-      "id": "2118773706402967960",
-      "lang": "",
-      "metrics": {
-        "bookmark": 18,
-        "impression": 6685,
-        "like": 20,
-        "quote": 0,
-        "reply": 16,
-        "retweet": 2
-      },
-      "url": "https://x.com/dotey/status/2118773706402967960"
-    },
-    {
-      "created_at": "2026-11-06T05:02:08.000Z",
-      "id": "2118569598379229219",
-      "lang": "",
-      "metrics": {
-        "bookmark": 248,
-        "impression": 42579,
-        "like": 272,
-        "quote": 18,
-        "reply": 164,
-        "retweet": 22
-      },
-      "url": "https://x.com/dotey/status/2118569598379229219"
-    },
-    {
-      "created_at": "2026-11-05T22:33:04.000Z",
-      "id": "2118471688866213999",
-      "lang": "",
-      "metrics": {
-        "bookmark": 68,
-        "impression": 13851,
-        "like": 76,
-        "quote": 3,
-        "reply": 16,
-        "retweet": 10
-      },
-      "url": "https://x.com/dotey/status/2118471688866213999"
-    },
-    {
-      "created_at": "2026-11-05T22:12:36.000Z",
-      "id": "2118466539510960161",
-      "lang": "",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 3999,
-        "like": 7,
-        "quote": 0,
-        "reply": 7,
-        "retweet": 2
-      },
-      "url": "https://x.com/dotey/status/2118466539510960161"
-    },
-    {
-      "created_at": "2026-11-05T21:28:42.000Z",
-      "id": "2118455489423905097",
-      "lang": "",
-      "metrics": {
-        "bookmark": 7,
-        "impression": 8161,
-        "like": 16,
-        "quote": 1,
-        "reply": 13,
-        "retweet": 1
-      },
-      "url": "https://x.com/dotey/status/2118455489423905097"
-    },
-    {
-      "created_at": "2026-11-05T19:53:03.000Z",
-      "id": "2118431419424714878",
-      "lang": "",
-      "metrics": {
-        "bookmark": 98,
-        "impression": 6155,
-        "like": 63,
-        "quote": 0,
-        "reply": 18,
-        "retweet": 9
-      },
-      "url": "https://x.com/dotey/status/2118431419424714878"
     }
   ],
   "user_id": "3178231"
