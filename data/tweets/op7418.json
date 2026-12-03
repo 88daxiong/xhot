@@ -2,6 +2,20 @@
   "handle": "op7418",
   "tweets": [
     {
+      "created_at": "2026-12-02T15:41:30.000Z",
+      "id": "2128152587442737321",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 4031,
+        "like": 3,
+        "quote": 1,
+        "reply": 7,
+        "retweet": 0
+      },
+      "url": "https://x.com/op7418/status/2128152587442737321"
+    },
+    {
       "created_at": "2026-12-02T02:34:10.000Z",
       "id": "2127954448240845016",
       "lang": "",
@@ -2786,20 +2800,6 @@
         "retweet": 1
       },
       "url": "https://x.com/op7418/status/2119706957712113681"
-    },
-    {
-      "created_at": "2026-11-09T04:24:10.000Z",
-      "id": "2119647207746121763",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 14,
-        "impression": 33723,
-        "like": 67,
-        "quote": 2,
-        "reply": 93,
-        "retweet": 1
-      },
-      "url": "https://x.com/op7418/status/2119647207746121763"
     }
   ],
   "user_id": "1669276256"

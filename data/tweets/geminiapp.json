@@ -2,6 +2,34 @@
   "handle": "geminiapp",
   "tweets": [
     {
+      "created_at": "2026-12-02T19:01:20.000Z",
+      "id": "2128202877047046287",
+      "lang": "",
+      "metrics": {
+        "bookmark": 17,
+        "impression": 15820,
+        "like": 53,
+        "quote": 0,
+        "reply": 7,
+        "retweet": 5
+      },
+      "url": "https://x.com/GeminiApp/status/2128202877047046287"
+    },
+    {
+      "created_at": "2026-12-02T19:00:51.000Z",
+      "id": "2128202754875441383",
+      "lang": "",
+      "metrics": {
+        "bookmark": 353,
+        "impression": 150623,
+        "like": 1660,
+        "quote": 44,
+        "reply": 139,
+        "retweet": 112
+      },
+      "url": "https://x.com/GeminiApp/status/2128202754875441383"
+    },
+    {
       "created_at": "2026-12-01T19:32:32.000Z",
       "id": "2127848338536218966",
       "lang": "",

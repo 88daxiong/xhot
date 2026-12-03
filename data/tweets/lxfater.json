@@ -2,6 +2,34 @@
   "handle": "lxfater",
   "tweets": [
     {
+      "created_at": "2026-12-02T08:41:39.000Z",
+      "id": "2128046925949657246",
+      "lang": "",
+      "metrics": {
+        "bookmark": 12,
+        "impression": 2972,
+        "like": 19,
+        "quote": 1,
+        "reply": 13,
+        "retweet": 2
+      },
+      "url": "https://x.com/lxfater/status/2128046925949657246"
+    },
+    {
+      "created_at": "2026-12-02T03:30:41.000Z",
+      "id": "2127968668684308680",
+      "lang": "",
+      "metrics": {
+        "bookmark": 7,
+        "impression": 6034,
+        "like": 14,
+        "quote": 2,
+        "reply": 21,
+        "retweet": 0
+      },
+      "url": "https://x.com/lxfater/status/2127968668684308680"
+    },
+    {
       "created_at": "2026-12-01T14:41:22.000Z",
       "id": "2127775066737799223",
       "lang": "zh",
@@ -2772,34 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/lxfater/status/2123976761797222732"
-    },
-    {
-      "created_at": "2026-11-20T15:15:36.000Z",
-      "id": "2123797412724765066",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1966,
-        "like": 5,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 0
-      },
-      "url": "https://x.com/lxfater/status/2123797412724765066"
-    },
-    {
-      "created_at": "2026-11-20T14:45:37.000Z",
-      "id": "2123789870661533699",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 1147,
-        "like": 1,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/lxfater/status/2123789870661533699"
     }
   ],
   "user_id": "452072245"

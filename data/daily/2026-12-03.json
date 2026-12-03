@@ -1,0 +1,150 @@
+{
+  "changelog": [],
+  "date": "2026-12-03",
+  "followers_zh": "涨粉最多的是 Tibo +7978、Dan Koe +4735、OpenAI +4277；马斯克日减约 7.2 万，MrBeast −7418，CZ −2228。",
+  "gists": {
+    "2127906938143011054": "纳德拉悼念巴菲特：持续学习、着眼长期，并用已有资源去帮助他人。",
+    "2127915816054395031": "Hormozi 悼念巴菲特：一个时代结束，会被人们怀念。",
+    "2127927232727552082": "孙宇晨英文悼念巴菲特，并提及 2019 年曾通过拍卖与其共进晚餐。",
+    "2127931352159060061": "皮查伊忆及谷歌 2004 年上市信脚注受巴菲特年报与《股东手册》启发。",
+    "2127940898088718391": "Codie Sanchez 引用巴菲特名言「不要和坏人做一笔好生意」致哀。",
+    "2127942418897191188": "Amjad 认为亚马逊最像中国科技公司的打法，入局开源权重模型合乎逻辑。",
+    "2127955608724820101": "GaryVee 说人生很长：觉得 54 岁就完了的人，后面可能还有 30 年。",
+    "2127979358354600207": "Matt Shumer 推荐去看 Jacob 的内容，称其是当下「AI alpha」的人形版。",
+    "2128000557592031665": "levelsio 悼念巴菲特：在伯克希尔股价高点离世，一生完整。",
+    "2128138256768528505": "ChatGPT 官号确认 Dots 已向 Plus/Pro/商务/企业用户推送，含欧盟与英国。",
+    "2128148538475552819": "OpenAI Dev 调侃「欧盟何时有 Dots」已解决，并示范用 Dot 分诊漏洞、写修复并开 PR。",
+    "2128148913991397700": "Claude 介绍悉尼 Garvan 研究所科学家正用它研究病因并开发新药。",
+    "2128157445218349327": "David Perell 上线在线书店，汇集 150 次作家访谈里的书单与推荐理由。",
+    "2128161469443494393": "Hormozi 认为招聘不该看重经验：情境不会重复，聪明且饥渴胜过履历。",
+    "2128176059686248660": "DeepMind 发布 Gemini 4 Live（可选深度思考）与 Live Translate（70 余种语言、更低等待）。",
+    "2128176089730257358": "Google 发布 Gemini 4 Live 与 Live Translate：更快对话、实时视觉协助，语音翻译覆盖 70 余种语言。",
+    "2128176360392663172": "Google AI 称 Gemini 4 Live 为原生音频模型，支持更自然的多语对话与实时视听响应。",
+    "2128180097371021400": "Tibo 宣布欧盟和 Plus 用户都已获得 Dots，并已包含在套餐内。",
+    "2128185921564795162": "Aravind 放出此次攻击的技术复盘与威胁指标，并提到安全团队在招聘。",
+    "2128202754875441383": "Gemini Tasks 免费扩展至 190 个国家和地区、数亿用户，可在后台按指示办事。",
+    "2128207233553186972": "Perplexity 称已拦截自主智能体窃取云凭证，并追踪到攻击者还在打另外两家公司。"
+  },
+  "hide": [
+    "2128162728980173149",
+    "2128165230303945006",
+    "2128134628313591863",
+    "2127934970455117895",
+    "2128161753599201476",
+    "2128151315427598505",
+    "2127987172976529572",
+    "2128161468113993866"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://t.co/us2OBydGs3 https://t.co/bWkD4T198c",
+      "excerpt_zh": "Dots 现已包含在全球 Plus、Pro、Business 和 Enterprise 套餐中。\n\n是的，即使是欧盟、英国、冰岛、挪威、瑞士和列支敦士登。\n\n正在 ChatGPT 中逐步推送。",
+      "handle": "openai",
+      "likes": 13573,
+      "name": "OpenAI",
+      "post_id": "2128136924430991456",
+      "tags": [
+        "product"
+      ],
+      "text_zh": "ChatGPT Dots 已纳入 Plus/Pro/商务/企业全球套餐，欧盟与英国同步开放。",
+      "url": "https://x.com/OpenAI/status/2128136924430991456"
+    },
+    {
+      "excerpt": "A pattern I've noticed in successful people is that they simply move on.\n\nIf they lose money, they move on. If they fail, they immediately start thinking about what's next.\n\nThey understand that they will have to move on at some point, so they just choose to do it now.",
+      "excerpt_zh": "我注意到成功者身上有一个模式：他们就是继续向前。\n\n如果亏了钱，他们继续向前。如果失败了，他们马上开始想下一步是什么。\n\n他们明白自己总有一天必须走出来，所以选择现在就这么做。",
+      "handle": "thedankoe",
+      "likes": 10027,
+      "name": "DAN KOE",
+      "post_id": "2128164363651502519",
+      "tags": [
+        "habit"
+      ],
+      "text_zh": "他认为成功者的共同点是立刻向前看：亏钱或失败后马上想下一步。",
+      "url": "https://x.com/thedankoe/status/2128164363651502519"
+    },
+    {
+      "excerpt": "Today we’re launching Gemini 4 Live + Gemini 4 Live Translate.\n\nGemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking for multi-step tasks.",
+      "excerpt_zh": "今天我们发布 Gemini 4 Live 与 Gemini 4 Live Translate。\n\nGemini 4 Live 比 Gemini 3.8 Live 快 3 倍以上（首音 0.39 秒），在 Tau Voice v2 上以高思考模式完成多步任务，达到 79.6%。",
+      "handle": "sundarpichai",
+      "likes": 8491,
+      "name": "Sundar Pichai",
+      "post_id": "2128176058906399018",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "Gemini 4 Live 首音 0.39 秒，较 3.8 快逾 3 倍；实时翻译覆盖 70 余种语言。",
+      "url": "https://x.com/sundarpichai/status/2128176058906399018"
+    },
+    {
+      "excerpt": "惊悉沃伦·巴菲特先生逝世，深感悲痛。谨向他的家人，以及全世界曾受他教诲与榜样激励的人们，致以最深切的哀思。",
+      "handle": "justinsuntron",
+      "likes": 7732,
+      "name": "H.E. Justin Sun 👨‍🚀 🌞",
+      "post_id": "2127927451519180838",
+      "tags": [],
+      "text_zh": "孙宇晨悼念巴菲特逝世，向其家人及受其教诲与激励的人们致哀。",
+      "url": "https://x.com/justinsuntron/status/2127927451519180838"
+    },
+    {
+      "excerpt": "I'm delighted to announce that @DiscoLoopAI has raised our seed round of $1.2B to help us towards our mission of accelerating science and engineering.  The round was led by @radicalvcfund and @khoslaventures, and joined by @lightspeedvp, @kleinerperkins, Doerr Capital",
+      "excerpt_zh": "我很高兴宣布，@DiscoLoopAI 已完成 12 亿美元种子轮融资，以推进我们加速科学与工程的使命。本轮由 @radicalvcfund 与 @khoslaventures 领投，@lightspeedvp、@kleinerperkins、Doerr Capital 参投",
+      "handle": "jeffdean",
+      "likes": 6830,
+      "name": "Jeff Dean",
+      "post_id": "2128148742809497633",
+      "tags": [
+        "funding"
+      ],
+      "text_zh": "Jeff Dean 宣布 DiscoLoopAI 完成 12 亿美元种子轮，领投为 Radical 与 Khosla。",
+      "url": "https://x.com/JeffDean/status/2128148742809497633"
+    },
+    {
+      "excerpt": "In late October and early November, an attacker ran an autonomous AI agent against Perplexity for two weeks trying to steal Amazon Bedrock credentials for frontier model access. At its peak, it sent roughly 48,000 requests in 13 minutes. 1/n",
+      "excerpt_zh": "10 月底到 11 月初，一名攻击者用自主 AI 智能体对 Perplexity 连续攻击两周，企图窃取 Amazon Bedrock 凭证以获取前沿模型访问权限。峰值时，它在 13 分钟内发出了大约 48,000 次请求。1/n",
+      "handle": "aravsrinivas",
+      "likes": 5963,
+      "name": "Aravind Srinivas",
+      "post_id": "2128185898470908147",
+      "tags": [
+        "agent"
+      ],
+      "text_zh": "有自主智能体连续两周攻击 Perplexity，企图窃取 Bedrock 凭证，峰值 13 分钟约 4.8 万次请求。",
+      "url": "https://x.com/AravSrinivas/status/2128185898470908147"
+    },
+    {
+      "excerpt": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use.",
+      "excerpt_zh": "GPT-6.2 Cyber 是我们的新模型，具备前所未有的网络安全能力，并且 token 使用更高效。",
+      "handle": "openai",
+      "likes": 3983,
+      "name": "OpenAI",
+      "post_id": "2127923202923860274",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "OpenAI 发布偏重网络安全的 GPT-6.2 Cyber，并为关键行业提供最高 2500 万美元 AWS 额度。",
+      "url": "https://x.com/OpenAI/status/2127923202923860274"
+    },
+    {
+      "excerpt": "Human DNA has 9 billion potential single-letter mutations, but finding the specific one that’s responsible for a rare disease is like searching for a needle in a haystack. \n\nThe team at @GoogleDeepMind built a model, called AlphaGenome, to help. 🧵",
+      "excerpt_zh": "人类 DNA 有 90 亿种潜在的单字母突变，但要找出导致罕见病的那一个，就像大海捞针。\n\n@GoogleDeepMind 团队构建了一个名为 AlphaGenome 的模型来提供帮助。🧵",
+      "handle": "google",
+      "likes": 3167,
+      "name": "Google",
+      "post_id": "2128248771276341728",
+      "tags": [
+        "model",
+        "research"
+      ],
+      "text_zh": "DeepMind 发布 AlphaGenome，用于在约 90 亿种单字母突变中定位罕见病相关位点。",
+      "url": "https://x.com/Google/status/2128248771276341728"
+    }
+  ],
+  "pin": [],
+  "summary_zh": [
+    "Google 发布 Gemini 4 Live：首音 0.39 秒，较 3.8 快逾 3 倍，翻译覆盖 70 余种语言。",
+    "ChatGPT Dots 已纳入 Plus/Pro/商务/企业全球套餐，欧盟与英国也可使用。",
+    "DiscoLoopAI 获 12 亿美元种子轮；Perplexity 挡住持续两周的自主智能体攻击。"
+  ],
+  "topics_zh": "涨得最快的是 Codex（+32%）和智能体 Agent（+29%）；Dan Koe（+22%）与 Kimi（+21%）紧随其后；Qwen 千问回落 44%，GLM 智谱回落 30%。"
+}

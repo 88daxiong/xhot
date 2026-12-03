@@ -2,6 +2,34 @@
   "handle": "hubermanlab",
   "tweets": [
     {
+      "created_at": "2026-12-02T18:22:44.000Z",
+      "id": "2128193164351860946",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 14,
+        "impression": 18346,
+        "like": 61,
+        "quote": 0,
+        "reply": 5,
+        "retweet": 0
+      },
+      "url": "https://x.com/hubermanlab/status/2128193164351860946"
+    },
+    {
+      "created_at": "2026-12-02T18:22:18.000Z",
+      "id": "2128193052271616320",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 38,
+        "impression": 53760,
+        "like": 752,
+        "quote": 4,
+        "reply": 41,
+        "retweet": 16
+      },
+      "url": "https://x.com/hubermanlab/status/2128193052271616320"
+    },
+    {
       "created_at": "2026-11-30T22:07:52.000Z",
       "id": "2127525043957891231",
       "lang": "en",

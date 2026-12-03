@@ -2,6 +2,34 @@
   "handle": "chatgpt",
   "tweets": [
     {
+      "created_at": "2026-12-02T19:18:44.000Z",
+      "id": "2128207254822519192",
+      "lang": "",
+      "metrics": {
+        "bookmark": 192,
+        "impression": 88983,
+        "like": 2519,
+        "quote": 50,
+        "reply": 115,
+        "retweet": 139
+      },
+      "url": "https://x.com/ChatGPT/status/2128207254822519192"
+    },
+    {
+      "created_at": "2026-12-02T14:44:33.000Z",
+      "id": "2128138256768528505",
+      "lang": "",
+      "metrics": {
+        "bookmark": 506,
+        "impression": 393348,
+        "like": 4942,
+        "quote": 185,
+        "reply": 339,
+        "retweet": 324
+      },
+      "url": "https://x.com/ChatGPT/status/2128138256768528505"
+    },
+    {
       "created_at": "2026-11-30T18:34:32.000Z",
       "id": "2127471358028521492",
       "lang": "en",
