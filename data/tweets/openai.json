@@ -2,6 +2,20 @@
   "handle": "openai",
   "tweets": [
     {
+      "created_at": "2026-12-03T03:55:08.000Z",
+      "id": "2128337212819357795",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3159,
+        "impression": 2914586,
+        "like": 11617,
+        "quote": 1088,
+        "reply": 676,
+        "retweet": 1865
+      },
+      "url": "https://x.com/OpenAI/status/2128337212819357795"
+    },
+    {
       "created_at": "2026-12-02T23:49:08.000Z",
       "id": "2128275305320399293",
       "lang": "",
