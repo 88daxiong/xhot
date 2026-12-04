@@ -2,6 +2,48 @@
   "handle": "justinsuntron",
   "tweets": [
     {
+      "created_at": "2026-12-04T10:00:03.000Z",
+      "id": "2128791435227070499",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 29599,
+        "like": 38,
+        "quote": 3,
+        "reply": 29,
+        "retweet": 0
+      },
+      "url": "https://x.com/justinsuntron/status/2128791435227070499"
+    },
+    {
+      "created_at": "2026-12-04T08:15:00.000Z",
+      "id": "2128764996171501886",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 34931,
+        "like": 46,
+        "quote": 2,
+        "reply": 18,
+        "retweet": 6
+      },
+      "url": "https://x.com/justinsuntron/status/2128764996171501886"
+    },
+    {
+      "created_at": "2026-12-04T06:12:47.000Z",
+      "id": "2128734239315423381",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 43582,
+        "like": 127,
+        "quote": 5,
+        "reply": 60,
+        "retweet": 9
+      },
+      "url": "https://x.com/justinsuntron/status/2128734239315423381"
+    },
+    {
       "created_at": "2026-12-03T15:30:00.000Z",
       "id": "2128512080626020601",
       "lang": "",
@@ -2758,48 +2800,6 @@
         "retweet": 15
       },
       "url": "https://x.com/justinsuntron/status/2115863427206074634"
-    },
-    {
-      "created_at": "2026-10-29T11:25:00.000Z",
-      "id": "2115766847895421127",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 4,
-        "impression": 44330,
-        "like": 46,
-        "quote": 2,
-        "reply": 24,
-        "retweet": 5
-      },
-      "url": "https://x.com/justinsuntron/status/2115766847895421127"
-    },
-    {
-      "created_at": "2026-10-29T07:17:06.000Z",
-      "id": "2115704461939343791",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 12,
-        "impression": 68967,
-        "like": 198,
-        "quote": 5,
-        "reply": 64,
-        "retweet": 17
-      },
-      "url": "https://x.com/justinsuntron/status/2115704461939343791"
-    },
-    {
-      "created_at": "2026-10-29T04:25:00.000Z",
-      "id": "2115661151287775428",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 6,
-        "impression": 57716,
-        "like": 157,
-        "quote": 2,
-        "reply": 36,
-        "retweet": 27
-      },
-      "url": "https://x.com/justinsuntron/status/2115661151287775428"
     }
   ],
   "user_id": "902839045356744704"

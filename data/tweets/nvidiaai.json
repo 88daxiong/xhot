@@ -2,6 +2,20 @@
   "handle": "nvidiaai",
   "tweets": [
     {
+      "created_at": "2026-12-04T05:30:33.000Z",
+      "id": "2128723613243081190",
+      "lang": "",
+      "metrics": {
+        "bookmark": 13,
+        "impression": 8371,
+        "like": 94,
+        "quote": 2,
+        "reply": 11,
+        "retweet": 10
+      },
+      "url": "https://x.com/NVIDIAAI/status/2128723613243081190"
+    },
+    {
       "created_at": "2026-12-03T21:24:38.000Z",
       "id": "2128601326158336161",
       "lang": "en",
@@ -2786,20 +2800,6 @@
         "retweet": 299
       },
       "url": "https://x.com/NVIDIAAI/status/2106068053452574908"
-    },
-    {
-      "created_at": "2026-10-02T00:34:50.000Z",
-      "id": "2105818757671338444",
-      "lang": "",
-      "metrics": {
-        "bookmark": 72,
-        "impression": 39808,
-        "like": 324,
-        "quote": 4,
-        "reply": 26,
-        "retweet": 34
-      },
-      "url": "https://x.com/NVIDIAAI/status/2105818757671338444"
     }
   ],
   "user_id": "740238495952736256"
