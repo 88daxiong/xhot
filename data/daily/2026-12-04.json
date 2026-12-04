@@ -1,0 +1,148 @@
+{
+  "changelog": [],
+  "date": "2026-12-04",
+  "followers_zh": "涨粉最多的是 Anthropic +3.6 万（至 205 万）、OpenAI +9871、Dan Koe +5888；Jeff Dean、Tibo、马斯克各增约 5300。",
+  "gists": {
+    "2128310048787145213": "Matt Shumer 称问题已解决，但真用起来费用会超过 1000 美元。",
+    "2128336022731653519": "Matt Shumer：大量软件三个月后会被智能体按需生成，创业方向要重新想清楚。",
+    "2128349370341048780": "Matthew Berman 问：他们是不是已经破解加密了？",
+    "2128365233479573748": "Cloudflare CEO 称，传闻中的 AI 密码分析重大突破似乎是真的。",
+    "2128373091260633307": "马斯克调侃：你的比特币（暂时）还安全。",
+    "2128384715107537258": "Jeff Dean 讲办公室光纤延误，改用 DoorDash 下单 Starlink，上午 11 点就装好。",
+    "2128422629631832271": "何一称量子计算尚不构成对主流链的即时威胁，呼吁行业共同做长期准备。",
+    "2128485465502498887": "孙宇晨称市场对 AI 用于密码分析反应过度，现有密码工具未来三年仍够用。",
+    "2128490322451677275": "NVIDIA：开源模型的价值在于按自己的条件构建，从研究到企业都能掌控数据。",
+    "2128495811449491895": "swyx 分享把后端写好的「咒语」：effect-ts、审计日志、local-first、Cloudflare。",
+    "2128504449450778886": "Hormozi 认为无论做什么生意，缺的都是年轻、饥饿的人。",
+    "2128511240502911067": "Hormozi：妥协的代价高于失败，因为妥协是永久的。",
+    "2128519746547290367": "Tim Ferriss：别用加班解决过载，先排优先级，每天只定最重要的一件事。",
+    "2128529634677633105": "Sahil Bloom：很多压力来自你以为别人对你有很高期待，其实他们压根没在想你。",
+    "2128536778009108496": "DeepMind 发布 MedGemma 2：面向健康 AI 的多模态开源模型，基于 Gemma 4。",
+    "2128538250834772238": "Google 宣布 MedGemma 2 上线，可在服务器或离线终端运行，服务真实临床场景。",
+    "2128542436276437407": "Pieter Levels 称自己的服务器现已支持后量子安全。",
+    "2128543707595153603": "Levels 教你用 ssh -v 检查连接是否已是 mlkem768x25519 后量子密钥交换。",
+    "2128565603883737582": "CZ 澄清：NSA/CISA 宣布的是密码学（cryptography），不是加密货币。"
+  },
+  "hide": [
+    "2128395632465576043",
+    "2128377580181233756",
+    "2128349370341048780",
+    "2128435739289690562",
+    "2128321821858783241"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:",
+      "excerpt_zh": "亚马逊、Anthropic、苹果、Cloudflare、Google、微软、OpenAI 与甲骨文就转向后量子密码发表联合声明：",
+      "handle": "AnthropicAI",
+      "likes": 52055,
+      "name": "Anthropic",
+      "post_id": "2128328091781226844",
+      "tags": [
+        "policy"
+      ],
+      "text_zh": "亚马逊、Anthropic、苹果、Google、微软、OpenAI 与甲骨文联合声明，呼吁转向后量子密码。",
+      "url": "https://x.com/AnthropicAI/status/2128328091781226844"
+    },
+    {
+      "excerpt": "Very important to upgrade your cryptography. Older protocols are no longer secure.",
+      "excerpt_zh": "升级密码协议非常重要。旧协议已不再安全。",
+      "handle": "elonmusk",
+      "likes": 42629,
+      "name": "Elon Musk",
+      "post_id": "2128358091607642482",
+      "tags": [
+        "policy"
+      ],
+      "text_zh": "马斯克强调必须升级密码协议，旧协议已不再安全。",
+      "url": "https://x.com/elonmusk/status/2128358091607642482"
+    },
+    {
+      "excerpt": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Claude app on your iPhone to get started.",
+      "excerpt_zh": "Claude 现已登陆 Apple Watch。你可以从手腕发起语音对话，或继续最近的一次对话。\n\n所有套餐均可用。在 iPhone 上更新 Claude 应用即可开始。",
+      "handle": "claudeai",
+      "likes": 16402,
+      "name": "Claude",
+      "post_id": "2128507514912407674",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "Claude 登陆 Apple Watch，可从手腕发起或继续语音对话，全套餐可用。",
+      "url": "https://x.com/claudeai/status/2128507514912407674"
+    },
+    {
+      "excerpt": "There is no need to panic - there is a need for action, massive amounts of it. Time to calm the FUD down!\n\nAI will solve math problems exponentially faster, but the industries (AI, crypto, internet) will work together to address the issues and upgrade legacy systems.",
+      "excerpt_zh": "不必恐慌——需要的是大规模行动。是时候平息 FUD 了！\n\nAI 会以指数级速度解决数学问题，但行业（AI、加密、互联网）将携手应对问题并升级遗留系统。",
+      "handle": "cz_binance",
+      "likes": 12217,
+      "name": "CZ 🔶 BNB",
+      "post_id": "2128499619986657387",
+      "tags": [],
+      "text_zh": "CZ 呼吁不要恐慌、立即行动：AI、加密与互联网行业将合力升级旧系统。",
+      "url": "https://x.com/cz_binance/status/2128499619986657387"
+    },
+    {
+      "excerpt": "Introducing MiniMax M4: Scaling Intelligence Under Compute Constraints\n\n2.74T parameters. 66B active. 1M context.\n\nBeyond a Single Chip Ecosystem. A fundamentally new architecture that reduces HBM dependence and unlocks more computing power across diverse hardware ecosystems.",
+      "excerpt_zh": "介绍 MiniMax M4：在算力约束下扩展智能\n\n2.74 万亿参数。660 亿激活。100 万上下文。\n\n超越单一芯片生态。这一全新架构减少对 HBM 的依赖，并在更多硬件生态中释放算力。",
+      "handle": "MiniMax_AI",
+      "likes": 7591,
+      "name": "MiniMax (official)",
+      "post_id": "2128508504067436763",
+      "tags": [
+        "product",
+        "chips"
+      ],
+      "text_zh": "MiniMax 发布 M4：2.74 万亿参数、660 亿激活、100 万上下文，降低对 HBM 的依赖。",
+      "url": "https://x.com/MiniMax_AI/status/2128508504067436763"
+    },
+    {
+      "excerpt": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure.",
+      "excerpt_zh": "Claude 现已通过 AWS AI Factories，在获批地区提供本地部署。\n\n机构可在自有数据中心运行 Claude，提示词与输出都留在本数据中心。基础设施由 AWS 建设与运维。",
+      "handle": "claudeai",
+      "likes": 6397,
+      "name": "Claude",
+      "post_id": "2128280613883162826",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "Claude 已可通过 AWS AI Factories 在获批地区的本地数据中心运行，提示与输出不出站。",
+      "url": "https://x.com/claudeai/status/2128280613883162826"
+    },
+    {
+      "excerpt": "🚨NEW EXPERIMENT 🚨\n\nMeet Pillowfort: a new experimental game creation canvas built with and for game makers. Turn an idea or your own sketches into playable, remixable 2D & 3D games with hands-on control at every step.\n\nTry it today at https://t.co/Xqf9q3DZxM! Available for 18+ in supported countries.",
+      "excerpt_zh": "🚨新实验 🚨\n\n认识 Pillowfort：一款与游戏创作者共同打造、面向他们的实验性游戏创作画布。把一个想法或你自己的草图，变成可玩、可再创作的 2D 与 3D 游戏，每一步都可亲手控制。\n\n今天就在 https://t.co/Xqf9q3DZxM 试用！仅在支持的国家/地区向 18 岁以上用户开放。",
+      "handle": "GoogleLabs",
+      "likes": 3521,
+      "name": "Google Labs",
+      "post_id": "2128554301614420249",
+      "tags": [
+        "product"
+      ],
+      "text_zh": "Google Labs 推出实验性游戏画布 Pillowfort，可把构想或手绘变成可玩的 2D/3D 游戏。",
+      "url": "https://x.com/GoogleLabs/status/2128554301614420249"
+    },
+    {
+      "excerpt": "Introducing Mistral Crash Dynamics, aka Crashtral: our first physics foundation model that predicts a vehicle’s full crash trajectory in just seconds.\n\nIt’s the next model in our Forged family, joining Timestral and Clipstral in tackling hard, real-world engineering challenges in deeply technical domains.",
+      "excerpt_zh": "介绍 Mistral Crash Dynamics，又名 Crashtral：我们首个物理基础模型，可在数秒内预测一辆车的完整碰撞轨迹。\n\n它是 Forged 系列的下一款模型，与 Timestral、Clipstral 一道，攻坚高技术门槛的现实工程难题。",
+      "handle": "MistralAI",
+      "likes": 2308,
+      "name": "Mistral",
+      "post_id": "2128490064321679480",
+      "tags": [
+        "model",
+        "oss"
+      ],
+      "text_zh": "Mistral 发布首个物理基础模型 Crashtral，数秒预测整车碰撞轨迹，1.5B 参数。",
+      "url": "https://x.com/MistralAI/status/2128490064321679480"
+    }
+  ],
+  "pin": [],
+  "summary_zh": [
+    "亚马逊、Anthropic、苹果、Google、微软、OpenAI 等 8 家联合声明，呼吁转向后量子密码。",
+    "MiniMax 发布 M4：2.74 万亿参数、660 亿激活、100 万上下文，降低对 HBM 依赖。",
+    "Claude 登陆 Apple Watch，并可通过 AWS AI Factories 在本地数据中心运行。"
+  ],
+  "topics_zh": "涨得最快的是 MCP（+15.9%）和 Gemini（+9.6%）；智能体 Agent（+9.1%）与 Codex（+7.2%）紧随其后；GLM 智谱回落 35.5%，Qwen 千问回落 18.5%。"
+}

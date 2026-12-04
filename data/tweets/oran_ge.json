@@ -2,6 +2,118 @@
   "handle": "oran_ge",
   "tweets": [
     {
+      "created_at": "2026-12-03T23:21:20.000Z",
+      "id": "2128630697393033291",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 743,
+        "like": 0,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/oran_ge/status/2128630697393033291"
+    },
+    {
+      "created_at": "2026-12-03T23:20:23.000Z",
+      "id": "2128630456711323796",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 1697,
+        "like": 0,
+        "quote": 0,
+        "reply": 4,
+        "retweet": 0
+      },
+      "url": "https://x.com/oran_ge/status/2128630456711323796"
+    },
+    {
+      "created_at": "2026-12-03T23:18:38.000Z",
+      "id": "2128630017664188696",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 1241,
+        "like": 5,
+        "quote": 0,
+        "reply": 4,
+        "retweet": 0
+      },
+      "url": "https://x.com/oran_ge/status/2128630017664188696"
+    },
+    {
+      "created_at": "2026-12-03T22:49:09.000Z",
+      "id": "2128622594282955050",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 2569,
+        "like": 7,
+        "quote": 1,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/oran_ge/status/2128622594282955050"
+    },
+    {
+      "created_at": "2026-12-03T13:54:41.000Z",
+      "id": "2128488093460156674",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 2025,
+        "like": 1,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/oran_ge/status/2128488093460156674"
+    },
+    {
+      "created_at": "2026-12-03T13:50:33.000Z",
+      "id": "2128487055210561574",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 677,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/oran_ge/status/2128487055210561574"
+    },
+    {
+      "created_at": "2026-12-03T13:28:37.000Z",
+      "id": "2128481533291794521",
+      "lang": "",
+      "metrics": {
+        "bookmark": 161,
+        "impression": 9866,
+        "like": 77,
+        "quote": 1,
+        "reply": 11,
+        "retweet": 18
+      },
+      "url": "https://x.com/oran_ge/status/2128481533291794521"
+    },
+    {
+      "created_at": "2026-12-03T00:33:10.000Z",
+      "id": "2128286383647420547",
+      "lang": "",
+      "metrics": {
+        "bookmark": 61,
+        "impression": 18867,
+        "like": 73,
+        "quote": 1,
+        "reply": 1,
+        "retweet": 8
+      },
+      "url": "https://x.com/oran_ge/status/2128286383647420547"
+    },
+    {
       "created_at": "2026-12-02T21:52:34.000Z",
       "id": "2128245968453656588",
       "lang": "",
@@ -2688,118 +2800,6 @@
         "retweet": 2
       },
       "url": "https://x.com/oran_ge/status/2112397734896623652"
-    },
-    {
-      "created_at": "2026-10-19T12:56:39.000Z",
-      "id": "2112166036472787108",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 5,
-        "impression": 13787,
-        "like": 18,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 1
-      },
-      "url": "https://x.com/oran_ge/status/2112166036472787108"
-    },
-    {
-      "created_at": "2026-10-19T07:50:15.000Z",
-      "id": "2112088927641522357",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 59,
-        "impression": 10444,
-        "like": 65,
-        "quote": 0,
-        "reply": 26,
-        "retweet": 1
-      },
-      "url": "https://x.com/oran_ge/status/2112088927641522357"
-    },
-    {
-      "created_at": "2026-10-18T23:58:05.000Z",
-      "id": "2111970101708964222",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 4,
-        "impression": 5976,
-        "like": 18,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 0
-      },
-      "url": "https://x.com/oran_ge/status/2111970101708964222"
-    },
-    {
-      "created_at": "2026-10-18T12:56:04.000Z",
-      "id": "2111803498279145892",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 13,
-        "impression": 95135,
-        "like": 93,
-        "quote": 8,
-        "reply": 5,
-        "retweet": 5
-      },
-      "url": "https://x.com/oran_ge/status/2111803498279145892"
-    },
-    {
-      "created_at": "2026-10-18T08:49:06.000Z",
-      "id": "2111741348361740653",
-      "lang": "ja",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 5502,
-        "like": 12,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/oran_ge/status/2111741348361740653"
-    },
-    {
-      "created_at": "2026-10-18T01:59:03.000Z",
-      "id": "2111638157292872072",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 9,
-        "impression": 67911,
-        "like": 118,
-        "quote": 4,
-        "reply": 6,
-        "retweet": 3
-      },
-      "url": "https://x.com/oran_ge/status/2111638157292872072"
-    },
-    {
-      "created_at": "2026-10-18T00:00:02.000Z",
-      "id": "2111608203431776465",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 19,
-        "impression": 86668,
-        "like": 163,
-        "quote": 7,
-        "reply": 103,
-        "retweet": 3
-      },
-      "url": "https://x.com/oran_ge/status/2111608203431776465"
-    },
-    {
-      "created_at": "2026-10-17T22:34:51.000Z",
-      "id": "2111586768793510031",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 17,
-        "impression": 11655,
-        "like": 77,
-        "quote": 4,
-        "reply": 22,
-        "retweet": 5
-      },
-      "url": "https://x.com/oran_ge/status/2111586768793510031"
     }
   ],
   "user_id": "6782882"

@@ -2,6 +2,62 @@
   "handle": "nvidiaai",
   "tweets": [
     {
+      "created_at": "2026-12-03T21:24:38.000Z",
+      "id": "2128601326158336161",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 7,
+        "impression": 6383,
+        "like": 97,
+        "quote": 1,
+        "reply": 4,
+        "retweet": 9
+      },
+      "url": "https://x.com/NVIDIAAI/status/2128601326158336161"
+    },
+    {
+      "created_at": "2026-12-03T15:37:06.000Z",
+      "id": "2128513865759838520",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 48,
+        "impression": 15649,
+        "like": 515,
+        "quote": 11,
+        "reply": 31,
+        "retweet": 62
+      },
+      "url": "https://x.com/NVIDIAAI/status/2128513865759838520"
+    },
+    {
+      "created_at": "2026-12-03T14:32:52.000Z",
+      "id": "2128497701557858534",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 8,
+        "impression": 7132,
+        "like": 53,
+        "quote": 2,
+        "reply": 2,
+        "retweet": 9
+      },
+      "url": "https://x.com/NVIDIAAI/status/2128497701557858534"
+    },
+    {
+      "created_at": "2026-12-03T14:03:32.000Z",
+      "id": "2128490322451677275",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 114,
+        "impression": 37421,
+        "like": 1072,
+        "quote": 16,
+        "reply": 54,
+        "retweet": 166
+      },
+      "url": "https://x.com/NVIDIAAI/status/2128490322451677275"
+    },
+    {
       "created_at": "2026-12-02T22:50:34.000Z",
       "id": "2128260564975513752",
       "lang": "en",
@@ -2744,62 +2800,6 @@
         "retweet": 34
       },
       "url": "https://x.com/NVIDIAAI/status/2105818757671338444"
-    },
-    {
-      "created_at": "2026-10-01T16:50:01.000Z",
-      "id": "2105701783654064495",
-      "lang": "",
-      "metrics": {
-        "bookmark": 42,
-        "impression": 65627,
-        "like": 655,
-        "quote": 0,
-        "reply": 13,
-        "retweet": 25
-      },
-      "url": "https://x.com/NVIDIAAI/status/2105701783654064495"
-    },
-    {
-      "created_at": "2026-10-01T15:59:17.000Z",
-      "id": "2105689015790031306",
-      "lang": "",
-      "metrics": {
-        "bookmark": 51,
-        "impression": 14703,
-        "like": 137,
-        "quote": 3,
-        "reply": 13,
-        "retweet": 15
-      },
-      "url": "https://x.com/NVIDIAAI/status/2105689015790031306"
-    },
-    {
-      "created_at": "2026-09-30T21:14:23.000Z",
-      "id": "2105405923279904779",
-      "lang": "",
-      "metrics": {
-        "bookmark": 407,
-        "impression": 116096,
-        "like": 596,
-        "quote": 8,
-        "reply": 10,
-        "retweet": 107
-      },
-      "url": "https://x.com/NVIDIAAI/status/2105405923279904779"
-    },
-    {
-      "created_at": "2026-09-30T19:42:47.000Z",
-      "id": "2105382872853164083",
-      "lang": "",
-      "metrics": {
-        "bookmark": 11,
-        "impression": 6199,
-        "like": 14,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 1
-      },
-      "url": "https://x.com/NVIDIAAI/status/2105382872853164083"
     }
   ],
   "user_id": "740238495952736256"

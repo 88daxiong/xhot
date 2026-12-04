@@ -2,6 +2,34 @@
   "handle": "mistralai",
   "tweets": [
     {
+      "created_at": "2026-12-03T14:02:32.000Z",
+      "id": "2128490068038045723",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 8,
+        "impression": 10172,
+        "like": 66,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 4
+      },
+      "url": "https://x.com/MistralAI/status/2128490068038045723"
+    },
+    {
+      "created_at": "2026-12-03T14:02:31.000Z",
+      "id": "2128490064321679480",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 481,
+        "impression": 164204,
+        "like": 2308,
+        "quote": 150,
+        "reply": 128,
+        "retweet": 273
+      },
+      "url": "https://x.com/MistralAI/status/2128490064321679480"
+    },
+    {
       "created_at": "2026-12-03T09:12:10.000Z",
       "id": "2128416997360775340",
       "lang": "",

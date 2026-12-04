@@ -2,6 +2,34 @@
   "handle": "matthewberman",
   "tweets": [
     {
+      "created_at": "2026-12-03T22:52:57.000Z",
+      "id": "2128623550735249628",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2898,
+        "like": 25,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 0
+      },
+      "url": "https://x.com/MatthewBerman/status/2128623550735249628"
+    },
+    {
+      "created_at": "2026-12-03T19:05:17.000Z",
+      "id": "2128566258690031952",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 15,
+        "impression": 16267,
+        "like": 104,
+        "quote": 1,
+        "reply": 28,
+        "retweet": 4
+      },
+      "url": "https://x.com/MatthewBerman/status/2128566258690031952"
+    },
+    {
       "created_at": "2026-12-03T04:43:27.000Z",
       "id": "2128349370341048780",
       "lang": "",
@@ -2772,34 +2800,6 @@
         "retweet": 19
       },
       "url": "https://x.com/MatthewBerman/status/2112988947639099501"
-    },
-    {
-      "created_at": "2026-10-21T19:25:53.000Z",
-      "id": "2112988762976444610",
-      "lang": "",
-      "metrics": {
-        "bookmark": 41,
-        "impression": 17672,
-        "like": 277,
-        "quote": 0,
-        "reply": 13,
-        "retweet": 6
-      },
-      "url": "https://x.com/MatthewBerman/status/2112988762976444610"
-    },
-    {
-      "created_at": "2026-10-21T19:02:24.000Z",
-      "id": "2112982855743844730",
-      "lang": "",
-      "metrics": {
-        "bookmark": 21,
-        "impression": 7865,
-        "like": 70,
-        "quote": 0,
-        "reply": 9,
-        "retweet": 6
-      },
-      "url": "https://x.com/MatthewBerman/status/2112982855743844730"
     }
   ],
   "user_id": "6681172"

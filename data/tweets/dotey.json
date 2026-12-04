@@ -2,6 +2,48 @@
   "handle": "dotey",
   "tweets": [
     {
+      "created_at": "2026-12-03T21:09:11.000Z",
+      "id": "2128597439124746602",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 185,
+        "impression": 10111,
+        "like": 145,
+        "quote": 2,
+        "reply": 24,
+        "retweet": 17
+      },
+      "url": "https://x.com/dotey/status/2128597439124746602"
+    },
+    {
+      "created_at": "2026-12-03T20:54:00.000Z",
+      "id": "2128593615995953430",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 30,
+        "impression": 13301,
+        "like": 66,
+        "quote": 0,
+        "reply": 8,
+        "retweet": 5
+      },
+      "url": "https://x.com/dotey/status/2128593615995953430"
+    },
+    {
+      "created_at": "2026-12-03T20:32:10.000Z",
+      "id": "2128588122967417264",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 46,
+        "impression": 64445,
+        "like": 157,
+        "quote": 2,
+        "reply": 28,
+        "retweet": 10
+      },
+      "url": "https://x.com/dotey/status/2128588122967417264"
+    },
+    {
       "created_at": "2026-12-03T08:03:16.000Z",
       "id": "2128399655436255661",
       "lang": "zh",
@@ -2758,48 +2800,6 @@
         "retweet": 2
       },
       "url": "https://x.com/dotey/status/2119822405350600850"
-    },
-    {
-      "created_at": "2026-11-09T04:47:12.000Z",
-      "id": "2119653007080231393",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 13,
-        "impression": 15183,
-        "like": 89,
-        "quote": 1,
-        "reply": 72,
-        "retweet": 2
-      },
-      "url": "https://x.com/dotey/status/2119653007080231393"
-    },
-    {
-      "created_at": "2026-11-09T03:38:45.000Z",
-      "id": "2119635780700197294",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 8,
-        "impression": 43479,
-        "like": 149,
-        "quote": 3,
-        "reply": 55,
-        "retweet": 2
-      },
-      "url": "https://x.com/dotey/status/2119635780700197294"
-    },
-    {
-      "created_at": "2026-11-09T02:20:07.000Z",
-      "id": "2119615990262870187",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 5167,
-        "like": 1,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 1
-      },
-      "url": "https://x.com/dotey/status/2119615990262870187"
     }
   ],
   "user_id": "3178231"

@@ -2,6 +2,34 @@
   "handle": "openai",
   "tweets": [
     {
+      "created_at": "2026-12-03T20:00:02.000Z",
+      "id": "2128580034936087028",
+      "lang": "",
+      "metrics": {
+        "bookmark": 366,
+        "impression": 189031,
+        "like": 1856,
+        "quote": 57,
+        "reply": 185,
+        "retweet": 131
+      },
+      "url": "https://x.com/OpenAI/status/2128580034936087028"
+    },
+    {
+      "created_at": "2026-12-03T18:04:52.000Z",
+      "id": "2128551052429635794",
+      "lang": "",
+      "metrics": {
+        "bookmark": 483,
+        "impression": 196907,
+        "like": 1790,
+        "quote": 51,
+        "reply": 309,
+        "retweet": 157
+      },
+      "url": "https://x.com/OpenAI/status/2128551052429635794"
+    },
+    {
       "created_at": "2026-12-03T03:55:08.000Z",
       "id": "2128337212819357795",
       "lang": "",

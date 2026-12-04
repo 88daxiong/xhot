@@ -2,6 +2,90 @@
   "handle": "therundownai",
   "tweets": [
     {
+      "created_at": "2026-12-03T18:39:36.000Z",
+      "id": "2128559793740689897",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 6,
+        "impression": 3690,
+        "like": 15,
+        "quote": 0,
+        "reply": 8,
+        "retweet": 0
+      },
+      "url": "https://x.com/TheRundownAI/status/2128559793740689897"
+    },
+    {
+      "created_at": "2026-12-03T17:31:22.000Z",
+      "id": "2128542623564546428",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 4064,
+        "like": 9,
+        "quote": 0,
+        "reply": 8,
+        "retweet": 0
+      },
+      "url": "https://x.com/TheRundownAI/status/2128542623564546428"
+    },
+    {
+      "created_at": "2026-12-03T15:30:41.000Z",
+      "id": "2128512253913612448",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1191,
+        "like": 1,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/TheRundownAI/status/2128512253913612448"
+    },
+    {
+      "created_at": "2026-12-03T15:30:40.000Z",
+      "id": "2128512248557543527",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 3955,
+        "like": 11,
+        "quote": 0,
+        "reply": 9,
+        "retweet": 2
+      },
+      "url": "https://x.com/TheRundownAI/status/2128512248557543527"
+    },
+    {
+      "created_at": "2026-12-03T11:30:49.000Z",
+      "id": "2128451887611465832",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1729,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/TheRundownAI/status/2128451887611465832"
+    },
+    {
+      "created_at": "2026-12-03T11:30:48.000Z",
+      "id": "2128451882783805822",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 5165,
+        "like": 19,
+        "quote": 1,
+        "reply": 12,
+        "retweet": 1
+      },
+      "url": "https://x.com/TheRundownAI/status/2128451882783805822"
+    },
+    {
       "created_at": "2026-12-02T20:05:31.000Z",
       "id": "2128219028669833466",
       "lang": "en",
@@ -2716,90 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/TheRundownAI/status/2112189637145792730"
-    },
-    {
-      "created_at": "2026-10-19T14:30:25.000Z",
-      "id": "2112189631374438662",
-      "lang": "",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 4445,
-        "like": 7,
-        "quote": 2,
-        "reply": 9,
-        "retweet": 1
-      },
-      "url": "https://x.com/TheRundownAI/status/2112189631374438662"
-    },
-    {
-      "created_at": "2026-10-19T10:30:49.000Z",
-      "id": "2112129335490429142",
-      "lang": "",
-      "metrics": {
-        "bookmark": 1,
-        "impression": 1826,
-        "like": 1,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/TheRundownAI/status/2112129335490429142"
-    },
-    {
-      "created_at": "2026-10-19T10:30:48.000Z",
-      "id": "2112129330578919472",
-      "lang": "",
-      "metrics": {
-        "bookmark": 5,
-        "impression": 5603,
-        "like": 19,
-        "quote": 1,
-        "reply": 16,
-        "retweet": 3
-      },
-      "url": "https://x.com/TheRundownAI/status/2112129330578919472"
-    },
-    {
-      "created_at": "2026-10-16T14:31:08.000Z",
-      "id": "2111102646899654715",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1424,
-        "like": 1,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/TheRundownAI/status/2111102646899654715"
-    },
-    {
-      "created_at": "2026-10-16T14:31:06.000Z",
-      "id": "2111102641795199480",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 1,
-        "impression": 4229,
-        "like": 18,
-        "quote": 0,
-        "reply": 9,
-        "retweet": 1
-      },
-      "url": "https://x.com/TheRundownAI/status/2111102641795199480"
-    },
-    {
-      "created_at": "2026-10-16T10:30:32.000Z",
-      "id": "2111042100380721545",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1627,
-        "like": 0,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 1
-      },
-      "url": "https://x.com/TheRundownAI/status/2111042100380721545"
     }
   ],
   "user_id": "731917653506318336"

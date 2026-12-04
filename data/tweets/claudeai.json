@@ -2,6 +2,34 @@
   "handle": "claudeai",
   "tweets": [
     {
+      "created_at": "2026-12-03T18:17:51.000Z",
+      "id": "2128554320027066723",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1695,
+        "impression": 512375,
+        "like": 6562,
+        "quote": 127,
+        "reply": 312,
+        "retweet": 277
+      },
+      "url": "https://x.com/claudeai/status/2128554320027066723"
+    },
+    {
+      "created_at": "2026-12-03T15:11:51.000Z",
+      "id": "2128507514912407674",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2168,
+        "impression": 1531537,
+        "like": 16402,
+        "quote": 751,
+        "reply": 634,
+        "retweet": 848
+      },
+      "url": "https://x.com/claudeai/status/2128507514912407674"
+    },
+    {
       "created_at": "2026-12-03T00:10:15.000Z",
       "id": "2128280617129275698",
       "lang": "en",
