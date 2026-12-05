@@ -2,6 +2,20 @@
   "handle": "matthewberman",
   "tweets": [
     {
+      "created_at": "2026-12-05T00:41:53.000Z",
+      "id": "2129013353578389771",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 17,
+        "impression": 19290,
+        "like": 283,
+        "quote": 0,
+        "reply": 10,
+        "retweet": 1
+      },
+      "url": "https://x.com/MatthewBerman/status/2129013353578389771"
+    },
+    {
       "created_at": "2026-12-04T23:46:44.000Z",
       "id": "2128999474471309516",
       "lang": "",
@@ -2786,20 +2800,6 @@
         "retweet": 3
       },
       "url": "https://x.com/MatthewBerman/status/2113291592195031424"
-    },
-    {
-      "created_at": "2026-10-22T15:02:52.000Z",
-      "id": "2113284962896290276",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 8,
-        "impression": 25020,
-        "like": 297,
-        "quote": 2,
-        "reply": 52,
-        "retweet": 4
-      },
-      "url": "https://x.com/MatthewBerman/status/2113284962896290276"
     }
   ],
   "user_id": "6681172"
