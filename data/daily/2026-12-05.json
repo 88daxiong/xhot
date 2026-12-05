@@ -1,0 +1,156 @@
+{
+  "changelog": [],
+  "date": "2026-12-05",
+  "followers_zh": "涨粉最多的是 Anthropic +8213（至 206 万）、马斯克 +6315、Dan Koe +4360；Qwen +3972、Claude +3579、OpenAI +3547。",
+  "gists": {
+    "2128656834739257765": "Dickie Bush 分享 10 个曾改变他人生轨迹的日记问题。",
+    "2128694848521908412": "Nicolas Cole：别幻想换赛道更容易，每种模式都难，问题往往是能力不够。",
+    "2128724609763877013": "swyx 深挖 Grok Bot 1.0：团队里的机器人互相在 Slack 沟通，并直接提交 PR。",
+    "2128793286521614719": "哈萨比斯回顾 2010 年创办 DeepMind 时的原始使命表述。",
+    "2128796425622552680": "马斯克称，尽管 AI/SI 增加了密码学风险，银行账户与加密资产暂无即时危险。",
+    "2128839247951970714": "皮埃特认为如今 Boiler Room DJ 多为 Instagram 网红，因为好看本身就是分发优势。",
+    "2128866858472505834": "霍尔莫齐：新员工应带来并带走一套 AI 技能，让个人与团队互相抬高产出。",
+    "2128881113292476764": "保罗·格雷厄姆转述：杰西卡在伦敦珠宝店说「别担心他，他看着不像样，但跟我一起」。",
+    "2128892784778109103": "格雷厄姆认为《宋飞正传》舍得用情节，别人几集的点子他们常压缩进一集。",
+    "2128901880424350099": "詹姆斯·克利尔：先减少环境中的阻力，再去提升意志力。",
+    "2128906869754241122": "Mollick 让 Fable 5.2 只用代码、依据论文，生成一部从人类起源到宇宙终结的史诗。",
+    "2128927583261835503": "Sahil Bloom：年纪越大越觉得想过简单生活完全合理——安稳的家、有意义的工作和少数好友。",
+    "2128958956806803699": "Vercel 加速在 CDN 上线 P-384；称 100 天后未部署抗量子证书的网站会在 Chrome 显示红屏。",
+    "2128977457743360024": "霍尔莫齐：无论身处哪一行，你对平庸的厌恶都还不够强。",
+    "2128985771411673205": "Gemini API 现已支持即时上调配额档位，并改进缓存，方便扩大 Neon 用量。"
+  },
+  "hide": [
+    "2128957196318753191",
+    "2128928964500426936",
+    "2128739070125965727",
+    "2128745628029329482",
+    "2128695348961169558",
+    "2128704400285671667",
+    "2128930081397510319",
+    "2128749101663854695",
+    "2128746614563258680",
+    "2128958339111641387",
+    "2128700101208293507",
+    "2128947003908382800",
+    "2128798065846817220"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉\n\n⚡ Qwen4-35B-A3B:\n- A native multimodal MoE model (35B total, 3B activated), 1M-token native context.\n- Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size.\n-",
+      "excerpt_zh": "Qwen4-35B-A3B 已以 Apache 2.0 开源权重发布，可直接用于真实任务！🎉\n\n⚡ Qwen4-35B-A3B：\n- 原生多模态 MoE 模型（总参 350 亿、激活 30 亿），原生 100 万 token 上下文。\n- 优于稠密的 Qwen3.8-27B，并在约 1/3 体量上媲美 Qwen3.8-Flash-Next。\n-",
+      "handle": "Alibaba_Qwen",
+      "likes": 21450,
+      "name": "Qwen",
+      "post_id": "2128672205282435077",
+      "tags": [
+        "model",
+        "oss"
+      ],
+      "text_zh": "通义开源 Qwen4-35B-A3B：多模态 MoE，350 亿总参、30 亿激活，百万上下文，Apache 2.0。",
+      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077"
+    },
+    {
+      "excerpt": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier:",
+      "excerpt_zh": "OpenAI 的 @merettm 近日分享了其模型的预训练 loss 趋势。现在我们的首席科学家 Jared Kaplan 也公开了我们的曲线。\n\nJared 还讨论了用 loss 作为衡量前沿节奏指标的优点与局限：",
+      "handle": "AnthropicAI",
+      "likes": 8950,
+      "name": "Anthropic",
+      "post_id": "2128932614069444731",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "Anthropic 首席科学家 Jared Kaplan 公开预训练 loss 趋势，并讨论用它衡量前沿节奏的利弊。",
+      "url": "https://x.com/AnthropicAI/status/2128932614069444731"
+    },
+    {
+      "excerpt": "Buying books I don't plan to read immediately has served me well. Over and over I've become interested in something, wanted to read about it, and there's the book sitting there waiting for me.",
+      "excerpt_zh": "买一些我并不打算马上读的书，一直让我受益。一次又一次，我对某件事产生兴趣、想找书来读，而那本书已经在那里等着我了。",
+      "handle": "paulg",
+      "likes": 4277,
+      "name": "Paul Graham",
+      "post_id": "2128885562673185243",
+      "tags": [
+        "write"
+      ],
+      "text_zh": "保罗·格雷厄姆：提前买暂时不读的书很有用，兴趣来了书已在手边。",
+      "url": "https://x.com/paulg/status/2128885562673185243"
+    },
+    {
+      "excerpt": "today we're launching Grok for Builders!\n\nit's a program for builders, developers and open source maintainers that wants to build with grok\n\nyou get tokens, early access, and a direct line to the team building grok\n\napply:",
+      "excerpt_zh": "今天我们推出 Grok for Builders！\n\n这是面向想用 Grok 来做事的构建者、开发者和开源维护者的计划。\n\n你将获得 token、抢先体验，以及一条直达 Grok 团队的通道。\n\n申请：",
+      "handle": "ericzakariasson",
+      "likes": 2752,
+      "name": "eric zakariasson",
+      "post_id": "2128904992685973913",
+      "tags": [
+        "product"
+      ],
+      "text_zh": "xAI 推出 Grok for Builders：面向开发者与开源维护者，提供 token、抢先体验与直达团队的通道。",
+      "url": "https://x.com/ericzakariasson/status/2128904992685973913"
+    },
+    {
+      "excerpt": "We are proud to partner with @Alibaba_Qwen team to ship Qwen 4 in transformers, llama.cpp, Llama and oMLX, along with quantized versions 🤗\n\nRead the blog to learn more!",
+      "excerpt_zh": "我们很高兴与 @Alibaba_Qwen 团队合作，在 transformers、llama.cpp、Llama 和 oMLX 中落地 Qwen 4，并提供量化版本 🤗\n\n阅读博客了解更多！",
+      "handle": "huggingface",
+      "likes": 2332,
+      "name": "Hugging Face",
+      "post_id": "2128682577812914188",
+      "tags": [
+        "model",
+        "oss"
+      ],
+      "text_zh": "Hugging Face 与通义合作，把 Qwen 4 及量化版接入 transformers 与 llama.cpp。",
+      "url": "https://x.com/huggingface/status/2128682577812914188"
+    },
+    {
+      "excerpt": "Gemini 4 Neon is now rolling out globally in Search for Google AI Pro and Ultra subscribers.\n\nSelect it from the model dropdown in AI Mode for fast help on your tougher, more nuanced and multi-step questions.",
+      "excerpt_zh": "Gemini 4 Neon 现已向全球的 Google AI Pro 和 Ultra 订阅用户在 Search 中推送。\n\n在 AI Mode 的模型下拉菜单中选择它，即可更快处理更棘手、更细致和多步骤的问题。",
+      "handle": "Google",
+      "likes": 1828,
+      "name": "Google",
+      "post_id": "2128672364518887798",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "Gemini 4 Neon 已向全球 Google AI Pro 与 Ultra 订阅用户在 Search 中推送。",
+      "url": "https://x.com/Google/status/2128672364518887798"
+    },
+    {
+      "excerpt": "Gemini 4 Neon crossed 1.11 trillion cumulative served tokens on Perplexity in two weeks. Daily volume has already set a new all-time high of 156.81B tokens with ~2.5 hours remaining and is pacing to ~170.5B full day (+13.2% DoD, +130.5% WoW on a matched 21-hour clock).",
+      "excerpt_zh": "Gemini 4 Neon 在 Perplexity 上两周累计调用已突破 1.11 万亿 token。日调用量已创下 1568.1 亿 token 的新高（还剩约 2.5 小时），按同等 21 小时口径预计全日约 1705 亿（日环比 +13.2%，周同比 +130.5%）。",
+      "handle": "AravSrinivas",
+      "likes": 1218,
+      "name": "Aravind Srinivas",
+      "post_id": "2128727663288426797",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "Gemini 4 Neon 在 Perplexity 两周累计 1.11 万亿 token，日用量有望达 1705 亿。",
+      "url": "https://x.com/AravSrinivas/status/2128727663288426797"
+    },
+    {
+      "excerpt": "Copilot Fusion is now #1 on the @ArtificialAnlys Agent Index, delivering the highest quality of any coding agent tested, at up to 67% lower cost per task.",
+      "excerpt_zh": "Copilot Fusion 现已登顶 @ArtificialAnlys Agent Index，在所有受测编程智能体中质量最高，且单任务成本最多低 67%。",
+      "handle": "satyanadella",
+      "likes": 1148,
+      "name": "Satya Nadella",
+      "post_id": "2128913324612219128",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "Copilot Fusion 登顶 Agent Index，质量最高且单任务成本最多低 67%。",
+      "url": "https://x.com/satyanadella/status/2128913324612219128"
+    }
+  ],
+  "pin": [
+    "2128958956806803699"
+  ],
+  "summary_zh": [
+    "通义开源 Qwen4-35B-A3B：350 亿总参、30 亿激活、百万上下文，Apache 2.0。",
+    "Anthropic 公开预训练 loss 曲线；Gemini 4 Neon 登陆全球 Google Search。",
+    "Copilot Fusion 登顶 Agent 指数，单任务成本最多低 67%；独立开发者讨论涨 19.9%。"
+  ],
+  "topics_zh": "涨得最快的是 solopreneur（+19.9%）、MCP（+10.4%）和 Qwen 千问（+9.9%）；智能体 Agent 升 7.2%，GLM 智谱回落 42.3%，Gemini 回落 16.3%。"
+}

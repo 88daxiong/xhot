@@ -2,6 +2,34 @@
   "handle": "huggingface",
   "tweets": [
     {
+      "created_at": "2026-12-04T15:49:29.000Z",
+      "id": "2128879369602867696",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 144,
+        "impression": 33314,
+        "like": 399,
+        "quote": 39,
+        "reply": 81,
+        "retweet": 68
+      },
+      "url": "https://x.com/huggingface/status/2128879369602867696"
+    },
+    {
+      "created_at": "2026-12-04T02:47:30.000Z",
+      "id": "2128682577812914188",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 432,
+        "impression": 118522,
+        "like": 2332,
+        "quote": 37,
+        "reply": 131,
+        "retweet": 255
+      },
+      "url": "https://x.com/huggingface/status/2128682577812914188"
+    },
+    {
       "created_at": "2026-11-27T14:16:01.000Z",
       "id": "2126319136766611630",
       "lang": "",

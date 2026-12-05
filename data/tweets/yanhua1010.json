@@ -2,6 +2,20 @@
   "handle": "yanhua1010",
   "tweets": [
     {
+      "created_at": "2026-12-04T09:09:57.000Z",
+      "id": "2128778826398482877",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 16,
+        "impression": 3364,
+        "like": 19,
+        "quote": 0,
+        "reply": 14,
+        "retweet": 1
+      },
+      "url": "https://x.com/yanhua1010/status/2128778826398482877"
+    },
+    {
       "created_at": "2026-12-03T15:24:54.000Z",
       "id": "2128510797731250617",
       "lang": "zh",
@@ -2786,20 +2800,6 @@
         "retweet": 1
       },
       "url": "https://x.com/yanhua1010/status/2112174373704777929"
-    },
-    {
-      "created_at": "2026-10-19T12:05:42.000Z",
-      "id": "2112153213050966406",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 90,
-        "impression": 64039,
-        "like": 254,
-        "quote": 1,
-        "reply": 14,
-        "retweet": 8
-      },
-      "url": "https://x.com/yanhua1010/status/2112153213050966406"
     }
   ],
   "user_id": "1932935705711513600"

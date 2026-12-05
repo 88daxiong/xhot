@@ -2,6 +2,48 @@
   "handle": "garyvee",
   "tweets": [
     {
+      "created_at": "2026-12-04T14:07:35.000Z",
+      "id": "2128853726542626842",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 20,
+        "impression": 18823,
+        "like": 152,
+        "quote": 1,
+        "reply": 36,
+        "retweet": 16
+      },
+      "url": "https://x.com/garyvee/status/2128853726542626842"
+    },
+    {
+      "created_at": "2026-12-04T13:05:00.000Z",
+      "id": "2128837978080383207",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 5,
+        "impression": 20967,
+        "like": 115,
+        "quote": 1,
+        "reply": 32,
+        "retweet": 7
+      },
+      "url": "https://x.com/garyvee/status/2128837978080383207"
+    },
+    {
+      "created_at": "2026-12-04T00:54:07.000Z",
+      "id": "2128654047137706273",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 37,
+        "impression": 24171,
+        "like": 171,
+        "quote": 8,
+        "reply": 30,
+        "retweet": 21
+      },
+      "url": "https://x.com/garyvee/status/2128654047137706273"
+    },
+    {
       "created_at": "2026-12-03T21:51:29.000Z",
       "id": "2128608082364379414",
       "lang": "",
@@ -2758,48 +2800,6 @@
         "retweet": 5
       },
       "url": "https://x.com/garyvee/status/2115593600213872718"
-    },
-    {
-      "created_at": "2026-10-28T23:34:35.000Z",
-      "id": "2115588065968390545",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 1,
-        "impression": 1997,
-        "like": 7,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 1
-      },
-      "url": "https://x.com/garyvee/status/2115588065968390545"
-    },
-    {
-      "created_at": "2026-10-28T23:34:21.000Z",
-      "id": "2115588006602260712",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 1,
-        "impression": 2501,
-        "like": 11,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 2
-      },
-      "url": "https://x.com/garyvee/status/2115588006602260712"
-    },
-    {
-      "created_at": "2026-10-28T23:33:38.000Z",
-      "id": "2115587827950035301",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 6,
-        "impression": 9371,
-        "like": 37,
-        "quote": 1,
-        "reply": 18,
-        "retweet": 5
-      },
-      "url": "https://x.com/garyvee/status/2115587827950035301"
     }
   ],
   "user_id": "5768872"
