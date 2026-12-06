@@ -2,6 +2,34 @@
   "handle": "aravsrinivas",
   "tweets": [
     {
+      "created_at": "2026-12-06T02:33:53.000Z",
+      "id": "2129403927212999161",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 5488,
+        "like": 8,
+        "quote": 0,
+        "reply": 4,
+        "retweet": 2
+      },
+      "url": "https://x.com/AravSrinivas/status/2129403927212999161"
+    },
+    {
+      "created_at": "2026-12-06T02:33:52.000Z",
+      "id": "2129403924558049744",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 54,
+        "impression": 28170,
+        "like": 261,
+        "quote": 15,
+        "reply": 81,
+        "retweet": 25
+      },
+      "url": "https://x.com/AravSrinivas/status/2129403924558049744"
+    },
+    {
       "created_at": "2026-12-05T23:03:30.000Z",
       "id": "2129350984346526148",
       "lang": "",
@@ -2772,34 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/AravSrinivas/status/2118388409995874585"
-    },
-    {
-      "created_at": "2026-11-05T17:02:08.000Z",
-      "id": "2118388408112562480",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1786,
-        "like": 10,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/AravSrinivas/status/2118388408112562480"
-    },
-    {
-      "created_at": "2026-11-05T17:02:08.000Z",
-      "id": "2118388404752912664",
-      "lang": "",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 2618,
-        "like": 23,
-        "quote": 0,
-        "reply": 4,
-        "retweet": 0
-      },
-      "url": "https://x.com/AravSrinivas/status/2118388404752912664"
     }
   ],
   "user_id": "759894532649545732"
