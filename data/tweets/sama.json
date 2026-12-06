@@ -2,6 +2,48 @@
   "handle": "sama",
   "tweets": [
     {
+      "created_at": "2026-12-05T20:51:05.000Z",
+      "id": "2129317661616337322",
+      "lang": "",
+      "metrics": {
+        "bookmark": 28,
+        "impression": 78132,
+        "like": 257,
+        "quote": 3,
+        "reply": 38,
+        "retweet": 4
+      },
+      "url": "https://x.com/sama/status/2129317661616337322"
+    },
+    {
+      "created_at": "2026-12-05T18:50:33.000Z",
+      "id": "2129287327281508447",
+      "lang": "",
+      "metrics": {
+        "bookmark": 642,
+        "impression": 654043,
+        "like": 3548,
+        "quote": 79,
+        "reply": 461,
+        "retweet": 121
+      },
+      "url": "https://x.com/sama/status/2129287327281508447"
+    },
+    {
+      "created_at": "2026-12-05T18:48:18.000Z",
+      "id": "2129286759980941733",
+      "lang": "",
+      "metrics": {
+        "bookmark": 834,
+        "impression": 642542,
+        "like": 8073,
+        "quote": 87,
+        "reply": 367,
+        "retweet": 258
+      },
+      "url": "https://x.com/sama/status/2129286759980941733"
+    },
+    {
       "created_at": "2026-12-02T22:03:41.000Z",
       "id": "2128248766792618217",
       "lang": "en",

@@ -2,6 +2,90 @@
   "handle": "dickiebush",
   "tweets": [
     {
+      "created_at": "2026-12-05T19:35:06.000Z",
+      "id": "2129298539750609296",
+      "lang": "",
+      "metrics": {
+        "bookmark": 10,
+        "impression": 2876,
+        "like": 14,
+        "quote": 1,
+        "reply": 20,
+        "retweet": 1
+      },
+      "url": "https://x.com/dickiebush/status/2129298539750609296"
+    },
+    {
+      "created_at": "2026-12-05T15:45:07.000Z",
+      "id": "2129240660515442820",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 874,
+        "like": 0,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/dickiebush/status/2129240660515442820"
+    },
+    {
+      "created_at": "2026-12-05T12:45:02.000Z",
+      "id": "2129195339584303162",
+      "lang": "",
+      "metrics": {
+        "bookmark": 171,
+        "impression": 9605,
+        "like": 168,
+        "quote": 0,
+        "reply": 27,
+        "retweet": 12
+      },
+      "url": "https://x.com/dickiebush/status/2129195339584303162"
+    },
+    {
+      "created_at": "2026-12-05T04:30:06.000Z",
+      "id": "2129070785348149625",
+      "lang": "",
+      "metrics": {
+        "bookmark": 21,
+        "impression": 5147,
+        "like": 54,
+        "quote": 0,
+        "reply": 30,
+        "retweet": 2
+      },
+      "url": "https://x.com/dickiebush/status/2129070785348149625"
+    },
+    {
+      "created_at": "2026-12-05T03:35:09.000Z",
+      "id": "2129056957994504247",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 1199,
+        "like": 1,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/dickiebush/status/2129056957994504247"
+    },
+    {
+      "created_at": "2026-12-05T00:35:05.000Z",
+      "id": "2129011643401089219",
+      "lang": "",
+      "metrics": {
+        "bookmark": 47,
+        "impression": 12318,
+        "like": 104,
+        "quote": 2,
+        "reply": 16,
+        "retweet": 5
+      },
+      "url": "https://x.com/dickiebush/status/2129011643401089219"
+    },
+    {
       "created_at": "2026-12-04T19:49:05.000Z",
       "id": "2128939670696321215",
       "lang": "",
@@ -2716,90 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/dickiebush/status/2110135149191188581"
-    },
-    {
-      "created_at": "2026-10-13T21:17:09.000Z",
-      "id": "2110117662231794073",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 485,
-        "like": 0,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 0
-      },
-      "url": "https://x.com/dickiebush/status/2110117662231794073"
-    },
-    {
-      "created_at": "2026-10-12T23:30:07.000Z",
-      "id": "2109788736091287857",
-      "lang": "",
-      "metrics": {
-        "bookmark": 94,
-        "impression": 7575,
-        "like": 83,
-        "quote": 0,
-        "reply": 23,
-        "retweet": 3
-      },
-      "url": "https://x.com/dickiebush/status/2109788736091287857"
-    },
-    {
-      "created_at": "2026-10-12T16:29:07.000Z",
-      "id": "2109682789096280093",
-      "lang": "",
-      "metrics": {
-        "bookmark": 40,
-        "impression": 9723,
-        "like": 76,
-        "quote": 1,
-        "reply": 36,
-        "retweet": 5
-      },
-      "url": "https://x.com/dickiebush/status/2109682789096280093"
-    },
-    {
-      "created_at": "2026-10-12T12:19:06.000Z",
-      "id": "2109619868253221275",
-      "lang": "",
-      "metrics": {
-        "bookmark": 19,
-        "impression": 12576,
-        "like": 183,
-        "quote": 0,
-        "reply": 41,
-        "retweet": 5
-      },
-      "url": "https://x.com/dickiebush/status/2109619868253221275"
-    },
-    {
-      "created_at": "2026-10-12T00:26:07.000Z",
-      "id": "2109440442693570991",
-      "lang": "",
-      "metrics": {
-        "bookmark": 88,
-        "impression": 13476,
-        "like": 229,
-        "quote": 3,
-        "reply": 55,
-        "retweet": 18
-      },
-      "url": "https://x.com/dickiebush/status/2109440442693570991"
-    },
-    {
-      "created_at": "2026-10-11T15:44:05.000Z",
-      "id": "2109309068082823376",
-      "lang": "",
-      "metrics": {
-        "bookmark": 85,
-        "impression": 14026,
-        "like": 188,
-        "quote": 2,
-        "reply": 56,
-        "retweet": 10
-      },
-      "url": "https://x.com/dickiebush/status/2109309068082823376"
     }
   ],
   "user_id": "1286341463597604864"

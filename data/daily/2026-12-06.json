@@ -1,0 +1,144 @@
+{
+  "changelog": [],
+  "date": "2026-12-06",
+  "followers_zh": "涨粉最多的是 Anthropic +10806（至 207 万）、马斯克 +7730、皮查伊 +5236；MrBeast +4930、Greg Isenberg +4349。",
+  "gists": {
+    "2129014682296136067": "Matt Shumer：实验室只会在自己用不好这些 token 赚更多钱时，才愿意把 token 卖给你。",
+    "2129023077044670466": "OpenRouter 上线隐形小模型 stealth/tinsel-alpha：免费、100 万上下文，面向高频编程与工具调用。",
+    "2129037300768362636": "Mollick 试用 Muse Charm，认为它摸到了与 AI 共事的新方式，但不喜欢过度拟人。",
+    "2129051639772303799": "Nicolas Cole：卖可重复交付的产品化服务，按结果定价，月入可达 1–2 万美元。",
+    "2129054886444621999": "马斯克：正在测试星舰离轨点火。",
+    "2129055170843885774": "孙宇晨：TRON 已在测试网部署抗量子签名，预计明年一季度向社区交付完整方案。",
+    "2129057705004531804": "赵长鹏：比特币会留下；下一轮新高时人们会说早入场的人幸运，其实关键是能熬过此刻。",
+    "2129079697212629083": "Greg Brockman：当 dot 因为了解你的兴趣而主动做出一项基础发现。",
+    "2129159783680983258": "Jeremy Howard：Anthropic 的工作再次印证 ULMFiT 命题——预训练足够强，能力几乎是顺带获得的。",
+    "2129161377818304937": "Tibo：若从零开始、没有流量，他会先免费帮本地商家落地 AI，攒口碑后再卖维护服务。",
+    "2129213197861228847": "GaryVee：想成为创作者型创业者，关键是持续发声；多数人发了 6–22 条就放弃。",
+    "2129214961952194583": "Ryan Holiday：别让懦夫的看法左右你的想法或行动。",
+    "2129260263098679585": "Harrison Chase：工单系统虽显老派，却能解决智能体工程里人机评估、异步接管与长程状态问题。",
+    "2129265016436334731": "OpenAI 与 Anthropic 就近期密码学进展发表联合声明。",
+    "2129281993125056690": "Rauch：人类尚未意识到 AI 奇点宇宙历才刚过第一小时；当前只是用显卡改造出数字生命的阶段。",
+    "2129288810408411533": "Rauch：比特币的看多逻辑是，若它能扛住 AI 超算改挖矿、找 C++ 漏洞并冲击数学基础，就能扛住一切。",
+    "2129323362438799700": "Logan Kilpatrick：软件正从基础设施迅速转向娱乐，或将成为 2027 年最大变化之一。",
+    "2129329840520339954": "Peter Steinberger：让 dot 接入 iMessage/WhatsApp，不必靠计算机操控，还可定时查看消息帮你回复。"
+  },
+  "hide": [
+    "2129235237691412976",
+    "2129121626545602961",
+    "2129203767170200012",
+    "2129141106755723588",
+    "2129340863381942277",
+    "2129307447638811008",
+    "2129102952338260449",
+    "2129161580462178478",
+    "2129151463515652155",
+    "2129283912665092579",
+    "2129286759980941733",
+    "2129282899773960357"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Did a walkthrough of SpaceX Colossus 1 & 2 last night and then our Duke powerplant & Colossus 2 again this morning. They look amazing!",
+      "excerpt_zh": "昨晚走访了 SpaceX Colossus 1 与 2，今早又看了我们的 Duke 电厂和 Colossus 2。它们看起来非常棒！",
+      "handle": "elonmusk",
+      "likes": 29369,
+      "name": "Elon Musk",
+      "post_id": "2129280423226380508",
+      "tags": [
+        "chips"
+      ],
+      "text_zh": "马斯克走访 SpaceX Colossus 1 与 2 及 Duke 电厂，称团队在创世界速度纪录。",
+      "url": "https://x.com/elonmusk/status/2129280423226380508"
+    },
+    {
+      "excerpt": "Seeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and @Antigravity daily active users are now up over 60%+ and growing!",
+      "excerpt_zh": "Gemini 4 Neon 发布两周以来势头惊人。Neon 在我们的 API 上累计 token 已突破 100 万亿，比此前任何模型都快 50%，而且 @Antigravity 的日活跃用户现已增长超过 60%，还在继续上升！",
+      "handle": "sundarpichai",
+      "likes": 23233,
+      "name": "Sundar Pichai",
+      "post_id": "2129009868380279120",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "皮查伊：Gemini 4 Neon 两周累计 100 万亿 token，Antigravity 日活升超 60%。",
+      "url": "https://x.com/sundarpichai/status/2129009868380279120"
+    },
+    {
+      "excerpt": "Joint statement from Anthropic and OpenAI on recent advances in cryptography https://t.co/LLcLRz2ghQ",
+      "excerpt_zh": "Anthropic 与 OpenAI 就近期密码学进展发表联合声明 https://t.co/LLcLRz2ghQ",
+      "handle": "AnthropicAI",
+      "likes": 18156,
+      "name": "Anthropic",
+      "post_id": "2129264898932899987",
+      "tags": [
+        "research"
+      ],
+      "text_zh": "Anthropic 与 OpenAI 就近期密码学进展发表联合声明。",
+      "url": "https://x.com/AnthropicAI/status/2129264898932899987"
+    },
+    {
+      "excerpt": "The NSA told organizations to migrate to post-quantum cryptography immediately.\n\nWe built a custom Project to help you migrate. It orchestrates agents to rapidly audit your codebase against NSA's six actions and opens PRs for the fixes.\n\nWe're providing $1,000 in credits for eligible teams to migrate.",
+      "excerpt_zh": "NSA 要求各机构立即迁移到后量子密码学。\n\n我们做了一个定制 Project 来帮助你迁移。它会调度智能体，按 NSA 的六项行动迅速审计你的代码库，并为修复开出 PR。\n\n我们将为符合条件的团队提供 1000 美元额度以完成迁移。",
+      "handle": "cursor_ai",
+      "likes": 7339,
+      "name": "Cursor",
+      "post_id": "2129007832523792545",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "Cursor 上线抗量子迁移项目：智能体审计代码并开 PR，送 1000 美元额度。",
+      "url": "https://x.com/cursor_ai/status/2129007832523792545"
+    },
+    {
+      "excerpt": "100,000,000,000,000 Neon tokens in the Gemini API so far, wow!",
+      "excerpt_zh": "到目前为止，Gemini API 上的 Neon token 已达 100,000,000,000,000，太惊人了！",
+      "handle": "OfficialLoganK",
+      "likes": 4734,
+      "name": "Logan Kilpatrick",
+      "post_id": "2129011456029122582",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "Logan Kilpatrick：Gemini API 上 Neon 已累计 100 万亿 token。",
+      "url": "https://x.com/OfficialLoganK/status/2129011456029122582"
+    },
+    {
+      "excerpt": "Hard conversations are called hard conversations because they’re hard to start, not hard to have.\n\nOnce you’ve stated the truth, the rest comes naturally.\n\nYou just have to say the truth faster.",
+      "excerpt_zh": "艰难对话之所以被称为艰难对话，是因为难在开口，而不是难在进行。\n\n一旦你说出了真相，其余部分就会自然展开。\n\n你只需要更快地说出真相。",
+      "handle": "AlexHormozi",
+      "likes": 2192,
+      "name": "Alex Hormozi",
+      "post_id": "2129263201397448718",
+      "tags": [
+        "habit"
+      ],
+      "text_zh": "霍尔莫齐：艰难对话难在开口，说出真相后其余会自然展开。",
+      "url": "https://x.com/AlexHormozi/status/2129263201397448718"
+    },
+    {
+      "excerpt": "Underrated life advice: Learn how to make the people around you look good. Give credit generously. Share opportunities. Celebrate their wins. Praise them when they're not around. That energy is rare. It's a magnet for the highest quality people. Nobody forgets who lifted them up.",
+      "excerpt_zh": "被低估的人生建议：学会让身边的人好看。慷慨地归功于他们。分享机会。庆祝他们的胜利。在他们不在场时称赞他们。这种能量很少见。它会像磁铁一样吸引最优秀的人。没有人会忘记曾把自己托起来的人。",
+      "handle": "SahilBloom",
+      "likes": 1925,
+      "name": "Sahil Bloom",
+      "post_id": "2129283584066257148",
+      "tags": [
+        "career"
+      ],
+      "text_zh": "Sahil Bloom：让身边人好看是被低估的能力，慷慨归功会吸引高质量的人。",
+      "url": "https://x.com/SahilBloom/status/2129283584066257148"
+    }
+  ],
+  "pin": [
+    "2129152682414022928",
+    "2129202188060971048"
+  ],
+  "summary_zh": [
+    "皮查伊称 Gemini 4 Neon 两周内累计 100 万亿 token，Antigravity 日活升超 60%。",
+    "Anthropic 与 OpenAI 就密码学进展发联合声明；Cursor 上线抗量子迁移智能体。",
+    "讨论整体降温，仅 solopreneur 与搞钱·副业上涨约 9%；Anthropic 涨粉 1.08 万。"
+  ],
+  "topics_zh": "涨得最快的是 solopreneur（+8.7%）和搞钱·副业（+8.6%）；其余话题全线回落，其中 GLM 智谱跌 51.4%，Dan Koe 跌 37.3%，DeepSeek 跌 23.3%。"
+}

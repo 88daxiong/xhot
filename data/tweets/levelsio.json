@@ -2,6 +2,20 @@
   "handle": "levelsio",
   "tweets": [
     {
+      "created_at": "2026-12-05T18:22:31.000Z",
+      "id": "2129280271921148059",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 49,
+        "impression": 28306,
+        "like": 167,
+        "quote": 4,
+        "reply": 31,
+        "retweet": 0
+      },
+      "url": "https://x.com/levelsio/status/2129280271921148059"
+    },
+    {
       "created_at": "2026-12-05T09:50:41.000Z",
       "id": "2129151463515652155",
       "lang": "",
@@ -2786,20 +2800,6 @@
         "retweet": 1
       },
       "url": "https://x.com/levelsio/status/2120831933311553996"
-    },
-    {
-      "created_at": "2026-11-12T01:38:26.000Z",
-      "id": "2120692665276878984",
-      "lang": "",
-      "metrics": {
-        "bookmark": 6,
-        "impression": 7313,
-        "like": 6,
-        "quote": 0,
-        "reply": 3,
-        "retweet": 1
-      },
-      "url": "https://x.com/levelsio/status/2120692665276878984"
     }
   ],
   "user_id": "1577241403"
