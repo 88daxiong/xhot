@@ -170,3 +170,31 @@ small,.tc small,.fchips small,.gt small,button small,.tm,.tm .rl,.rl{font-size:1
 .fr summary{min-width:132px}
 .nn,.nrm::before{font-size:12px}
 #ag .pc{content-visibility:auto;contain-intrinsic-size:auto 92px}
+
+/* 今日首页：重点 3 条 + 一行摘要 + 其余收起 */
+.dfocus{display:flex;flex-direction:column;gap:var(--s4);min-width:0}
+.dfocus>.sec>.dhl{border:1px solid var(--bd);border-radius:12px;background:var(--card);box-shadow:var(--sh);overflow:hidden}
+.brief{margin:0 0 var(--s4);padding:var(--s3) var(--s4)}
+.b3{gap:6px}
+.b3 li{font-size:16px;line-height:1.5;font-weight:550}
+.dpulse{margin:0;padding:10px 14px;border:1px solid var(--bd);border-radius:10px;background:var(--card);box-shadow:var(--sh);font-size:13.5px;line-height:1.55;color:var(--tx2);display:flex;flex-wrap:wrap;gap:8px 4px;align-items:flex-start}
+.dpulse a{font-weight:700;color:var(--actx);text-decoration:none;margin-right:6px}
+.dpulse a:hover{text-decoration:underline}
+.dpulse .dp-t,.dpulse .dp-f{flex:1 1 16rem;min-width:0}
+.dpulse .dp-sep{color:var(--bd);padding:0 6px;user-select:none}
+.drest{border:1px solid var(--bd);border-radius:12px;background:var(--card);box-shadow:var(--sh);overflow:hidden}
+.drest>summary{cursor:pointer;list-style:none;padding:12px 16px;font-weight:650;font-size:15px;display:flex;align-items:center;justify-content:space-between;gap:var(--s3);min-height:44px;color:var(--tx)}
+.drest>summary::-webkit-details-marker{display:none}
+.drest>summary::after{content:"▸";color:var(--mu);font-size:12px;flex:none}
+.drest[open]>summary::after{content:"▾"}
+.drest>summary:hover{background:var(--hov)}
+.drest .sech{padding:4px 16px 10px;margin:0}
+.drest .tl30{border:0;border-radius:0;box-shadow:none;border-top:1px solid var(--bd2)}
+.drest .empty{padding:12px 16px}
+.dbelow{margin-top:var(--s2)}
+@media(max-width:720px){
+.b3 li{font-size:15px}
+.dpulse{font-size:14px;padding:10px 12px}
+.dpulse .dp-sep{display:none}
+.dpulse .dp-t,.dpulse .dp-f{flex:1 1 100%}
+}

@@ -1,10 +1,10 @@
-"""展开回归：python3 expand.py [base_url]
+"""展开回归：python3 expand_v15.py [base_url]
 全站每张帖子卡片（.post / 必读 .dh / Top30 与 Agent 列表行 details）和每个 GitHub 条目（趋势页 button.grow、Agent 卡片）都必须有可用的展开入口；
 1440 / 1024 / 768 / 390 × Chromium + WebKit，抽样点开（首 / 中 / 末）并收起；个人页「再显示」载入的帖子也要能展开。另测 768 下今日 / 日报页 CLS ≤ 0.001。"""
 import sys,os,glob,json
 from playwright.sync_api import sync_playwright
 B=next((a for a in sys.argv[1:] if a.startswith('http')),'http://127.0.0.1:8840/')
-D=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(D,os.environ.get('SITE_DIR','site'))
+D=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(D,os.environ.get('SITE_DIR','site_v15'))
 day='day/'+sorted(os.path.basename(x) for x in glob.glob(os.path.join(S,'day','*.html')))[-1]
 PG=['index.html',day,'d/ai.html','d/all.html','p/karpathy.html','trends.html','agents.html']
 W=[1440,1024,768,390]; R={}; bad=0
@@ -34,6 +34,9 @@ with sync_playwright() as p:
                     c=g.locator('.dh').nth(i); x=c.locator('.ex'); x.evaluate("e=>e.scrollIntoView({block:'center'})"); g.wait_for_timeout(60); x.click(); g.wait_for_timeout(320)
                     ok=x.get_attribute('aria-expanded')=='true' and c.locator('.dor').evaluate(VIS); x.click(); g.wait_for_timeout(320)
                     ck(f'{tag} 必读 #{i} 展开 / 收起',ok and x.get_attribute('aria-expanded')=='false')
+                dr=g.locator('details.drest')
+                if dr.count() and not dr.first.evaluate('e=>e.open'):
+                    sm0=dr.first.locator(':scope > summary'); sm0.evaluate("e=>e.scrollIntoView({block:'center'})"); g.wait_for_timeout(60); sm0.click(); g.wait_for_timeout(220)
                 n=g.locator('details:has(> .trx)').count()
                 for i in pick(n):
                     d=g.locator('details:has(> .trx)').nth(i); sm=d.locator('summary'); sm.evaluate("e=>e.scrollIntoView({block:'center'})"); g.wait_for_timeout(60); sm.click(); g.wait_for_timeout(320)
@@ -67,7 +70,7 @@ with sync_playwright() as p:
             g.add_init_script("window.__c=0;new PerformanceObserver(l=>l.getEntries().forEach(e=>{if(!e.hadRecentInput)window.__c+=e.value})).observe({type:'layout-shift',buffered:true})")
             g.goto(B+pg); g.wait_for_timeout(900); c=g.evaluate('window.__c'); ck(f'CLS[{w}] {pg} ≤ 0.001',c<=0.001,round(c,4)); g.close()
     b.close()
-json.dump(R,open(os.path.join(D,'expand_result.json'),'w'),ensure_ascii=False,indent=1)
+json.dump(R,open(os.path.join(D,'expand_v15_result.json'),'w'),ensure_ascii=False,indent=1)
 for k,v in R.items():
     if v.startswith('FAIL'): print(k,v)
 print('expand:','ALL PASS' if not bad else f'{bad} FAIL',f'({len(R)} checks)')

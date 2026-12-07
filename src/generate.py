@@ -4,15 +4,15 @@
   news.html 资讯 · trends.html 趋势 · agents.html Agent（AI 开发工具）；hot.html / accounts.html / daily/<date>.html 为旧链接跳转页
   assets/：style.<h>.css · core/news/feed.<h>.js · search.<h>.json · av/ 头像；feed/<day>.<h>.json 按天分片；p/<handle>.<h>.json 个人分片
   公开数据策略（TEXT_MODE=excerpt，默认）：站点与 data/ 只含帖子 ID、指标、短摘录（≤220 字，日报必读 ≤320 字）+ 中文要点 + 原帖链接，不含推文全文。
-  用法：python3 generate.py [输出目录]"""
+  用法：python3 generate_v15.py [输出目录]"""
 import os,sys,glob,json,re,datetime,hashlib,shutil,math,html as _h,base64,io,statistics
 D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,D); os.chdir(D)
 from xhot_data import *
 import langf
-from redact import redact,private_url
+from redact_v15 import redact,private_url
 _e0=e
 def e(t): return _e0(redact(t)).replace('@@','&#64;&#64;')   # 内容里的 @@ 不能被当成构建占位符
-OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(D,'site')
+OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(D,'site_v15')
 TEXT_MODE=os.environ.get('XHOT_TEXT_MODE','excerpt')   # excerpt（默认）| full（用户日后批准才改）
 EXC,EXCH=(220,320) if TEXT_MODE=='excerpt' else (4000,8000)
 SANS='system-ui,"Noto Sans CJK SC",-apple-system,"PingFang SC","Helvetica Neue",sans-serif'   # Mac：system-ui=苹方/SF（同 -apple-system）；Linux 先命中 Noto，避免对缺失字体名反复探测（实测省 ≈100ms LCP）
@@ -182,7 +182,7 @@ def av(u,n,cls='',pref='',eager=False,sm=False):
     big=cls in('l','xl') and not sm; F=AVF if big else AVS; px=96 if big else 64
     img=f'<img src="{pref}assets/av/{F[u]}" alt="" width="{px}" height="{px}" decoding="async"{lz}>' if u in F else ''
     return f'<span class="av {cls}" style="--h:{hue(u)}" aria-hidden="true">{ch}{img}</span>'
-TAGS=[('model','模型','ai',r'\b(gpt-?\d\w*|gemini|claude|llama|qwen|deepseek|kimi|mistral|gro[k]|llm|benchmarks?|reasoning|fine-?tun\w*|models?|opus|sonnet|haiku)\b|模型|推理|基准|微调'),
+TAGS=[('model','模型','ai',r'\b(gpt-?\d\w*|gemini|claude|llama|qwen|deepseek|kimi|mistral|grok|llm|benchmarks?|reasoning|fine-?tun\w*|models?|opus|sonnet|haiku)\b|模型|推理|基准|微调'),
  ('agent','智能体','ai',r'\bagents?\b|\bmcp\b|agentic|智能体|工作流|workflows?|computer use|subagents?'),
  ('code','编程','ai',r'claude code|codex|cursor|copilot|vibe coding|\bcoding\b|\bide\b|编程|代码|\bcli\b|devin|windsurf|replit|\bgithub\b'),
  ('oss','开源','ai',r'open[- ]?source|open[- ]?weights?|开源|hugging ?face|github\.com|apache 2|mit license'),
@@ -284,7 +284,7 @@ HEADSEC=f'<meta http-equiv="Content-Security-Policy" content="{CSP}"><meta name=
 THEME='<div class="tg" role="group" aria-label="主题"><button type="button" data-set-theme="light" aria-label="浅色">☀</button><button type="button" data-set-theme="dark" aria-label="深色">☾</button><button type="button" data-set-theme="auto">自动</button></div>'
 NAVT=[('index.html','今日','today'),('d/ai.html','领域','dom'),('people.html','人物','ppl'),('news.html','资讯','news'),('trends.html','趋势','trend'),('agents.html','Agent','agents'),('anatomy/index.html','解剖','anatomy')]
 CURM={'news.html':'news','trends.html':'trend','agents.html':'agents','index.html':'today','anatomy/index.html':'anatomy'}
-def page(title,body,cur,pref='',head='',mods=(),desc='XHOT：每天 10 分钟，看完 X 上 AI / 搞钱 / 成长领域的重点。'):
+def page(title,body,cur,pref='',head='',mods=(),desc='XHOT：每天 3 条最值得看，扫完 X 上 AI / 搞钱 / 成长领域的重点。'):
     cur=CURM.get(cur,cur)
     nav=''.join(f'<a href="{pref}{h}"{" aria-current=page" if c==cur else ""}>{t}</a>' for h,t,c in NAVT)
     js=''.join(f'<script src="{pref}assets/@@JS:{m}@@" defer></script>' for m in ('core',)+tuple(mods))
@@ -587,14 +587,24 @@ def _dok(d):
         hl.append(dict(handle=h['handle'],name=str(h.get('name') or h['handle']),text=str(h.get('text_zh') or ''),pid=pid,
             url=str(h.get('url') or (xlink(h['handle'],pid) if pid else f"https://x.com/{h['handle']}")),likes=likes,orig=og[:EXCH+40],orig_zh=str(h.get('excerpt_zh') or '')[:EXCH*3],
             tags=[k for k in (h.get('tags') or tags_of(og)) if k in TAGL][:2]))
-    hl.sort(key=lambda x:-(x['likes'] if x['likes'] is not None else -1))
     cl=[]
     for c in d.get('changelog') or []:
         if isinstance(c,str): cl.append(('',c))
         elif isinstance(c,dict) and c.get('text'): cl.append((str(c.get('date') or ''),str(c['text'])))
     g={str(k):str(v)[:140] for k,v in (d.get('gists') or {}).items() if re.fullmatch(r'\d{5,25}',str(k))} if isinstance(d.get('gists'),dict) else {}
+    # 今日最值得看最多 3 条：优先 pin，再按重要度 score（不再按 likes 灌满 5–8 条）
+    hl_pins=[x['pid'] for x in hl if x['pid']]  # 截断前保留，避免 Top30 因 pin 变少而换人
+    if len(hl)>3:
+        pinset=set(_ids(d.get('pin')))
+        ranked=sorted(hl,key=lambda x:(0 if x['pid'] in pinset else 1,-(PBY[x['pid']]['score'] if x['pid'] in PBY else 0),-(x['likes'] if x['likes'] is not None else -1)))
+        keep=ranked[:3]; kids={x['pid'] for x in keep if x['pid']}
+        for x in hl:  # 落选必读的中文要点落到 Top30 gists，避免页面缺中文
+            if x['pid'] and x['pid'] not in kids and x['text'] and x['pid'] not in g: g[x['pid']]=x['text'][:140]
+        # 保留原 JSON 相对顺序（只丢掉落选），便于编辑意图；不足 3 时才用 ranked
+        keep_ids=kids; hl=[x for x in hl if x['pid'] in keep_ids][:3]
+        if len(hl)<3: hl=(hl+[x for x in ranked if x['pid'] not in {y['pid'] for y in hl}])[:3]
     sm=[str(x)[:140] for x in (d.get('summary_zh') or []) if isinstance(x,str) and x.strip()][:3] if isinstance(d.get('summary_zh'),list) else []
-    return dict(date=d['date'],hl=hl,topics=str(d.get('topics_zh') or ''),fol=str(d.get('followers_zh') or ''),cl=cl,gists=g,summary=sm,hide=_ids(d.get('hide')),pin=_ids(d.get('pin')))
+    return dict(date=d['date'],hl=hl,topics=str(d.get('topics_zh') or ''),fol=str(d.get('followers_zh') or ''),cl=cl,gists=g,summary=sm,hide=_ids(d.get('hide')),pin=_ids(d.get('pin')),hl_pins=hl_pins)
 DAYS=[]
 for fp in sorted(glob.glob(os.path.join(DAYD,'*.json'))):
     try: x=_dok(json.load(open(fp,encoding='utf-8')))
@@ -602,7 +612,7 @@ for fp in sorted(glob.glob(os.path.join(DAYD,'*.json'))):
     if x: DAYS.append(x)
 DAYS.sort(key=lambda x:x['date'])
 def day_top(d):
-    k=d['date']; rows=inwin(k); pins=[h['pid'] for h in d['hl'] if h['pid']]+d['pin']
+    k=d['date']; rows=inwin(k); pins=list(dict.fromkeys([h['pid'] for h in d['hl'] if h['pid']]+d.get('hl_pins',[])+d['pin']))
     top=rank(rows,30,2,d['hide'],pins)
     hs={h['pid'] for h in d['hl']}
     return top,[p for p in top if p['id'] not in hs]
@@ -674,26 +684,34 @@ def today_page(i,pref):
     d=DAYS[i]; k=d['date']; latest=i==len(DAYS)-1
     top,rest=day_top(d); G=d['gists']
     hl=''.join(dhl(h,pref,n,k) for n,h in enumerate(d['hl']))
-    mins=max(3,round(2+(sum(len(x) for x in d['summary'])+sum(len(h['text']) for h in d['hl'])+sum(len(gist_of(p,G)[0]) for p in rest))/320))
     brief=(f'<section class="brief" aria-label="今日三句话"><h2>今天一眼看完</h2><ol class="b3">'+''.join(f'<li>{e(x)}</li>' for x in d['summary'])+'</ol></section>') if d['summary'] else ''
     dom_cnt={x:sum(1 for p in rest if x in ACC[p['u']]['doms']) for x in DOMS}
     chips=('<div class="seg" role="group" aria-label="领域"><button type="button" data-dom="all" class="on" aria-pressed="true">全部 '+str(len(rest))+'</button>'
            +''.join(f'<button type="button" data-dom="{x}" style="--dc:{DC[x]}" aria-pressed="false"><i class="dot"></i>{DN[x]} {dom_cnt[x]}</button>' for x in DOMS if dom_cnt[x])+'</div>')
     rows=''.join(t30row(p,j,G,pref,j<=3) for j,p in enumerate(rest,len(d['hl'])+1))
+    # 话题/粉丝收成一行摘要，不与 3 条重点抢首屏侧栏
+    pulse=''
+    if d['topics'] or d['fol']:
+        bits=[]
+        if d['topics']: bits.append(f'<span class="dp-t"><a href="{pref}trends.html">话题</a> {e(d["topics"])}</span>')
+        if d['fol']: bits.append(f'<span class="dp-f"><a href="{pref}people.html#sort=d">粉丝</a> {e(d["fol"])}</span>')
+        pulse='<p class="dpulse" aria-label="话题与粉丝摘要">'+'<span class="dp-sep" aria-hidden="true">·</span>'.join(bits)+'</p>'
+    rest_sec=''
+    if rest:
+        rest_sec=(f'<section class="sec" id="t30"><details class="drest"><summary>其余 {len(rest)} 条，点开再看</summary>'
+                  f'<div class="sech">{chips}</div><ol class="tl30" data-fl>{rows}</ol><p class="empty" hidden>这个领域今天没有更多入选。</p></details></section>')
     news5=''
     if latest and NEWS:
         tops=ntop(NEWS)[:5]
-        news5=('<section class="panel dsec"><h2>资讯头条 <a class="more2" href="'+pref+'news.html">全部资讯 →</a></h2><ol class="dn">'
+        news5=('<section class="panel dsec dbelow"><h2>资讯头条 <a class="more2" href="'+pref+'news.html">全部资讯 →</a></h2><ol class="dn">'
                +''.join(f'<li><a href="{pref}news.html#n={j}"><span class="src {NEWS[j]["s"]}">{NEWS[j]["sl"]}</span><b>{e(NEWS[j]["t"])}</b></a></li>' for j in tops)+'</ol></section>')
-    cl=('<details class="panel dsec dcl"><summary>更新日志 <small>'+str(len(d['cl']))+' 条</small></summary><ul>'+''.join(f'<li>{f"<time>{e(dd)}</time>" if dd else ""}{e(t)}</li>' for dd,t in d['cl'])+'</ul></details>') if d['cl'] else ''
+    cl=('<details class="panel dsec dcl dbelow"><summary>更新日志 <small>'+str(len(d['cl']))+' 条</small></summary><ul>'+''.join(f'<li>{f"<time>{e(dd)}</time>" if dd else ""}{e(t)}</li>' for dd,t in d['cl'])+'</ul></details>') if d['cl'] else ''
     dates=[x['date'] for x in reversed(DAYS)]
-    side_t=f'<section class="panel dsec"><h2>话题涨跌 <a class="more2" href="{pref}trends.html">趋势 →</a></h2>'+(f'<ul class="mt">{mini_trends()}</ul>' if latest else '')+(f'<p>{e(d["topics"])}</p>' if d['topics'] else '')+'</section>'
-    side_f=f'<section class="panel dsec"><h2>粉丝变化 <a class="more2" href="{pref}people.html#sort=d">人物 →</a></h2>'+(f'<ul class="mt mf">{mini_fol(pref)}</ul>' if latest else '')+(f'<p>{e(d["fol"])}</p>' if d['fol'] else '')+'</section>'
     mid=f'<span class="ddl" data-d="{k}">{dsub(k)}</span>'+('<span class="dnew">最新</span>' if latest else '')+'<span class="hint">每天北京时间 08:00 更新 · 过去 24 小时</span>'
-    body=(f'<div id="daily" class="dly" data-day="{k}">'+tools('今日',mid,dctl(dates,'nav',k,pref+'day/{d}.html'),f'约 {mins} 分钟读完 · 必读 {len(d["hl"])} 条 + 更多 {len(rest)} 条 = 今日 Top {len(top)} <span class="newc" id="newc" hidden></span>')+brief+
-          f'<div class="dgrid"><div class="dmain"><section class="sec"><h2>必读 <small>{len(d["hl"])} 条 · 按点赞</small></h2><ol class="dhl">{hl}</ol></section>'
-          f'<section class="sec" id="t30"><div class="sech"><h2>更多值得看 <small>Top 30 余下 {len(rest)} 条 · 点开看摘录</small></h2>{chips}</div><ol class="tl30" data-fl>{rows}</ol><p class="empty" hidden>这个领域今天没有更多入选。</p></section></div>'
-          f'<aside class="dside">{side_t}{side_f}{news5}{cl}</aside></div></div>')
+    tip=f'今日最值得看 {len(d["hl"])} 条 · 其余 {len(rest)} 条默认收起 · Top {len(top)} <span class="newc" id="newc" hidden></span>'
+    body=(f'<div id="daily" class="dly" data-day="{k}">'+tools('今日',mid,dctl(dates,'nav',k,pref+'day/{d}.html'),tip)+brief+
+          f'<div class="dfocus"><section class="sec"><h2>今日最值得看 <small>{len(d["hl"])} 条 · 按重要度</small></h2><ol class="dhl">{hl}</ol></section>'
+          +pulse+rest_sec+news5+cl+'</div></div>')
     return page(f'XHOT · 今日 {k}',body,'today',pref=pref,desc=(d['summary'][0] if d['summary'] else 'XHOT 今日'))
 # ---- 领域页 ----
 DOMD={'ai':'模型、智能体、编程工具、芯片与监管——AI 圈这一周的重点。','money':'创业、创作者、融资与独立开发——能落地赚钱的信号。','growth':'习惯、写作、职业与认知——长期复利的方法。'}
@@ -821,14 +839,14 @@ def person(u):
 
 def about_page():
     L=lambda u,t:f'<a href="{u}" target="_blank" rel="noopener noreferrer">{t}</a>'
-    body=(f'<h1 class="ph1">关于 XHOT</h1><p class="lead">XHOT 是一个纯静态的个人项目：每天一次，把 X 上 AI / 搞钱 / 成长领域 {len(ACC)} 个公开账号的热点整理成 10 分钟能读完的简报。没有登录、没有广告、没有统计脚本、没有第三方请求。</p>'
+    body=(f'<h1 class="ph1">关于 XHOT</h1><p class="lead">XHOT 是一个纯静态的个人项目：每天一次，把 X 上 AI / 搞钱 / 成长领域 {len(ACC)} 个公开账号的热点整理成「3 条最值得看 + 其余可展开」的简报。没有登录、没有广告、没有统计脚本、没有第三方请求。</p>'
       '<section class="abt"><h2>数据来源</h2><ul>'
       f'<li><b>X</b>：通过 X 官方 API（只读，开发者账号授权）获取公开帖子与账号资料。站内展示的是<b>短摘录</b>、互动数字和指向原帖的链接；每条都可点「在 X 打开」查看完整原文。{L("https://developer.x.com/en/developer-terms/agreement-and-policy","X 开发者协议与政策")}适用于这些内容。头像为小尺寸缓存，仅用于标识作者。</li>'
       f'<li><b>AIHOT</b>：资讯页的精选与热点来自 {L("https://aihot.news","aihot.news")} 的公开 API，按其 MIT 许可使用并署名；文章原文版权属于原站，本站只给链接。许可声明见仓库中的 LICENSE-THIRD-PARTY.md。</li>'
       f'<li><b>GitHub Trending</b>：趋势页读取 {L("https://github.com/trending","GitHub Trending")} 公开页面中的项目名与星标数，只做索引并链接到项目主页，不转载项目内容；每日一次，不做高频抓取。 Agent 页另用 GitHub 公开搜索 API（不登录，每天约 20 次）补充近期新建项目与创建日期；项目一句话中文介绍由 AI 助手撰写，以项目主页为准。</li>'
       '</ul></section>'
       '<section class="abt"><h2>哪些内容是 AI 生成的</h2><ul>'
-      '<li>「今天一眼看完」「必读」中的<b>中文要点</b>、英文帖的<b>中文译文</b>（带「译」标记）、人物「本周要点」和话题解读，均由 AI 助手自动整理，<b>不是 X 官方内容，也不代表原作者的表述</b>，可能有误；以原帖为准。</li>'
+      '<li>「今天一眼看完」「今日最值得看」中的<b>中文要点</b>、英文帖的<b>中文译文</b>（带「译」标记）、人物「本周要点」和话题解读，均由 AI 助手自动整理，<b>不是 X 官方内容，也不代表原作者的表述</b>，可能有误；以原帖为准。</li>'
       '<li>热度、重要度、标签是公开的规则公式 / 关键词规则计算的结果，不是 X 官方排名。</li></ul></section>'
       '<section class="abt"><h2>内容撤下与合规</h2><ul>'
       '<li>每天刷新一次；X 已删除、改为受保护或不再可获取的帖子，会在下一轮刷新后撤下。站点另有一份撤下清单，可按帖子或账号即时屏蔽。</li>'
@@ -863,9 +881,9 @@ put('pm.json',jdump({'p':json.loads(SJ)['p'],'t':json.loads(SJ)['t'],'d':json.lo
 # ---- JS / CSS ----
 JSN={}
 for m in ('core','news','feed','agents'):
-    src=open(f'app_{m}.js',encoding='utf-8').read(); JSN[m]=f'{m}.{H8(src)}.js'; put(JSN[m],src)
+    src=open(f'app_{m}_v15.js',encoding='utf-8').read(); JSN[m]=f'{m}.{H8(src)}.js'; put(JSN[m],src)
 TOK=re.compile(r'[A-Za-z_][\w-]*')
-JSTOK={m:set(TOK.findall(open(f'app_{m}.js',encoding='utf-8').read())) for m in ('core','news','feed','agents')}
+JSTOK={m:set(TOK.findall(open(f'app_{m}_v15.js',encoding='utf-8').read())) for m in ('core','news','feed','agents')}
 def _split(s,ch=','):
     out=[];d=0;cur=''
     for c in s:
@@ -891,7 +909,7 @@ def purge(css,corpus):
             if keep: out.append(','.join(x.strip() for x in keep)+'{'+body.strip()+'}')
         i=k
     return ''.join(out)
-CSSR=(open('style_base.css',encoding='utf-8').read()+'\n'+open('style.css',encoding='utf-8').read()).replace('$SANS',SANS)
+CSSR=(open('style_v14.css',encoding='utf-8').read()+'\n'+open('style_v15.css',encoding='utf-8').read()).replace('$SANS',SANS)
 def readable(css):
     """可读性变换（构建期，不动 v14 源 CSS）：字号整体 +1px（≤11.5→12；12/12.5→13；13→14；…；≥20 不变）、字距归零、字重只留 400/500/600、渐变文字改纯色"""
     def fs(m):
@@ -908,7 +926,7 @@ def readable(css):
     for o in ('0 12px 32px -12px rgba(0,0,0,.4)','0 24px 64px -16px rgba(0,0,0,.5)','0 -12px 40px -8px rgba(0,0,0,.4)'): css=css.replace(o,'0 16px 40px -12px rgba(0,0,0,.35)')   # 浮层阴影只留一档
     css=css.replace('font-weight:bold','font-weight:600').replace('font-weight:normal','font-weight:400')
     return css
-CSSR=readable(CSSR)+'\n'+open('style_final.css',encoding='utf-8').read()+'\n'+open('style_ds.css',encoding='utf-8').read()
+CSSR=readable(CSSR)+'\n'+open('style_v15b.css',encoding='utf-8').read()+'\n'+open('style_ds.css',encoding='utf-8').read()
 def remify(css):
     # 字号一律 rem：系统/浏览器字体放大时整站等比缩放（calc()/max() 里的不动）
     # html 为 94%：13px→12.2px 是下限（AIHOT 比例：正文 14、标题 17、元信息 12.5）
@@ -917,7 +935,7 @@ def remify(css):
     css=re.sub(r'(font:(?:\d{3} )?)(\d+(?:\.\d+)?)px',lambda m:m.group(1)+('%g'%(fl(m.group(2))/16))+'rem',css)
     return css
 CSSR=remify(CSSR)
-import ds_snap as DS
+import ds_snap_v15 as DS
 CSSR=DS.root_vars()+'\n'+DS.snap(CSSR)
 CSSR=re.sub(r'/\*.*?\*/','',CSSR,flags=re.S); CSSR=re.sub(r'\s*\n\s*','',CSSR)
 CSSBYKEY={}
