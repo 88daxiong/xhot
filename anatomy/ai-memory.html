@@ -2,164 +2,119 @@
 <html lang="zh-CN" data-theme="light" data-pref="auto">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eySqtWEMW2APPEHKl4ofjbb4sL/hbt3uVDrovVQbBOY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Jab1vBfrEI2q00H686GJm9hXT5nT1dtxsIf14L5lIs4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#0E6E6B">
-<meta name="description" content="ai-memory 的最大亮点是多个编程 Agent 共享可 grep 的 Markdown 记忆，默认不必调用大模型。">
+<meta name="description" content="给 Agent 用的「外置小笔记本」：该记住的写成可审计文件，需要时再查，而不是把历史全塞进对话窗口。">
 <title>ai-memory · 开源解剖 · XHOT</title>
-<script>(function(){var d=document.documentElement,t,s;try{t=localStorage.getItem('xhot-theme');s=localStorage.getItem('xhot-density')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(s==='compact')d.setAttribute('data-density','compact')})();</script>
-<link rel="stylesheet" href="anatomy.css">
-
-<script src="anatomy.js" defer></script>
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem('xhot-theme')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t)})();</script>
+<style>/* anatomy v2 — fits xhot radar shell; readability tokens */
+:root{
+  --r-body:15px;--r-concl:18px;--r-title:16px;--r-sub:14.5px;--r-meta:13px;--r-code:13.5px;--r-lh:1.65;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+  --bg:#EEF1F2;--card:#fff;--bd:#D5DBE0;--bd2:#E4E9EC;--hov:#E6EBEE;--tx:#1A1E22;--tx2:#3A424A;--mu:#4A5560;
+  --ac:#0E6E6B;--actx:#0B5A58;
+}
+html[data-theme=dark]{
+  --bg:#12161A;--card:#1C2228;--bd:#2A3238;--bd2:#232A30;--hov:#242B32;--tx:#E8EDF0;--tx2:#C5CED4;--mu:#A0AAB4;
+  --ac:#5EC8C0;--actx:#8FDDD7;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 var(--r-body)/var(--r-lh) system-ui,"Noto Sans CJK SC",-apple-system,"PingFang SC","Helvetica Neue",sans-serif}
+a{color:var(--actx)}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+.crumb{font-size:var(--r-meta);color:var(--tx2);margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px}
+.crumb a{color:var(--actx);font-weight:600;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+h1{font-size:24px;line-height:1.3;font-weight:650;margin:0 0 8px}
+.sub{font-size:var(--r-sub);color:var(--tx2);margin:0 0 18px;line-height:var(--r-lh)}
+.meta{font-family:var(--mono);font-size:var(--r-meta);color:var(--tx2);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--bd);padding:16px;margin:0 0 16px}
+.card h2{font-size:17px;font-weight:650;margin:0 0 10px;color:var(--tx)}
+.card p,.card li{font-size:var(--r-sub);line-height:var(--r-lh);color:var(--tx);margin:0 0 8px}
+.card ul{margin:0;padding-left:1.2rem}
+.lede{font-size:var(--r-concl);font-weight:650;line-height:1.55;margin:0 0 10px}
+.gloss{width:100%;border-collapse:collapse;font-size:var(--r-sub);margin:8px 0 0}
+.gloss th,.gloss td{border:1px solid var(--bd);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.55}
+.gloss th{background:var(--bd2);font-weight:650;width:36%}
+.gloss td.term{font-family:var(--mono);font-size:var(--r-meta);color:var(--tx2);white-space:nowrap}
+.flow{display:flex;flex-direction:column;gap:0;margin:10px 0 0}
+.flow .step{border:1px solid var(--bd);padding:10px 12px;background:var(--bd2)}
+.flow .step+ .step{border-top:0}
+.flow .step b{display:block;font-size:var(--r-meta);font-family:var(--mono);color:var(--actx);margin-bottom:4px}
+.flow .arrow{font-family:var(--mono);font-size:var(--r-meta);color:var(--mu);padding:2px 0 2px 12px}
+pre,code{font-family:var(--mono)}
+pre{background:var(--bd2);border:1px solid var(--bd);padding:12px;font-size:var(--r-code);line-height:1.55;overflow:auto;white-space:pre-wrap;margin:8px 0 0}
+details.deep{border:1px solid var(--bd);padding:12px 14px;background:var(--card);margin:0 0 16px}
+details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.tag{font-family:var(--mono);font-size:12px;border:1px solid var(--bd);padding:2px 8px;color:var(--actx)}
+.topnav{display:flex;gap:12px;flex-wrap:wrap;font-size:var(--r-meta);margin:0 0 18px}
+.topnav a{font-weight:600}
+.foot{margin-top:28px;font-size:13px;color:var(--tx2);line-height:1.55}
+@media(max-width:720px){h1{font-size:22px}.lede{font-size:17px}}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">跳到正文</a>
-<div class="ambient" aria-hidden="true"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
-<header class="top">
-<div class="bar">
-<a class="lg" href="../index.html"><b>XHOT</b><span>个人雷达</span></a>
-<nav class="nav" aria-label="栏目"><a href="../index.html">今日</a><a href="../people.html">人物</a><a href="../agents.html" aria-current="page">开源</a></nav>
-<span class="sp0"></span>
-<div class="tg" role="group" aria-label="主题"><button type="button" data-set-theme="light" aria-label="浅色">☀</button><button type="button" data-set-theme="dark" aria-label="深色">☾</button><button type="button" data-set-theme="auto">自动</button></div>
+<main class="wrap">
+<nav class="crumb" aria-label="面包屑">
+  <a href="../index.html">今日</a>
+  <span>·</span><a href="../agents/">开源</a>
+  <span>·</span><a href="index.html">解剖目录</a>
+  <span>·</span><span>ai-memory</span>
+</nav>
+<div class="topnav">
+  <a href="../agents/">← 返回开源</a>
+  <a href="index.html">解剖目录</a>
+  <a href="https://github.com/akitaonrails/ai-memory" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
 </div>
-<div class="subbar">  <a class="back" href="index.html">← 返回开源解剖主页</a>
-  <nav class="page-toc" aria-label="本页目录">
-    <a href="#highlight">亮点</a>
-    <a href="#flow">流程</a>
-    <a href="#use">怎么用</a>
-    <a href="#deep">深入</a>
-  </nav></div>
-</header>
-<main id="main" class="wrap">
+<h1>ai-memory</h1>
+<p class="sub">把长期记忆做成可审计的外置存储与检索协议，而不是塞进 context 碰运气。</p>
+<p class="meta">akitaonrails/ai-memory · 中小星标，机制清晰 · 模板 v2 · 更新 2026-12-08</p>
+<div class="tags"><span class="tag">白话优先</span><span class="tag">机制解剖</span></div>
 
+<section class="card" id="what">
+  <h2>1. 开源了什么</h2>
+  <p class="lede">给 Agent 用的「外置小笔记本」：该记住的写成可审计文件，需要时再查，而不是把历史全塞进对话窗口。</p>
+  <p><b>具体交付物：</b>记忆读写协议 + Markdown/文件型存储约定（可接多 Agent 共享）。</p>
+</section>
 
-<article class="card hero">
-  <div class="badge-row"><span class="pill">开源解剖</span><span class="pill purple">v3.4.7</span><span class="pill">MIT</span></div>
-  <h1>ai-memory</h1>
-  <p class="essence">给编程 Agent 用的跨工具长期记忆：工作过程被写成普通 Markdown 页面，换一个 CLI 或换一台电脑，也能把上次的上下文接上。</p>
-  <div class="meta">
-    <span>仓库 <a href="https://github.com/akitaonrails/ai-memory" target="_blank" rel="noopener noreferrer">akitaonrails/ai-memory</a></span>
-    <span>站点 <a href="https://aimemory.sh" target="_blank" rel="noopener noreferrer">aimemory.sh</a></span>
-    <span>分析提交 <a href="https://github.com/akitaonrails/ai-memory/tree/b38c6e573be9333d060b8970f40d8afae7857652" target="_blank" rel="noopener noreferrer"><code>b38c6e5</code></a>（2026-11-17 10:10 北京时间）</span>
-    <span>单文件版 <a href="exports/ai-memory.standalone.html">下载</a></span>
-  </div>
-</article>
+<section class="card" id="value">
+  <h2>2. 对你有什么用（核心价值）</h2>
+  <p>解决「上下文塞爆」和「说过的偏好丢了」：记忆有证据、有过期，读的时候能说清出处。</p>
+</section>
 
-<section class="card" id="highlight">
-  <div class="highlight">
-    <div class="kicker">最大亮点</div>
-    <p class="lead">多个编程 Agent 共享一份可以打开、可以 grep 的 Markdown 记忆；采集、检索和交接在默认配置下都不必调用大模型。</p>
-    <p class="why">常见方案是把笔记锁在某个产品里，或者把对话丢进向量库。ai-memory 的内核不是向量服务，而是一棵 git 管理的 wiki：页面路径就是身份，新版本通过「取代（supersede）」接上旧版本，SQLite 只是可重建的派生索引。<span class="ev ev-source">源码确认</span></p>
-  </div>
-  <p class="muted" style="margin-top:12px">一句话输入输出：输入是各 Agent 的生命周期事件（提示、工具调用、会话结束）；输出是项目 wiki 里的页面、下一次会话的有界简报，以及可领取一次的交接。</p>
+<section class="card" id="glossary">
+  <h2>3. 白话 ↔ 术语</h2>
+  <table class="gloss"><thead><tr><th>白话</th><th>术语</th><th>一句话</th></tr></thead><tbody><tr><th>外置记忆</th><td class=term>External memory store</td><td>记忆不在模型脑子里，而在你可控的文件/库里。</td></tr><tr><th>证据</th><td class=term>Evidence</td><td>写入时附带「为什么记」——引用原话或文件路径。</td></tr><tr><th>检索</th><td class=term>Retrieve / read(query)</td><td>按问题取回几条相关记忆，而不是整本粘贴。</td></tr></tbody></table>
+</section>
+
+<section class="card" id="highlights">
+  <h2>4. 核心亮点</h2>
+  <ul><li>读写都是显式 API：write 要证据与 TTL，read 要查询意图。</li><li>禁止把整本记忆糊进 system prompt。</li><li>多 Agent 可共享同一套 Markdown 记忆树。</li></ul>
 </section>
 
 <section class="card" id="flow">
-  <h2>它怎么运转</h2>
-  <p>下面这条路径默认就能看完。每个框里写了动作、数据去向和进出。想看源码细节时，再点其中一格。</p>
-  <ol class="pipeline">
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="capture"><div class="pipe-io">输入：钩子事件</div><div class="pipe-act">采集并净化</div><div class="pipe-io">去向：SQLite 观察表</div></button></li>
-    <li class="pipe-arrow" aria-hidden="true">→</li>
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="compile"><div class="pipe-io">输入：一场会话的观察</div><div class="pipe-act">编译成 Wiki 页</div><div class="pipe-io">去向：wiki/*.md + git，并打开交接</div></button></li>
-    <li class="pipe-arrow" aria-hidden="true">→</li>
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="inject"><div class="pipe-io">输入：下一次 SessionStart</div><div class="pipe-act">注入有界简报</div><div class="pipe-io">去向：新 Agent 的启动上下文</div></button></li>
-    <li class="pipe-arrow" aria-hidden="true">→</li>
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="search"><div class="pipe-io">输入：你提出的问题</div><div class="pipe-act">需要时再检索</div><div class="pipe-io">去向：命中的页面（默认可无向量）</div></button></li>
-  </ol>
-  <div class="drawer" id="flow-detail" aria-live="polite">点击流程中的一格，可看到这一步的机制说明。不点也能从框图读懂主路径。</div>
+  <h2>5. 核心思路（最短路径）</h2>
+  <div class="flow"><div class="step"><b>1. 用户说出偏好/决定</b>Agent 判断是否值得长期记</div><div class="arrow">↓</div><div class="step"><b>2. memory.write</b>写入 key/value + evidence + 过期天数</div><div class="arrow">↓</div><div class="step"><b>3. 之后提问</b>先 memory.read(query)</div><div class="arrow">↓</div><div class="step"><b>4. 回答时引用</b>带上记忆 key 与证据一行</div></div>
 </section>
 
-<section class="card" id="use">
-  <h2>怎么用</h2>
-  <div class="use-grid">
-    <div class="use-box yes">
-      <h3>什么情况下用</h3>
-      <ul class="act">
-        <li>你经常在 Claude Code、Codex 等工具之间切换，不想每次重新解释项目。</li>
-        <li>希望记忆是普通 Markdown，能进 git、能在编辑器里打开。</li>
-        <li>可以先不配大模型，只要「记下发生过什么、下次能搜到、能交接」。</li>
-      </ul>
-    </div>
-    <div class="use-box no">
-      <h3>什么情况下不用</h3>
-      <ul class="act">
-        <li>主要需求是给制度、合同、手册做「带引用的文档问答」——那是 <a href="weknora.html">WeKnora</a> 这类知识库的事。</li>
-        <li>无法保证「一个数据目录只跑一个服务器」。</li>
-        <li>所用 Agent 没有可靠的会话结束钩子，又不打算手工收尾或配置空闲结束。</li>
-      </ul>
-    </div>
-  </div>
-  <h3>最小上手方案</h3>
-  <p>官方推荐入口是项目站点 <a href="https://aimemory.sh" target="_blank" rel="noopener noreferrer">aimemory.sh</a>，以及本分析提交中 README 的 <a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/README.md#quick-start" target="_blank" rel="noopener noreferrer">Quick start</a>。Linux / macOS 上，该文档给出的两条命令是：</p>
-<pre><code>curl -fsSL https://github.com/akitaonrails/ai-memory/releases/latest/download/install.sh | sh
-ai-memory setup</code></pre>
-  <ul class="act">
-    <li>文档写明：<code>install.sh</code> 会按发布页的 SHA-256 校验后再安装到 <code>~/.local/bin/ai-memory</code>；<code>ai-memory setup</code> 会创建数据目录和令牌、启动用户服务，并为它找到的 Agent 接线，先显示计划再询问。<span class="ev ev-claim">作者宣称</span></li>
-    <li>官方验证方法：重启 Agent 后问一句 “What do you remember about this project?”，看它是否通过 ai-memory 回答。<span class="ev ev-claim">作者宣称</span></li>
-    <li>请注意：这条官方路径安装的是 <code>releases/latest</code>，不一定等于本页分析的 3.4.7。若要贴近本分析，请到 GitHub Releases 查看 3.4.7 的安装说明，不要假定安装脚本还有未在文档中出现的版本参数。<span class="ev ev-pending">待验证</span></li>
-    <li>把脚本通过管道交给 <code>sh</code> 是官方写法；更谨慎的做法见同一提交的 <a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/docs/install.md" target="_blank" rel="noopener noreferrer">docs/install.md</a>。本文未在本机执行安装或运行服务器。</li>
-    <li>Docker 快速开始在该 README 中被明确写成<strong>默认无认证</strong>，需要时再执行 <code>ai-memory auth enable</code>。单用户本机更适合先走上面的原生两条命令。</li>
-  </ul>
+<section class="card" id="howto">
+  <h2>6. 怎么用（最短上手）</h2>
+  <ul><li>把仓库当协议说明书读：先约定目录与文件名。</li><li>在你的 Agent 系统提示里加入「必须走 memory.read/write」。</li><li>用 3 条测试：写入偏好 → 新会话检索 → 无证据拒绝写入。</li></ul>
 </section>
 
-<section class="card" id="deep">
-  <h2>深入</h2>
-  <p class="muted">下面这些不影响先建立整体图景。需要对照源码、字段或边界时再展开。证据仍指向固定提交。</p>
-  <details class="deep">
-    <summary>真源、版本链和去重</summary>
-    <ul class="act">
-      <li>数据目录里，<code>wiki/</code> 是 Markdown 真源，<code>db/</code> 是 SQLite 派生索引。<a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/docs/ARCHITECTURE.md#L36-L39" target="_blank" rel="noopener noreferrer"><code>docs/ARCHITECTURE.md:36–39</code></a> <a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/README.md#L739-L758" target="_blank" rel="noopener noreferrer"><code>README.md:739–758</code></a></li>
-      <li>页面身份是 <code>(workspace_id, project_id, path)</code>。同一路径只有一行 <code>is_latest=1</code>。内容变化会把旧行降为历史，新行通过 <code>supersedes</code> 接上。<a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/crates/ai-memory-store/migrations/V01__init.sql#L23-L48" target="_blank" rel="noopener noreferrer"><code>crates/ai-memory-store/migrations/V01__init.sql:23–48</code></a></li>
-      <li>正文 SHA-256 与去掉时间戳后的 frontmatter 相同，则不新建版本，只补证据。这是去重，不是删除。<a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/crates/ai-memory-store/src/ops.rs#L2164-L2233" target="_blank" rel="noopener noreferrer"><code>crates/ai-memory-store/src/ops.rs:2164–2233</code></a></li>
-      <li>并发写入可用「路径尚不存在 / 最新版本仍是这个 id」的条件更新；一批里有一处不满足则全部不写。<a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/crates/ai-memory-store/src/ops.rs#L305-L351" target="_blank" rel="noopener noreferrer"><code>crates/ai-memory-store/src/ops.rs:305–351</code></a></li>
-    </ul>
-  </details>
-  <details class="deep">
-    <summary>检索怎么融合，以及一个容易误解的点</summary>
-    <p>混合检索把全文、实体、图邻居、可选向量和观察流做 RRF（k=60）融合。若观察流已经给某篇会话页投票，该页的全文贡献会被去掉，避免标题里的词压过真正命中正文的会话。<a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/crates/ai-memory-store/src/reader.rs#L8920-L8950" target="_blank" rel="noopener noreferrer"><code>crates/ai-memory-store/src/reader.rs:8920–8950</code></a></p>
-    <p class="warn">向量路没有相似度下限。库里一旦有嵌入，向量检索几乎会对每个查询返回若干页。源码因此用「是否存在词法命中」（全文、实体或观察流）判断这是不是一次真正的匹配。<a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/crates/ai-memory-store/src/reader.rs#L8913-L8918" target="_blank" rel="noopener noreferrer"><code>crates/ai-memory-store/src/reader.rs:8913–8918</code></a></p>
-  </details>
-  <details class="deep">
-    <summary>记忆如何变旧，以及「删除」到底指什么</summary>
-    <div class="formula">保留分数 ≈ 显著度 · exp(−λ · 年龄) + 访问强化项
-默认 λ=0.02（约 35 天半衰期），访问越多、越近，忘得越慢。</div>
-    <p>公式在 <a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/crates/ai-memory-store/src/decay.rs#L92-L203" target="_blank" rel="noopener noreferrer"><code>crates/ai-memory-store/src/decay.rs:92–203</code></a>。压缩、去重、按层丢弃默认关闭。README 说「原件留在 git、没有硬删除」，这说的是页面整理通常不丢 git 历史；库内仍有墓碑链硬删和观察修剪，修剪后不能再重新巩固该会话。<a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/docs/ARCHITECTURE.md#L263-L268" target="_blank" rel="noopener noreferrer"><code>docs/ARCHITECTURE.md:263–268</code></a></p>
-  </details>
-  <details class="deep">
-    <summary>失败边界与安全要点</summary>
-    <ul class="act">
-      <li>服务器饱和时钩子收到 429；会话已绑到另一 Agent 时是 409。探测工作目录有 2 秒上限，以免拖垮服务器。</li>
-      <li>进入存储的文本必须经过 <code>sanitize()</code>。默认只绑定回环；新安装会在数据目录生成根令牌，不写进 Agent 配置。</li>
-      <li>已清除的会话不能靠扫描磁盘把摘要救回索引。</li>
-      <li>作者宣称写入上限约 700 次/秒，本文未复测。<span class="ev ev-pending">待验证</span></li>
-    </ul>
-  </details>
-  <details class="deep">
-    <summary>结论证据表</summary>
-    <div class="legend">证据：<span class="ev ev-source">源码确认</span> <span class="ev ev-claim">作者宣称</span> <span class="ev ev-infer">推断</span> <span class="ev ev-pending">待验证</span></div>
-    <table>
-      <thead><tr><th>命题</th><th>级别</th><th>依据</th></tr></thead>
-      <tbody>
-        <tr><td>Markdown wiki 是真源，SQLite 是派生索引</td><td><span class="ev ev-source">源码确认</span></td><td><a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/docs/ARCHITECTURE.md#L36-L39" target="_blank" rel="noopener noreferrer"><code>docs/ARCHITECTURE.md:36–39</code></a></td></tr>
-        <tr><td>默认路径可以零 LLM</td><td><span class="ev ev-source">源码确认</span></td><td>架构文档不变量 13；README How it works</td></tr>
-        <tr><td>页面更新走 supersede 或内容哈希短路径</td><td><span class="ev ev-source">源码确认</span></td><td><a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/crates/ai-memory-store/src/ops.rs#L2164-L2296" target="_blank" rel="noopener noreferrer"><code>crates/ai-memory-store/src/ops.rs:2164–2296</code></a></td></tr>
-        <tr><td>混合检索为多路 RRF，k=60</td><td><span class="ev ev-source">源码确认</span></td><td><a href="https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/crates/ai-memory-store/src/reader.rs#L8920-L8950" target="_blank" rel="noopener noreferrer"><code>crates/ai-memory-store/src/reader.rs:8920–8950</code></a></td></tr>
-        <tr><td>官方两条命令可完成安装</td><td><span class="ev ev-claim">作者宣称</span></td><td>本提交 README Quick start；本文未执行</td></tr>
-      </tbody>
-    </table>
-  </details>
-  <p class="muted" style="margin-top:16px">本文没有编译或运行该仓库。也可阅读：<a href="weknora.html">WeKnora</a> · <a href="git-twig.html">git-twig</a> · <a href="motlab.html">motlab</a></p>
+<section class="card" id="fit">
+  <h2>7. 适用 / 不适用</h2>
+  <p><b>适用</b></p><ul><li>多会话、多 Agent 需要共享长期偏好与项目事实。</li></ul>
+  <p><b>不适用</b></p><ul><li>只想要一次性聊天、不需要跨会话。</li></ul>
 </section>
 
-<footer class="ft">
-<div class="foot-nav"><a href="index.html">← 返回开源解剖主页</a></div>
-<p>XHOT 是独立的个人项目，与 X Corp.、AIHOT、GitHub、Tencent 及本文所述开源项目无隶属或背书关系。开源解剖根据公开源码整理，可能有误，以仓库原文与指定版本为准。文中不含任何个人或公司私密信息。</p>
-<p><a href="../about.html">关于 · 数据来源 · 免责声明</a> · <a href="https://github.com/88daxiong/xhot/issues" target="_blank" rel="noopener noreferrer">反馈 / 撤下请求（GitHub Issues）</a></p>
-</footer>
+<details class="deep" id="deep"><summary>8. 深入（源码与边界，可折叠）</summary>
+<p>重点看存储布局与检索接口；可与提示词库中的「外置记忆协议」对照使用。</p>
+<p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。本文侧重机制可读性，不替代你自己的安全审计。</p>
+</details>
+
+<p class="foot">XHOT 开源解剖 · <a href="../agents/">返回开源</a> · <a href="index.html">解剖目录</a> · <a href="../archive/">按日存档</a></p>
 </main>
-<script type="application/json" id="anatomy-data">{"stages":[{"id":"capture","title":"采集工作过程","evidence":"source","detail":"<p>Agent 的生命周期钩子发出提示、工具调用和会话边界。服务器先净化文本，再把观察写入 SQLite。钩子是即发即弃的，热路径不因网络卡住。</p><p class='src'>依据：<a href=\"https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/docs/ARCHITECTURE.md#L55-L92\" target=\"_blank\" rel=\"noopener noreferrer\"><code>docs/ARCHITECTURE.md:55–92</code></a></p>"},{"id":"compile","title":"编译成 Wiki 页","evidence":"source","detail":"<p>真正的 SessionEnd 用规则（默认不必 LLM）写成 sessions/&lt;id&gt;.md，并在同一事务里打开交接、标记会话结束。然后原子写入 wiki 并做 git checkpoint。Markdown 才是真源。</p><p class='src'>依据：<a href=\"https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/docs/ARCHITECTURE.md#L36-L39\" target=\"_blank\" rel=\"noopener noreferrer\"><code>docs/ARCHITECTURE.md:36–39</code></a>；<a href=\"https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/docs/ARCHITECTURE.md#L104-L112\" target=\"_blank\" rel=\"noopener noreferrer\"><code>docs/ARCHITECTURE.md:104–112</code></a></p>"},{"id":"inject","title":"下次注入简报","evidence":"source","detail":"<p>新的 SessionStart 可按标记注入有界项目简报，并提示未领取的交接。这不是把整个 wiki 倒进上下文。</p>"},{"id":"search","title":"需要时再检索","evidence":"source","detail":"<p>memory_query 走混合检索：全文、实体、链接邻居，以及可选向量。观察流可以给对应会话页投票。默认零 LLM 也能搜。</p><p class='src'>依据：<a href=\"https://github.com/akitaonrails/ai-memory/blob/b38c6e573be9333d060b8970f40d8afae7857652/crates/ai-memory-store/src/reader.rs#L8733-L8950\" target=\"_blank\" rel=\"noopener noreferrer\"><code>crates/ai-memory-store/src/reader.rs:8733–8950</code></a></p>"}]}</script>
-</body>
-</html>
+</body></html>

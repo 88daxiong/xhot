@@ -2,164 +2,69 @@
 <html lang="zh-CN" data-theme="light" data-pref="auto">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eySqtWEMW2APPEHKl4ofjbb4sL/hbt3uVDrovVQbBOY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#0E6E6B">
-<meta name="description" content="XHOT 开源解剖：先看最大亮点，再用流程图和适用场景理解开源项目。">
-<title>开源解剖 · XHOT</title>
-<script>(function(){var d=document.documentElement,t,s;try{t=localStorage.getItem('xhot-theme');s=localStorage.getItem('xhot-density')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(s==='compact')d.setAttribute('data-density','compact')})();</script>
-<link rel="stylesheet" href="anatomy.css">
+<title>开源解剖目录 · XHOT</title>
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem('xhot-theme')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t)})();</script>
+<style>/* anatomy v2 — fits xhot radar shell; readability tokens */
+:root{
+  --r-body:15px;--r-concl:18px;--r-title:16px;--r-sub:14.5px;--r-meta:13px;--r-code:13.5px;--r-lh:1.65;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+  --bg:#EEF1F2;--card:#fff;--bd:#D5DBE0;--bd2:#E4E9EC;--hov:#E6EBEE;--tx:#1A1E22;--tx2:#3A424A;--mu:#4A5560;
+  --ac:#0E6E6B;--actx:#0B5A58;
+}
+html[data-theme=dark]{
+  --bg:#12161A;--card:#1C2228;--bd:#2A3238;--bd2:#232A30;--hov:#242B32;--tx:#E8EDF0;--tx2:#C5CED4;--mu:#A0AAB4;
+  --ac:#5EC8C0;--actx:#8FDDD7;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 var(--r-body)/var(--r-lh) system-ui,"Noto Sans CJK SC",-apple-system,"PingFang SC","Helvetica Neue",sans-serif}
+a{color:var(--actx)}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+.crumb{font-size:var(--r-meta);color:var(--tx2);margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px}
+.crumb a{color:var(--actx);font-weight:600;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+h1{font-size:24px;line-height:1.3;font-weight:650;margin:0 0 8px}
+.sub{font-size:var(--r-sub);color:var(--tx2);margin:0 0 18px;line-height:var(--r-lh)}
+.meta{font-family:var(--mono);font-size:var(--r-meta);color:var(--tx2);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--bd);padding:16px;margin:0 0 16px}
+.card h2{font-size:17px;font-weight:650;margin:0 0 10px;color:var(--tx)}
+.card p,.card li{font-size:var(--r-sub);line-height:var(--r-lh);color:var(--tx);margin:0 0 8px}
+.card ul{margin:0;padding-left:1.2rem}
+.lede{font-size:var(--r-concl);font-weight:650;line-height:1.55;margin:0 0 10px}
+.gloss{width:100%;border-collapse:collapse;font-size:var(--r-sub);margin:8px 0 0}
+.gloss th,.gloss td{border:1px solid var(--bd);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.55}
+.gloss th{background:var(--bd2);font-weight:650;width:36%}
+.gloss td.term{font-family:var(--mono);font-size:var(--r-meta);color:var(--tx2);white-space:nowrap}
+.flow{display:flex;flex-direction:column;gap:0;margin:10px 0 0}
+.flow .step{border:1px solid var(--bd);padding:10px 12px;background:var(--bd2)}
+.flow .step+ .step{border-top:0}
+.flow .step b{display:block;font-size:var(--r-meta);font-family:var(--mono);color:var(--actx);margin-bottom:4px}
+.flow .arrow{font-family:var(--mono);font-size:var(--r-meta);color:var(--mu);padding:2px 0 2px 12px}
+pre,code{font-family:var(--mono)}
+pre{background:var(--bd2);border:1px solid var(--bd);padding:12px;font-size:var(--r-code);line-height:1.55;overflow:auto;white-space:pre-wrap;margin:8px 0 0}
+details.deep{border:1px solid var(--bd);padding:12px 14px;background:var(--card);margin:0 0 16px}
+details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.tag{font-family:var(--mono);font-size:12px;border:1px solid var(--bd);padding:2px 8px;color:var(--actx)}
+.topnav{display:flex;gap:12px;flex-wrap:wrap;font-size:var(--r-meta);margin:0 0 18px}
+.topnav a{font-weight:600}
+.foot{margin-top:28px;font-size:13px;color:var(--tx2);line-height:1.55}
+@media(max-width:720px){h1{font-size:22px}.lede{font-size:17px}}
 
-<script src="anatomy.js" defer></script>
+.oss-al{list-style:none;padding:0;margin:0}
+.oss-al li{border-bottom:1px solid var(--bd)}
+.oss-al a{display:block;padding:14px 4px;text-decoration:none;color:inherit}
+.oss-al a:hover{background:var(--hov)}
+.gate{font-size:var(--r-sub);color:var(--tx2);line-height:var(--r-lh)}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">跳到正文</a>
-<div class="ambient" aria-hidden="true"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
-<header class="top">
-<div class="bar">
-<a class="lg" href="../index.html"><b>XHOT</b><span>个人雷达</span></a>
-<nav class="nav" aria-label="栏目"><a href="../index.html">今日</a><a href="../people.html">人物</a><a href="../agents.html" aria-current="page">开源</a></nav>
-<span class="sp0"></span>
-<div class="tg" role="group" aria-label="主题"><button type="button" data-set-theme="light" aria-label="浅色">☀</button><button type="button" data-set-theme="dark" aria-label="深色">☾</button><button type="button" data-set-theme="auto">自动</button></div>
-</div>
-
-</header>
-<main id="main" class="wrap">
-
-
-<article class="card hero" id="projects">
-  <div class="badge-row"><span class="pill">XHOT 开源解剖</span><span class="pill purple">第一性原理</span></div>
-  <h1>开源解剖</h1>
-  <p class="essence">先看这个项目最特别的一点，再用一张流程图看懂它怎么运转，然后决定它适不适合你。细节留在各篇后面。</p>
-</article>
-
-<section class="card" aria-labelledby="choose">
-  <h2 id="choose">选择一篇拆解</h2>
-  <p class="muted">下面十一篇都会直接显示。搜索和筛选只是辅助，不是入口。</p>
-  <div class="cards" style="margin-top:8px">
-    <a class="proj-card" href="llm-asm.html" data-tags="llm inference assembly" data-hay="llm.asm alesha-pro nasm assembly qwen3 bare-metal minigpt 推理 汇编 裸机 avx2 零依赖 libc">
-      <div class="badge-row"><span class="pill">LLM 推理</span><span class="pill purple">Assembly</span><span class="pill">9389c88</span></div>
-      <h2>llm.asm</h2>
-      <p class="hl">最大亮点：推理运行时的权威数据是一份被 mmap 进来的自定义 .asmbin 权重；从 _start 起就不链接 C 或 libc，数学和 Q8_0 矩阵乘都是手写 AVX2 内核。</p>
-      <p style="margin-top:10px">适合：想在有 AVX2 的 x86-64 Linux 上用尽量少的用户态依赖跑 Qwen3-0.6B，或阅读一套完整的手写推理 / 裸机 / 小训练器实现。</p>
-      <p class="cta">阅读拆解 →</p>
-    </a>
-    <a class="proj-card" href="nod.html" data-tags="agent computer-use desktop" data-hay="nod n8n 个人助手 电脑使用 sandbox browser 批准 vault pi telegram whatsapp 沙箱 浏览器">
-      <div class="badge-row"><span class="pill">个人助手</span><span class="pill purple">TypeScript</span><span class="pill">nod-v0.9.7</span></div>
-      <h2>Nod</h2>
-      <p class="hl">最大亮点：政策在服务器里执行，不在提示词里商量；工具结果标成不可信数据，对外动作先写成待批准快照。</p>
-      <p style="margin-top:10px">适合：希望在自己的电脑上跑一个会处理邮件和网页差事的个人 Agent，并且在对外行动前先问你。</p>
-      <p class="cta">阅读拆解 →</p>
-    </a>
-    <a class="proj-card" href="ai-memory.html" data-tags="memory agent rust" data-hay="ai-memory akitaonrails wiki markdown sqlite 记忆 交接 编程 agent 零llm">
-      <div class="badge-row"><span class="pill">Agent 记忆</span><span class="pill purple">Rust</span><span class="pill">v3.4.7</span></div>
-      <h2>ai-memory</h2>
-      <p class="hl">最大亮点：多个编程 Agent 共享一份可 grep 的 Markdown 记忆，默认不必调用大模型。</p>
-      <p style="margin-top:10px">适合：你同时用 Claude Code、Codex 等工具，希望换工具或换电脑时还能接上「上次做到哪」。</p>
-      <p class="cta">阅读拆解 →</p>
-    </a>
-    <a class="proj-card" href="weknora.html" data-tags="rag agent go" data-hay="weknora tencent 腾讯 知识库 混合检索 引用 租户 切块 rag">
-      <div class="badge-row"><span class="pill">文档 RAG</span><span class="pill purple">Go</span><span class="pill">v0.9.0</span></div>
-      <h2>WeKnora</h2>
-      <p class="hl">最大亮点：企业文档问答在生成前会登记可核对的引用，并且先按租户授权再检索。</p>
-      <p style="margin-top:10px">适合：要把制度、手册、资料库做成带出处的问答，或把知识库接到 Agent / IM 渠道。</p>
-      <p class="cta">阅读拆解 →</p>
-    </a>
-    <a class="proj-card" href="git-twig.html" data-tags="git agent rust" data-hay="git-twig worktree cow clonefile 写时复制 工作树">
-      <div class="badge-row"><span class="pill">Git / 存储</span><span class="pill purple">Rust</span><span class="pill">v0.4.0</span></div>
-      <h2>git-twig</h2>
-      <p class="hl">最大亮点：文件系统支持克隆时，用写时复制做 Agent 工作树，并在字节对不上时退回普通 git worktree。</p>
-      <p style="margin-top:10px">适合：多个 Agent 要并行检出同一仓库，并关心磁盘占用。</p>
-      <p class="cta">阅读拆解 →</p>
-    </a>
-    <a class="proj-card" href="motlab.html" data-tags="video agent js" data-hay="motlab webcodecs chrome ffmpeg 视频 场景代码">
-      <div class="badge-row"><span class="pill">视频渲染</span><span class="pill purple">JavaScript</span><span class="pill">v0.2.2</span></div>
-      <h2>motlab</h2>
-      <p class="hl">最大亮点：把每一场戏写成会按时间画画的网页，在无头 Chrome 里用 WebCodecs 编码，再在本机拼接成片。</p>
-      <p style="margin-top:10px">适合：想用代码精确控制短视频画面，而不是让模型直接生成整段成片。</p>
-      <p class="cta">阅读拆解 →</p>
-    </a>
-    <a class="proj-card" href="pybot.html" data-tags="rules agent python" data-hay="pybot huggingface 规则 聊天 无权重 eliza arbiter swarm 模块">
-      <div class="badge-row"><span class="pill">规则聊天</span><span class="pill purple">Python</span><span class="pill">v0.1.0</span></div>
-      <h2>PyBot</h2>
-      <p class="hl">最大亮点：没有权重的规则聊天机器人——固定运行时做观察、提议和仲裁，智能体群写出大量可检查的规则模块。</p>
-      <p style="margin-top:10px">适合：想看清规则机器人如何选题和记会话，或研究用智能体群生成可运行代码，而不是拿它当通用助手。</p>
-      <p class="cta">阅读拆解 →</p>
-    </a>
-    <a class="proj-card" href="rust-anything.html" data-tags="port rust mcp" data-hay="rust-anything 迁移 ffi 对拍 cases.jsonl gate bridge napi pyo3 编码代理">
-      <div class="badge-row"><span class="pill">Rust 迁移</span><span class="pill purple">Rust</span><span class="pill">v1.1.0</span></div>
-      <h2>rust-anything</h2>
-      <p class="hl">最大亮点：不翻译代码，而是给编码代理一条可判定闭环：录下原实现行为，生成桥接，对拍通过才算完成。</p>
-      <p style="margin-top:10px">适合：要把 TypeScript、Python、C、Go、Ruby 或 Java 的热路径逐步换成 Rust，并且每一步都能证明结果没变。</p>
-      <p class="cta">阅读拆解 →</p>
-    </a>
-
-    <a class="proj-card" href="borg.html" data-tags="harness runtime rust" data-hay="borg joydle 监督 运行时 rust pipeline 取消 恐慌 预算 检查点 agent runtime tokio mcp">
-      <div class="badge-row"><span class="pill">Agent 运行时</span><span class="pill purple">Rust</span><span class="pill">v1.0.0</span></div>
-      <h2>borg</h2>
-      <p class="hl">最大亮点：把多次 LLM 调用编成可取消、可隔离恐慌、有预算、崩溃后按组合树指纹恢复的流水线。</p>
-      <p style="margin-top:10px">适合：在 Rust 里编排模型调用，并且必须把取消、并发上限和检查点写成硬约束，而不是散落在业务代码中。</p>
-      <p class="cta">阅读拆解 →</p>
-    </a>
-    <a class="proj-card" href="mas-office.html" data-tags="team ops agent" data-hay="mas-office 多智能体 claude code codex 收件箱 锁定 协议 办公桌 decideTool events.jsonl">
-      <div class="badge-row"><span class="pill">多智能体</span><span class="pill purple">JavaScript</span><span class="pill">v0.3.0</span></div>
-      <h2>MAS Office</h2>
-      <p class="hl">最大亮点：每个角色都是本机真实的 Claude Code 或 Codex 会话；先锁定团队设计，工具调用只经过一个执法点，面板是事件日志的投影。</p>
-      <p style="margin-top:10px">适合：要把调研或决策任务分成多个已登录的编码代理角色，并在同一个收件箱里处理批准和检查点。</p>
-      <p class="cta">阅读拆解 →</p>
-    </a>
-
-    <a class="proj-card" href="mingle.html" data-tags="im harness agent" data-hay="mingle earayu 聊天 飞书 slack telegram wecom dingtalk qq discord 机器人 oar claude code codex opencode 本地 钥匙串 memory.md">
-      <div class="badge-row"><span class="pill">聊天接入</span><span class="pill purple">TypeScript</span><span class="pill">v0.3.1</span></div>
-      <h2>Mingle</h2>
-      <p class="hl">最大亮点：一个长期存在的本机 Agent，以官方机器人身份出现在你正在用的聊天软件里；所有消息进入同一条可恢复的编码代理会话。</p>
-      <p style="margin-top:10px">适合：已经在用 Claude Code 或 Codex，希望同一个 Agent 出现在飞书、Slack、Telegram 等对话里，并且不把聊天记录交给第三方服务器。</p>
-      <p class="cta">阅读拆解 →</p>
-    </a>
-
-  </div>
-  <p id="filter-empty" class="muted" hidden style="margin-top:16px">没有符合条件的文章。可点「全部」重新显示。</p>
-  <div class="filter-bar">
-    <input id="anatomy-q" type="search" placeholder="搜索项目或关键词（可选）" aria-label="搜索解剖文章" autocomplete="off">
-    <div class="filter-chips" role="group" aria-label="按标签筛选，默认可看到全部文章">
-      <button type="button" class="on" data-filter-tag="all" aria-pressed="true">全部</button>
-      <button type="button" data-filter-tag="memory" aria-pressed="false">Agent 记忆</button>
-      <button type="button" data-filter-tag="rag" aria-pressed="false">文档 RAG</button>
-      <button type="button" data-filter-tag="git" aria-pressed="false">Git / 存储</button>
-      <button type="button" data-filter-tag="video" aria-pressed="false">视频渲染</button>
-      <button type="button" data-filter-tag="rules" aria-pressed="false">规则聊天</button>
-      <button type="button" data-filter-tag="port" aria-pressed="false">Rust 迁移</button>
-      <button type="button" data-filter-tag="harness" aria-pressed="false">Agent 运行时</button>
-      <button type="button" data-filter-tag="team" aria-pressed="false">多智能体</button>
-      <button type="button" data-filter-tag="im" aria-pressed="false">聊天接入</button>
-      <button type="button" data-filter-tag="llm" aria-pressed="false">LLM 推理</button>
-      <button type="button" data-filter-tag="computer-use" aria-pressed="false">个人助手</button>
-    </div>
-  </div>
-</section>
-
-<section class="card" id="compare">
-  <h2>ai-memory 和 WeKnora 不是同一层的东西</h2>
-  <p>它们都和「Agent + 知识」有关，但不宜当直接竞品：一个记住编码过程中的工作记忆，一个把组织文档做成可引用的知识库。也可以一起用。</p>
-  <table>
-    <thead><tr><th></th><th><a href="ai-memory.html">ai-memory</a></th><th><a href="weknora.html">WeKnora</a></th></tr></thead>
-    <tbody>
-      <tr><td>记住什么</td><td>项目里发生过的决策、失败和未完成事项</td><td>手册、合同、资料等文档切块</td></tr>
-      <tr><td>内容放在哪</td><td>git 管理的 Markdown；数据库可重建</td><td>对象存储中的原文件；检索看块表</td></tr>
-      <tr><td>默认要不要大模型</td><td>不必。采集、检索、交接可以零 LLM</td><td>完整问答通常要聊天模型和嵌入</td></tr>
-      <tr><td>何时该打开那一篇</td><td>多个编程 Agent 要共享项目记忆</td><td>需要带出处的文档问答或企业知识库</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<footer class="ft">
-<p>XHOT 是独立的个人项目，与 X Corp.、AIHOT、GitHub、Tencent 及本文所述开源项目无隶属或背书关系。开源解剖根据公开源码整理，可能有误，以仓库原文与指定版本为准。文中不含任何个人或公司私密信息。</p>
-<p><a href="../about.html">关于 · 数据来源 · 免责声明</a> · <a href="https://github.com/88daxiong/xhot/issues" target="_blank" rel="noopener noreferrer">反馈 / 撤下请求（GitHub Issues）</a></p>
-</footer>
-</main>
-<script type="application/json" id="anatomy-data">{}</script>
-</body>
-</html>
+<main class="wrap">
+<nav class="crumb"><a href="../index.html">今日</a> · <a href="../agents/">开源</a> · <span>解剖目录</span></nav>
+<div class="topnav"><a href="../agents/">← 返回开源</a><a href="../archive/">按日存档</a></div>
+<h1>开源解剖</h1>
+<p class="gate">只拆真正值得拆的核心库：公开星标 ≥2000★ 才做长文（点名除外）；每天最多 1 篇；同日多个超级高星（≥10k★ 或今日+500★ 且≥2000★）最多 3 篇。以下为存量机制文，已按白话模板重写。</p>
+<ul class="oss-al"><li><a href="mas-office.html"><b>MAS Office</b><span class="sub" style="display:block;margin:4px 0 0">把办公流程拆成多个「工位 Agent」：每人一个角色，工件按交接表传递，而不是一个超级助手包办。</span></a></li><li><a href="mingle.html"><b>Mingle</b><span class="sub" style="display:block;margin:4px 0 0">给人机一起干活的会话面：Agent 负责执行，遇到不可逆或多种架构时，把决策交还给人。</span></a></li><li><a href="nod.html"><b>Nod</b><span class="sub" style="display:block;margin:4px 0 0">一个跑在你自己电脑上的「个人办事 Agent」：能读邮件、开网页、写简报，但危险动作要先过你批准。</span></a></li><li><a href="pybot.html"><b>PyBot</b><span class="sub" style="display:block;margin:4px 0 0">用 Python 写的「最小 Agent 骨架」：看清楚「观察→调用工具→校验」闭环，而不是上来装全家桶框架。</span></a></li><li><a href="weknora.html"><b>WeKnora</b><span class="sub" style="display:block;margin:4px 0 0">面向文档知识库的问答系统：回答必须能指出「出自哪一段」，没依据就老实说不够。</span></a></li><li><a href="ai-memory.html"><b>ai-memory</b><span class="sub" style="display:block;margin:4px 0 0">给 Agent 用的「外置小笔记本」：该记住的写成可审计文件，需要时再查，而不是把历史全塞进对话窗口。</span></a></li><li><a href="borg.html"><b>borg</b><span class="sub" style="display:block;margin:4px 0 0">把各种工具和环境「收编」进同一个 Agent 运行时，少写一层层胶水适配。</span></a></li><li><a href="git-twig.html"><b>git-twig</b><span class="sub" style="display:block;margin:4px 0 0">让 Agent「一条假设一个分支/工作树」去试，互不踩脚；最后只合并赢家。</span></a></li><li><a href="llm-asm.html"><b>llm.asm</b><span class="sub" style="display:block;margin:4px 0 0">把调用大模型想成「汇编级」：每一步状态、token、跳转都显式，而不是藏在聊天 SDK 里。</span></a></li><li><a href="motlab.html"><b>motlab</b><span class="sub" style="display:block;margin:4px 0 0">把多智能体/提示词迭代当成「实验室」：先写可评分的小考卷，再改系统，防止凭感觉调参。</span></a></li><li><a href="rust-anything.html"><b>rust-anything</b><span class="sub" style="display:block;margin:4px 0 0">用 Rust 做「本地侧车」：把任意任务的输入输出做成类型安全的小服务，给 Agent 调用。</span></a></li></ul>
+<p class="foot">共 11 篇 · 模板 v2</p>
+</main></body></html>

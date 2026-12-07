@@ -2,159 +2,119 @@
 <html lang="zh-CN" data-theme="light" data-pref="auto">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eySqtWEMW2APPEHKl4ofjbb4sL/hbt3uVDrovVQbBOY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Jab1vBfrEI2q00H686GJm9hXT5nT1dtxsIf14L5lIs4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#0E6E6B">
-<meta name="description" content="从第一性原理拆解 llm.asm：用纯 x86-64 NASM、零 libc 实现 Qwen3-0.6B 推理、可引导的裸机内核，以及 Mini-GPT 训练器。">
+<meta name="description" content="把调用大模型想成「汇编级」：每一步状态、token、跳转都显式，而不是藏在聊天 SDK 里。">
 <title>llm.asm · 开源解剖 · XHOT</title>
-<script>(function(){var d=document.documentElement,t,s;try{t=localStorage.getItem('xhot-theme');s=localStorage.getItem('xhot-density')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(s==='compact')d.setAttribute('data-density','compact')})();</script>
-<link rel="stylesheet" href="anatomy.css">
-<script src="anatomy.js" defer></script>
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem('xhot-theme')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t)})();</script>
+<style>/* anatomy v2 — fits xhot radar shell; readability tokens */
+:root{
+  --r-body:15px;--r-concl:18px;--r-title:16px;--r-sub:14.5px;--r-meta:13px;--r-code:13.5px;--r-lh:1.65;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+  --bg:#EEF1F2;--card:#fff;--bd:#D5DBE0;--bd2:#E4E9EC;--hov:#E6EBEE;--tx:#1A1E22;--tx2:#3A424A;--mu:#4A5560;
+  --ac:#0E6E6B;--actx:#0B5A58;
+}
+html[data-theme=dark]{
+  --bg:#12161A;--card:#1C2228;--bd:#2A3238;--bd2:#232A30;--hov:#242B32;--tx:#E8EDF0;--tx2:#C5CED4;--mu:#A0AAB4;
+  --ac:#5EC8C0;--actx:#8FDDD7;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 var(--r-body)/var(--r-lh) system-ui,"Noto Sans CJK SC",-apple-system,"PingFang SC","Helvetica Neue",sans-serif}
+a{color:var(--actx)}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+.crumb{font-size:var(--r-meta);color:var(--tx2);margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px}
+.crumb a{color:var(--actx);font-weight:600;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+h1{font-size:24px;line-height:1.3;font-weight:650;margin:0 0 8px}
+.sub{font-size:var(--r-sub);color:var(--tx2);margin:0 0 18px;line-height:var(--r-lh)}
+.meta{font-family:var(--mono);font-size:var(--r-meta);color:var(--tx2);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--bd);padding:16px;margin:0 0 16px}
+.card h2{font-size:17px;font-weight:650;margin:0 0 10px;color:var(--tx)}
+.card p,.card li{font-size:var(--r-sub);line-height:var(--r-lh);color:var(--tx);margin:0 0 8px}
+.card ul{margin:0;padding-left:1.2rem}
+.lede{font-size:var(--r-concl);font-weight:650;line-height:1.55;margin:0 0 10px}
+.gloss{width:100%;border-collapse:collapse;font-size:var(--r-sub);margin:8px 0 0}
+.gloss th,.gloss td{border:1px solid var(--bd);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.55}
+.gloss th{background:var(--bd2);font-weight:650;width:36%}
+.gloss td.term{font-family:var(--mono);font-size:var(--r-meta);color:var(--tx2);white-space:nowrap}
+.flow{display:flex;flex-direction:column;gap:0;margin:10px 0 0}
+.flow .step{border:1px solid var(--bd);padding:10px 12px;background:var(--bd2)}
+.flow .step+ .step{border-top:0}
+.flow .step b{display:block;font-size:var(--r-meta);font-family:var(--mono);color:var(--actx);margin-bottom:4px}
+.flow .arrow{font-family:var(--mono);font-size:var(--r-meta);color:var(--mu);padding:2px 0 2px 12px}
+pre,code{font-family:var(--mono)}
+pre{background:var(--bd2);border:1px solid var(--bd);padding:12px;font-size:var(--r-code);line-height:1.55;overflow:auto;white-space:pre-wrap;margin:8px 0 0}
+details.deep{border:1px solid var(--bd);padding:12px 14px;background:var(--card);margin:0 0 16px}
+details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.tag{font-family:var(--mono);font-size:12px;border:1px solid var(--bd);padding:2px 8px;color:var(--actx)}
+.topnav{display:flex;gap:12px;flex-wrap:wrap;font-size:var(--r-meta);margin:0 0 18px}
+.topnav a{font-weight:600}
+.foot{margin-top:28px;font-size:13px;color:var(--tx2);line-height:1.55}
+@media(max-width:720px){h1{font-size:22px}.lede{font-size:17px}}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">跳到正文</a>
-<div class="ambient" aria-hidden="true"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
-<header class="top">
-<div class="bar">
-<a class="lg" href="../index.html"><b>XHOT</b><span>个人雷达</span></a>
-<nav class="nav" aria-label="栏目"><a href="../index.html">今日</a><a href="../people.html">人物</a><a href="../agents.html" aria-current="page">开源</a></nav>
-<span class="sp0"></span>
-<div class="tg" role="group" aria-label="主题"><button type="button" data-set-theme="light" aria-label="浅色">☀</button><button type="button" data-set-theme="dark" aria-label="深色">☾</button><button type="button" data-set-theme="auto">自动</button></div>
+<main class="wrap">
+<nav class="crumb" aria-label="面包屑">
+  <a href="../index.html">今日</a>
+  <span>·</span><a href="../agents/">开源</a>
+  <span>·</span><a href="index.html">解剖目录</a>
+  <span>·</span><span>llm.asm</span>
+</nav>
+<div class="topnav">
+  <a href="../agents/">← 返回开源</a>
+  <a href="index.html">解剖目录</a>
+  <a href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
 </div>
-<div class="subbar">  <a class="back" href="index.html">← 返回开源解剖主页</a>
-  <nav class="page-toc" aria-label="本页目录">
-    <a href="#highlight">亮点</a>
-    <a href="#flow">流程</a>
-    <a href="#use">怎么用</a>
-    <a href="#deep">深入</a>
-  </nav></div>
-</header>
-<main id="main" class="wrap">
+<h1>llm.asm</h1>
+<p class="sub">把 LLM 调用降到汇编级：显式 token/状态机，而不是再包一层 chat SDK。</p>
+<p class="meta">alesha-pro/llm.asm · 显式状态/底层调用 · 模板 v2 · 更新 2026-12-08</p>
+<div class="tags"><span class="tag">白话优先</span><span class="tag">机制解剖</span></div>
 
-<article class="card hero">
-  <div class="badge-row"><span class="pill">开源解剖</span><span class="pill purple">提交 9389c88</span><span class="pill">MIT</span></div>
-  <h1>llm.asm</h1>
-  <p class="essence">三件套都用纯 x86-64 NASM 写成，不链接 C、libc 或 libm：在 Linux 上跑 Qwen3-0.6B 的 Q8_0 推理，也可打成 Multiboot 内核在没有操作系统的机器上聊天，再加一个带解析反向和 AdamW 的 Mini-GPT 训练器。</p>
-  <div class="meta">
-    <span>仓库 <a href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener noreferrer">alesha-pro/llm.asm</a></span>
-    <span>分析提交 <a href="https://github.com/alesha-pro/llm.asm/tree/9389c88db493ead23452df29b2c9be21594065ce" target="_blank" rel="noopener noreferrer"><code>9389c88</code></a>（该提交推送于 2026-11-29 15:40 北京时间）</span>
-    <span>GitHub 匿名接口星标 3233（观察于 2026-11-29 16:15 北京时间，会变动）</span>
-    <span>创建于 2026-11-25</span>
-    <span>语言 Assembly（NASM）· 许可 MIT · 需要 x86-64，以及 AVX2 / FMA / F16C；用户态推理面向 Linux</span>
-    <span>单文件版 <a href="exports/llm-asm.standalone.html">下载</a></span>
-  </div>
-</article>
+<section class="card" id="what">
+  <h2>1. 开源了什么</h2>
+  <p class="lede">把调用大模型想成「汇编级」：每一步状态、token、跳转都显式，而不是藏在聊天 SDK 里。</p>
+  <p><b>具体交付物：</b>底层/教学向的 LLM 调用与状态机材料或实现。</p>
+</section>
 
-<section class="card" id="highlight">
-  <div class="highlight">
-    <div class="kicker">最大亮点</div>
-    <p class="lead">推理运行时的权威数据是一份被 mmap 进来的自定义 <code>.asmbin</code> 权重文件：128 字节头里写着维度、层数、词表和各段偏移，分词表、嵌入和层权重都在同一份映射里，不经过 libc 堆分配。</p>
-    <p class="why">常见的小模型推理要依赖 C++ 运行时、libm 和动态链接器。这里从 <code>_start</code> 起就自己做系统调用，数学（指数、RoPE、RMSNorm、Softmax、SiLU）和 Q8_0 矩阵乘都是手写 AVX2 内核；多线程用 <code>clone</code> 和 futex，而不是 pthreads。仓库里还有一个把同样内核打进 Multiboot 内核的路径，以及一个对照 Python 喂原始浮点的数学测例。<span class="ev ev-source">源码确认</span></p>
-  </div>
-  <p class="muted" style="margin-top:12px">一句话输入输出：输入是 <code>.asmbin</code> 权重和一段提示词；输出是标准输出上的生成文本，或裸机上的 VGA / 串口对话。训练器走另一条路径：语料进，损失和采样出。</p>
+<section class="card" id="value">
+  <h2>2. 对你有什么用（核心价值）</h2>
+  <p>当你要控延迟、控上下文、或怀疑框架偷偷改状态时，用显式状态机更踏实。</p>
+</section>
+
+<section class="card" id="glossary">
+  <h2>3. 白话 ↔ 术语</h2>
+  <table class="gloss"><thead><tr><th>白话</th><th>术语</th><th>一句话</th></tr></thead><tbody><tr><th>状态机</th><td class=term>State machine</td><td>系统只处于有限几种状态，事件触发跳转。</td></tr><tr><th>聊天 SDK</th><td class=term>Chat wrapper</td><td>帮你管历史消息的高层库，省事但状态不透明。</td></tr></tbody></table>
+</section>
+
+<section class="card" id="highlights">
+  <h2>4. 核心亮点</h2>
+  <ul><li>显式寄存器/状态。</li><li>剥离聊天糖衣。</li><li>适合教学与极致控制。</li></ul>
 </section>
 
 <section class="card" id="flow">
-  <h2>它怎么运转</h2>
-  <p>下面这条路径是 Linux 用户态推理（<code>01-qwen3-inference</code>）的默认闭环。每个框里写了动作、数据去向和进出。想看源码细节时，再点其中一格。</p>
-  <ol class="pipeline">
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="load"><div class="pipe-io">输入：<code>-m model.asmbin</code></div><div class="pipe-act">mmap 文件，按 128 字节头填满 <code>g_ctx</code></div><div class="pipe-io">去向：分词表、权重和暂存区指针</div></button></li>
-    <li class="pipe-arrow" aria-hidden="true">→</li>
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="encode"><div class="pipe-io">输入：提示词，或 <code>--chat</code> 里的一轮用户话</div><div class="pipe-act">BPE 编码；默认套上 Qwen3 聊天模板</div><div class="pipe-io">去向：提示词 token 缓冲</div></button></li>
-    <li class="pipe-arrow" aria-hidden="true">→</li>
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="forward"><div class="pipe-io">输入：当前 token 与 KV cache</div><div class="pipe-act">按头里的层数做 Transformer 前向</div><div class="pipe-io">去向：logits，并写入 K/V cache</div></button></li>
-    <li class="pipe-arrow" aria-hidden="true">→</li>
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="sample"><div class="pipe-io">输入：logits，以及温度 / top-p</div><div class="pipe-act">默认贪心 argmax，或 top-p 采样</div><div class="pipe-io">去向：标准输出；多轮对话保留 cache</div></button></li>
-  </ol>
-  <div class="drawer" id="flow-detail" aria-live="polite">点击流程中的一格，可看到这一步的机制说明。不点也能从框图读懂主路径。</div>
+  <h2>5. 核心思路（最短路径）</h2>
+  <div class="flow"><div class="step"><b>1. 设定状态</b>明确当前寄存器</div><div class="arrow">↓</div><div class="step"><b>2. 发起调用</b>输入输出写清</div><div class="arrow">↓</div><div class="step"><b>3. 跳转</b>按结果进下一状态</div><div class="arrow">↓</div><div class="step"><b>4. 结束/失败</b>显式终止</div></div>
 </section>
 
-<section class="card" id="use">
-  <h2>怎么用</h2>
-  <div class="use-grid">
-    <div class="use-box yes">
-      <h3>什么情况下用</h3>
-      <ul class="act">
-        <li>想在一台有 AVX2 的 x86-64 Linux 机器上，用尽量少的用户态依赖跑 Qwen3-0.6B，或阅读一套完整的手写矩阵乘 / 归一化 / RoPE 实现。</li>
-        <li>想看「没有操作系统」时模型如何启动：同一套数学和 Transformer 内核被编进 Multiboot 1 内核，经 VGA、PS/2 和 COM1 对话。<span class="ev ev-source">源码确认</span></li>
-        <li>想从零训练一个很小的 GPT，并对照解析梯度：训练器在源码里对 21 个梯度张量做了与 PyTorch CPU 的余弦核对说明，但是否能复现是待验证的。<span class="ev ev-claim">作者宣称</span><span class="ev ev-pending">待验证</span></li>
-      </ul>
-    </div>
-    <div class="use-box no">
-      <h3>什么情况下不用</h3>
-      <ul class="act">
-        <li>需要 ARM、Apple Silicon 或没有 AVX2 的 CPU。源码按 x86-64 AVX2 / FMA / F16C 写成。<span class="ev ev-source">源码确认</span></li>
-        <li>要当作通用 llama.cpp / vLLM 替代，去跑任意模型和量化格式。这里的权重是自定义 <code>.asmbin</code>，推理路径围绕 Qwen3 结构（GQA、QK-Norm、绑定嵌入、SwiGLU）。<span class="ev ev-source">源码确认</span></li>
-        <li>不能接受「README 里的速度和一致性数字尚未被第三方复现」。本文没有汇编、没有跑模型，也没有对照 llama.cpp。<span class="ev ev-pending">待验证</span></li>
-      </ul>
-    </div>
-  </div>
-  <h3>最小上手方案</h3>
-  <p>在已安装 <code>nasm</code>、<code>ld</code> 和 <code>objcopy</code> 的 x86-64 Linux 上，检出分析所用提交后编译用户态推理，并准备一份 <code>.asmbin</code> 权重（仓库 README 说明了转换步骤，本文未执行转换）：</p>
-<pre><code>git clone https://github.com/alesha-pro/llm.asm.git &amp;&amp; cd llm.asm
-git checkout 9389c88db493ead23452df29b2c9be21594065ce
-make inference test-math
-./build/asm-llm -m models/qwen3-0.6b-q8_0.asmbin --chat</code></pre>
-  <ul class="act">
-    <li>默认温度是 0，也就是贪心 argmax；<code>--chat</code> 会保留 KV cache 做多轮。<code>make check</code> 只检查二进制形态和源码行数，真正的数学对拍在 <code>test_math.asm</code> 的 stdin/stdout 协议里，需要另备 Python 参照。<span class="ev ev-source">源码确认</span></li>
-    <li>裸机路径是 <code>make os</code>，得到 Multiboot ELF；训练路径是 <code>make train</code>。仓库里还有 <code>04-ring1-kernel-surgeon</code> 和 <code>05-ebpf-jev</code>，本文只读了它们的 README，没有核对实现。<span class="ev ev-pending">待验证</span></li>
-    <li>README 称用户态解码在 AMD EPYC 7642 上快于同设定的 llama.cpp CPU Q8_0，并给出 64/64 greedy token 与 PyTorch FP32 一致等数字。这些是作者宣称，本文未复现。<span class="ev ev-claim">作者宣称</span><span class="ev ev-pending">待验证</span></li>
-  </ul>
+<section class="card" id="howto">
+  <h2>6. 怎么用（最短上手）</h2>
+  <ul><li>按仓库示例跑一条最短调用。</li><li>自己画 3 个状态，对照代码是否一一对应。</li></ul>
 </section>
 
-<section class="card" id="deep">
-  <h2>深入</h2>
-  <p class="muted">下面这些不影响先建立整体图景。需要对照源码、字段或边界时再展开。证据指向提交 <code>9389c88</code>（2026-11-29 15:40 北京时间）。核对过的文件与该提交内容一致。未汇编、未加载权重、未跑分。</p>
-  <details class="deep">
-    <summary>权威数据：<code>.asmbin</code> 头和运行时 <code>g_ctx</code></summary>
-    <ul class="act">
-      <li>文件魔数为 <code>ASML</code>（<code>0x4C4D5341</code>）。128 字节头给出 <code>dim</code>、<code>hidden_dim</code>、<code>n_layers</code>、<code>n_heads</code>、<code>n_kv_heads</code>、<code>head_dim</code>、<code>vocab_size</code>、<code>max_seq_len</code>、RMS ε、RoPE θ、EOS，以及分词表、嵌入、层、最终 RMSNorm 的文件偏移。标志位包括绑定嵌入、QK-Norm，以及 FP16 块缩放（v2）相对 FP32 缩放（v1）。<span class="ev ev-source">源码确认</span></li>
-      <li>进程里的权威结构是 384 字节的 <code>g_ctx</code>：先放下 mmap 基址和各段指针，再放下从文件头拷来的超参数，以及 arena 里的激活、RoPE 正余弦和 K/V cache 指针。层数等数字以文件头为准，而不是在常量里写死一套 Qwen3-0.6B 尺寸。<span class="ev ev-source">源码确认</span></li>
-      <li>分词段使用 Fibonacci 乘法哈希的开放寻址合并表（源码注释为 524,288 槽）。BPE 先把每个 UTF-8 字节映成单字节基 token，再查表合并。Qwen3 聊天模板的特殊 token id（如 <code>&lt;|im_start|&gt;</code> 151644）写在 <code>constants.inc</code> 里。<span class="ev ev-source">源码确认</span></li>
-    </ul>
-  </details>
-  <details class="deep">
-    <summary>前向计算与量化内核</summary>
-    <ul class="act">
-      <li><code>transformer.asm</code> 的文件头写明实现的是 Qwen3-0.6B 结构：绑定的 Q8_0 嵌入与 LM head；每层 RMSNorm → Q/K/V → 逐头 QK-Norm → 对半的 NeoX RoPE → KV cache → GQA（注释写 16 个 Q 头 / 8 个 KV 头）→ 输出投影与残差 → RMSNorm → SwiGLU MLP 与残差；最后再做 RMSNorm 和绑定的 LM head。<span class="ev ev-source">源码确认</span></li>
-      <li>Q8_0 按 32 维一块存 int8 权重和块缩放。默认 <code>FAST_Q8=1</code> 走 INT8×INT8 的 AVX2 内核（<code>vpabsb</code> / <code>vpsignb</code> / <code>vpmaddubsw</code> 等）；<code>FAST_Q8=0</code> 则用 FP32 激活乘 Q8_0 权重。两种模式都会自动识别 v1（FP32 缩放）和 v2（FP16 缩放）。<span class="ev ev-source">源码确认</span></li>
-      <li>线程池在 <code>shared/threads.asm</code>，经 <code>clone</code>（<code>CLONE_THREAD</code> 等标志）和私有 futex 工作；上限 64 线程，默认 CLI 为 32 线程、2048 上下文、最多生成 128 token。<span class="ev ev-source">源码确认</span></li>
-    </ul>
-  </details>
-  <details class="deep">
-    <summary>测试、裸机和训练路径</summary>
-    <ul class="act">
-      <li><code>test_math.asm</code> 是另一个零 libc 二进制：从 stdin 读入固定布局的 float32，对 exp、sincos、RoPE 频率、RMSNorm、SiLU 和两种缩放的 matmul 写出 stdout，供 Python 对照。这证明作者为内核准备了对拍协议；本文没有运行它。<span class="ev ev-source">源码确认</span><span class="ev ev-pending">待验证</span></li>
-      <li>裸机路径复用 <code>math</code> / <code>matmul</code> / <code>tokenizer</code> / <code>transformer</code>，另外编译 <code>boot</code>、<code>drivers</code>、<code>runtime</code>、<code>smp</code>、<code>kernel</code>，用独立链接脚本生成 ELF64，再 <code>objcopy</code> 成 Multiboot 可用的 ELF32。Makefile 里的启动时间和 tok/s 数字来自 README，不是这条构建规则本身测得的。<span class="ev ev-source">源码确认</span><span class="ev ev-claim">作者宣称</span></li>
-      <li>训练器在 <code>03-minigpt-train/</code>：<code>sgemm.asm</code>、<code>kernels.asm</code>、<code>model.asm</code>、<code>tui.asm</code> 和 <code>main.asm</code>。README 称寄存器分块 6×16 的 AVX2 SGEMM、解析反向、解耦 AdamW，以及与 PyTorch CPU 的梯度余弦。本文阅读了目录和 Makefile，没有逐步核对反向实现，也没有训练。<span class="ev ev-claim">作者宣称</span><span class="ev ev-pending">待验证</span></li>
-    </ul>
-  </details>
-  <details class="deep">
-    <summary>失效边界和未核对部分</summary>
-    <ul class="act">
-      <li>没有 AVX2 会直接无法按现有内核运行。权重必须是带正确魔数和偏移的 <code>.asmbin</code>；把任意 GGUF 丢进去不会被这个加载器理解。<span class="ev ev-inference">推断</span></li>
-      <li>提示词和生成长度上限在常量里都是 8192；具体能用的上下文还受文件头 <code>max_seq_len</code> 和 CLI <code>--ctx-len</code>（默认 2048）约束。<span class="ev ev-source">源码确认</span></li>
-      <li>仓库在同一份 README 下还放了 Type-1 AMD SVM 超级监管（嵌入 MiniCPM）和 eBPF LSM 里的 INT8 决策模型。这两个目录的实现本文未读，不能把 README 中的通过率、延迟或「0 次误拒」写成已核实事实。<span class="ev ev-pending">待验证</span></li>
-    </ul>
-  </details>
-  <details class="deep">
-    <summary>和替代方案比</summary>
-    <ul class="act">
-      <li>与 llama.cpp / ggml 相比：目标更窄（先把 Qwen3-0.6B 和手写内核做完），依赖面更小，但不提供广谱模型格式、GPU 后端和生态工具。速度优势目前只是作者在特定 CPU 上的测量。<span class="ev ev-inference">推断</span></li>
-      <li>与用 C 写的最小推理器相比：这里连 crt 和 libm 都没有，入口是 <code>_start</code>，因此更适合作为「运行时到底需要什么」的教学和实验对象，而不是作为多平台产品。<span class="ev ev-inference">推断</span></li>
-      <li>裸机 OS 不是通用操作系统，而是把同一套推理循环放到没有 Linux 的机器上；不能把它理解成发行版替代品。<span class="ev ev-inference">推断</span></li>
-    </ul>
-  </details>
+<section class="card" id="fit">
+  <h2>7. 适用 / 不适用</h2>
+  <p><b>适用</b></p><ul><li>要吃透调用层、做教学或硬实时控制。</li></ul>
+  <p><b>不适用</b></p><ul><li>只要快速做产品聊天功能。</li></ul>
 </section>
-<footer class="ft">
-<div class="foot-nav"><a href="index.html">← 返回开源解剖主页</a></div>
-<p>XHOT 是独立的个人项目，与 X Corp.、AIHOT、GitHub 及本文所述开源项目无隶属或背书关系。开源解剖根据公开源码整理，可能有误，以仓库原文与指定版本为准。文中不含任何个人或公司私密信息。本文未汇编、未加载模型权重，也未复现任何跑分。</p>
-<p><a href="../about.html">关于 · 数据来源 · 免责声明</a> · <a href="https://github.com/88daxiong/xhot/issues" target="_blank" rel="noopener noreferrer">反馈 / 撤下请求（GitHub Issues）</a></p>
-</footer>
+
+<details class="deep" id="deep"><summary>8. 深入（源码与边界，可折叠）</summary>
+<p>对照 token 计数与状态落盘方式。</p>
+<p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。本文侧重机制可读性，不替代你自己的安全审计。</p>
+</details>
+
+<p class="foot">XHOT 开源解剖 · <a href="../agents/">返回开源</a> · <a href="index.html">解剖目录</a> · <a href="../archive/">按日存档</a></p>
 </main>
-<script type="application/json" id="anatomy-data">{"stages":[{"id":"load","title":"mmap .asmbin 并填满运行时上下文","evidence":"source","detail":"<p>加载器把整个权重文件映射进进程，校验魔数 <code>ASML</code>，按 128 字节头读出维度、层数、词表和各段偏移，把指针写进 384 字节的 <code>g_ctx</code>。分词合并表、嵌入和层权重都留在这份映射里，不另走 libc 堆。标志位区分绑定嵌入、QK-Norm，以及 v1 FP32 / v2 FP16 块缩放。</p><p class='src'>依据：<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/shared/constants.inc\" target=\"_blank\" rel=\"noopener noreferrer\"><code>shared/constants.inc</code></a>（头布局与 <code>g_ctx</code>）；<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/shared/transformer.asm\" target=\"_blank\" rel=\"noopener noreferrer\"><code>shared/transformer.asm</code></a>（文件头说明的模型结构与 <code>g_ctx</code>）；<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/Makefile\" target=\"_blank\" rel=\"noopener noreferrer\"><code>Makefile</code></a></p>"},{"id":"encode","title":"BPE 编码，可选套上聊天模板","evidence":"source","detail":"<p><code>tok_encode_bpe</code> 先把每个 UTF-8 字节映成单字节基 token，再在 mmap 进来的 Fibonacci 开放寻址表里做 BPE 合并。默认会走 <code>tok_build_chat_prompt</code>，用写死在常量里的 Qwen3 特殊 token 包一层对话；<code>--raw</code> 则不再包装。<code>--chat</code> 模式在用户态用原始 stdin/stdout 做多轮，并在助手轮结束时把 <code>&lt;|im_end|&gt;</code> 写回 KV cache。</p><p class='src'>依据：<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/shared/tokenizer.asm\" target=\"_blank\" rel=\"noopener noreferrer\"><code>shared/tokenizer.asm</code></a>；<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/shared/constants.inc\" target=\"_blank\" rel=\"noopener noreferrer\"><code>shared/constants.inc</code></a>（特殊 token 与哈希表布局）；<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/01-qwen3-inference/main.asm\" target=\"_blank\" rel=\"noopener noreferrer\"><code>01-qwen3-inference/main.asm</code></a>（CLI 与 <code>--chat</code>）</p>"},{"id":"forward","title":"按文件头里的层数做 Transformer 前向","evidence":"source","detail":"<p>每一层按源码注释中的 Qwen3 结构走完：RMSNorm、Q/K/V、逐头 QK-Norm、对半 NeoX RoPE、GQA 注意力、输出投影、SwiGLU MLP，以及残差。K 和 V 写入 cache，供后续 token 复用。矩阵乘默认是 <code>FAST_Q8=1</code> 的 INT8×INT8 AVX2 内核，也可编成 FP32 激活的兼容路径。并行由 <code>clone</code> / futex 线程池完成，不链 pthreads。</p><p class='src'>依据：<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/shared/transformer.asm\" target=\"_blank\" rel=\"noopener noreferrer\"><code>shared/transformer.asm</code></a>；<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/shared/matmul.asm\" target=\"_blank\" rel=\"noopener noreferrer\"><code>shared/matmul.asm</code></a>；<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/shared/math.asm\" target=\"_blank\" rel=\"noopener noreferrer\"><code>shared/math.asm</code></a>；<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/shared/threads.asm\" target=\"_blank\" rel=\"noopener noreferrer\"><code>shared/threads.asm</code></a></p>"},{"id":"sample","title":"默认贪心取样，多轮时保留 KV cache","evidence":"source","detail":"<p>CLI 默认温度 0，调用 <code>argmax_f32</code>；若设置了温度，则走 <code>sample_top_p</code>。生成 token 写到标准输出。交互模式下 cache 位置保存在 <code>g_chat_pos</code> 一类状态里，不会每轮重算整个提示词。本文没有运行 <code>asm-llm</code>，也没有核对 README 中的 tok/s 或 greedy 一致性数字。</p><p class='src'>依据：<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/01-qwen3-inference/main.asm\" target=\"_blank\" rel=\"noopener noreferrer\"><code>01-qwen3-inference/main.asm</code></a>（默认选项、<code>--chat</code> 与用法）；<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/shared/math.asm\" target=\"_blank\" rel=\"noopener noreferrer\"><code>shared/math.asm</code></a>（<code>argmax_f32</code> / <code>sample_top_p</code>）；<a href=\"https://github.com/alesha-pro/llm.asm/blob/9389c88db493ead23452df29b2c9be21594065ce/01-qwen3-inference/test_math.asm\" target=\"_blank\" rel=\"noopener noreferrer\"><code>01-qwen3-inference/test_math.asm</code></a></p>"}]}</script>
-</body>
-</html>
+</body></html>

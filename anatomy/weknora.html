@@ -2,167 +2,119 @@
 <html lang="zh-CN" data-theme="light" data-pref="auto">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eySqtWEMW2APPEHKl4ofjbb4sL/hbt3uVDrovVQbBOY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Jab1vBfrEI2q00H686GJm9hXT5nT1dtxsIf14L5lIs4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#0E6E6B">
-<meta name="description" content="WeKnora 的最大亮点是企业文档问答在生成前登记可核对的引用，并且先按租户授权再检索。">
+<meta name="description" content="面向文档知识库的问答系统：回答必须能指出「出自哪一段」，没依据就老实说不够。">
 <title>WeKnora · 开源解剖 · XHOT</title>
-<script>(function(){var d=document.documentElement,t,s;try{t=localStorage.getItem('xhot-theme');s=localStorage.getItem('xhot-density')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(s==='compact')d.setAttribute('data-density','compact')})();</script>
-<link rel="stylesheet" href="anatomy.css">
-
-<script src="anatomy.js" defer></script>
+<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem('xhot-theme')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t)})();</script>
+<style>/* anatomy v2 — fits xhot radar shell; readability tokens */
+:root{
+  --r-body:15px;--r-concl:18px;--r-title:16px;--r-sub:14.5px;--r-meta:13px;--r-code:13.5px;--r-lh:1.65;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+  --bg:#EEF1F2;--card:#fff;--bd:#D5DBE0;--bd2:#E4E9EC;--hov:#E6EBEE;--tx:#1A1E22;--tx2:#3A424A;--mu:#4A5560;
+  --ac:#0E6E6B;--actx:#0B5A58;
+}
+html[data-theme=dark]{
+  --bg:#12161A;--card:#1C2228;--bd:#2A3238;--bd2:#232A30;--hov:#242B32;--tx:#E8EDF0;--tx2:#C5CED4;--mu:#A0AAB4;
+  --ac:#5EC8C0;--actx:#8FDDD7;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 var(--r-body)/var(--r-lh) system-ui,"Noto Sans CJK SC",-apple-system,"PingFang SC","Helvetica Neue",sans-serif}
+a{color:var(--actx)}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+.crumb{font-size:var(--r-meta);color:var(--tx2);margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px}
+.crumb a{color:var(--actx);font-weight:600;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+h1{font-size:24px;line-height:1.3;font-weight:650;margin:0 0 8px}
+.sub{font-size:var(--r-sub);color:var(--tx2);margin:0 0 18px;line-height:var(--r-lh)}
+.meta{font-family:var(--mono);font-size:var(--r-meta);color:var(--tx2);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--bd);padding:16px;margin:0 0 16px}
+.card h2{font-size:17px;font-weight:650;margin:0 0 10px;color:var(--tx)}
+.card p,.card li{font-size:var(--r-sub);line-height:var(--r-lh);color:var(--tx);margin:0 0 8px}
+.card ul{margin:0;padding-left:1.2rem}
+.lede{font-size:var(--r-concl);font-weight:650;line-height:1.55;margin:0 0 10px}
+.gloss{width:100%;border-collapse:collapse;font-size:var(--r-sub);margin:8px 0 0}
+.gloss th,.gloss td{border:1px solid var(--bd);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.55}
+.gloss th{background:var(--bd2);font-weight:650;width:36%}
+.gloss td.term{font-family:var(--mono);font-size:var(--r-meta);color:var(--tx2);white-space:nowrap}
+.flow{display:flex;flex-direction:column;gap:0;margin:10px 0 0}
+.flow .step{border:1px solid var(--bd);padding:10px 12px;background:var(--bd2)}
+.flow .step+ .step{border-top:0}
+.flow .step b{display:block;font-size:var(--r-meta);font-family:var(--mono);color:var(--actx);margin-bottom:4px}
+.flow .arrow{font-family:var(--mono);font-size:var(--r-meta);color:var(--mu);padding:2px 0 2px 12px}
+pre,code{font-family:var(--mono)}
+pre{background:var(--bd2);border:1px solid var(--bd);padding:12px;font-size:var(--r-code);line-height:1.55;overflow:auto;white-space:pre-wrap;margin:8px 0 0}
+details.deep{border:1px solid var(--bd);padding:12px 14px;background:var(--card);margin:0 0 16px}
+details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.tag{font-family:var(--mono);font-size:12px;border:1px solid var(--bd);padding:2px 8px;color:var(--actx)}
+.topnav{display:flex;gap:12px;flex-wrap:wrap;font-size:var(--r-meta);margin:0 0 18px}
+.topnav a{font-weight:600}
+.foot{margin-top:28px;font-size:13px;color:var(--tx2);line-height:1.55}
+@media(max-width:720px){h1{font-size:22px}.lede{font-size:17px}}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">跳到正文</a>
-<div class="ambient" aria-hidden="true"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
-<header class="top">
-<div class="bar">
-<a class="lg" href="../index.html"><b>XHOT</b><span>个人雷达</span></a>
-<nav class="nav" aria-label="栏目"><a href="../index.html">今日</a><a href="../people.html">人物</a><a href="../agents.html" aria-current="page">开源</a></nav>
-<span class="sp0"></span>
-<div class="tg" role="group" aria-label="主题"><button type="button" data-set-theme="light" aria-label="浅色">☀</button><button type="button" data-set-theme="dark" aria-label="深色">☾</button><button type="button" data-set-theme="auto">自动</button></div>
+<main class="wrap">
+<nav class="crumb" aria-label="面包屑">
+  <a href="../index.html">今日</a>
+  <span>·</span><a href="../agents/">开源</a>
+  <span>·</span><a href="index.html">解剖目录</a>
+  <span>·</span><span>WeKnora</span>
+</nav>
+<div class="topnav">
+  <a href="../agents/">← 返回开源</a>
+  <a href="index.html">解剖目录</a>
+  <a href="https://github.com/Tencent/WeKnora" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
 </div>
-<div class="subbar">  <a class="back" href="index.html">← 返回开源解剖主页</a>
-  <nav class="page-toc" aria-label="本页目录">
-    <a href="#highlight">亮点</a>
-    <a href="#flow">流程</a>
-    <a href="#use">怎么用</a>
-    <a href="#deep">深入</a>
-  </nav></div>
-</header>
-<main id="main" class="wrap">
+<h1>WeKnora</h1>
+<p class="sub">面向知识库问答的检索编排，强调可解释引用而非黑盒 RAG 包装。</p>
+<p class="meta">Tencent/WeKnora · 腾讯开源知识库问答向 · 模板 v2 · 更新 2026-12-08</p>
+<div class="tags"><span class="tag">白话优先</span><span class="tag">机制解剖</span></div>
 
+<section class="card" id="what">
+  <h2>1. 开源了什么</h2>
+  <p class="lede">面向文档知识库的问答系统：回答必须能指出「出自哪一段」，没依据就老实说不够。</p>
+  <p><b>具体交付物：</b>检索编排 + 带引用的生成管线（RAG 一类，但强调可解释引用）。</p>
+</section>
 
-<article class="card hero">
-  <div class="badge-row"><span class="pill">开源解剖</span><span class="pill purple">v0.9.0</span><span class="pill">MIT</span></div>
-  <h1>WeKnora</h1>
-  <p class="essence">腾讯开源的企业文档知识框架：把资料收进自己的环境，做成可以检索、可以引用、也可以交给 Agent 继续办事的知识库。</p>
-  <div class="meta">
-    <span>仓库 <a href="https://github.com/Tencent/WeKnora" target="_blank" rel="noopener noreferrer">Tencent/WeKnora</a></span>
-    <span>站点 <a href="https://weknora.weixin.qq.com" target="_blank" rel="noopener noreferrer">weknora.weixin.qq.com</a></span>
-    <span>分析提交 <a href="https://github.com/Tencent/WeKnora/tree/7d064bc3a259f87634840199f565ec4dd644ba1e" target="_blank" rel="noopener noreferrer"><code>7d064bc</code></a>（2026-11-16 21:29 北京时间）</span>
-    <span>许可证 MIT（仓库另有第三方声明）</span>
-    <span>单文件版 <a href="exports/weknora.standalone.html">下载</a></span>
-  </div>
-</article>
+<section class="card" id="value">
+  <h2>2. 对你有什么用（核心价值）</h2>
+  <p>做内部文档/手册问答时，减少胡编：每句事实尽量挂引用；冲突时展示两边而不是平均。</p>
+</section>
 
-<section class="card" id="highlight">
-  <div class="highlight">
-    <div class="kicker">最大亮点</div>
-    <p class="lead">企业文档问答在生成答案之前，会登记可核对的引用；并且检索前必须先按租户完成授权。</p>
-    <p class="why">它不只是「把文档切块再丢给大模型」。原文件留在对象存储，切块才是检索单位；真正上线的问答路径由流水线按开关组装。仓库读取知识库时不过滤租户，所以授权这一步不是附加功能，而是正确性的前提。<span class="ev ev-source">源码确认</span></p>
-  </div>
-  <p class="muted" style="margin-top:12px">一句话输入输出：输入是文档（或已有知识库）加上用户问题；输出是带出处的回答，以及可选的后续 Agent / 百科整理。它和 <a href="ai-memory.html">ai-memory</a> 不在同一层：一个管组织文档，一个管编程 Agent 的工作记忆。</p>
+<section class="card" id="glossary">
+  <h2>3. 白话 ↔ 术语</h2>
+  <table class="gloss"><thead><tr><th>白话</th><th>术语</th><th>一句话</th></tr></thead><tbody><tr><th>检索增强生成</th><td class=term>RAG</td><td>先找相关文档片段，再让模型根据片段回答。</td></tr><tr><th>引用</th><td class=term>Citation</td><td>回答里标 [c1][c2] 对应哪段原文。</td></tr><tr><th>弃权</th><td class=term>Abstain</td><td>片段不够时输出「依据不足」，而不是编造。</td></tr></tbody></table>
+</section>
+
+<section class="card" id="highlights">
+  <h2>4. 核心亮点</h2>
+  <ul><li>有引用才答，否则弃权。</li><li>检索与生成编排可解释。</li><li>适合企业知识库场景的引用习惯。</li></ul>
 </section>
 
 <section class="card" id="flow">
-  <h2>它怎么运转</h2>
-  <p>先看文档怎么进来，再看问题如何变成带引用的回答。框图默认就完整可见；点其中一格只补充机制说明。</p>
-  <p class="pipe-label">文档怎么进来</p>
-  <ol class="pipeline" aria-label="文档入库流程">
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="ingest-store"><div class="pipe-io">输入：上传的文件</div><div class="pipe-act">收下原文件</div><div class="pipe-io">去向：对象存储 + 知识行</div></button></li>
-    <li class="pipe-arrow" aria-hidden="true">→</li>
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="ingest-parse"><div class="pipe-io">输入：待处理的知识行</div><div class="pipe-act">异步解析切块</div><div class="pipe-io">去向：切块表（可编辑、可回滚）</div></button></li>
-    <li class="pipe-arrow" aria-hidden="true">→</li>
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="ingest-index"><div class="pipe-io">输入：切块</div><div class="pipe-act">建立检索索引</div><div class="pipe-io">去向：向量库与关键词索引</div></button></li>
-  </ol>
-  <p class="pipe-label">问题怎么变成带引用的回答</p>
-  <ol class="pipeline" aria-label="问答流程">
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="qa-understand"><div class="pipe-io">输入：用户问题和会话</div><div class="pipe-act">理解问题</div><div class="pipe-io">去向：改写后的查询</div></button></li>
-    <li class="pipe-arrow" aria-hidden="true">→</li>
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="qa-auth"><div class="pipe-io">输入：要搜的知识库</div><div class="pipe-act">先授权再检索</div><div class="pipe-io">去向：该租户被允许的库</div></button></li>
-    <li class="pipe-arrow" aria-hidden="true">→</li>
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="qa-fuse"><div class="pipe-io">输入：向量命中 + 关键词命中</div><div class="pipe-act">混合融合并筛选</div><div class="pipe-io">去向：排序后的切块</div></button></li>
-    <li class="pipe-arrow" aria-hidden="true">→</li>
-    <li class="pipe"><button type="button" class="pipe-node" data-stage="qa-cite"><div class="pipe-io">输入：入选切块</div><div class="pipe-act">带引用生成回答</div><div class="pipe-io">去向：答案 + knowledge_references</div></button></li>
-  </ol>
-  <div class="drawer" id="flow-detail" aria-live="polite">点击流程中的一格，可看到这一步的机制说明。不点也能从框图读懂主路径。</div>
+  <h2>5. 核心思路（最短路径）</h2>
+  <div class="flow"><div class="step"><b>1. 提问</b>用户问题进入编排</div><div class="arrow">↓</div><div class="step"><b>2. 检索</b>取出若干文档块 chunks</div><div class="arrow">↓</div><div class="step"><b>3. 生成</b>只根据块回答并挂引用</div><div class="arrow">↓</div><div class="step"><b>4. 不足则弃权</b>列出缺什么信息</div></div>
 </section>
 
-<section class="card" id="use">
-  <h2>怎么用</h2>
-  <div class="use-grid">
-    <div class="use-box yes">
-      <h3>什么情况下用</h3>
-      <ul class="act">
-        <li>要把制度、手册、资料做成能回答、能指出处的知识库，并希望数据留在自己的环境。</li>
-        <li>需要多知识库、多成员，而且必须按租户或工作空间隔离。</li>
-        <li>还想把同一套知识库接到 Agent、IM 渠道或内部网站。</li>
-      </ul>
-    </div>
-    <div class="use-box no">
-      <h3>什么情况下不用</h3>
-      <ul class="act">
-        <li>主要需求是给编程 Agent 记下「上次做到哪」——那是 <a href="ai-memory.html">ai-memory</a> 的场景，不必先上整套文档平台。</li>
-        <li>本版本明确不支持视频文件入库；图片需要多模态，音频需要语音识别。</li>
-        <li>暂时无法提供聊天模型和嵌入模型，又希望跑完整的文档问答。</li>
-      </ul>
-    </div>
-  </div>
-  <h3>最小上手方案</h3>
-  <p>官方自托管入口写在本分析提交的 README「<a href="https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/README.md#run-with-docker-compose" target="_blank" rel="noopener noreferrer">Run with Docker Compose</a>」，以及站点上的 <a href="https://weknora.weixin.qq.com/docs/01-getting-started/03-quickstart" target="_blank" rel="noopener noreferrer">Quickstart</a>。该文档要求先安装 Docker、Docker Compose 和 Git，然后执行：</p>
-<pre><code>git clone https://github.com/Tencent/WeKnora.git
-cd WeKnora
-cp .env.example .env
-docker compose pull
-docker compose up -d</code></pre>
-  <ul class="act">
-    <li>随后打开 <code>http://localhost</code>，按引导完成初始配置。文档列出的地址是：网页界面 <code>http://localhost</code>，后端 API <code>http://localhost:8080</code>，Langfuse 追踪 <code>http://localhost:3000</code>。<span class="ev ev-claim">作者宣称</span></li>
-    <li>本提交的 <code>.env.example</code> 里，<code>WEKNORA_VERSION=latest</code>。按官方升级说明，若要贴近本页分析的 0.9.0，可在 <code>.env</code> 里把它改成 <code>0.9.0</code>，再执行 <code>docker compose pull</code> 与 <code>docker compose up -d</code>。只执行 <code>up -d</code>、不先 <code>pull</code>，可能继续使用本地缓存的旧镜像。<span class="ev ev-claim">作者宣称</span></li>
-    <li>验证标准（官方路径，本文未执行）：浏览器能打开引导页；配置模型后，上传一份小文档，问一个文档里有的问题，回答应带得出处。<span class="ev ev-pending">待验证</span></li>
-    <li>官方还提供云端平台、云服务器模板、Helm 以及轻量单二进制等部署方式，见同一 README 的 Other ways to deploy。上面五条是文档写明的标准 Compose 起步路径。本文未在本机执行克隆以外的安装或启动。</li>
-  </ul>
+<section class="card" id="howto">
+  <h2>6. 怎么用（最短上手）</h2>
+  <ul><li>按仓库 README 起服务并导入一批文档。</li><li>问一个文档里有、一个文档里没有的问题，检查是否弃权。</li><li>抽查引用是否指对段落。</li></ul>
 </section>
 
-<section class="card" id="deep">
-  <h2>深入</h2>
-  <p class="muted">下面这些不影响先建立整体图景。需要对着源码看流水线、融合公式或隔离边界时再展开。</p>
-  <details class="deep">
-    <summary>真源是文件，检索单位是切块</summary>
-    <ul class="act">
-      <li>对象存储中的原文件是这份资料的真源；知识行记录身份和解析状态；切块才是检索单位，而且切块可编辑、可对比、可回滚。编辑后的切块可能已经不同于原文件。</li>
-      <li>向量索引和关键词索引都是派生数据。处理任务会在删除旧切块和旧索引之前，先解析好新的向量引擎，避免失败后无法回写。</li>
-      <li>本提交在上传与处理两条路径上都拒绝视频：<a href="https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/knowledge_create.go#L62-L63" target="_blank" rel="noopener noreferrer"><code>internal/application/service/knowledge_create.go:62–63</code></a>，<a href="https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/knowledge_process.go#L4033-L4038" target="_blank" rel="noopener noreferrer"><code>internal/application/service/knowledge_process.go:4033–4038</code></a>。</li>
-    </ul>
-  </details>
-  <details class="deep">
-    <summary>上线的问答流水线是组装出来的</summary>
-    <p>源码里虽有方便查阅的流水线类型，但会话问答实际走的是 <a href="https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/session_knowledge_qa.go#L226-L237" target="_blank" rel="noopener noreferrer"><code>internal/application/service/session_knowledge_qa.go:226–237</code></a> 里的 PipelineBuilder。完整 RAG 路径是：可选加载历史 → 记忆召回 → 问题理解 → 并行检索 → 重排 → 可选联网抓取 → 合并 → 截取 TopK → 可选数据分析 → 写入聊天消息 → 流式生成。没有知识库时会走更短的路径，直接进入生成。</p>
-  </details>
-  <details class="deep">
-    <summary>混合检索如何把分数放到同一尺度</summary>
-    <p><a href="https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/knowledgebase_search_fusion.go#L48-L114" target="_blank" rel="noopener noreferrer"><code>internal/application/service/knowledgebase_search_fusion.go:48–114</code></a> 写明：只开向量时保留余弦相似度；只开关键词时按该列表的最高分把 BM25 缩放到 [0,1]，否则原始 BM25 会把后续综合分顶满；两路都开时做加权 RRF，再除以最大值，使两路都排第一的切块得到 1 分。默认检索深度 DefaultRetrievalTopK = 50，见 <a href="https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/types/retrieval_config.go#L40-L44" target="_blank" rel="noopener noreferrer"><code>internal/types/retrieval_config.go:40–44</code></a>。</p>
-  </details>
-  <details class="deep">
-    <summary>租户隔离为什么必须发生在授权这一步</summary>
-    <p><a href="https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/knowledgebase_search.go#L236-L253" target="_blank" rel="noopener noreferrer"><code>internal/application/service/knowledgebase_search.go:236–253</code></a> 解释：GetKnowledgeBaseByIDs 在仓库层有意不按租户过滤，以便加载组织共享、所有权属于其他租户的库。因此每个库都必须再走 authorizeKBAccess。源码写明，如果没有这道闸，调用方只要传入任意知识库 ID，就可能触及别人的向量库。执行租户上下文（WithExecutionTenant）用于工作线程按正确租户读写，但不能替代这步授权。</p>
-  </details>
-  <details class="deep">
-    <summary>结论证据表</summary>
-    <div class="legend">证据：<span class="ev ev-source">源码确认</span> <span class="ev ev-claim">作者宣称</span> <span class="ev ev-infer">推断</span> <span class="ev ev-pending">待验证</span></div>
-    <table>
-      <thead><tr><th>命题</th><th>级别</th><th>依据</th></tr></thead>
-      <tbody>
-        <tr><td>检索前必须对每个知识库做授权</td><td><span class="ev ev-source">源码确认</span></td><td><a href="https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/knowledgebase_search.go#L246-L253" target="_blank" rel="noopener noreferrer"><code>internal/application/service/knowledgebase_search.go:246–253</code></a></td></tr>
-        <tr><td>生成前会准备可核对的引用</td><td><span class="ev ev-source">源码确认</span></td><td><a href="https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/chat_pipeline/references.go#L13-L16" target="_blank" rel="noopener noreferrer"><code>internal/application/service/chat_pipeline/references.go:13–16</code></a></td></tr>
-        <tr><td>实际上线的 RAG 路径由 PipelineBuilder 组装</td><td><span class="ev ev-source">源码确认</span></td><td><a href="https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/session_knowledge_qa.go#L226-L237" target="_blank" rel="noopener noreferrer"><code>internal/application/service/session_knowledge_qa.go:226–237</code></a></td></tr>
-        <tr><td>本版本不支持视频入库</td><td><span class="ev ev-source">源码确认</span></td><td><a href="https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/knowledge_create.go#L62-L63" target="_blank" rel="noopener noreferrer"><code>internal/application/service/knowledge_create.go:62–63</code></a></td></tr>
-        <tr><td>官方 Compose 五条命令可完成启动</td><td><span class="ev ev-claim">作者宣称</span></td><td>本提交 README；本文未执行</td></tr>
-      </tbody>
-    </table>
-  </details>
-  <p class="muted" style="margin-top:16px">本文没有部署或压测该仓库。也可阅读：<a href="ai-memory.html">ai-memory</a> · <a href="git-twig.html">git-twig</a> · <a href="motlab.html">motlab</a></p>
+<section class="card" id="fit">
+  <h2>7. 适用 / 不适用</h2>
+  <p><b>适用</b></p><ul><li>文档型知识库、需要可追溯答案。</li></ul>
+  <p><b>不适用</b></p><ul><li>要模型凭世界知识闲聊、不需要引用。</li></ul>
 </section>
 
-<footer class="ft">
-<div class="foot-nav"><a href="index.html">← 返回开源解剖主页</a></div>
-<p>XHOT 是独立的个人项目，与 X Corp.、AIHOT、GitHub、Tencent 及本文所述开源项目无隶属或背书关系。开源解剖根据公开源码整理，可能有误，以仓库原文与指定版本为准。文中不含任何个人或公司私密信息。</p>
-<p><a href="../about.html">关于 · 数据来源 · 免责声明</a> · <a href="https://github.com/88daxiong/xhot/issues" target="_blank" rel="noopener noreferrer">反馈 / 撤下请求（GitHub Issues）</a></p>
-</footer>
+<details class="deep" id="deep"><summary>8. 深入（源码与边界，可折叠）</summary>
+<p>对照检索器配置与 citation 输出格式；可与提示词「有引用才答」联用。</p>
+<p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。本文侧重机制可读性，不替代你自己的安全审计。</p>
+</details>
+
+<p class="foot">XHOT 开源解剖 · <a href="../agents/">返回开源</a> · <a href="index.html">解剖目录</a> · <a href="../archive/">按日存档</a></p>
 </main>
-<script type="application/json" id="anatomy-data">{"stages":[{"id":"ingest-store","title":"收下原文件","evidence":"source","detail":"<p>上传后，原文件进入对象存储；知识表里留下这条文档的身份和解析状态。原文件是这份资料的真源，但后面检索看的是切块。</p>"},{"id":"ingest-parse","title":"异步解析切块","evidence":"source","detail":"<p>ProcessDocument 作为 asynq 任务运行，带有重试次数、取消和源文件被替换时的处理。已经成功完成的任务会跳过，避免重复劳动。本版本明确不支持视频入库。</p><p class='src'>依据：<a href=\"https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/knowledge_process.go#L3855-L3856\" target=\"_blank\" rel=\"noopener noreferrer\"><code>internal/application/service/knowledge_process.go:3855–3856</code></a>；视频拒绝见 <a href=\"https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/knowledge_process.go#L4033-L4038\" target=\"_blank\" rel=\"noopener noreferrer\"><code>internal/application/service/knowledge_process.go:4033–4038</code></a></p>"},{"id":"ingest-index","title":"建立检索索引","evidence":"source","detail":"<p>切块写入向量索引和关键词索引，它们都是派生数据。源码要求先解析好向量引擎，再删除旧切块和旧索引，以免中途失败留下无法恢复的空库。</p>"},{"id":"qa-understand","title":"理解问题","evidence":"source","detail":"<p>真正上线的问答流水线由 PipelineBuilder 按开关组装，而不是一张写死的总表。有历史就加载历史，然后做记忆召回和问题理解。</p><p class='src'>依据：<a href=\"https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/session_knowledge_qa.go#L226-L237\" target=\"_blank\" rel=\"noopener noreferrer\"><code>internal/application/service/session_knowledge_qa.go:226–237</code></a></p>"},{"id":"qa-auth","title":"先授权再检索","evidence":"source","detail":"<p>批量读取知识库时，仓库层按设计不按租户过滤，这样才能加载被组织共享、但所有权属于别的租户的库。所以接下来必须对每一个库做授权。多库检索还要求嵌入模型一致，否则分数没有可比性。</p><p class='src'>依据：<a href=\"https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/knowledgebase_search.go#L236-L253\" target=\"_blank\" rel=\"noopener noreferrer\"><code>internal/application/service/knowledgebase_search.go:236–253</code></a></p>"},{"id":"qa-fuse","title":"混合融合并筛选","evidence":"source","detail":"<p>向量与关键词并行检索后融合。只开向量时保留余弦相似度；只开关键词时把 BM25 缩放到 [0,1]；两路都开时用加权 RRF，再除以最大值，让「两路都排第一」的切块得到 1 分。随后重排、合并并截到 TopK。</p><p class='src'>依据：<a href=\"https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/knowledgebase_search_fusion.go#L48-L114\" target=\"_blank\" rel=\"noopener noreferrer\"><code>internal/application/service/knowledgebase_search_fusion.go:48–114</code></a></p>"},{"id":"qa-cite","title":"带引用生成回答","evidence":"source","detail":"<p>生成前会把检索到的切块登记成可核对的引用，并写入消息的 knowledge_references。引用默认开启。用户看到的不只是一段话，而是能回到原文的答案。</p><p class='src'>依据：<a href=\"https://github.com/Tencent/WeKnora/blob/7d064bc3a259f87634840199f565ec4dd644ba1e/internal/application/service/chat_pipeline/references.go#L13-L16\" target=\"_blank\" rel=\"noopener noreferrer\"><code>internal/application/service/chat_pipeline/references.go:13–16</code></a></p>"}]}</script>
-</body>
-</html>
+</body></html>
