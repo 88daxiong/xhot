@@ -2,6 +2,20 @@
   "handle": "openrouter",
   "tweets": [
     {
+      "created_at": "2026-12-06T18:29:35.000Z",
+      "id": "2129644438808866853",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 20,
+        "impression": 6545,
+        "like": 61,
+        "quote": 0,
+        "reply": 9,
+        "retweet": 12
+      },
+      "url": "https://x.com/OpenRouter/status/2129644438808866853"
+    },
+    {
       "created_at": "2026-12-05T01:20:31.000Z",
       "id": "2129023077044670466",
       "lang": "",
@@ -2786,20 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/OpenRouter/status/2110755150390518236"
-    },
-    {
-      "created_at": "2026-10-15T15:30:15.000Z",
-      "id": "2110755137023246567",
-      "lang": "",
-      "metrics": {
-        "bookmark": 15,
-        "impression": 10745,
-        "like": 177,
-        "quote": 4,
-        "reply": 11,
-        "retweet": 3
-      },
-      "url": "https://x.com/OpenRouter/status/2110755137023246567"
     }
   ],
   "user_id": "1681349314797240320"
