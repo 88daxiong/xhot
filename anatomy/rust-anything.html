@@ -53,6 +53,13 @@ details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
 .topnav a{font-weight:600}
 .foot{margin-top:28px;font-size:13px;color:var(--tx2);line-height:1.55}
 @media(max-width:720px){h1{font-size:22px}.lede{font-size:17px}}
+
+.deep-body{margin-top:10px}
+.deep-body h3{margin:16px 0 8px;font-size:1.02rem}
+.deep-body p{line-height:1.7;color:var(--tx)}
+.deep-body ul{margin:8px 0 0;padding-left:1.2em;line-height:1.65}
+details.deep{border:1px solid var(--bd);padding:12px 14px;margin:18px 0;background:var(--card)}
+details.deep>summary{cursor:pointer;font-weight:650;font-size:1.05rem}
 </style>
 </head>
 <body>
@@ -71,7 +78,7 @@ details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
 <h1>rust-anything</h1>
 <p class="sub">用 Rust 把「任意任务」的 Agent 侧车做成类型安全的本地执行面。</p>
 <p class="meta">erkamyaman/rust-anything · Rust 本地侧车 · 模板 v2 · 更新 2026-12-08</p>
-<div class="tags"><span class="tag">白话优先</span><span class="tag">机制解剖</span></div>
+<div class="tags"><span class="tag">白话优先</span><span class="tag">深度解剖</span></div>
 
 <section class="card" id="what">
   <h2>1. 开源了什么</h2>
@@ -110,9 +117,9 @@ details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
   <p><b>不适用</b></p><ul><li>只想写几行 Python 胶水。</li></ul>
 </section>
 
-<details class="deep" id="deep"><summary>8. 深入（源码与边界，可折叠）</summary>
-<p>对照错误类型与权限边界。</p>
-<p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。本文侧重机制可读性，不替代你自己的安全审计。</p>
+<details class="deep" id="deep" open><summary>8. 深度解剖（状态 · 流转 · 差异 · 失效 · 证据）</summary>
+<div class="deep-body"><p class=lede>对照错误类型与权限边界。</p><h3>核心状态 / 数据权威</h3><p>Rust 工具链/生成器类项目：crate 图与类型状态是权威；生成物可重建。 Rust 侧车/工具实验脚手架。 关键不变量仍以仓库源码与配置为准，白话层只负责建立心智模型。</p><h3>关键流转（机制级）</h3><p>1. 定义输入 schema：结构体/JSON schema。2. 实现任务：纯函数或受限 IO。3. Agent 调用侧车：校验→执行。4. 返回结构化结果：或明确错误</p><h3>与替代方案的差异</h3><p>用 Rust 把「任意任务」的 Agent 侧车做成类型安全的本地执行面。 亮点侧写：本地执行面。；强调 schema 校验与失败关闭。；适合做 Agent 工具后端。</p><h3>失效边界 / 反例</h3><p>只想写几行 Python 胶水。；未做最小验证实验前，不要把星标当生产就绪</p><h3>源码证据</h3><ul><li><a href="https://github.com/erkamyaman/rust-anything" target="_blank" rel="noopener noreferrer">https://github.com/erkamyaman/rust-anything</a></li></ul><h3>最小验证清单</h3><ul><li>用最短成功路径亲手跑通一次（只读优先）</li><li>对照源码确认状态落在哪、谁有权改</li><li>写出一个反例：什么输入会让它静默做错</li><li>记下观测指标：失败是否可听见、是否可回放</li></ul></div>
+<p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。白话层建立直觉，本层回答机制与边界；不替代你自己的安全审计与源码核对。</p>
 </details>
 
 <p class="foot">XHOT 开源解剖 · <a href="../agents/">返回开源</a> · <a href="index.html">解剖目录</a> · <a href="../archive/">按日存档</a></p>

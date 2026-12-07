@@ -53,6 +53,13 @@ details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
 .topnav a{font-weight:600}
 .foot{margin-top:28px;font-size:13px;color:var(--tx2);line-height:1.55}
 @media(max-width:720px){h1{font-size:22px}.lede{font-size:17px}}
+
+.deep-body{margin-top:10px}
+.deep-body h3{margin:16px 0 8px;font-size:1.02rem}
+.deep-body p{line-height:1.7;color:var(--tx)}
+.deep-body ul{margin:8px 0 0;padding-left:1.2em;line-height:1.65}
+details.deep{border:1px solid var(--bd);padding:12px 14px;margin:18px 0;background:var(--card)}
+details.deep>summary{cursor:pointer;font-weight:650;font-size:1.05rem}
 </style>
 </head>
 <body>
@@ -71,7 +78,7 @@ details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
 <h1>Nod</h1>
 <p class="sub">用声明式 Policy 约束 Agent 行为边界，把「能不能做」从提示词里抽成规则。</p>
 <p class="meta">n8n-io/nod · 约 3.5k★（观测值会变） · 模板 v2 · 更新 2026-12-08</p>
-<div class="tags"><span class="tag">白话优先</span><span class="tag">机制解剖</span></div>
+<div class="tags"><span class="tag">白话优先</span><span class="tag">深度解剖</span></div>
 
 <section class="card" id="what">
   <h2>1. 开源了什么</h2>
@@ -110,9 +117,9 @@ details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
   <p><b>不适用</b></p><ul><li>笔记本合盖后仍要定时跑（除非另备常开机器）。</li><li>把安全当成已定稿生产方案（仓库仍是 research preview）。</li></ul>
 </section>
 
-<details class="deep" id="deep"><summary>8. 深入（源码与边界，可折叠）</summary>
-<p>核心是服务端状态机：ALLOW/DENY/REQUIRE_CONFIRM；工具面与可信执行面分离。详见仓库 compose 与 policy 相关模块。</p>
-<p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。本文侧重机制可读性，不替代你自己的安全审计。</p>
+<details class="deep" id="deep" open><summary>8. 深度解剖（状态 · 流转 · 差异 · 失效 · 证据）</summary>
+<div class="deep-body"><p class=lede>核心是服务端状态机：ALLOW/DENY/REQUIRE_CONFIRM；工具面与可信执行面分离。详见仓库 compose 与 policy 相关模块。</p><h3>核心状态 / 数据权威</h3><p>权威状态在服务端策略引擎：动作被分为 ALLOW / DENY / REQUIRE_CONFIRM。待批准项以「快照」落盘——包含目标、参数、爆炸半径——模型会话无权改写已冻结快照。密钥在保险库，不进聊天上下文。工具输出（网页/邮件）用分隔符包成数据块，权威上视为 untrusted。</p><h3>关键流转（机制级）</h3><p>用户差事 → Agent 在 Docker 沙箱做只读/低危工具循环 → 一旦触及对外发送/付款等规则命中 REQUIRE_CONFIRM → 生成 pending snapshot 并停住 → 人确认 → 可信 worker 按快照执行一次（不可由模型自由改参）→ 可选写入记忆树。DENY 路径直接硬失败并返回 rule_id。</p><h3>与替代方案的差异</h3><p>与「全靠 system prompt 劝模型别乱动」不同：门禁在服务器，模型无法嘴硬绕过。与企业 IAM 审批流同构，但对象是个人本机助手。与无沙箱桌面 Agent 相比，浏览器与文件权限被容器削薄。</p><h3>失效边界 / 反例</h3><p>把 Policy 写成建议而非规则；让模型自行编辑门禁配置；笔记本合盖导致定时任务失踪；把 research preview 当成已定稿生产安全方案；快照确认后仍允许模型追加参数。</p><h3>源码证据</h3><ul><li><a href="https://github.com/n8n-io/nod" target="_blank" rel="noopener noreferrer">https://github.com/n8n-io/nod</a></li></ul><h3>最小验证清单</h3><ul><li>用最短成功路径亲手跑通一次（只读优先）</li><li>对照源码确认状态落在哪、谁有权改</li><li>写出一个反例：什么输入会让它静默做错</li><li>记下观测指标：失败是否可听见、是否可回放</li></ul></div>
+<p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。白话层建立直觉，本层回答机制与边界；不替代你自己的安全审计与源码核对。</p>
 </details>
 
 <p class="foot">XHOT 开源解剖 · <a href="../agents/">返回开源</a> · <a href="index.html">解剖目录</a> · <a href="../archive/">按日存档</a></p>

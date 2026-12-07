@@ -56,7 +56,7 @@
     var card=t.closest('.prm'); if(!card)return;
     card.classList.toggle('open');
     t.setAttribute('aria-expanded', card.classList.contains('open')?'true':'false');
-    t.textContent=card.classList.contains('open')?'收起':'展开';
+    t.textContent=card.classList.contains('open')?'收起':'展开全文';
   });
   apply();
 })();

@@ -53,6 +53,13 @@ details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
 .topnav a{font-weight:600}
 .foot{margin-top:28px;font-size:13px;color:var(--tx2);line-height:1.55}
 @media(max-width:720px){h1{font-size:22px}.lede{font-size:17px}}
+
+.deep-body{margin-top:10px}
+.deep-body h3{margin:16px 0 8px;font-size:1.02rem}
+.deep-body p{line-height:1.7;color:var(--tx)}
+.deep-body ul{margin:8px 0 0;padding-left:1.2em;line-height:1.65}
+details.deep{border:1px solid var(--bd);padding:12px 14px;margin:18px 0;background:var(--card)}
+details.deep>summary{cursor:pointer;font-weight:650;font-size:1.05rem}
 </style>
 </head>
 <body>
@@ -71,7 +78,7 @@ details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
 <h1>Mingle</h1>
 <p class="sub">为人机混编协作设计会话面，而不是纯自动 Agent 对话。</p>
 <p class="meta">earayu/Mingle · 人机混编会话 · 模板 v2 · 更新 2026-12-08</p>
-<div class="tags"><span class="tag">白话优先</span><span class="tag">机制解剖</span></div>
+<div class="tags"><span class="tag">白话优先</span><span class="tag">深度解剖</span></div>
 
 <section class="card" id="what">
   <h2>1. 开源了什么</h2>
@@ -110,9 +117,9 @@ details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
   <p><b>不适用</b></p><ul><li>全自动无人值守流水线。</li></ul>
 </section>
 
-<details class="deep" id="deep"><summary>8. 深入（源码与边界，可折叠）</summary>
-<p>对照交接触发条件配置。</p>
-<p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。本文侧重机制可读性，不替代你自己的安全审计。</p>
+<details class="deep" id="deep" open><summary>8. 深度解剖（状态 · 流转 · 差异 · 失效 · 证据）</summary>
+<div class="deep-body"><p class=lede>对照交接触发条件配置。</p><h3>核心状态 / 数据权威</h3><p>多 Agent/多方案并行时，系统状态分「自动可跑」与「必须人裁」。触发升级后进入 Decision Card 状态：选项、后果、推荐、信心；未选择则不继续高危分支。 协作/会话层产品或库，强调交接卡片。 关键不变量仍以仓库源码与配置为准，白话层只负责建立心智模型。</p><h3>关键流转（机制级）</h3><p>1. 例行任务：Agent 直接做。2. 触发交接条件：多架构/高花费/冲突需求。3. 出示交接卡片：等人选。4. 按选择继续：记录决策</p><h3>与替代方案的差异</h3><p>为人机混编协作设计会话面，而不是纯自动 Agent 对话。 亮点侧写：高不确定决策强制交还。；例行执行不停问。；交接信息结构化。</p><h3>失效边界 / 反例</h3><p>全自动无人值守流水线。；未做最小验证实验前，不要把星标当生产就绪</p><h3>源码证据</h3><ul><li><a href="https://github.com/earayu/Mingle" target="_blank" rel="noopener noreferrer">https://github.com/earayu/Mingle</a></li></ul><h3>最小验证清单</h3><ul><li>用最短成功路径亲手跑通一次（只读优先）</li><li>对照源码确认状态落在哪、谁有权改</li><li>写出一个反例：什么输入会让它静默做错</li><li>记下观测指标：失败是否可听见、是否可回放</li></ul></div>
+<p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。白话层建立直觉，本层回答机制与边界；不替代你自己的安全审计与源码核对。</p>
 </details>
 
 <p class="foot">XHOT 开源解剖 · <a href="../agents/">返回开源</a> · <a href="index.html">解剖目录</a> · <a href="../archive/">按日存档</a></p>
