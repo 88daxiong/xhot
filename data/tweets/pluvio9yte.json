@@ -2,6 +2,34 @@
   "handle": "pluvio9yte",
   "tweets": [
     {
+      "created_at": "2026-12-07T00:45:13.000Z",
+      "id": "2129738968606687388",
+      "lang": "zxx",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 973,
+        "like": 1,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/Pluvio9yte/status/2129738968606687388"
+    },
+    {
+      "created_at": "2026-12-07T00:45:10.000Z",
+      "id": "2129738956829003822",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 11,
+        "impression": 4432,
+        "like": 16,
+        "quote": 0,
+        "reply": 8,
+        "retweet": 3
+      },
+      "url": "https://x.com/Pluvio9yte/status/2129738956829003822"
+    },
+    {
       "created_at": "2026-12-06T04:36:46.000Z",
       "id": "2129434851799597531",
       "lang": "",
@@ -2772,34 +2800,6 @@
         "retweet": 12
       },
       "url": "https://x.com/Pluvio9yte/status/2112833515037610354"
-    },
-    {
-      "created_at": "2026-10-21T00:53:05.000Z",
-      "id": "2112708720136511639",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 8,
-        "impression": 5969,
-        "like": 11,
-        "quote": 0,
-        "reply": 13,
-        "retweet": 1
-      },
-      "url": "https://x.com/Pluvio9yte/status/2112708720136511639"
-    },
-    {
-      "created_at": "2026-10-21T00:30:00.000Z",
-      "id": "2112702909565587829",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 91,
-        "impression": 22887,
-        "like": 109,
-        "quote": 4,
-        "reply": 57,
-        "retweet": 11
-      },
-      "url": "https://x.com/Pluvio9yte/status/2112702909565587829"
     }
   ],
   "user_id": "1667439202357899267"
