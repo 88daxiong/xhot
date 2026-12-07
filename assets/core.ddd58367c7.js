@@ -112,7 +112,7 @@ addEventListener('hashchange',function(){if(/^#(day|tag|dom|sort)=/.test(locatio
 var SJ=null,SJP=null;
 function people(){if(SJP)return SJP;return SJP=fetch(P+'assets/'+d.dataset.sj).then(function(r){return r.json()}).then(function(j){SJ=j;j.M={};j.p.forEach(function(x){j.M[x[0]]=x});return j})}
 var kp=null,kpi,kpl,items=[],act=0,lastF=null,pq=0;
-var PAGES=[['今日','index.html','每日 10 分钟'],['AI','d/ai.html','领域'],['搞钱','d/money.html','领域'],['成长','d/growth.html','领域'],['全部归档','d/all.html','按天 / 领域 / 重要度'],['人物','people.html','本周要点'],['资讯','news.html','AIHOT / X 新闻'],['趋势','trends.html','话题涨跌 · GitHub'],['Agent','agents.html','AI 开发工具 · GitHub 新项目']];
+var PAGES=[['今日','index.html','每天最多 3 条'],['人物','people.html','本周这些人说了什么'],['开源','agents.html','解剖长文 · 近期工具'],['全部归档','d/all.html','按需再看']];
 function hl(t,q){if(!q)return esc(t);var i=t.toLowerCase().indexOf(q.toLowerCase());if(i<0)return esc(t);return esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length))}
 function row(t,s,h,ext,k){return {t:t,s:s,h:h,ext:ext,k:k||''}}
 function build(){kp=document.createElement('div');kp.className='kov';kp.hidden=true;kp.innerHTML='<div class="kpb" role="dialog" aria-modal="true" aria-label="搜索"><input class="kpq" type="search" placeholder="搜索人物、标签、话题、日期，或在帖子摘录里查找…" aria-label="搜索" autocomplete="off" spellcheck="false"><ul class="kpl" role="listbox" aria-label="结果"></ul><div class="kpf"><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span><span><kbd>↵</kbd> 打开</span><span><kbd>Esc</kbd> 关闭</span></div></div>';document.body.appendChild(kp);kpi=$('.kpq',kp);kpl=$('.kpl',kp);
