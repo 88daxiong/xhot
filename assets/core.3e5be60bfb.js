@@ -112,10 +112,10 @@ addEventListener('hashchange',function(){if(/^#(day|tag|dom|sort)=/.test(locatio
 var SJ=null,SJP=null;
 function people(){if(SJP)return SJP;return SJP=fetch(P+'assets/'+d.dataset.sj).then(function(r){return r.json()}).then(function(j){SJ=j;j.M={};j.p.forEach(function(x){j.M[x[0]]=x});return j})}
 var kp=null,kpi,kpl,items=[],act=0,lastF=null,pq=0;
-var PAGES=[['今日','index.html','每天最多 3 条'],['人物','people.html','本周这些人说了什么'],['开源','agents.html','解剖长文 · 近期工具']];
+var PAGES=[['今日','index.html','今日三硬槽位'],['提示词','prompts/','Verified 提示词'],['开源','agents/','解剖与工具雷达'],['人物','people/','Tier 1 信源']];
 function hl(t,q){if(!q)return esc(t);var i=t.toLowerCase().indexOf(q.toLowerCase());if(i<0)return esc(t);return esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length))}
 function row(t,s,h,ext,k){return {t:t,s:s,h:h,ext:ext,k:k||''}}
-function build(){kp=document.createElement('div');kp.className='kov';kp.hidden=true;kp.innerHTML='<div class="kpb" role="dialog" aria-modal="true" aria-label="搜索"><input class="kpq" type="search" placeholder="搜索人物、标签、话题、日期，或在帖子摘录里查找…" aria-label="搜索" autocomplete="off" spellcheck="false"><ul class="kpl" role="listbox" aria-label="结果"></ul><div class="kpf"><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span><span><kbd>↵</kbd> 打开</span><span><kbd>Esc</kbd> 关闭</span></div></div>';document.body.appendChild(kp);kpi=$('.kpq',kp);kpl=$('.kpl',kp);
+function build(){kp=document.createElement('div');kp.className='kov';kp.hidden=true;kp.innerHTML='<div class="kpb" role="dialog" aria-modal="true" aria-label="搜索"><input class="kpq" type="search" placeholder="搜索人物、提示词、开源解剖、标签…" aria-label="搜索" autocomplete="off" spellcheck="false"><ul class="kpl" role="listbox" aria-label="结果"></ul><div class="kpf"><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span><span><kbd>↵</kbd> 打开</span><span><kbd>Esc</kbd> 关闭</span></div></div>';document.body.appendChild(kp);kpi=$('.kpq',kp);kpl=$('.kpl',kp);
 kp.addEventListener('mousedown',function(ev){if(ev.target===kp)kclose()});kpl.addEventListener('click',function(ev){var li=ev.target.closest('li[data-i]');if(li)pick(+li.dataset.i)});kpl.addEventListener('mousemove',function(ev){var li=ev.target.closest('li[data-i]');if(li&&+li.dataset.i!==act){act=+li.dataset.i;mark()}});
 var comp=false;kpi.addEventListener('compositionstart',function(){comp=true});kpi.addEventListener('compositionend',function(){comp=false;act=0;query(kpi.value.trim())});
 kpi.addEventListener('input',function(){if(comp)return;act=0;query(kpi.value.trim())});
@@ -130,10 +130,12 @@ items=[];var pp=[],tg=[],tp=[],dy=[],pg=[];
 if(!q){items=mk(PAGES.map(function(p){return row(esc(p[0]),esc(p[2]),P+p[1])}),'前往');items=items.concat(mk(SJ.p.slice().sort(function(a,b){return b[7]-a[7]}).slice(0,5).map(function(x){return row(esc(x[2]),'@'+esc(x[1])+' · '+fmt(x[7])+' 粉丝',P+'p/'+x[0]+'.html')}),'热门人物'));paint('');return}
 SJ.p.forEach(function(x){var n=nz(x[2]),h=nz(x[1]),sc=n===ql||h===ql?0:n.indexOf(ql)===0||h.indexOf(ql)===0?1:n.indexOf(ql)>=0||h.indexOf(ql)>=0?2:hit(x[2]+' '+x[1]+' '+(x[9]||''))?3:9;if(sc<9)pp.push([sc,-x[7],x])});pp.sort(function(a,b){return a[0]-b[0]||a[1]-b[1]});
 items=mk(pp.slice(0,6).map(function(z){var x=z[2];return row(hl(x[2],q),'@'+hl(x[1],q)+' · '+fmt(x[7])+' 粉丝',P+'p/'+x[0]+'.html')}),'人物');
-SJ.t.forEach(function(x){if(hit(x[1]))tg.push(row(hl(x[1],q),'标签 · '+({ai:'AI',money:'搞钱',growth:'成长'})[x[2]],P+'people.html'))});items=items.concat(mk(tg.slice(0,3),'标签'));
+SJ.t.forEach(function(x){if(hit(x[1]))tg.push(row(hl(x[1],q),'标签 · '+({ai:'AI',money:'搞钱',growth:'成长'})[x[2]],P+'people/'))});items=items.concat(mk(tg.slice(0,3),'标签'));
 /* 话题页已下线：不再从 ⌘K 链到 trends */
 /* 往期日报/归档页已下线：日期搜索不再链到 day/ 或 d/all */
 var gr=[];(SJ.gr||[]).forEach(function(x){if(gr.length<5&&hit(x[0]+' '+x[1]))gr.push({t:hl(x[0],TS[0]),s:esc(x[2])+(x[1]?' · '+esc(x[1]):''),h:'https://github.com/'+x[0].split('/').map(encodeURIComponent).join('/'),ext:1})});items=items.concat(mk(gr,'Agent 项目'));
+var pr=[];(SJ.pr||[]).forEach(function(x){if(pr.length<6&&hit((x[1]||'')+' '+(x[2]||'')+' '+(x[4]||'')+' '+(x[0]||'')))pr.push({t:hl(x[1]||x[0],TS[0]),s:esc(x[3]||'')+' · '+esc(x[2]||'')+(x[4]?' · '+esc(x[4]):''),h:P+'prompts/'});});items=items.concat(mk(pr,'提示词'));
+var an=[];(SJ.an||[]).forEach(function(x){if(an.length<5&&hit((x[0]||'')+' '+(x[1]||'')+' '+(x[2]||'')))an.push({t:hl(x[0],TS[0]),s:esc(x[2]||x[1]||''),h:P+(x[3]||('anatomy/'+x[0]+'.html'))});});items=items.concat(mk(an,'开源解剖'));
 PAGES.forEach(function(p){if(hit(p[0]))pg.push(row(hl(p[0],q),esc(p[2]),P+p[1]))});items=items.concat(mk(pg,'页面'));
 var gz=[];(SJ.g||[]).forEach(function(x){var u=SJ.M[x[1]]||null;if(u&&hit(x[2]+' '+u[2]+' '+u[1])&&gz.length<5)gz.push({t:hl(x[2].length>46?x[2].slice(0,46)+'…':x[2],TS[0]),s:esc(u[2])+' · '+esc(x[3])+' 日报要点',h:'https://x.com/'+encodeURIComponent(u[1])+'/status/'+encodeURIComponent(x[0]),ext:1})});items=items.concat(mk(gz,'日报要点'));
 if(q.length>=2)items.push({g:'帖子',t:'在帖子摘录中搜索「'+esc(q)+'」',s:'按需读取最近 '+SJ.d.length+' 天分片，只搜摘录',h:'',k:'posts',q:q});
@@ -155,4 +157,42 @@ document.addEventListener('toggle',function(ev){var d=ev.target;if(!d||!d._xa||!
 var GJ=null;function ghfill(g,x){if(x.dataset.ok)return;x.dataset.ok=1;var ul=g.closest('[data-gj]');if(!ul)return;(GJ=GJ||fetch(P+'assets/'+ul.dataset.gj).then(function(r){return r.json()})).then(function(J){var v=J[g.dataset.repo],a=$('.act',x);if(!v)return;function el(t,c,tx){var e=document.createElement(t);e.className=c;e.textContent=tx;x.insertBefore(e,a);return e}
 if(v[1])el('p','gzh',v[1]);if(v[0]){el('span','dlab','README 摘要');el('p','grd',v[0])}var mt=[v[3]?'语言 '+v[3]:'','★ '+Number(v[4]||0).toLocaleString('en-US'),'今日 +'+Number(v[5]||0).toLocaleString('en-US'),v[6]!=null?'本周 +'+Number(v[6]).toLocaleString('en-US'):''].filter(Boolean).join(' · ');el('p','gmt',mt);var s=$('.gsum',x);if(s&&(v[1]||v[0])&&!v[2])s.remove()}).catch(function(){x.dataset.ok='';GJ=null})}
 document.addEventListener('click',function(ev){var g=ev.target.closest&&ev.target.closest('button.grow');if(!g)return;var li=g.parentNode,x=$('.gxd',li);if(!x||x._xt)return;var on=g.getAttribute('aria-expanded')!=='true';g.setAttribute('aria-expanded',on);li.classList.toggle('open',on);if(on)ghfill(g,x);xp(x,on)});
+})();
+
+/* ===== radar keyboard j/k/Enter/c ===== */
+(function(){
+  function cards(){
+    var sel='.slot:not(.empty), .prm:not([hidden]), .wk, .oss-al li, .dca, .pc[data-tier=core]';
+    return Array.prototype.slice.call(document.querySelectorAll(sel)).filter(function(el){return el.offsetParent!==null});
+  }
+  var ix=-1;
+  function paint(){
+    cards().forEach(function(el,i){el.classList.toggle('kbd-on',i===ix); if(i===ix){try{el.scrollIntoView({block:'nearest'})}catch(e){}}});
+  }
+  function cur(){var L=cards(); return L[ix]||null}
+  document.addEventListener('keydown',function(ev){
+    var t=ev.target, typing=t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable);
+    if(typing||ev.metaKey||ev.ctrlKey||ev.altKey)return;
+    if(document.getElementById('kp')&&!document.getElementById('kp').hidden)return;
+    var k=ev.key;
+    if(k==='j'||k==='k'){
+      var L=cards(); if(!L.length)return;
+      ev.preventDefault();
+      if(ix<0)ix=(k==='j'?0:L.length-1);
+      else ix=Math.max(0,Math.min(L.length-1, ix+(k==='j'?1:-1)));
+      paint(); return;
+    }
+    if(k==='Enter'){
+      var el=cur(); if(!el)return;
+      var tog=el.querySelector('[data-prm-toggle], .btn.ex, summary');
+      if(tog){ev.preventDefault(); tog.click(); return}
+      var a=el.querySelector('a[href]'); if(a){ev.preventDefault(); a.click()}
+      return;
+    }
+    if(k==='c'||k==='C'){
+      var el=cur(); if(!el)return;
+      var b=el.querySelector('[data-copy]');
+      if(b){ev.preventDefault(); b.click()}
+    }
+  });
 })();
