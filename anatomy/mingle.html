@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="light" data-pref="auto">
+<html lang="zh-CN" data-theme="light" data-pref="auto" data-layout="wide">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Jab1vBfrEI2q00H686GJm9hXT5nT1dtxsIf14L5lIs4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'sha256-eySqtWEMW2APPEHKl4ofjbb4sL/hbt3uVDrovVQbBOY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'none'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="给人机一起干活的会话面：Agent 负责执行，遇到不可逆或多种架构时，把决策交还给人。">
-<title>Mingle · 开源解剖 · XHOT</title>
-<script>(function(){var d=document.documentElement,t;try{t=localStorage.getItem('xhot-theme')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t)})();</script>
+<title>Mingle · 深解 · XHOT</title>
+<script>(function(){var d=document.documentElement,t,s;try{t=localStorage.getItem('xhot-theme');s=localStorage.getItem('xhot-density')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(s==='compact')d.setAttribute('data-density','compact')})();</script>
 <style>/* anatomy v2 — fits xhot radar shell; readability tokens */
 :root{
   --r-body:15px;--r-concl:18px;--r-title:16px;--r-sub:14.5px;--r-meta:13px;--r-code:13.5px;--r-lh:1.65;
@@ -22,7 +22,8 @@ html[data-theme=dark]{
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font:400 var(--r-body)/var(--r-lh) system-ui,"Noto Sans CJK SC",-apple-system,"PingFang SC","Helvetica Neue",sans-serif}
 a{color:var(--actx)}
-.wrap{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+.wrap{max-width:860px;margin:0 auto;padding:16px 16px 48px}
+.wrap.wide{max-width:1100px}
 .crumb{font-size:var(--r-meta);color:var(--tx2);margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px}
 .crumb a{color:var(--actx);font-weight:600;text-decoration:none}
 .crumb a:hover{text-decoration:underline}
@@ -60,26 +61,46 @@ details.deep>summary{cursor:pointer;font-weight:650;font-size:var(--r-title)}
 .deep-body ul{margin:8px 0 0;padding-left:1.2em;line-height:1.65}
 details.deep{border:1px solid var(--bd);padding:12px 14px;margin:18px 0;background:var(--card)}
 details.deep>summary{cursor:pointer;font-weight:650;font-size:1.05rem}
-</style>
-<style>.top{position:sticky;top:0;z-index:20;background:var(--bg,#EEF1F2);border-bottom:1px solid var(--bd,#D5DBE0)}.bar{max-width:820px;margin:0 auto;padding:0 16px;height:52px;display:flex;align-items:center;gap:12px}.nav a{padding:0 8px;text-decoration:none;color:inherit;border-bottom:2px solid transparent}.nav a[aria-current=page]{border-bottom-color:var(--ac,#0E6E6B);font-weight:650}</style>
-</head>
-<body><header class="top"><div class="bar"><a class="lg" href="../index.html"><b>XHOT</b><span>个人雷达</span></a><nav class="nav" aria-label="栏目"><a href="../index.html">今日</a><a href="../prompts/index.html">武器库</a><a href="../deep/index.html" aria-current=page>深解</a><a href="../people/index.html">风向</a></nav><span class="sp0"></span><a class="kb" href="../deep/#anatomy" style="text-decoration:none;display:inline-flex;align-items:center;gap:6px;padding:0 10px;height:36px"><span>深解 · 剖析</span></a></div></header>
 
-<main class="wrap">
+
+/* DESKTOP_REWRITE_S1 — match site top bar */
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:99;background:var(--card);padding:8px}
+.top{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--bd)}
+.bar{max-width:860px;margin:0 auto;padding:0 clamp(12px,3vw,24px);height:52px;display:flex;align-items:center;gap:12px}
+body:has(.wrap.wide) .bar{max-width:1100px}
+.lg{display:flex;align-items:center;gap:8px;font-weight:600;font-size:16px;text-decoration:none;color:var(--tx);white-space:nowrap}
+.lg span{font-weight:500;font-size:13px;color:var(--mu)}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+.nav a{display:inline-flex;align-items:center;height:36px;padding:0 8px;text-decoration:none;color:var(--tx2);font-weight:500;border-bottom:2px solid transparent;white-space:nowrap}
+.nav a:hover{color:var(--tx)}
+.nav a[aria-current=page]{color:var(--ac);font-weight:600;border-bottom-color:var(--ac)}
+.sp0{flex:1}
+.kb{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--tx2);cursor:pointer;font-size:13px}
+.kb kbd{font-size:11px;opacity:.7}
+.hxb{height:34px;width:34px;border:1px solid var(--bd);border-radius:8px;background:var(--card);cursor:pointer}
+.hx{display:none;position:absolute;right:12px;top:56px;z-index:30;background:var(--card);border:1px solid var(--bd);padding:10px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.hx.open{display:block}
+.tg{display:inline-flex;padding:2px;border-radius:8px;background:var(--hov);border:1px solid var(--bd)}
+.tg button{height:28px;min-width:32px;padding:0 8px;border:0;border-radius:6px;background:none;color:var(--mu);cursor:pointer}
+.tg button.on{background:var(--card);color:var(--tx)}
+.tgb{height:28px;padding:0 10px;margin-right:8px;border:1px solid var(--bd);border-radius:6px;background:var(--card);cursor:pointer;font-size:13px}
+.gloss th,.gloss td{word-break:break-word;overflow-wrap:anywhere;white-space:normal}
+.gloss{table-layout:auto}
+.topnav{display:none!important}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a><header class="top"><div class="bar"><a class="lg" href="../index.html"><b>XHOT</b><span>个人雷达</span></a><nav class="nav" aria-label="栏目"><a href="../index.html">今日</a><a href="../prompts/index.html">武器库</a><a href="../deep/index.html" aria-current=page>深解</a><a href="../people/index.html">风向</a></nav><span class="sp0"></span><button class="kb" type="button" data-kp data-search-home="../index.html" aria-label="搜索"><i aria-hidden="true">⌕</i><span>搜索</span><kbd>⌘K</kbd></button><button class="hxb" type="button" aria-expanded="false" aria-controls="hx" aria-label="设置">⚙</button><div class="hx" id="hx"><button class="tgb" type="button" data-density aria-pressed="false">紧凑</button><div class="tg" role="group" aria-label="主题"><button type="button" data-set-theme="light" aria-label="浅色">☀</button><button type="button" data-set-theme="dark" aria-label="深色">☾</button><button type="button" data-set-theme="auto">自动</button></div></div></div></header><script>(function(){var d=document.documentElement,$=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};var LS={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};function sync(){$$('[data-set-theme]').forEach(function(b){var on=b.dataset.setTheme===d.dataset.pref;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}function theme(){var p=d.dataset.pref;d.dataset.theme=p==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p}$$('[data-set-theme]').forEach(function(b){b.addEventListener('click',function(){d.dataset.pref=b.dataset.setTheme;LS.set('xhot-theme',b.dataset.setTheme);theme();sync()})});sync();var db=$('button[data-density]');if(db){var dsy=function(){var c=d.dataset.density==='compact';db.textContent=c?'舒适':'紧凑';db.setAttribute('aria-pressed',c)};dsy();db.addEventListener('click',function(){var c=d.dataset.density==='compact';if(c)d.removeAttribute('data-density');else d.dataset.density='compact';LS.set('xhot-density',c?'comfortable':'compact');dsy()})}var hxb=$('.hxb'),hx=$('#hx');if(hxb&&hx){hxb.addEventListener('click',function(ev){ev.stopPropagation();var o=hx.classList.toggle('open');hxb.setAttribute('aria-expanded',o)});document.addEventListener('click',function(ev){if(hx.classList.contains('open')&&!hx.contains(ev.target)){hx.classList.remove('open');hxb.setAttribute('aria-expanded','false')}})}$$('[data-kp]').forEach(function(b){b.addEventListener('click',function(){location.href=b.getAttribute('data-search-home')||'../index.html'})});})();</script>
+<main id="main" class="wrap wide">
 <nav class="crumb" aria-label="面包屑">
-  <a href="../index.html">今日</a>
-  <span>·</span><a href="../agents/">开源</a>
-  <span>·</span><a href="index.html">解剖目录</a>
+  <a href="../deep/">深解</a>
+  <span>·</span><a href="../deep/#anatomy">源码剖析</a>
   <span>·</span><span>Mingle</span>
 </nav>
-<div class="topnav">
-  <a href="../agents/">← 返回开源</a>
-  <a href="index.html">解剖目录</a>
-  <a href="https://github.com/earayu/Mingle" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-</div>
 <h1>Mingle</h1>
 <p class="sub">为人机混编协作设计会话面，而不是纯自动 Agent 对话。</p>
-<p class="meta">earayu/Mingle · 人机混编会话 · 模板 v2 · 更新 2026-12-08</p>
+<p class="meta">earayu/Mingle · 人机混编会话 · 模板 v2 · 更新 2026-12-08 · <a href="https://github.com/earayu/Mingle" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p>
 <div class="tags"><span class="tag">白话优先</span><span class="tag">深度解剖</span></div>
 
 <section class="card" id="what">
@@ -119,15 +140,11 @@ details.deep>summary{cursor:pointer;font-weight:650;font-size:1.05rem}
   <p><b>不适用</b></p><ul><li>全自动无人值守流水线。</li></ul>
 </section>
 
-<details class="deep" id="deep" open><summary>8. 深度解剖（状态 · 流转 · 差异 · 失效 · 证据）</summary>
+<details class="deep" id="deep" open><summary>8. 深度解剖（控制流 · 取舍 · 失效 · 可偷师）</summary>
 <div class="deep-body"><p class=lede>对照交接触发条件配置。</p><h3>核心状态 / 数据权威</h3><p>多 Agent/多方案并行时，系统状态分「自动可跑」与「必须人裁」。触发升级后进入 Decision Card 状态：选项、后果、推荐、信心；未选择则不继续高危分支。 协作/会话层产品或库，强调交接卡片。 关键不变量仍以仓库源码与配置为准，白话层只负责建立心智模型。</p><h3>关键流转（机制级）</h3><p>1. 例行任务：Agent 直接做。2. 触发交接条件：多架构/高花费/冲突需求。3. 出示交接卡片：等人选。4. 按选择继续：记录决策</p><h3>与替代方案的差异</h3><p>为人机混编协作设计会话面，而不是纯自动 Agent 对话。 亮点侧写：高不确定决策强制交还。；例行执行不停问。；交接信息结构化。</p><h3>失效边界 / 反例</h3><p>全自动无人值守流水线。；未做最小验证实验前，不要把星标当生产就绪</p><h3>源码证据</h3><ul><li><a href="https://github.com/earayu/Mingle" target="_blank" rel="noopener noreferrer">https://github.com/earayu/Mingle</a></li></ul><h3>最小验证清单</h3><ul><li>用最短成功路径亲手跑通一次（只读优先）</li><li>对照源码确认状态落在哪、谁有权改</li><li>写出一个反例：什么输入会让它静默做错</li><li>记下观测指标：失败是否可听见、是否可回放</li></ul></div>
-<p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。白话层建立直觉，本层回答机制与边界；不替代你自己的安全审计与源码核对。</p>
+<p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。白话层建立直觉，本层回答机制与边界；不替代你自己的安全审计与源码核对。相关可抄作业见 <a href="../prompts/">武器库</a>。</p>
 </details>
 
-<p class="foot">XHOT 开源解剖 · <a href="../agents/">返回开源</a> · <a href="index.html">解剖目录</a> · <a href="../deep/">按日存档</a></p>
-<section class="anat-arch" id="arch-modules"><h2>架构师视角</h2>
-<h3>1. 核心状态机与控制流</h3><p>主循环如何驱动、上下文何时压缩/驱逐、记忆如何读写、工具失败如何恢复。</p>
-<h3>2. 关键工程取舍</h3><p>作者为解决哪个痛点主动放弃了什么；把取舍写进你自己的 ADR。</p>
-<h3>3. 失效边界</h3><p>何种任务规模会死循环、Token 爆炸或越权；这些条件下不要照搬默认参数。</p>
-<h3>4. 可偷师模式</h3><p>抽一段 System Prompt / Tool Schema / 目录规范，沉淀进武器库。</p></section></main>
+<p class="foot">XHOT 深解 · <a href="../deep/#anatomy">源码剖析</a> · <a href="index.html">解剖目录</a> · <a href="../prompts/">武器库</a></p>
+</main>
 </body></html>
