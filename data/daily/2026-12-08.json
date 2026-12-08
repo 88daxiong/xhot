@@ -1,0 +1,94 @@
+{
+  "changelog": [
+    {
+      "date": "2026-12-08"
+    }
+  ],
+  "date": "2026-12-08",
+  "followers_zh": "涨粉：Dan Koe +15609、Dario +10235、MrBeast +6205、Altman +4077；跌粉：马斯克 -3639、Meta -579。",
+  "gists": {
+    "2129732693239984165": "一句「Gates talks nonsense」，配链接，无实质展开。",
+    "2129736412136132739": "Dickie Bush：为什么一定要从写作开始一天。",
+    "2129750307793949058": "一句「The circle of graft」，配链接，无实质展开。",
+    "2129756004309200926": "马斯克质疑盖茨基金会为何还要大量纳税人资金，称其中有蹊跷。",
+    "2129768283725558034": "Mollick 引 Vannevar Bush：从算盘到键盘只是第一步，下一跳同样远。",
+    "2129770232898281959": "Mollick：科学体制按人类智力边界建的；若从 AI 时代重开要怎么建。",
+    "2129785122526519305": "Peter Yang：政客只会表态，没人列出具体政策行动。",
+    "2129799059611512978": "Hormozi：增长像手风琴，扩张后必须裁剪，否则标准下降。",
+    "2129812145512824878": "levelsio 讲家族三代向上流动：从挖泥炭到自己做产品。",
+    "2129813875638100084": "Dario：肯定安全护栏努力，但强烈不同意对方对 Anthropic 路线的描述。",
+    "2129846201860427958": "levelsio：曼谷生活规则——住 BTS 500 米内、立刻办本地 eSIM。",
+    "2129945777057173582": "Codie Sanchez：送油到家年入超百万的夫妻生意案例。",
+    "2129954096580866328": "Huberman 新集：专注、学习与创造力，嘉宾 Vinod Menon。",
+    "2129958930612637982": "Naval：机器不能成为神，因为机器不能去爱。",
+    "2129965406605517060": "Hormozi：两条收入线就该两支专注团队，表面贵实则更快。",
+    "2129971500069376493": "Matt Shumer：用 Claude 与 Higgsfield 做出 45 秒太平洋边缘风 3D 战斗片段。",
+    "2129984789730177421": "马斯克：我们生活在官僚制里，而不是民主制。",
+    "2129988989159633268": "GitHub：Copilot Fusion 每轮为智能体编码选模型与推理力度，Coding Agent 榜第一。",
+    "2129990311242088859": "Huberman：人约 70% 清醒时间在想别人怎么看自己与社交互动。",
+    "2129991207699038610": "赵长鹏近月每日定投比特币，只用现货不加杠杆，稳定币用完才停。",
+    "2130005290460541181": "吴恩达上线 Agent Harness Engineering 短课，含可提示编码智能体搭 harness 的练习环境。",
+    "2130007762125869349": "Paul Graham：要给马斯克点赞——Grok 常反驳他转推的内容；更好是先用 AI 校验再转。",
+    "2130008832923570687": "Simon Willison：Claude 常拒引原文，但直接引用才是对抗幻觉的最佳防线。",
+    "2130009338416951585": "Rauch：本想发「自主公司智能体」创业需求，却发现它们已经来了。",
+    "2130031327235977327": "Arav：好 harness 下的纯代码仿真很快，视频生成模型将很快无关紧要。",
+    "2130036423755780118": "OpenAI Dev：Codex 新 Capture 插件可录制应用演示，PR 自带视频 walkthrough。",
+    "2130054234397896732": "Perplexity：公开安全运营用法——告警分诊、补丁、围堵，关键动作需人批。",
+    "2130056958887780487": "Simon：两款开源 TTS 在 Mac 跑通，并让 Claude 做了实时转写 UI。",
+    "2130061529324413350": "Rundown：Nuance Labs Emma AI 破圈，Shaq 发近两分钟对话视频。",
+    "2130061558688653511": "Arav：Perplexity 的安全运营几乎全由智能体处理，关键动作仍需人批。"
+  },
+  "hide": [
+    "2129756004309200926",
+    "2129984789730177421",
+    "2129958930612637982",
+    "2129790547883933969",
+    "2129815982738952371",
+    "2129736412136132739",
+    "2129812145512824878",
+    "2129846201860427958",
+    "2129812573927395580",
+    "2129918706524582104",
+    "2129884241186148463"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Independent innovation does not mean redoing what others have already done, but rather finding one's own path.  \n\nAt MiniMax, we took that approach with M4. A model of this scale already requires a considerable amount of HBM. With our MSA2 optimizations, only about 0.2% of a long agent run goes into attention.",
+      "excerpt_zh": "独立创新不是重做别人已经做过的事，而是找到自己的路。\n\n在 MiniMax，我们用这条路做了 M4。这种规模的模型本身就需要相当多的 HBM。有了我们的 MSA2 优化，一段很长的智能体运行里只有约 0.2% 花在注意力上。",
+      "handle": "MiniMax_AI",
+      "likes": 1231,
+      "name": "MiniMax (official)",
+      "post_id": "2129781908368441380",
+      "tags": [
+        "agent",
+        "oss"
+      ],
+      "text_zh": "MiniMax 开源 MFlashKV：把 KV Cache 卸到 SSD，长智能体回放输出吞吐 +39%。",
+      "url": "https://x.com/MiniMax_AI/status/2129781908368441380"
+    },
+    {
+      "excerpt": "Give this article to your AI agent right now (Claude, Grok, Gemini, ChatGPT)\n\nThen say:\n\n\"Read this guide. Ask me 25 questions, build my 7 memory files, my first skill & an eval with 10 test cases. Go 1 step at a time & wait for my answer\"\n\nImmediately makes your AI more useful https://t.co/UkQbDXDPb1",
+      "excerpt_zh": "现在就把这篇文章交给你的 AI 智能体（Claude、Grok、Gemini、ChatGPT）。然后说：“读这份指南。问我 25 个问题，建立我的 7 个记忆文件、第一个 skill，以及带 10 个测试用例的 eval。一步一步来，等我回答。”马上就能让你的 AI 更有用。",
+      "handle": "gregisenberg",
+      "likes": 2441,
+      "name": "GREG ISENBERG",
+      "post_id": "2129944612173398437",
+      "tags": [
+        "agent",
+        "write"
+      ],
+      "text_zh": "一套可复用工作流：让智能体先问 25 个问题，再建 7 个记忆文件、第一个 skill 与 10 条 eval。",
+      "url": "https://x.com/gregisenberg/status/2129944612173398437"
+    }
+  ],
+  "pin": [
+    "2129781908368441380",
+    "2129944612173398437"
+  ],
+  "summary_zh": [
+    "MiniMax 开源 MFlashKV：KV Cache 从 HBM 卸到 SSD，长智能体回放输出吞吐 +39%。",
+    "Greg Isenberg 给出可复用工作流：先问 25 个问题，再建 7 个记忆文件、第一个 skill 与 10 条 eval。",
+    "话题上 Dan Koe +105%、vibe coding +39.9%；Dan Koe 涨粉 15609。"
+  ],
+  "topics_zh": "Dan Koe 话题近一日 +105%，vibe coding +39.9%，智能体/Claude Code/MCP/REA 均两位数上涨；Kimi/GLM 仍跌。"
+}

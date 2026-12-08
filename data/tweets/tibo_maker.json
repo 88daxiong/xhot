@@ -2,6 +2,62 @@
   "handle": "tibo_maker",
   "tweets": [
     {
+      "created_at": "2026-12-07T16:54:58.000Z",
+      "id": "2129983012926271667",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 27,
+        "impression": 3617,
+        "like": 19,
+        "quote": 0,
+        "reply": 14,
+        "retweet": 2
+      },
+      "url": "https://x.com/tibo_maker/status/2129983012926271667"
+    },
+    {
+      "created_at": "2026-12-07T11:56:17.000Z",
+      "id": "2129907849283109031",
+      "lang": "zxx",
+      "metrics": {
+        "bookmark": 253,
+        "impression": 26959,
+        "like": 147,
+        "quote": 22,
+        "reply": 24,
+        "retweet": 12
+      },
+      "url": "https://x.com/tibo_maker/status/2129907849283109031"
+    },
+    {
+      "created_at": "2026-12-07T10:30:05.000Z",
+      "id": "2129886154438644067",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 151,
+        "impression": 14341,
+        "like": 191,
+        "quote": 6,
+        "reply": 122,
+        "retweet": 13
+      },
+      "url": "https://x.com/tibo_maker/status/2129886154438644067"
+    },
+    {
+      "created_at": "2026-12-07T09:50:08.000Z",
+      "id": "2129876102084456523",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 15,
+        "impression": 6502,
+        "like": 89,
+        "quote": 5,
+        "reply": 53,
+        "retweet": 3
+      },
+      "url": "https://x.com/tibo_maker/status/2129876102084456523"
+    },
+    {
       "created_at": "2026-12-06T16:27:35.000Z",
       "id": "2129613734783975653",
       "lang": "",
@@ -2744,62 +2800,6 @@
         "retweet": 1
       },
       "url": "https://x.com/tibo_maker/status/2111751725400899748"
-    },
-    {
-      "created_at": "2026-10-17T14:04:28.000Z",
-      "id": "2111458326802251993",
-      "lang": "",
-      "metrics": {
-        "bookmark": 3,
-        "impression": 1953,
-        "like": 7,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 0
-      },
-      "url": "https://x.com/tibo_maker/status/2111458326802251993"
-    },
-    {
-      "created_at": "2026-10-17T09:30:21.000Z",
-      "id": "2111389340496536045",
-      "lang": "",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 9339,
-        "like": 129,
-        "quote": 0,
-        "reply": 47,
-        "retweet": 1
-      },
-      "url": "https://x.com/tibo_maker/status/2111389340496536045"
-    },
-    {
-      "created_at": "2026-10-16T16:57:20.000Z",
-      "id": "2111139441024565497",
-      "lang": "",
-      "metrics": {
-        "bookmark": 17,
-        "impression": 12377,
-        "like": 337,
-        "quote": 4,
-        "reply": 42,
-        "retweet": 10
-      },
-      "url": "https://x.com/tibo_maker/status/2111139441024565497"
-    },
-    {
-      "created_at": "2026-10-16T11:47:46.000Z",
-      "id": "2111061536277954682",
-      "lang": "",
-      "metrics": {
-        "bookmark": 416,
-        "impression": 17375,
-        "like": 229,
-        "quote": 3,
-        "reply": 65,
-        "retweet": 8
-      },
-      "url": "https://x.com/tibo_maker/status/2111061536277954682"
     }
   ],
   "user_id": "470129898"

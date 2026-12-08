@@ -2,6 +2,62 @@
   "handle": "garyvee",
   "tweets": [
     {
+      "created_at": "2026-12-07T21:02:10.000Z",
+      "id": "2130045226286805347",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 12533,
+        "like": 32,
+        "quote": 0,
+        "reply": 16,
+        "retweet": 6
+      },
+      "url": "https://x.com/garyvee/status/2130045226286805347"
+    },
+    {
+      "created_at": "2026-12-07T13:52:10.000Z",
+      "id": "2129937011381535043",
+      "lang": "",
+      "metrics": {
+        "bookmark": 41,
+        "impression": 22156,
+        "like": 179,
+        "quote": 3,
+        "reply": 44,
+        "retweet": 26
+      },
+      "url": "https://x.com/garyvee/status/2129937011381535043"
+    },
+    {
+      "created_at": "2026-12-07T13:33:27.000Z",
+      "id": "2129932302239334552",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 19693,
+        "like": 88,
+        "quote": 1,
+        "reply": 21,
+        "retweet": 8
+      },
+      "url": "https://x.com/garyvee/status/2129932302239334552"
+    },
+    {
+      "created_at": "2026-12-07T13:17:03.000Z",
+      "id": "2129928175723454904",
+      "lang": "",
+      "metrics": {
+        "bookmark": 9,
+        "impression": 18398,
+        "like": 89,
+        "quote": 3,
+        "reply": 18,
+        "retweet": 7
+      },
+      "url": "https://x.com/garyvee/status/2129928175723454904"
+    },
+    {
       "created_at": "2026-12-07T00:35:27.000Z",
       "id": "2129736509184213136",
       "lang": "",
@@ -2744,62 +2800,6 @@
         "retweet": 6
       },
       "url": "https://x.com/garyvee/status/2116299989794361781"
-    },
-    {
-      "created_at": "2026-10-30T19:36:44.000Z",
-      "id": "2116252983755428143",
-      "lang": "",
-      "metrics": {
-        "bookmark": 1,
-        "impression": 2842,
-        "like": 7,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 1
-      },
-      "url": "https://x.com/garyvee/status/2116252983755428143"
-    },
-    {
-      "created_at": "2026-10-30T19:36:26.000Z",
-      "id": "2116252909226823937",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 3539,
-        "like": 13,
-        "quote": 1,
-        "reply": 3,
-        "retweet": 2
-      },
-      "url": "https://x.com/garyvee/status/2116252909226823937"
-    },
-    {
-      "created_at": "2026-10-30T19:35:50.000Z",
-      "id": "2116252759620272153",
-      "lang": "",
-      "metrics": {
-        "bookmark": 9,
-        "impression": 17350,
-        "like": 88,
-        "quote": 6,
-        "reply": 42,
-        "retweet": 15
-      },
-      "url": "https://x.com/garyvee/status/2116252759620272153"
-    },
-    {
-      "created_at": "2026-10-30T12:46:35.000Z",
-      "id": "2116149766564290563",
-      "lang": "",
-      "metrics": {
-        "bookmark": 31,
-        "impression": 22292,
-        "like": 183,
-        "quote": 7,
-        "reply": 81,
-        "retweet": 24
-      },
-      "url": "https://x.com/garyvee/status/2116149766564290563"
     }
   ],
   "user_id": "5768872"
