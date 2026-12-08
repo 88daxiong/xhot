@@ -87,6 +87,12 @@ body:has(.wrap.wide) .bar{max-width:1100px}
 .gloss{table-layout:auto}
 .topnav{display:none!important}
 
+/* FINAL: plain/deep view toggle */
+body[data-anat-view=deep] .anat-dim{opacity:.42;transition:opacity .2s}
+.view-seg .tag{cursor:pointer;border:1px solid var(--bd);background:var(--card)}
+.view-seg .tag.on{border-color:var(--ac);color:var(--ac);font-weight:650}
+button.tag{font:inherit}
+
 .oss-al{list-style:none;padding:0;margin:0}
 .oss-al li{border-bottom:1px solid var(--bd)}
 .oss-al a{display:block;padding:14px 4px;text-decoration:none;color:inherit}

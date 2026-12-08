@@ -88,6 +88,12 @@ body:has(.wrap.wide) .bar{max-width:1100px}
 .gloss th,.gloss td{word-break:break-word;overflow-wrap:anywhere;white-space:normal}
 .gloss{table-layout:auto}
 .topnav{display:none!important}
+
+/* FINAL: plain/deep view toggle */
+body[data-anat-view=deep] .anat-dim{opacity:.42;transition:opacity .2s}
+.view-seg .tag{cursor:pointer;border:1px solid var(--bd);background:var(--card)}
+.view-seg .tag.on{border-color:var(--ac);color:var(--ac);font-weight:650}
+button.tag{font:inherit}
 </style>
 </head>
 <body>
@@ -99,9 +105,9 @@ body:has(.wrap.wide) .bar{max-width:1100px}
   <span>·</span><span>borg</span>
 </nav>
 <h1>borg</h1>
-<p class="sub">把异构工具与环境同化进统一 Agent 运行时，减少适配层碎片。</p>
+<p class="sub">把异构工具与环境同化进统一 Agent 运行时，减少适配层碎片（非 BorgBackup）。</p>
 <p class="meta">joydle/borg · 统一运行时/同化工具面 · 模板 v2 · 更新 2026-12-08 · <a href="https://github.com/joydle/borg" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p>
-<div class="tags"><span class="tag">白话优先</span><span class="tag">深度解剖</span></div>
+<div class="tags view-seg" role="group" aria-label="阅读模式"><button type="button" class="tag on" data-anat-view="plain" aria-pressed="true">白话优先</button><button type="button" class="tag" data-anat-view="deep" aria-pressed="false">深度解剖</button></div>
 
 <section class="card" id="what">
   <h2>1. 开源了什么</h2>
@@ -141,10 +147,34 @@ body:has(.wrap.wide) .bar{max-width:1100px}
 </section>
 
 <details class="deep" id="deep" open><summary>8. 深度解剖（控制流 · 取舍 · 失效 · 可偷师）</summary>
-<div class="deep-body"><p class=lede>对照权限模型与工具 schema。</p><h3>核心状态 / 数据权威</h3><p>核心是备份编排的状态：什么已备份、保留策略、去重指纹。权威在仓库元数据与校验和；Agent/脚本只是驱动 borg 的操作面。 Agent 运行时/侧车，强调工具与环境同化。 关键不变量仍以仓库源码与配置为准，白话层只负责建立心智模型。</p><h3>关键流转（机制级）</h3><p>1. 注册工具：按统一接口挂上。2. 模型请求动作：运行时校验策略。3. 执行并回收结果：标准化输出。4. 记录/回滚点：便于审计</p><h3>与替代方案的差异</h3><p>把异构工具与环境同化进统一 Agent 运行时，减少适配层碎片。 亮点侧写：统一执行面。；强调爆炸半径与回滚意识。；减少每工具一套胶水。</p><h3>失效边界 / 反例</h3><p>只要某个单一 SaaS Agent。；未做最小验证实验前，不要把星标当生产就绪</p><h3>核心控制流与状态机</h3><p>1. 注册工具：按统一接口挂上。2. 模型请求动作：运行时校验策略。3. 执行并回收结果：标准化输出。4. 记录/回滚点：便于审计</p><h3>关键工程取舍</h3><p>把异构工具与环境同化进统一 Agent 运行时，减少适配层碎片。 亮点侧写：统一执行面。；强调爆炸半径与回滚意识。；减少每工具一套胶水。</p><h3>失效边界（何时别用）</h3><p>只要某个单一 SaaS Agent。；未做最小验证实验前，不要把星标当生产就绪</p><h3>可偷师模式</h3><p>可偷师：把本仓的「状态权威 / 失败恢复 / 证据挂载」抽成短规则，挂进 System Prompt 或 SKILL.md；源码见 https://github.com/joydle/borg ；资产回流见 /prompts/</p><h3>源码证据</h3><ul><li><a href="https://github.com/joydle/borg" target="_blank" rel="noopener noreferrer">https://github.com/joydle/borg</a></li></ul><h3>最小验证清单</h3><ul><li>用最短成功路径亲手跑通一次（只读优先）</li><li>对照源码确认状态落在哪、谁有权改</li><li>写出一个反例：什么输入会让它静默做错</li><li>记下观测指标：失败是否可听见、是否可回放</li></ul></div>
+<div class="deep-body"><p class=lede>对照权限模型与工具 schema；确认这是 Agent 运行时同化层，不是备份软件。</p><h3>核心状态 / 数据权威</h3><p>权威状态在运行时进程内：已注册工具表、当前策略（允许/拒绝/需确认）、一次工具调用的输入输出与回滚点。joydle/borg 是 Agent 统一运行时/侧车，把异构工具「同化」进同一套调用约定；与 Linux 备份软件 BorgBackup 无关，不要把去重仓库/保留策略套到本仓。</p><h3>关键流转（机制级）</h3><p>1) 按统一接口注册工具 → 2) 模型请求动作时运行时先做策略校验 → 3) 执行并标准化回收结果 → 4) 记录审计/回滚点。失败路径：拒绝、要求确认或返回结构化错误，而不是静默改系统。</p><h3>与替代方案的差异</h3><p>取舍：用统一执行面换「每工具一套胶水」；代价是必须维护策略模型与爆炸半径意识。对比「直接让模型调散装 CLI」：borg 侧车把权限与回滚收口到一层。</p><h3>失效边界 / 反例</h3><p>只要单一 SaaS Agent、或不想维护统一策略层时别用。未做最小只读验证前，不要把星标当生产就绪；高风险工具未门禁时爆炸半径会被放大。</p><h3>核心控制流与状态机</h3><p>1) 按统一接口注册工具 → 2) 模型请求动作时运行时先做策略校验 → 3) 执行并标准化回收结果 → 4) 记录审计/回滚点。失败路径：拒绝、要求确认或返回结构化错误，而不是静默改系统。</p><h3>关键工程取舍</h3><p>取舍：用统一执行面换「每工具一套胶水」；代价是必须维护策略模型与爆炸半径意识。对比「直接让模型调散装 CLI」：borg 侧车把权限与回滚收口到一层。</p><h3>失效边界（何时别用）</h3><p>只要单一 SaaS Agent、或不想维护统一策略层时别用。未做最小只读验证前，不要把星标当生产就绪；高风险工具未门禁时爆炸半径会被放大。</p><h3>可偷师模式</h3><p>可偷师：工具 Schema 统一 + 默认拒绝/显式放行的 Policy 门禁 + 每次调用留审计回滚点。源码入口以仓库 README 与运行时/adapter 目录为准；资产回流 /prompts/。</p><h3>源码证据</h3><ul><li><a href="https://github.com/joydle/borg" target="_blank" rel="noopener noreferrer">https://github.com/joydle/borg</a></li><li><a href="https://github.com/joydle/borg/blob/main/README.md" target="_blank" rel="noopener noreferrer">https://github.com/joydle/borg/blob/main/README.md</a></li></ul><h3>最小验证清单</h3><ul><li>用最短成功路径亲手跑通一次（只读优先）</li><li>对照源码确认状态落在哪、谁有权改</li><li>写出一个反例：什么输入会让它静默做错</li><li>记下观测指标：失败是否可听见、是否可回放</li></ul></div>
 <p class="meta">证据以 GitHub 仓库当前默认分支为准；星标与接口会变。白话层建立直觉，本层回答机制与边界；不替代你自己的安全审计与源码核对。相关可抄作业见 <a href="../prompts/">武器库</a>。</p>
 </details>
 
 <p class="foot">XHOT 深解 · <a href="../deep/#anatomy">源码剖析</a> · <a href="index.html">解剖目录</a> · <a href="../prompts/">武器库</a></p>
 </main>
+<script>
+(function(){
+  function setView(v){
+    document.body.setAttribute('data-anat-view', v);
+    document.querySelectorAll('[data-anat-view]').forEach(function(b){
+      var on=b.getAttribute('data-anat-view')===v;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on?'true':'false');
+    });
+    var deep=document.getElementById('deep');
+    if(v==='deep'){
+      document.querySelectorAll('section.card').forEach(function(s){ if(s.id!=='glossary') s.classList.add('anat-dim'); });
+      if(deep){ deep.open=true; try{ deep.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){} }
+    } else {
+      document.querySelectorAll('section.card').forEach(function(s){ s.classList.remove('anat-dim'); });
+      try{ window.scrollTo({top:0,behavior:'smooth'}); }catch(e){}
+    }
+  }
+  document.querySelectorAll('[data-anat-view]').forEach(function(b){
+    b.addEventListener('click', function(){ setView(b.getAttribute('data-anat-view')); });
+  });
+})();
+</script>
+
 </body></html>

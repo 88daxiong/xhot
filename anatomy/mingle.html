@@ -88,6 +88,12 @@ body:has(.wrap.wide) .bar{max-width:1100px}
 .gloss th,.gloss td{word-break:break-word;overflow-wrap:anywhere;white-space:normal}
 .gloss{table-layout:auto}
 .topnav{display:none!important}
+
+/* FINAL: plain/deep view toggle */
+body[data-anat-view=deep] .anat-dim{opacity:.42;transition:opacity .2s}
+.view-seg .tag{cursor:pointer;border:1px solid var(--bd);background:var(--card)}
+.view-seg .tag.on{border-color:var(--ac);color:var(--ac);font-weight:650}
+button.tag{font:inherit}
 </style>
 </head>
 <body>
@@ -101,7 +107,7 @@ body:has(.wrap.wide) .bar{max-width:1100px}
 <h1>Mingle</h1>
 <p class="sub">为人机混编协作设计会话面，而不是纯自动 Agent 对话。</p>
 <p class="meta">earayu/Mingle · 人机混编会话 · 模板 v2 · 更新 2026-12-08 · <a href="https://github.com/earayu/Mingle" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p>
-<div class="tags"><span class="tag">白话优先</span><span class="tag">深度解剖</span></div>
+<div class="tags view-seg" role="group" aria-label="阅读模式"><button type="button" class="tag on" data-anat-view="plain" aria-pressed="true">白话优先</button><button type="button" class="tag" data-anat-view="deep" aria-pressed="false">深度解剖</button></div>
 
 <section class="card" id="what">
   <h2>1. 开源了什么</h2>
@@ -147,4 +153,28 @@ body:has(.wrap.wide) .bar{max-width:1100px}
 
 <p class="foot">XHOT 深解 · <a href="../deep/#anatomy">源码剖析</a> · <a href="index.html">解剖目录</a> · <a href="../prompts/">武器库</a></p>
 </main>
+<script>
+(function(){
+  function setView(v){
+    document.body.setAttribute('data-anat-view', v);
+    document.querySelectorAll('[data-anat-view]').forEach(function(b){
+      var on=b.getAttribute('data-anat-view')===v;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on?'true':'false');
+    });
+    var deep=document.getElementById('deep');
+    if(v==='deep'){
+      document.querySelectorAll('section.card').forEach(function(s){ if(s.id!=='glossary') s.classList.add('anat-dim'); });
+      if(deep){ deep.open=true; try{ deep.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){} }
+    } else {
+      document.querySelectorAll('section.card').forEach(function(s){ s.classList.remove('anat-dim'); });
+      try{ window.scrollTo({top:0,behavior:'smooth'}); }catch(e){}
+    }
+  }
+  document.querySelectorAll('[data-anat-view]').forEach(function(b){
+    b.addEventListener('click', function(){ setView(b.getAttribute('data-anat-view')); });
+  });
+})();
+</script>
+
 </body></html>
