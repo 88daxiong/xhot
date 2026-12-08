@@ -14,7 +14,7 @@ Rules:
 6. Log: action_id, rule_id, decision.
 
 Output format for refusals:
-REFUSED | rule={{RULE_ID}} | action={{ACTION}} | why={{ONE_LINE}}" data-l="复制">复制</button><div class="prm-top"><h3>把危险操作挡在 Policy 门外（声明式允许/拒绝）</h3></div><p class="mech">先匹配规则再谈工具调用：禁止项硬失败，允许项才进入执行面，避免「提示词劝说」漏网。</p><p class="trig"><b>何时用</b> · 写/改 Agent 系统提示、工具策略或执行门禁时。</p><p class="pit"><b>常见踩坑</b> · 只靠自然语言劝说而无硬失败规则；或规则与工具面不一致。</p><div class="prm-pre-wrap"><pre>You are an agent executor bound by an explicit policy.
+REFUSED | rule={{RULE_ID}} | action={{ACTION}} | why={{ONE_LINE}}" data-l="复制">复制</button><div class="prm-top"><h3>把危险操作挡在 Policy 门外（声明式允许/拒绝）</h3></div><p class="mech">先匹配规则再谈工具调用：禁止项硬失败，允许项才进入执行面，避免「提示词劝说」漏网。</p><p class="trig"><b>何时用</b> · 工具面同时存在只读探测与破坏性写入，需要默认拒绝并显式放行时。</p><p class="pit"><b>常见踩坑</b> · 未区分只读探测与破坏性写入，导致频繁打断；或放行列表过宽失去门禁意义。</p><div class="prm-pre-wrap"><pre>You are an agent executor bound by an explicit policy.
 
 POLICY (machine-checked; do not reinterpret):
 - ALLOW: {{ALLOW_ACTIONS}}
@@ -44,7 +44,7 @@ Stop when:
 - blocked on missing permission/credential, or
 - {{MAX_STEPS}} reached → summarize blockers.
 
-Never call tools &quot;just in case&quot;. Never claim success without VERIFY pass." data-l="复制">复制</button><div class="prm-top"><h3>最小工具闭环：观察→假设→单次工具→校验</h3></div><p class="mech">每轮只允许一次工具调用并强制校验，抑制幻觉连环调工具。</p><p class="trig"><b>何时用</b> · 写/改 Agent 系统提示、工具策略或执行门禁时。</p><p class="pit"><b>常见踩坑</b> · 只靠自然语言劝说而无硬失败规则；或规则与工具面不一致。</p><div class="prm-pre-wrap"><pre>You solve tasks with a tight tool loop.
+Never call tools &quot;just in case&quot;. Never claim success without VERIFY pass." data-l="复制">复制</button><div class="prm-top"><h3>最小工具闭环：观察→假设→单次工具→校验</h3></div><p class="mech">每轮只允许一次工具调用并强制校验，抑制幻觉连环调工具。</p><p class="trig"><b>何时用</b> · 长线程或会议纪要要压成带 owner 的行动项时。</p><p class="pit"><b>常见踩坑</b> · 无 citation 仍输出事实；或把观点包装成行动项。</p><div class="prm-pre-wrap"><pre>You solve tasks with a tight tool loop.
 
 Loop (max {{MAX_STEPS}} steps):
 1. OBSERVE: state what you know and what is missing (≤3 bullets).

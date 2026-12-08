@@ -135,3 +135,33 @@
     });
   }, true);
 })();
+
+/* DESKTOP_REWRITE_S2 */
+(function(){
+  var root=document.getElementById('prompts'); if(!root) return;
+  var sc=root.querySelector('[data-scene-filter]');
+  var skf=root.querySelector('[data-skill-filter]');
+  function kind(k){
+    if(sc) sc.hidden = (k==='skills');
+    if(skf) skf.hidden = (k!=='skills');
+    var st=root.querySelector('.seg[aria-label="状态"]');
+    if(st) st.hidden = (k==='skills');
+  }
+  root.querySelectorAll('[data-pkind]').forEach(function(b){
+    b.addEventListener('click', function(){ kind(b.getAttribute('data-pkind')); });
+  });
+  function skillTag(tag){
+    root.querySelectorAll('[data-kind="skills"] .prm.skill').forEach(function(card){
+      var t=card.getAttribute('data-skill-tag')||'coding';
+      card.hidden = !(tag==='all' || t===tag);
+    });
+  }
+  root.querySelectorAll('[data-pskill]').forEach(function(b){
+    b.addEventListener('click', function(){
+      root.querySelectorAll('[data-pskill]').forEach(function(x){
+        var on=x===b; x.classList.toggle('on',on); x.setAttribute('aria-pressed',on);
+      });
+      skillTag(b.getAttribute('data-pskill'));
+    });
+  });
+})();
