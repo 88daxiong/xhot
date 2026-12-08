@@ -55,7 +55,7 @@ var pf={};['mouseover','touchstart','focusin'].forEach(function(e){document.addE
 function fb(t){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:-1000px;opacity:0';document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(a);return ok}
 function copy(b,t){function done(ok){b.textContent=ok?'已复制 ✓':'复制失败';b.classList.toggle('ok',ok);clearTimeout(b._t);b._t=setTimeout(function(){b.textContent=b.dataset.l||'复制摘录';b.classList.remove('ok')},1600)}
 if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){done(true)},function(){done(fb(t))})}else done(fb(t))}
-/* 一键复制 [data-copy]：图标按钮（.cpy，浮出「已复制」）或文字按钮（.cpb，就地换字）；捕获阶段处理并阻止冒泡，不会触发卡片打开 / 展开 */ var LIV=null;function say(t){if(!LIV){LIV=document.createElement('span');LIV.className='srl';LIV.setAttribute('aria-live','polite');document.body.appendChild(LIV)}LIV.textContent='';setTimeout(function(){LIV.textContent=t},40)} function cpy(b){var t=b.dataset.copy||'';function done(ok){b.classList.toggle('ok',ok);b.classList.toggle('bad',!ok);b.dataset.tip=ok?'已复制':'复制失败';if(b.classList.contains('cpb')){if(!b.dataset.l)b.dataset.l=b.textContent;b.textContent=ok?'已复制 ✓':'复制失败'}say(ok?'已复制':'复制失败');clearTimeout(b._t);b._t=setTimeout(function(){b.classList.remove('ok','bad');if(b.dataset.l&&b.classList.contains('cpb'))b.textContent=b.dataset.l},1600)} if(!t)return done(false);if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){done(true)},function(){done(fb(t))})}else done(fb(t))} document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('[data-copy]');if(!b)return;ev.preventDefault();ev.stopPropagation();cpy(b)},true); function rawt(pt){var c=pt.cloneNode(true);$$('a',c).forEach(function(a){a.replaceWith(a.getAttribute('href')||a.textContent)});return c.textContent}
+/* 一键复制 [data-copy]：图标按钮（.cpy，浮出「已复制」）或文字按钮（.cpb，就地换字）；捕获阶段处理并阻止冒泡，不会触发卡片打开 / 展开 */ var LIV=null;function say(t){if(!LIV){LIV=document.createElement('span');LIV.className='srl';LIV.setAttribute('aria-live','polite');document.body.appendChild(LIV)}LIV.textContent='';setTimeout(function(){LIV.textContent=t},40)} function cpy(b){var t=b.dataset.copy||'';function done(ok){b.classList.toggle('ok',ok);b.classList.toggle('bad',!ok);b.dataset.tip=ok?'已复制':'复制失败';if(b.classList.contains('cpb')){if(!b.dataset.l)b.dataset.l=b.textContent;b.textContent=ok?'已复制 ✓':'复制失败'}say(ok?'已复制':'复制失败');clearTimeout(b._t);b._t=setTimeout(function(){b.classList.remove('ok','bad');if(b.dataset.l&&b.classList.contains('cpb'))b.textContent=b.dataset.l},1600)} if(!t)return done(false);if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){done(true)},function(){done(fb(t))})}else done(fb(t))} document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('[data-copy],[data-copy-pre]');if(!b)return;ev.preventDefault();ev.stopPropagation();if(b.hasAttribute('data-copy-pre')&&!b.getAttribute('data-copy')){var pre=(b.closest('.prm,article')||document).querySelector('pre');if(pre)b.setAttribute('data-copy',pre.textContent||'')}cpy(b)},true); function rawt(pt){var c=pt.cloneNode(true);$$('a',c).forEach(function(a){a.replaceWith(a.getAttribute('href')||a.textContent)});return c.textContent}
 function ctext(p){var op=$('.op',p),u=op?op.href:'';
 if(p.classList.contains('dh')){var hn=$('.hh b',p),hs=$('.hh small',p);return rawt($('.dor .pt:not([hidden])',p))+'\n— '+(hn?hn.textContent:'')+' ('+(hs?hs.textContent:'')+')\n'+u}
 var w=$('.who a',p),h=$('.who small',p),t=$('.pt',p),M=window.XM;var who=w?w.textContent+' ('+h.textContent+')':(M?M.name+' (@'+M.handle+')':$('.trh b',p)?$('.trh b',p).textContent+' ('+$('.trh small',p).textContent+')':'');return rawt(t)+'\n— '+who+'\n'+u}
@@ -148,44 +148,185 @@ $$('[data-kp]').forEach(function(b){b.addEventListener('click',kopen)});
 var mac=/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent);$$('.kb kbd').forEach(function(k){k.textContent=mac?'⌘K':'Ctrl K'});
 document.addEventListener('keydown',function(ev){var t=ev.target,typing=t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable);if((ev.metaKey||ev.ctrlKey)&&ev.key.toLowerCase()==='k'){ev.preventDefault();kp&&!kp.hidden?kclose():kopen()}else if(ev.key==='/'&&!typing&&!ev.metaKey&&!ev.ctrlKey){ev.preventDefault();kopen()}else if(ev.key==='Escape'&&kp&&!kp.hidden)kclose()});
 
-/* FINAL local-read drawer */
+/* UX local-read drawer: scroll-lock · Esc · mobile full */
 (function(){
-  var drawer=null;
+  var drawer=null, lastF=null;
   function ensure(){
     if(drawer) return drawer;
     drawer=document.createElement('div');
     drawer.className='local-drawer'; drawer.hidden=true; drawer.setAttribute('hidden','');
-    drawer.innerHTML='<div class="panel" role="dialog" aria-modal="true" aria-label="站内全文"><header><b>站内阅读全文</b><span class="sp"></span><button type="button" class="btn" data-ld-close>关闭</button></header><div class="ld-body"></div><p class="ext"></p></div>';
+    drawer.innerHTML='<div class="panel" role="dialog" aria-modal="true" aria-label="站内全文"><header><b>站内阅读全文</b><span class="sp"></span><button type="button" class="btn" data-ld-close aria-label="关闭">关闭</button></header><div class="ld-body"></div><p class="ext"></p></div>';
     document.body.appendChild(drawer);
     drawer.addEventListener('click', function(ev){ if(ev.target===drawer) close(); });
     drawer.querySelector('[data-ld-close]').addEventListener('click', close);
     return drawer;
   }
-  function close(){ if(!drawer) return; drawer.hidden=true; drawer.setAttribute('hidden',''); }
-  function openFrom(bf, url){
+  function close(){
+    if(!drawer||drawer.hidden) return;
+    drawer.hidden=true; drawer.setAttribute('hidden','');
+    document.body.classList.remove('ld-open');
+    if(lastF&&lastF.focus) try{lastF.focus()}catch(e){}
+  }
+  function openFrom(bf, url, trigger){
     var d=ensure();
+    lastF=trigger||document.activeElement;
     var body=d.querySelector('.ld-body');
     body.innerHTML='';
     var clone=bf.cloneNode(true);
+    clone.hidden=false; clone.removeAttribute('hidden');
     clone.querySelectorAll('.act').forEach(function(a){a.remove()});
+    var z=clone.querySelector('.ptz'), o=clone.querySelector('.pto');
+    if(z){z.hidden=false;z.removeAttribute('hidden')}
+    if(o){o.hidden=true}
+    clone.querySelectorAll('[data-ol]').forEach(function(b){
+      var on=b.getAttribute('data-ol')==='zh';
+      b.classList.toggle('on',on); b.setAttribute('aria-pressed',on?'true':'false');
+    });
     body.appendChild(clone);
     var ext=d.querySelector('.ext');
     if(url){ ext.innerHTML=''; var a=document.createElement('a'); a.href=url; a.target='_blank'; a.rel='noopener noreferrer'; a.className='ext'; a.textContent='原始出处 ↗'; ext.appendChild(a);} else ext.textContent='';
     d.hidden=false; d.removeAttribute('hidden');
+    document.body.classList.add('ld-open');
+    var closeBtn=d.querySelector('[data-ld-close]'); if(closeBtn) closeBtn.focus();
   }
   document.addEventListener('click', function(ev){
     var b=ev.target.closest && ev.target.closest('[data-local-read]');
     if(!b) return;
     ev.preventDefault();
-    var host=b.closest('.slot,.topic-card,.hi-card,.bf,.sec')||document;
-    var bf=host.querySelector('.bf.local-read, .bf[data-full], .bf');
-    if(!bf){ var id=b.getAttribute('data-local-read'); bf=id && document.getElementById(id); }
+    ev.stopPropagation();
+    var id=b.getAttribute('data-local-read')||'';
+    var host=b.closest('.slot,.topic-card,.hi-card,.bf,.sec,.prm')||document;
+    var bf=null;
+    if(id){
+      var box=document.getElementById(id);
+      if(box){ bf=box.matches('.bf')?box:box.querySelector('.bf.local-read, .bf[data-full], .bf'); }
+    }
+    if(!bf) bf=host.querySelector('.bf.local-read, .bf[data-full], .bf');
     if(!bf) return;
-    var url=b.getAttribute('data-src')||'';
-    openFrom(bf, url);
+    openFrom(bf, b.getAttribute('data-src')||'', b);
   });
   document.addEventListener('keydown', function(ev){ if(ev.key==='Escape') close(); });
+  window.XH=window.XH||{}; window.XH.closeLocalDrawer=close;
 })();
+
+/* UX: 全局展开 Spec/Skills（含报告内嵌卡） */
+(function(){
+  document.addEventListener('click', function(ev){
+    var t=ev.target.closest && ev.target.closest('[data-prm-toggle]');
+    if(!t) return;
+    ev.preventDefault();
+    var card=t.closest('.prm, article.skill, article'); if(!card) return;
+    var open=!card.classList.contains('open');
+    card.classList.toggle('open', open);
+    t.setAttribute('aria-expanded', open?'true':'false');
+    t.textContent=open?'收起':'展开';
+  });
+})();
+
+/* UX: Skill 全文懒加载（assets/skills_full.json） */
+(function(){
+  var map=null, loading=null, P=(document.documentElement.dataset.p||'');
+  function load(){
+    if(map) return Promise.resolve(map);
+    if(loading) return loading;
+    loading=fetch(P+'assets/skills_full.json').then(function(r){return r.json()}).then(function(j){map=j||{}; return map}).catch(function(){map={}; return map});
+    return loading;
+  }
+  function fillPre(card, text){
+    var pre=card.querySelector('pre');
+    if(pre && text){ pre.textContent=text; card.dataset.fullReady='1'; }
+  }
+  function fb(text){
+    var a=document.createElement('textarea'); a.value=text; a.setAttribute('readonly',''); a.style.cssText='position:fixed;top:-1000px;opacity:0'; document.body.appendChild(a); a.select(); var ok=false; try{ok=document.execCommand('copy')}catch(e){} document.body.removeChild(a); return ok;
+  }
+  function copyText(btn, full){
+    var t=btn.getAttribute('data-l')||'复制全文';
+    function done(ok){
+      btn.textContent=ok?'已复制 ✓':'复制失败';
+      btn.classList.toggle('ok', !!ok);
+      clearTimeout(btn._t);
+      btn._t=setTimeout(function(){ btn.textContent=t; btn.classList.remove('ok'); }, 1600);
+    }
+    if(navigator.clipboard&&window.isSecureContext){
+      navigator.clipboard.writeText(full).then(function(){done(true)}, function(){done(fb(full))});
+    } else done(fb(full));
+  }
+  document.addEventListener('click', function(ev){
+    var copyBtn=ev.target.closest && ev.target.closest('[data-skill-full]');
+    if(copyBtn){
+      ev.preventDefault(); ev.stopPropagation();
+      var id=copyBtn.getAttribute('data-skill-full');
+      var card=copyBtn.closest('.prm,article');
+      load().then(function(m){
+        var full=(m&&m[id])|| (card&&card.querySelector('pre')&&card.querySelector('pre').textContent) || '';
+        if(card) fillPre(card, full);
+        copyBtn.setAttribute('data-copy', full);
+        copyText(copyBtn, full);
+      });
+      return;
+    }
+    var ex=ev.target.closest && ev.target.closest('[data-skill-expand]');
+    if(ex){
+      var id=ex.getAttribute('data-skill-expand');
+      var card=ex.closest('.prm,article');
+      if(!card || !id) return;
+      var willOpen=!card.classList.contains('open');
+      if(willOpen){
+        load().then(function(m){ if(m&&m[id]) fillPre(card, m[id]); });
+      }
+    }
+  }, true);
+})();
+
+/* UX: 风向本周 / 往期议题归档 */
+(function(){
+  function show(v){
+    var week=document.getElementById('wind-week');
+    var arch=document.getElementById('wind-archive');
+    if(!week&&!arch) return;
+    document.querySelectorAll('[data-wind-period]').forEach(function(b){
+      var on=b.getAttribute('data-wind-period')===v;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on?'true':'false');
+    });
+    if(week){ week.hidden = (v!=='week'); if(v==='week') week.removeAttribute('hidden'); else week.setAttribute('hidden',''); }
+    if(arch){ arch.hidden = (v!=='archive'); if(v==='archive') arch.removeAttribute('hidden'); else arch.setAttribute('hidden',''); }
+    if(v==='archive' && arch){ try{ arch.scrollIntoView({block:'start',behavior:'smooth'}); }catch(e){} }
+  }
+  document.addEventListener('click', function(ev){
+    var b=ev.target.closest && ev.target.closest('[data-wind-period]');
+    if(!b) return;
+    show(b.getAttribute('data-wind-period')||'week');
+  });
+})();
+
+/* UX: c 复制当前聚焦武器卡；hash 锚点滚入 */
+(function(){
+  document.addEventListener('keydown', function(ev){
+    var t=ev.target;
+    if(!t) return;
+    if(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable) return;
+    if(ev.metaKey||ev.ctrlKey||ev.altKey) return;
+    if(ev.key!=='c'&&ev.key!=='C') return;
+    var card=(document.activeElement&&document.activeElement.closest)&&document.activeElement.closest('.prm,.skill,.hi-card');
+    if(!card) card=document.querySelector('.prm.kbd-on, .prm:focus, .skill:focus');
+    if(!card) return;
+    var b=card.querySelector('[data-copy],[data-copy-pre]');
+    if(!b) return;
+    ev.preventDefault();
+    b.click();
+  });
+  function jumpHash(){
+    var id=(location.hash||'').replace(/^#/,'');
+    if(!id || /[=&]/.test(id)) return;
+    var el=document.getElementById(id);
+    if(!el) return;
+    try{ el.scrollIntoView({block:'start',behavior:'smooth'}); }catch(e){ el.scrollIntoView(true); }
+  }
+  addEventListener('hashchange', jumpHash);
+  if(location.hash) setTimeout(jumpHash, 40);
+})();
+
 
 window.XH={xp:xp,keep:keep,$:$,$$:$$,esc:esc,safeUrl:safeUrl,lnk:lnk,fmt:fmt,dkey:dkey,dlab:dlab,dchip:dchip,dsub:dsub,dfull:dfull,hm:hm,rel:rel,tmh:tmh,sep:sep,relabel:relabel,dinit:dinit,seg:seg,hget:hget,hset:hset,people:people,DRE:DRE,oneOf:oneOf,applyRead:applyRead,P:P,DCT:DCT};
 /* <details> 展开行（Top30、Agent 列表行）：拦截原生开合，走同一个 xp() 高度动画；键盘 Enter / Space 触发的也是 click */

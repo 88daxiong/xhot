@@ -56,7 +56,7 @@
     nodes.forEach(function(el){
       var ok=true;
       if(state.kind==='skills'){
-        var tag=el.getAttribute('data-skill')||el.dataset.skill||'';
+        var tag=el.getAttribute('data-skill')||el.getAttribute('data-skill-tag')||el.dataset.skill||el.dataset.skillTag||'';
         ok=(state.skill==='all'||tag===state.skill||!tag);
       } else if(state.status==='verified' || state.status==='candidate'){
         ok=(el.dataset.status===state.status || (state.status==='verified' && (el.dataset.status||'verified')==='verified'));
@@ -152,15 +152,7 @@
       apply();
     });
   });
-  root.addEventListener('click', function(ev){
-    var t=ev.target.closest('[data-prm-toggle]');
-    if(!t) return;
-    var card=t.closest('.prm, article'); if(!card) return;
-    card.classList.toggle('open');
-    var open=card.classList.contains('open');
-    t.setAttribute('aria-expanded', open?'true':'false');
-    t.textContent=open?'收起':'展开';
-  });
+  /* UX: data-prm-toggle owned by app_core_v15 */
 
   if(location.hash==='#skills'){ state.kind='skills'; }
   apply();
