@@ -1,0 +1,99 @@
+{
+  "changelog": [],
+  "date": "2026-12-09",
+  "followers_zh": "涨粉：Dan Koe +14534、MrBeast +6199、CZ +5502、Google DeepMind +4723；跌粉：Jordan Peterson -196、Ryan Holiday -37。",
+  "gists": {
+    "2130100945577230821": "马斯克只回复了 “Exactly”。",
+    "2130103906990800934": "Aravind Srinivas 纪念 Perplexity 上线四周年。",
+    "2130110790514749931": "马斯克：只靠意念就能控制机械臂。",
+    "2130132842059534504": "Peter Yang 仍对一名 12 岁孩子在梁杰才倒地后踩踏其头颈感到愤怒。",
+    "2130168915754156081": "CZ 称将捐款纪念梁杰才，并希望追究其遇害的责任人。",
+    "2130170589197611136": "MiniMax 回顾 M4 发布后的几天，并说明目前可以在哪里使用。",
+    "2130195896524836962": "Mollick 认为数学界正出现加速变化，甚至出现可验证却难以被人理解的证明。",
+    "2130209164953841732": "Tibo 说有人在 Slack 上说了 “big”，他同意。",
+    "2130264389769183472": "Gemini 发帖：「还有什么比两根香蕉更好」。",
+    "2130290328305565878": "Claude 接入 QuickBooks：可分类交易、对账和管理账单，保存前由用户审核。",
+    "2130293289752342911": "Greg Isenberg 建议即使不懂技术也学 GitHub，因为那里有能增强 AI 智能体的免费工具和 skills。",
+    "2130301382867509615": "Dan Koe 建议想记住所学就去写、去发，把社交账号当成公开笔记本。",
+    "2130305854050349109": "levelsio 因硬拉后腰痛去曼谷医院复查。",
+    "2130308889682063790": "纳德拉呼吁从五方面推进 AI 安全，包括对最危险能力设法律限制，并对前沿模型做政府评估。",
+    "2130312571580489901": "孙宇晨追述梁杰才在布鲁克林做厨师、下班途中遇害，并称已向其家人捐款 15 万美元。",
+    "2130335640760062113": "Perplexity 称黄仁勋长期用它做研究，NVIDIA 团队用 Computer 做定价看板和带引用的简报。",
+    "2130337565706420430": "Mollick 实验室发布被 AI 超越的研究：做了六个月的游戏脚手架已不再被需要，工具与经验公开。",
+    "2130342095361913134": "Aravind 介绍 NVIDIA 如何把 Perplexity 智能体当作企业数字同事，用于深研、竞品和看板。",
+    "2130347339936088108": "Google AI 介绍 Nano Banana 3：把生图变成可精修的编辑流程，不必为改一处重来。",
+    "2130347348953845824": "Google DeepMind 发布 Nano Banana 3：可逐步编辑，隔离物体、拆分图层并生成透明背景。",
+    "2130348006130020494": "Google 发布 Nano Banana 3：新增图层、物体、十六进制颜色和字体控制，多轮编辑更稳。",
+    "2130348107565293715": "Logan Kilpatrick 介绍 Nano Banana 3：可编辑 SVG 图层、透明背景、多轮编辑一致，并控制颜色与字体。",
+    "2130353443886035236": "Amjad Masad 发帖标题为 “The Mechanical Turk”。",
+    "2130354457565421885": "皮查伊称 Nano Banana 3 解决的是改一小处而不丢掉喜欢的部分，可点选或用提示隔离物体。",
+    "2130354931924148633": "Gemini 推出 Nano Banana 3 与新的图像体验：精准编辑、新风格模板，全球用户免费。",
+    "2130358851186958754": "Google Gemini：Nano Banana 3 今日在 Gemini 应用推出，并带来重新设计的图像创作与编辑体验。",
+    "2130361704303485210": "Harrison Chase 发帖：「42 分钟阅读」。",
+    "2130367291191968139": "纳德拉称前沿已分成两条：带双重用途能力的主权前沿，以及广泛扩散的商业前沿。",
+    "2130380794904317956": "Anthropic：一名博士生用 Claude 在公开望远镜数据里发现新的矮行星候选体。",
+    "2130384945474335173": "Matt Shumer 提出 Vibe Directing：给粗想法和参考片，再接 Higgsfield MCP，在 Blender 搭场景并动画。",
+    "2130391088187982112": "马斯克称超级智能与机器人将带来普遍高收入，让普通人过得比今天的亿万富翁更好。",
+    "2130404235879838113": "Alex Hormozi 认为按经验招人是错的，聪明且饥渴比履历更重要。",
+    "2130424188087533570": "ChatGPT 的 dot 可以拥有自己的邮箱：把任务发邮件给它，它能处理并从该邮箱回复。"
+  },
+  "hide": [
+    "2130100945577230821",
+    "2130264389769183472",
+    "2130361704303485210",
+    "2130209164953841732"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Today we're releasing Muse Ember 1.1, an update to our smallest, most efficient model.\n\nMuse Ember 1.1 pushes the intelligence-efficiency frontier even further, delivering stronger performance across agents, coding, and multimodal evaluations at roughly half the cost per task compared to Muse Ember 1.0.",
+      "excerpt_zh": "今天我们发布 Muse Ember 1.1，这是我们最小、最高效模型的一次更新。\n\nMuse Ember 1.1 进一步推进了智能与效率的前沿，在智能体、编程和多模态评测上表现更强，单任务成本约为 Muse Ember 1.0 的一半。",
+      "handle": "AIatMeta",
+      "likes": 2283,
+      "name": "AI at Meta",
+      "post_id": "2130332900449001661",
+      "tags": [
+        "model",
+        "agent"
+      ],
+      "text_zh": "Meta 发布 Muse Ember 1.1：Muse Wonder 负责规划，Ember 作为 subagent 承接重复任务，单任务成本约为上一代的一半。",
+      "url": "https://x.com/AIatMeta/status/2130332900449001661"
+    },
+    {
+      "excerpt": "150页的《Google Antigravity从入门到上手》橙皮书📚免费开源：https://t.co/zhfj9E4Ah6\n\n最近大幅度迭代了我的橙皮书skill写作工作流，让内容的准确性和可溯源性提升了不少，写作过程中也有agent主动去操控antigravity的IDE和CLi去做实测的截图。\n\n不过呢，显然还是有几点需要说明的： https://t.co/negDg6UAZs",
+      "handle": "AlchainHust",
+      "likes": 183,
+      "name": "花叔",
+      "post_id": "2130133577321140435",
+      "tags": [
+        "agent",
+        "oss"
+      ],
+      "text_zh": "花叔迭代橙皮书 skill 写作工作流：准确性与可溯源性提升，并由 agent 主动操控 Antigravity 的 IDE/CLI 做实测截图。",
+      "url": "https://x.com/AlchainHust/status/2130133577321140435"
+    },
+    {
+      "excerpt": "Our State of AI report is live - the story of 2026 told through 3.1 quadrillion tokens.\n\nRead it in full: https://t.co/R8Z8yDN92d\n\n1) The Jevons story held as token usage exploded alongside spend while price per token fell 84%, though cracks appeared in recent months. https://t.co/dESkQ83CXs",
+      "excerpt_zh": "我们的 State of AI 报告上线了——通过 3.1 千万亿 token 讲述 2026 年的故事。\n\n阅读全文：https://t.co/R8Z8yDN92d\n\n1) 杰文斯故事依然成立：token 用量与花费一起暴涨，而每 token 价格下降 84%，不过近几个月出现了裂痕。https://t.co/dESkQ83CXs",
+      "handle": "OpenRouter",
+      "likes": 322,
+      "name": "OpenRouter",
+      "post_id": "2130331829920207278",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "OpenRouter 发布 2026 State of AI：全年 3.1 千万亿 token，每 token 价格下降 84%。",
+      "url": "https://x.com/OpenRouter/status/2130331829920207278"
+    }
+  ],
+  "pin": [
+    "2130332900449001661",
+    "2130133577321140435",
+    "2130331829920207278"
+  ],
+  "summary_zh": [
+    "Meta 发布 Muse Ember 1.1：规划交给 Muse Wonder，它以 subagent 承接重复任务，单任务成本约为上一代一半。",
+    "花叔迭代橙皮书 skill 写作工作流，准确性与可溯源性提升，并由 agent 操控 IDE/CLI 做实测截图。",
+    "OpenRouter 报告：全年 3.1 千万亿 token，每 token 价格下降 84%；Dan Koe 话题 +143.3%，涨粉 14534。"
+  ],
+  "topics_zh": "Dan Koe 话题近一日 +143.3%，MCP +29.7%，智能体 Agent +28.0%，vibe coding +21.1%；Kimi -25.7%。"
+}
