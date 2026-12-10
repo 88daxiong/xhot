@@ -2,6 +2,62 @@
   "handle": "therundownai",
   "tweets": [
     {
+      "created_at": "2026-12-09T20:59:51.000Z",
+      "id": "2130769417336394219",
+      "lang": "",
+      "metrics": {
+        "bookmark": 8,
+        "impression": 2999,
+        "like": 6,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 2
+      },
+      "url": "https://x.com/TheRundownAI/status/2130769417336394219"
+    },
+    {
+      "created_at": "2026-12-09T15:49:41.000Z",
+      "id": "2130691360202039340",
+      "lang": "",
+      "metrics": {
+        "bookmark": 11,
+        "impression": 5808,
+        "like": 39,
+        "quote": 2,
+        "reply": 9,
+        "retweet": 5
+      },
+      "url": "https://x.com/TheRundownAI/status/2130691360202039340"
+    },
+    {
+      "created_at": "2026-12-09T11:30:18.000Z",
+      "id": "2130626085037502608",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1656,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/TheRundownAI/status/2130626085037502608"
+    },
+    {
+      "created_at": "2026-12-09T11:30:17.000Z",
+      "id": "2130626080272761023",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 4857,
+        "like": 16,
+        "quote": 0,
+        "reply": 20,
+        "retweet": 1
+      },
+      "url": "https://x.com/TheRundownAI/status/2130626080272761023"
+    },
+    {
       "created_at": "2026-12-08T17:16:42.000Z",
       "id": "2130350873620418873",
       "lang": "en",
@@ -2744,62 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/TheRundownAI/status/2113324291307811158"
-    },
-    {
-      "created_at": "2026-10-22T14:30:13.000Z",
-      "id": "2113276745558180321",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1232,
-        "like": 1,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/TheRundownAI/status/2113276745558180321"
-    },
-    {
-      "created_at": "2026-10-22T14:30:12.000Z",
-      "id": "2113276740483113213",
-      "lang": "",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 4136,
-        "like": 15,
-        "quote": 1,
-        "reply": 9,
-        "retweet": 2
-      },
-      "url": "https://x.com/TheRundownAI/status/2113276740483113213"
-    },
-    {
-      "created_at": "2026-10-22T10:30:50.000Z",
-      "id": "2113216503059210348",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1563,
-        "like": 0,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/TheRundownAI/status/2113216503059210348"
-    },
-    {
-      "created_at": "2026-10-22T10:30:49.000Z",
-      "id": "2113216497979973703",
-      "lang": "",
-      "metrics": {
-        "bookmark": 3,
-        "impression": 4982,
-        "like": 20,
-        "quote": 0,
-        "reply": 17,
-        "retweet": 3
-      },
-      "url": "https://x.com/TheRundownAI/status/2113216497979973703"
     }
   ],
   "user_id": "731917653506318336"

@@ -2,6 +2,90 @@
   "handle": "cursor_ai",
   "tweets": [
     {
+      "created_at": "2026-12-09T23:56:43.000Z",
+      "id": "2130813926279434263",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 1517,
+        "like": 9,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/build/status/2130813926279434263"
+    },
+    {
+      "created_at": "2026-12-09T20:16:47.000Z",
+      "id": "2130758579200356632",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 5533,
+        "like": 19,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 3
+      },
+      "url": "https://x.com/build/status/2130758579200356632"
+    },
+    {
+      "created_at": "2026-12-09T20:16:46.000Z",
+      "id": "2130758576549351583",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 5920,
+        "like": 20,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 3
+      },
+      "url": "https://x.com/build/status/2130758576549351583"
+    },
+    {
+      "created_at": "2026-12-09T20:16:46.000Z",
+      "id": "2130758574171398562",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 2113,
+        "like": 39,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 3
+      },
+      "url": "https://x.com/build/status/2130758574171398562"
+    },
+    {
+      "created_at": "2026-12-09T20:16:45.000Z",
+      "id": "2130758570929266797",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 3017,
+        "like": 52,
+        "quote": 1,
+        "reply": 3,
+        "retweet": 4
+      },
+      "url": "https://x.com/build/status/2130758570929266797"
+    },
+    {
+      "created_at": "2026-12-09T20:16:44.000Z",
+      "id": "2130758567326261450",
+      "lang": "",
+      "metrics": {
+        "bookmark": 122,
+        "impression": 49248,
+        "like": 653,
+        "quote": 21,
+        "reply": 60,
+        "retweet": 39
+      },
+      "url": "https://x.com/build/status/2130758567326261450"
+    },
+    {
       "created_at": "2026-12-07T19:17:21.000Z",
       "id": "2130018844945403982",
       "lang": "en",

@@ -2,6 +2,48 @@
   "handle": "george__mack",
   "tweets": [
     {
+      "created_at": "2026-12-09T22:43:18.000Z",
+      "id": "2130795452115161419",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1591,
+        "like": 1,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/george__mack/status/2130795452115161419"
+    },
+    {
+      "created_at": "2026-12-09T22:40:47.000Z",
+      "id": "2130794818322469077",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 7,
+        "impression": 3860,
+        "like": 39,
+        "quote": 0,
+        "reply": 6,
+        "retweet": 1
+      },
+      "url": "https://x.com/george__mack/status/2130794818322469077"
+    },
+    {
+      "created_at": "2026-12-09T01:53:00.000Z",
+      "id": "2130480801573966081",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 42,
+        "impression": 9530,
+        "like": 165,
+        "quote": 1,
+        "reply": 10,
+        "retweet": 8
+      },
+      "url": "https://x.com/george__mack/status/2130480801573966081"
+    },
+    {
       "created_at": "2026-12-08T16:51:22.000Z",
       "id": "2130344495518781848",
       "lang": "",

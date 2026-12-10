@@ -1,0 +1,80 @@
+{
+  "changelog": [],
+  "date": "2026-12-10",
+  "followers_zh": "涨粉：Dan Koe +8517、Anthropic +6997、MrBeast +6770、Naval +5949；跌粉：Elon Musk -62900、Meta -3576。",
+  "gists": {
+    "2130461301575192670": "Rowan Cheung 汇总过去 48 小时 Google、Microsoft、Anthropic、Nvidia 的 AI 发布，首条是 Nano Banana 3。",
+    "2130461567041114132": "CZ 调侃对方 CEO 曾担心比特币。",
+    "2130474050942104007": "Dickie Bush 推荐了 9 本适合写作新手的书。",
+    "2130508004432973994": "CZ 批评少数捐款者把捐款变成自我宣传式的攀比，认为捐款应出于本心。",
+    "2130516082637299916": "Elon Musk 只回复了“Beautiful”。",
+    "2130517494641360924": "一条只有 True 的附和帖。",
+    "2130518837544321034": "Matt Shumer 用强烈措辞谴责一件事，正文几乎没有展开。",
+    "2130538001625461123": "Shaan Puri 好奇 iShowSpeed 如何在长时间直播的同时学会多种语言，包括对粉丝说普通话。",
+    "2130539216480391326": "Amjad Masad 贴出一张“来自奇点的档案”。",
+    "2130563561239826925": "Naval：生活不断考验你，而这场考试没法临时抱佛脚。",
+    "2130610959525785736": "Tibo：本地商家接下来会像 2005 年需要网站一样需要有人帮他们部署并持续维护 AI，他会去做镇上每家店的 AI 负责人。",
+    "2130613772804829570": "Paul Graham：别人来问建议时，答案越显而易见，越可能是对方不想听的。",
+    "2130665348483665927": "Paul Graham：回避新技术通常是错的，但别让 AI 替你写作，这件事不一样。",
+    "2130675685920592023": "Google 回顾定义这一年的搜索问题与那些让人有感的时刻。",
+    "2130676355394322647": "Sundar Pichai：Google 与 MIT 签署首个商业化本地部署量子计算协议。",
+    "2130698932653363576": "OpenAI 与 Mazda 合作研究：Astra 在 Codex 里设计并仿真零件，帮助工程师探索更多汽车设计。",
+    "2130701593628787161": "Sam Parr 说这像一集《南方公园》。",
+    "2130710782535249963": "Perplexity 为 Teammates 推出多人协作：多个 Teammates 可在同一对话里共享上下文、交接任务并互相审阅。",
+    "2130714539629158614": "Alex Hormozi：人生是否成功，99% 取决于你更害怕遗憾还是更害怕失败。",
+    "2130717251494162783": "MrBeast 宣布 Beast Games: World Champions 将于 12 月 16 日在 Prime Video 播出。",
+    "2130720360748220839": "Google 扩大 Gemini agent 在 Workspace 与企业工具中的全球开放，加入称为 minis 的专用智能体与治理能力。",
+    "2130728393855398019": "Gemini 介绍用 Nano Banana 3 免费编辑图片：可选中、改色、缩放或擦除局部，其余画面保持不变。",
+    "2130741417173721393": "Elon Musk 只回复了“Well said”。",
+    "2130751219031564391": "Greg Isenberg 认为 Claude Explore 可能是一种新型应用商店的开始：找到别人做的小应用，再让 Claude 改成自己的。",
+    "2130763905878405271": "Microsoft 开放档案库，首件是一把受 Windows XP 启发的定制 Paul Reed Smith 吉他。",
+    "2130767693049643369": "Gemini 汇总一组令人印象深刻的 Nano Banana 3 创作，并邀请用户免费试用。",
+    "2130769873542205743": "OpenAI 发布技术报告，说明典型 ChatGPT 或 Codex 查询所用的能源、水和温室气体排放。",
+    "2130793015321215148": "Logan Kilpatrick：Google AI Ultra 订阅可在 Hermes、Amp、Open Code 等第三方 harness 使用，为期 30 天试点，第三方配额是较小的月度额度。"
+  },
+  "hide": [
+    "2130741417173721393",
+    "2130516082637299916",
+    "2130701593628787161",
+    "2130518837544321034"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Efficiency Is All You Need.\n\nMiniMax Code uses 57% fewer raw tokens than Claude Code, within 0.6 benchmark points.\n\nOur research explores three dimensions of agent efficiency: token consumption, human attention and workflow reuse.\n\nA breakdown below. ↓",
+      "excerpt_zh": "效率就是一切。\n\nMiniMax Code 比 Claude Code 少用 57% 的原始 token，基准差距在 0.6 分以内。\n\n我们的研究从三个维度探讨智能体效率：token 消耗、人的注意力，以及工作流复用。\n\n下面拆解。↓",
+      "handle": "MiniMax_AI",
+      "likes": 454,
+      "name": "MiniMax (official)",
+      "post_id": "2130561610251149464",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "MiniMax Code 比 Claude Code 少用 57% 原始 token，基准只差 0.6 分。",
+      "url": "https://x.com/MiniMax_AI/status/2130561610251149464"
+    },
+    {
+      "excerpt": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.\n\nCompanies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one.\n\nIn beta on web and desktop.",
+      "excerpt_zh": "推出 Explore，Claude 中的一个新页面，用来发现人们分享的 artifacts，并制作你自己的版本。\n\nTeam 和 Enterprise 方案的公司拥有自己的 Explore 页面，任何人都可以浏览公开页面。\n\n目前在网页端和桌面端 beta。",
+      "handle": "claudeai",
+      "likes": 13758,
+      "name": "Claude",
+      "post_id": "2130738235211129256",
+      "tags": [
+        "product"
+      ],
+      "text_zh": "Claude 发布 Explore：浏览他人分享的 artifacts，并做成自己的版本。",
+      "url": "https://x.com/claudeai/status/2130738235211129256"
+    }
+  ],
+  "pin": [
+    "2130561610251149464",
+    "2130738235211129256"
+  ],
+  "summary_zh": [
+    "MiniMax Code 比 Claude Code 少用 57% 原始 token，基准只差 0.6 分。",
+    "Claude 发布 Explore：浏览他人分享的 artifacts，并做成自己的版本。",
+    "涨粉靠前：Dan Koe +8517、Anthropic +6997；Elon Musk 粉丝较上次少 62900。"
+  ],
+  "topics_zh": "话题：Gemini +46.9%，MCP +18.5%，REA +17.1%，智能体 Agent +14.0%；GLM 智谱 -20.7%，Kimi -16.8%，Dan Koe -11.3%。"
+}
