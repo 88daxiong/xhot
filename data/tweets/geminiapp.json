@@ -2,6 +2,202 @@
   "handle": "geminiapp",
   "tweets": [
     {
+      "created_at": "2026-12-10T22:29:57.000Z",
+      "id": "2131154480196731359",
+      "lang": "",
+      "metrics": {
+        "bookmark": 7,
+        "impression": 5891,
+        "like": 12,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/GeminiApp/status/2131154480196731359"
+    },
+    {
+      "created_at": "2026-12-10T22:29:38.000Z",
+      "id": "2131154399095644408",
+      "lang": "",
+      "metrics": {
+        "bookmark": 118,
+        "impression": 21884,
+        "like": 327,
+        "quote": 9,
+        "reply": 23,
+        "retweet": 23
+      },
+      "url": "https://x.com/GeminiApp/status/2131154399095644408"
+    },
+    {
+      "created_at": "2026-12-10T22:25:42.000Z",
+      "id": "2131153408099016768",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 4560,
+        "like": 8,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1
+      },
+      "url": "https://x.com/GeminiApp/status/2131153408099016768"
+    },
+    {
+      "created_at": "2026-12-10T20:57:56.000Z",
+      "id": "2131131324266369396",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 6379,
+        "like": 8,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 2
+      },
+      "url": "https://x.com/GeminiApp/status/2131131324266369396"
+    },
+    {
+      "created_at": "2026-12-10T20:57:56.000Z",
+      "id": "2131131322483806357",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 6886,
+        "like": 11,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 2
+      },
+      "url": "https://x.com/GeminiApp/status/2131131322483806357"
+    },
+    {
+      "created_at": "2026-12-10T18:30:00.000Z",
+      "id": "2131094096110362712",
+      "lang": "",
+      "metrics": {
+        "bookmark": 32,
+        "impression": 27632,
+        "like": 217,
+        "quote": 2,
+        "reply": 18,
+        "retweet": 16
+      },
+      "url": "https://x.com/GeminiApp/status/2131094096110362712"
+    },
+    {
+      "created_at": "2026-12-10T16:04:13.000Z",
+      "id": "2131057405027102967",
+      "lang": "",
+      "metrics": {
+        "bookmark": 18,
+        "impression": 10979,
+        "like": 26,
+        "quote": 2,
+        "reply": 4,
+        "retweet": 4
+      },
+      "url": "https://x.com/GeminiApp/status/2131057405027102967"
+    },
+    {
+      "created_at": "2026-12-10T16:03:37.000Z",
+      "id": "2131057256016072891",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 11688,
+        "like": 14,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 2
+      },
+      "url": "https://x.com/GeminiApp/status/2131057256016072891"
+    },
+    {
+      "created_at": "2026-12-10T16:02:52.000Z",
+      "id": "2131057065129124205",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 4495,
+        "like": 16,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/GeminiApp/status/2131057065129124205"
+    },
+    {
+      "created_at": "2026-12-10T15:56:34.000Z",
+      "id": "2131055479602434325",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 6116,
+        "like": 11,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/GeminiApp/status/2131055479602434325"
+    },
+    {
+      "created_at": "2026-12-10T15:51:32.000Z",
+      "id": "2131054215791583734",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 7658,
+        "like": 23,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 3
+      },
+      "url": "https://x.com/GeminiApp/status/2131054215791583734"
+    },
+    {
+      "created_at": "2026-12-10T15:44:15.000Z",
+      "id": "2131052381593112811",
+      "lang": "",
+      "metrics": {
+        "bookmark": 9,
+        "impression": 11120,
+        "like": 46,
+        "quote": 3,
+        "reply": 2,
+        "retweet": 4
+      },
+      "url": "https://x.com/GeminiApp/status/2131052381593112811"
+    },
+    {
+      "created_at": "2026-12-10T15:36:30.000Z",
+      "id": "2131050430277017816",
+      "lang": "",
+      "metrics": {
+        "bookmark": 10,
+        "impression": 16930,
+        "like": 69,
+        "quote": 5,
+        "reply": 6,
+        "retweet": 9
+      },
+      "url": "https://x.com/GeminiApp/status/2131050430277017816"
+    },
+    {
+      "created_at": "2026-12-10T15:31:25.000Z",
+      "id": "2131049150938845451",
+      "lang": "",
+      "metrics": {
+        "bookmark": 486,
+        "impression": 195996,
+        "like": 1896,
+        "quote": 138,
+        "reply": 129,
+        "retweet": 217
+      },
+      "url": "https://x.com/GeminiApp/status/2131049150938845451"
+    },
+    {
       "created_at": "2026-12-09T20:53:02.000Z",
       "id": "2130767701031428319",
       "lang": "",

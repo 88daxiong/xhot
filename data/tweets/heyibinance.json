@@ -2,6 +2,20 @@
   "handle": "heyibinance",
   "tweets": [
     {
+      "created_at": "2026-12-10T10:38:48.000Z",
+      "id": "2130975510734029234",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 15,
+        "impression": 34419,
+        "like": 386,
+        "quote": 21,
+        "reply": 168,
+        "retweet": 47
+      },
+      "url": "https://x.com/heyibinance/status/2130975510734029234"
+    },
+    {
       "created_at": "2026-12-09T14:50:50.000Z",
       "id": "2130676553017368947",
       "lang": "art",
@@ -2786,20 +2800,6 @@
         "retweet": 19
       },
       "url": "https://x.com/heyibinance/status/2107492373643268588"
-    },
-    {
-      "created_at": "2026-10-06T15:15:43.000Z",
-      "id": "2107489990922121511",
-      "lang": "qme",
-      "metrics": {
-        "bookmark": 240,
-        "impression": 2804699,
-        "like": 11588,
-        "quote": 559,
-        "reply": 4819,
-        "retweet": 330
-      },
-      "url": "https://x.com/heyibinance/status/2107489990922121511"
     }
   ],
   "user_id": "1003840309166366721"

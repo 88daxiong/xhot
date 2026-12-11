@@ -1,0 +1,91 @@
+{
+  "changelog": [],
+  "date": "2026-12-11",
+  "followers_zh": "涨粉：Claude +8381、MrBeast +6146、Dan Koe +5109、OpenAI +4323；跌粉：Elon Musk -12772、Meta -5761、Google -4559。",
+  "gists": {
+    "2130819494444679182": "Greg Isenberg：一家 3 人公司 7 个月做到 8000 万美元年化，其余部门由智能体组成，并讲舰队、记忆、skills 和自我改进循环。",
+    "2130820711753404637": "Matt Shumer 让 Claude 根据对他的了解，判断他是否在为 2027 年 AGI 做对的准备。",
+    "2130822681620893944": "ChatGPT 发了一条配图，留给下一次晚餐争论。",
+    "2130825738446078054": "Google AI Ultra 试点：订阅用户可在 OpenCode、OpenClaw、Hermes Agent 等第三方编码智能体中使用 Gemini，并有单独月度额度。",
+    "2130828048664871185": "Peter Yang 认为产品开发的瓶颈已不是代码，而是人的注意力。",
+    "2130971078004724007": "Qwen 发布 Qwen-SVG，把视觉、语言和音频生成统一写成代码，例如形状用 path、文字用 text。",
+    "2131011052288487568": "GaryVee 建议本地商家去采访镇上最优秀的高中篮球员，这类故事可能改变生意。",
+    "2131012656551407722": "Ethan Mollick 说自己的 2.5 万智能体集群也有同样问题，但它们能自组织这一点更令人意外。",
+    "2131026567585521758": "Guillermo Rauch：以后回看 AI 之前的软件工程，会惊讶当时全是手工完成的。",
+    "2131026645905551768": "Google DeepMind 发布 AlphaFold Kinome，预测细胞如何处理信号，朝虚拟细胞更近一步。",
+    "2131046128653390260": "levelsio 达到 100 万关注，历时 13 年、发帖 184,494 条。",
+    "2131048571365712022": "levelsio 认为涨到 100 万关注，应像和朋友吃饭那样不加过滤地说出真实观点。",
+    "2131049150938845451": "Gemini 眼镜开始上架，与 Gentle Monster、Warby Parker 和 Samsung 合作，支持免手操作。",
+    "2131052223035810213": "Demis Hassabis 介绍 AlphaFold Kinome，基于 AlphaFold 3，并免费公开 1.5 亿条以上预测。",
+    "2131062331207569431": "Claude 推出更新日志页，汇总 Claude 应用、Claude Code 和平台的新变化，可按产品筛选或订阅 RSS。",
+    "2131072217148502467": "Codie Sanchez：CEO 的工作是招好人、设激励、跟踪进度，然后别挡路。",
+    "2131074195765227562": "Google DeepMind 发布 Gemini Transcribe 1 和 Transcribe Live 1，面向语音智能体和长录音。",
+    "2131074219437965624": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1，面向实时对话和最长 8 小时音频。",
+    "2131076177406406705": "Logan Kilpatrick：Gemini Transcribe 单次最多 8 小时音频、1000 个自定义关键词、同时 8 位说话人。",
+    "2131077830750732795": "Anthropic 公布近 50 万人、180 个国家关于 AI 如何改变生活的调查，并分享 187,098 份获授权的记录。",
+    "2131077945620086944": "Sundar Pichai：Gemini Transcribe Live 1 在 Voice Arena 流式榜排名第一，能应对口音和背景人声。",
+    "2131082862661451911": "Huberman：每天 1–5 分钟冥想是一种压力接种，初期焦虑会上升，之后专注和学习更好。",
+    "2131090969177334183": "Claude Duet 结束研究预览：主动查看已连接的邮件和日历并接手任务，面向 150 多个国家的 Pro、Max、Ultra 和 Team，无需候补。",
+    "2131102053875544569": "OpenAI 介绍 ChatGPT 里的 dot，称它几乎能帮你做任何事。",
+    "2131109776130252818": "Amjad Masad 做了一件印有从 Hugging Face 下载的语言模型完整权重的 T 恤。",
+    "2131129311134650805": "OpenAI 称 GPT-6.2 Astra 自己写软件，把冷冻电镜原始图像在数小时内做成蛋白质三维图，通常要数周。"
+  },
+  "hide": [
+    "2130822681620893944",
+    "2130911450566902070",
+    "2131062455753420957",
+    "2130836035487903825",
+    "2131018875609456885"
+  ],
+  "highlights": [
+    {
+      "excerpt": "我去，网易竟然把 AI 办公产品 LobsterAI 的底层换成了 DeepSeek Harness！\n\n好友杨攀一直说，未来 DSH 一定会诞生各行各业的 “Linux 的发行版”。\n\n没想到网易第一个吃螃蟹。\n\n网易不仅把 LobsterAI 3.0 从 OpenClaw 换成了DSH，竟然把桌面客户端、移动端也全开源了，而且是 MIT 协议。\n\n从 OpenClaw ⽣态全⾯拥抱国产 DeepSeek Harness ⽣态，这步操作，让人佩服。\n\n切换后不仅能拥有 DSH 的上万插件生态，而且能省Token 、提升任务交付率、热更新各种功能，产品未来迭代应该也会更快。",
+      "handle": "vista8",
+      "likes": 177,
+      "name": "向阳乔木",
+      "post_id": "2130845130957664701",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "网易 LobsterAI 3.0 底层从 OpenClaw 换成 DeepSeek Harness，桌面端和移动端以 MIT 开源。",
+      "url": "https://x.com/vista8/status/2130845130957664701"
+    },
+    {
+      "excerpt": "Build a custom style in Gemini with Nano Banana 3 using reference images, colors, fonts or your brand website. Then @[mention] it anytime to use it in your prompts.",
+      "excerpt_zh": "用 Nano Banana 3，通过参考图、颜色、字体或你的品牌网站，在 Gemini 里建立自定义风格。之后随时 @[mention] 它，就能在提示词里使用。",
+      "handle": "GeminiApp",
+      "likes": 327,
+      "name": "Google Gemini",
+      "post_id": "2131154399095644408",
+      "tags": [
+        "product"
+      ],
+      "text_zh": "Gemini 可用参考图、颜色、字体或品牌网站建立自定义风格，之后在提示词里 @ 调用。",
+      "url": "https://x.com/GeminiApp/status/2131154399095644408"
+    },
+    {
+      "excerpt": "Midjourney V9 发布，图像细节更丰富，美学也更好了！\n\n这是我的一些测试",
+      "handle": "op7418",
+      "likes": 361,
+      "name": "歸藏(guizang.ai)",
+      "post_id": "2130863372761764304",
+      "tags": [
+        "product"
+      ],
+      "text_zh": "Midjourney V9 发布，图像细节更丰富，美学表现也更好。",
+      "url": "https://x.com/op7418/status/2130863372761764304"
+    }
+  ],
+  "pin": [
+    "2130845130957664701",
+    "2131154399095644408",
+    "2130863372761764304"
+  ],
+  "summary_zh": [
+    "网易 LobsterAI 3.0 底层从 OpenClaw 换成 DeepSeek Harness，桌面端和移动端以 MIT 开源。",
+    "Gemini 可用参考图、颜色、字体或品牌网站建立自定义风格，之后在提示词里 @ 调用。",
+    "话题涨幅靠前：Gemini +46.4%、Qwen 千问 +25.9%、DeepSeek +24.0%；Dan Koe -46.9%。"
+  ],
+  "topics_zh": "话题：Gemini +46.4%，Qwen 千问 +25.9%，DeepSeek +24.0%，智能体 Agent +20.8%；Dan Koe -46.9%。"
+}
