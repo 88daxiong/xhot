@@ -2,6 +2,48 @@
   "handle": "nvidiaai",
   "tweets": [
     {
+      "created_at": "2026-12-11T23:30:03.000Z",
+      "id": "2131531993108344877",
+      "lang": "",
+      "metrics": {
+        "bookmark": 12,
+        "impression": 3849,
+        "like": 65,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 7
+      },
+      "url": "https://x.com/NVIDIAAI/status/2131531993108344877"
+    },
+    {
+      "created_at": "2026-12-11T21:40:06.000Z",
+      "id": "2131504321011535904",
+      "lang": "",
+      "metrics": {
+        "bookmark": 46,
+        "impression": 6934,
+        "like": 136,
+        "quote": 2,
+        "reply": 2,
+        "retweet": 19
+      },
+      "url": "https://x.com/NVIDIAAI/status/2131504321011535904"
+    },
+    {
+      "created_at": "2026-12-11T17:28:49.000Z",
+      "id": "2131441086363279491",
+      "lang": "",
+      "metrics": {
+        "bookmark": 464,
+        "impression": 138250,
+        "like": 7714,
+        "quote": 108,
+        "reply": 188,
+        "retweet": 1141
+      },
+      "url": "https://x.com/NVIDIAAI/status/2131441086363279491"
+    },
+    {
       "created_at": "2026-12-10T21:02:57.000Z",
       "id": "2131132585346797860",
       "lang": "",
@@ -2758,48 +2800,6 @@
         "retweet": 5
       },
       "url": "https://x.com/NVIDIAAI/status/2111216384738984278"
-    },
-    {
-      "created_at": "2026-10-16T22:03:04.000Z",
-      "id": "2111216381253599599",
-      "lang": "",
-      "metrics": {
-        "bookmark": 1,
-        "impression": 605,
-        "like": 10,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 1
-      },
-      "url": "https://x.com/NVIDIAAI/status/2111216381253599599"
-    },
-    {
-      "created_at": "2026-10-16T22:03:03.000Z",
-      "id": "2111216377935831403",
-      "lang": "",
-      "metrics": {
-        "bookmark": 16,
-        "impression": 8045,
-        "like": 156,
-        "quote": 6,
-        "reply": 9,
-        "retweet": 15
-      },
-      "url": "https://x.com/NVIDIAAI/status/2111216377935831403"
-    },
-    {
-      "created_at": "2026-10-16T21:46:49.000Z",
-      "id": "2111212292520194104",
-      "lang": "",
-      "metrics": {
-        "bookmark": 15,
-        "impression": 7029,
-        "like": 195,
-        "quote": 0,
-        "reply": 14,
-        "retweet": 13
-      },
-      "url": "https://x.com/NVIDIAAI/status/2111212292520194104"
     }
   ],
   "user_id": "740238495952736256"

@@ -1,0 +1,93 @@
+{
+  "changelog": [],
+  "date": "2026-12-12",
+  "followers_zh": "涨粉：MrBeast +9367、OpenAI +8798、Claude +4968、Sam Altman +4430；跌粉：Dr Jordan B Peterson -452、Meta -447、Microsoft -374。",
+  "gists": {
+    "2131183066236465495": "Peter Yang：Antigravity 团队正在做 harness 上的改进，幅度类似从 Gemini 3.5 到 Neon。",
+    "2131186019987063040": "Anthropic 更新 2026 年 8 月风险报告，重估自动化 AI 研究与失对齐两项风险。",
+    "2131187896363499563": "Rowan Cheung 汇总近 48 小时 AI 动态，包括 TIME 将 Dario Amodei 评为 2026 年度人物。",
+    "2131207202199556535": "Aravind Srinivas：在 Perplexity 多智能体模式里看 neon、opus 和 sol 协作。",
+    "2131275275619143991": "Aravind Srinivas 推荐一场从零设计大模型训练框架的演讲，称 Perplexity 内部正在用。",
+    "2131292739568627783": "马斯克说仍不确定迈阿密大多数人在做什么。",
+    "2131371977445363762": "Alex Hormozi：事情不全是你的错，但问题仍要自己解决，没有人会来救你。",
+    "2131374686579593407": "Sahil Bloom：最好的建议有时来自说话不好听的人，别因为语气而错过其中的实话。",
+    "2131375198549004334": "dickiebush 列出一套作息：晚 9 点睡、早 5 点起，先做 4 小时深度工作。",
+    "2131375307081093519": "levelsio 转发一篇题为 We are in the Attention Age 的文章。",
+    "2131398848014888976": "Anthropic 推出播客 Inside Anthropic，介绍内部研究和正在争论的问题。",
+    "2131404401730601040": "levelsio 用垃圾分类和黄瓜包装的对比调侃不同地区的习惯。",
+    "2131444025232339144": "Alex Hormozi：人人想变优秀，却不愿先忍受五年做不好的阶段。",
+    "2131446803035807934": "Google 介绍其癌症研究工具进展，以及面向生物医学专家的新 fellowship。",
+    "2131467187487752305": "Matthew Berman 称已提前大量测试 Astra 6.3，并对比 Google Neon 的使用感受。",
+    "2131467225362215024": "Matt Shumer 曾说 GPT-6.2 很难用，测试一周后认为 GPT-6.3 Astra 表现突出。",
+    "2131467464085262744": "Tibo：GPT-6.3 Astra 聪明、高效、好用，原生理解视频和音频，按任务成本也很便宜。",
+    "2131467777986945381": "OpenAI Devs：GPT-6.3 Astra 是面向编程、专业工作和设计的新旗舰，能原生理解音频和视频，并称是目前最快的前沿模型。",
+    "2131470192236515461": "Sam Altman：GPT-6.3 Astra 已发布，并说它自己做了发布视频。",
+    "2131471874437841004": "Sam Altman：想想真正的 GPT-7 会让你多高兴。",
+    "2131474253505573013": "Matt Shumer：GPT-6.3 Astra 一次生成了一个破坏效果很强的游戏演示。",
+    "2131482018211140040": "ChatGPT：GPT-6.3 Astra 开始推出，Plus、Pro、Business 用量是 GPT-6.2 Astra 的 3 倍。",
+    "2131482656366121032": "trq212：GPT-6.3 原生视频和音频很有用，他把白板讲解视频做成了可交互原型。",
+    "2131483662709592168": "Matthew Berman：让 Astra 6.3 按提示词做出一段最 AI 味的视频。",
+    "2131494304573215049": "Tibo：3 倍用量也意味着额度重置的影响变成 3 倍，并提到 OpenAI 成立 11 周年。",
+    "2131494613324120068": "马斯克发帖称 Gates pays them off for positive press。",
+    "2131497013447729453": "OpenAI Devs：GPT-6.3 Astra 把音频和视频理解带到 Codex、Responses API 和 Agents API。"
+  },
+  "hide": [
+    "2131474779664486502",
+    "2131437252454588587",
+    "2131431690488909847",
+    "2131441086363279491"
+  ],
+  "highlights": [
+    {
+      "excerpt": "阿里牛逼啊，干了件大事，补上了个 agent 最危险的 bug ，\n\n叫 OpenSandbox。\n\n它是一个隔离的安全环境，智能体在里面想干什么都行：跑代码、上网浏览、操控整个桌面，但永远碰不到你自己的电脑。\n\n每个智能体都有独立的运行环境，可以放手让它们去执行真实任务。\n\n它还带一个凭证保险库，智能体能调用 API 和服务，却看不到背后的 key。\n\n整套环境创建只要 64 毫秒。\n\n本地用 Docker 跑，需要扩展就上 Kubernetes。\n\n完全免费、开源。\n\n智能体干活，你的系统不暴露。",
+      "handle": "laobaishare",
+      "likes": 20,
+      "name": "老白（每日 AI 干货✊）",
+      "post_id": "2131297946738245706",
+      "tags": [
+        "agent",
+        "oss"
+      ],
+      "text_zh": "阿里开源 OpenSandbox：智能体在隔离环境里跑代码、浏览和操作桌面，凭证保险库不暴露 key，环境创建 64 毫秒。",
+      "url": "https://x.com/laobaishare/status/2131297946738245706"
+    },
+    {
+      "excerpt": "我发现 Antigravity 提供 Opus 5.5 用量挺棒的。\n\n出方案开发前让 Neon 和 Opus 5.5 讨论出共识，再开发，效果往往更好。\n\n简单开发，其实不需要Orca这种 Agent 编配 ADE 工具。 https://t.co/HUma6kgE0V",
+      "handle": "vista8",
+      "likes": 27,
+      "name": "向阳乔木",
+      "post_id": "2131281978834198623",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "方法/工作流：开发前先让 Neon 和 Opus 5.5 讨论出共识，再开始开发；简单开发不必上 Agent 编排工具。",
+      "url": "https://x.com/vista8/status/2131281978834198623"
+    },
+    {
+      "excerpt": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs https://t.co/HaLQeKcltK",
+      "excerpt_zh": "GPT-6.3 Astra 能端到端做出以前任何模型都做不到的东西。\n\n包括这段视频。\n\n它在编程、视觉设计和专业工作上树立了前沿水平，同时也是更好的协作者。\n\n今天开始推出，Plus、Pro 和 Business 的用量是上一版的 3 倍 vs https://t.co/HaLQeKcltK",
+      "handle": "OpenAI",
+      "likes": 53357,
+      "name": "OpenAI",
+      "post_id": "2131466959531442389",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "OpenAI 发布 GPT-6.3 Astra，面向编程、视觉设计和专业工作，Plus、Pro、Business 用量是上一版的 3 倍。",
+      "url": "https://x.com/OpenAI/status/2131466959531442389"
+    }
+  ],
+  "pin": [
+    "2131297946738245706",
+    "2131281978834198623",
+    "2131466959531442389"
+  ],
+  "summary_zh": [
+    "阿里开源 OpenSandbox：智能体隔离运行，凭证保险库不暴露 key，环境创建只要 64 毫秒。",
+    "向阳乔木的做法：开发前先让 Neon 和 Opus 5.5 讨论出共识，再开始写代码。",
+    "OpenAI 发布 GPT-6.3 Astra，Plus、Pro、Business 用量是上一版的 3 倍。"
+  ],
+  "topics_zh": "话题：monk mode·dopamine detox +41.9%，Opus 5.5 +13.2%，Codex +9.3%，Gemini +5.4%；Kimi -13.6%，MCP -12.8%。"
+}

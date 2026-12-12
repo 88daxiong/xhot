@@ -2,6 +2,48 @@
   "handle": "gefei55",
   "tweets": [
     {
+      "created_at": "2026-12-11T14:54:47.000Z",
+      "id": "2131402320810279152",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 372,
+        "impression": 52969,
+        "like": 287,
+        "quote": 6,
+        "reply": 65,
+        "retweet": 25
+      },
+      "url": "https://x.com/gefei55/status/2131402320810279152"
+    },
+    {
+      "created_at": "2026-12-11T14:44:12.000Z",
+      "id": "2131399657632997478",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 20,
+        "impression": 6619,
+        "like": 97,
+        "quote": 1,
+        "reply": 13,
+        "retweet": 5
+      },
+      "url": "https://x.com/gefei55/status/2131399657632997478"
+    },
+    {
+      "created_at": "2026-12-11T06:48:12.000Z",
+      "id": "2131279866922463685",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 8159,
+        "like": 31,
+        "quote": 0,
+        "reply": 12,
+        "retweet": 0
+      },
+      "url": "https://x.com/gefei55/status/2131279866922463685"
+    },
+    {
       "created_at": "2026-12-10T17:35:22.000Z",
       "id": "2131080345131074024",
       "lang": "zh",
@@ -2758,48 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/gefei55/status/2113308702308749353"
-    },
-    {
-      "created_at": "2026-10-22T16:37:03.000Z",
-      "id": "2113308664329302246",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 144,
-        "like": 0,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/gefei55/status/2113308664329302246"
-    },
-    {
-      "created_at": "2026-10-22T16:36:56.000Z",
-      "id": "2113308632687464660",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 114,
-        "like": 0,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/gefei55/status/2113308632687464660"
-    },
-    {
-      "created_at": "2026-10-22T16:36:46.000Z",
-      "id": "2113308594322170295",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 136,
-        "like": 0,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/gefei55/status/2113308594322170295"
     }
   ],
   "user_id": "362252075"
