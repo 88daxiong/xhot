@@ -2,6 +2,34 @@
   "handle": "cursor_ai",
   "tweets": [
     {
+      "created_at": "2026-12-12T01:24:19.000Z",
+      "id": "2131560749286019114",
+      "lang": "",
+      "metrics": {
+        "bookmark": 6,
+        "impression": 19947,
+        "like": 73,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 2
+      },
+      "url": "https://x.com/build/status/2131560749286019114"
+    },
+    {
+      "created_at": "2026-12-12T01:24:16.000Z",
+      "id": "2131560737151811803",
+      "lang": "",
+      "metrics": {
+        "bookmark": 207,
+        "impression": 223396,
+        "like": 4101,
+        "quote": 45,
+        "reply": 150,
+        "retweet": 137
+      },
+      "url": "https://x.com/build/status/2131560737151811803"
+    },
+    {
       "created_at": "2026-12-09T23:56:43.000Z",
       "id": "2130813926279434263",
       "lang": "",

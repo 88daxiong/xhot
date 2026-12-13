@@ -1,0 +1,78 @@
+{
+  "changelog": [],
+  "date": "2026-12-13",
+  "followers_zh": "涨粉：OpenAI +14665、Sam Altman +9514、Tibo +8708、MrBeast +7376；跌粉：Dr Jordan B Peterson -202、Ryan Holiday -66、Tim Ferriss -27。",
+  "gists": {
+    "2131543156097167558": "Matt Shumer：新的主流玩法是让 Opus 5.5 编排 Astra 6.3 工作智能体。",
+    "2131560737151811803": "Cursor：GPT-6.3 Astra 已在 Grok Build 上线，价格为每百万输入 token 8 美元、每百万输出 token 40 美元。",
+    "2131562604263014586": "Simon Willison 问：年底前三大实验室会停在 Gemini 4 Neon、Claude Fable 5.2 和 GPT-6.3 Astra，还是还会再发一个模型？",
+    "2131563675374743689": "Claude Code 2.1.346 发布：共 83 项 CLI 改动；新增 macOS 沙箱设置，允许沙箱内命令在项目里克隆或创建 Git 仓库；删除后台会话时保留仍被其他会话使用的 worktree。",
+    "2131563954426290339": "Peter Yang：这些生成的游戏 99% 没有变成真正可玩或能留下来的东西；如果真做出了 GTA 7，为什么没人继续投入把它做好、上架 App Store 或 Steam？",
+    "2131564147037114842": "马斯克宣传 Starlink Mini 2：内置电池，让你在任何地方都能用上出色的网络。",
+    "2131569901655429287": "Sam Altman：GPT-5.2 是一年前的今天发布的。",
+    "2131577887836791036": "Matt Shumer 一周花 4500 亿 token 测试 GPT-6.3 Astra：编程、3D 和沟通出色，但作为个人智能体健忘、会过度分享敏感信息、容易偏离目标；最佳用法是让 Opus 5.5 管理 6.3 工作智能体。",
+    "2131578937717539270": "Ethan Mollick：当前模型已能做到的事与经济真正用上这些能力之间的差距，现在至少有十年；即使 AI 今天停止发展，也会有多年的巨大变化。",
+    "2131582821026369825": "Peter Yang 让 Astra 6.3 用 threeJS 和 Blender 复刻 GTA 6 预告片的 4 个场景，指向预告片本身、设为 extra high、给 5 次修改机会，结果还算不错。",
+    "2131609616152957069": "Huberman 说一种听起来很怪的助眠方法对不少人有效：MIT 团队设计的眼罩通过缓慢左右移动刺激眼球帮助入睡，他本人试过，确实有效。",
+    "2131634402371518654": "Tibo：GPT-6.3 Astra 对时间约束反应很好，可以告诉它「快点，我 2 分钟内要」，或「你可以花 20 分钟，不急，我更希望它打磨得很精致」。",
+    "2131686169880809662": "Greg Brockman：软件正变得可随意丢弃，品味正在成为护城河。",
+    "2131739178891366900": "Alex Hormozi：最危险的是极其有动力、下定决心不成功便成仁的人，遇到困难、不便或失败上百次也不改变主意。",
+    "2131744452238794837": "CZ 转发并评论：聪明人！",
+    "2131752049461358815": "Codie Sanchez 引用《撒母耳记上》1:27 宣布女儿出生，说她双手建造的一切都比不上上帝放进她手中的这个孩子。",
+    "2131776958002573772": "Simon Willison 在 ChatGPT iOS 的 Work 模式新会话里让 Astra 6.3 Ultra「尽可能做出最 AI 味的视频」，得到一段糟糕的成品。",
+    "2131778469918875658": "Paul Graham 转发：The Independent 对一名记者在加沙遇难的调查获得英国新闻奖最佳国际新闻奖，评委称其揭露了「指向潜在战争罪的有力证据」。",
+    "2131779058560106932": "Paul Graham 质疑一些男性平时不关心女性面临的问题，却格外执着于其他族裔男性犯下的侵害案，认为他们真正在意的并不是女性。",
+    "2131794295946686700": "Aravind Srinivas 展示在 Perplexity 中由 Fable 5.2 编排 GPT 6.3 Astra 子智能体的实验：不用 Blender 或视频生成模型，只用 Three.js 和 GLSL 着色器在云端 GPU 上渲染北极小镇，配乐用 11labs API。",
+    "2131801986035232839": "Greg Brockman：AI 赋予你力量。",
+    "2131804590106431526": "马斯克建议在为公司或家里买东西前，先让 Grok 调研最合适的产品和价格，称能立刻省下数千美元。",
+    "2131814510151516209": "Tibo：GPT-6.3 Astra 的采用增长速度前所未见；订阅计划上默认档和快速档速度略有下降，正在快速调配算力修复，API 没有问题。",
+    "2131839061862363561": "Huberman 转发并附和一条帖子：是的，比以往任何时候都更是如此。",
+    "2131839966821163019": "Thariq 希望有更多高质量的「短篇」游戏，玩 30 分钟到 1 小时、花 5 美元的那种。",
+    "2131846009944994275": "Perplexity：GPT-6.3 Astra 已在 Perplexity 和 Computer 上线，WANDR 基准得分 84.6%，比 GPT-6.2 Astra 高 6.7 分，每任务成本 3.13 美元，不到一半。",
+    "2131870791688175710": "Sam Altman：6.3 Astra 能构建复杂软件系统、发现新数学、自动化大量繁琐工作、控制机器人，甚至能帮你点一份龙虾沙拉。"
+  },
+  "hide": [
+    "2131839061862363561",
+    "2131801986035232839",
+    "2131744452238794837"
+  ],
+  "highlights": [
+    {
+      "excerpt": "GPT-6.3 Astra from @OpenAIDevs is now generally available in GitHub Copilot. 🚀\n\nIn early testing, GPT-6.3 Astra solved terminal tasks at the same level as or better than GPT-6.2 Astra while using significantly fewer tokens and steps. In code review, it caught nearly twice as many real issues as GPT-6.1 Sol. …",
+      "excerpt_zh": "来自 @OpenAIDevs 的 GPT-6.3 Astra 现已在 GitHub Copilot 全面上线。🚀\n\n在早期测试中，GPT-6.3 Astra 解决终端任务的水平与 GPT-6.2 Astra 持平或更好，同时使用的 token 和步骤明显更少。在代码审查中，它发现的真实问题接近 GPT-6.1 Sol 的两倍。 …",
+      "handle": "github",
+      "likes": 618,
+      "name": "GitHub",
+      "post_id": "2131552150849536035",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "GitHub Copilot 全面上线 GPT-6.3 Astra：早期测试中，它在智能体编码的终端任务上持平或优于 GPT-6.2 Astra，token 和步骤明显更少；代码审查发现的真实问题接近 GPT-6.1 Sol 的两倍。",
+      "url": "https://x.com/github/status/2131552150849536035"
+    },
+    {
+      "excerpt": "🚨注意注意！Codex 中用 GPT-6.3 Astra，这段配置一定要赶紧加上！节省 90% Token！\n\n如果你正在用 GPT-6.3 Astra，建议立刻把下面这段配置放进项目根目录的 `AGENTS.md`。\n\n核心思路就一句话：别让一个足够强大的模型，还要依赖一大堆没必要的工具才能完成任务！\n\n很多人使用",
+      "handle": "goan999999",
+      "likes": 263,
+      "name": "govin.eth | G哥",
+      "post_id": "2131634452237615113",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "方法/提示词：在 Codex 中使用 GPT-6.3 Astra 时，把一段配置放进项目根目录的 AGENTS.md，声称可节省 90% Token；思路是别让足够强大的模型依赖一大堆没必要的工具。",
+      "url": "https://x.com/goan999999/status/2131634452237615113"
+    }
+  ],
+  "pin": [
+    "2131552150849536035",
+    "2131634452237615113"
+  ],
+  "summary_zh": [
+    "Claude Code 发布 2.1.346：83 项 CLI 改动，新增 macOS 沙箱设置，允许沙箱内命令在项目里克隆或创建 Git 仓库。",
+    "G哥建议在 Codex 用 GPT-6.3 Astra 时把一段配置写进 AGENTS.md，声称可节省 90% Token。",
+    "GPT-6.3 Astra 全面上线 GitHub Copilot，终端任务持平或优于 GPT-6.2 Astra，token 和步骤明显更少。"
+  ],
+  "topics_zh": "话题：Codex +29.8%，Opus 5.5 +15.5%，monk mode·dopamine detox +3.2%；Claude Code -28.4%，智能体 Agent -28.6%，Dan Koe -72.5%。"
+}

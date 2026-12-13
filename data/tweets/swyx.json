@@ -2,6 +2,62 @@
   "handle": "swyx",
   "tweets": [
     {
+      "created_at": "2026-12-12T23:47:08.000Z",
+      "id": "2131898680370516135",
+      "lang": "zxx",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 586,
+        "like": 1,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/swyx/status/2131898680370516135"
+    },
+    {
+      "created_at": "2026-12-12T20:49:02.000Z",
+      "id": "2131853860335694292",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 1465,
+        "like": 2,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 0
+      },
+      "url": "https://x.com/swyx/status/2131853860335694292"
+    },
+    {
+      "created_at": "2026-12-12T07:59:00.000Z",
+      "id": "2131660072971342019",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 128,
+        "impression": 6838,
+        "like": 71,
+        "quote": 0,
+        "reply": 28,
+        "retweet": 4
+      },
+      "url": "https://x.com/swyx/status/2131660072971342019"
+    },
+    {
+      "created_at": "2026-12-12T05:23:48.000Z",
+      "id": "2131621015105294557",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2304,
+        "like": 3,
+        "quote": 2,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/swyx/status/2131621015105294557"
+    },
+    {
       "created_at": "2026-12-11T23:47:17.000Z",
       "id": "2131536328760393744",
       "lang": "",
@@ -2744,62 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/swyx/status/2118401389655417334"
-    },
-    {
-      "created_at": "2026-11-05T17:53:30.000Z",
-      "id": "2118401333317484934",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 159,
-        "like": 0,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/swyx/status/2118401333317484934"
-    },
-    {
-      "created_at": "2026-11-05T17:53:01.000Z",
-      "id": "2118401212034978166",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 163,
-        "like": 0,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/swyx/status/2118401212034978166"
-    },
-    {
-      "created_at": "2026-11-05T17:52:27.000Z",
-      "id": "2118401069697134954",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 1,
-        "impression": 376,
-        "like": 2,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/swyx/status/2118401069697134954"
-    },
-    {
-      "created_at": "2026-11-05T17:51:15.000Z",
-      "id": "2118400768957202439",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 3,
-        "impression": 3978,
-        "like": 50,
-        "quote": 1,
-        "reply": 83,
-        "retweet": 0
-      },
-      "url": "https://x.com/swyx/status/2118400768957202439"
     }
   ],
   "user_id": "33521530"
