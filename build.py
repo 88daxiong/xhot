@@ -880,7 +880,7 @@ def build_weapons() -> str:
 
     for i, pr in enumerate(PROMPTS_V):
         tid = f"tpl-pv-{i}"
-        scene = pr.get("scene") or "workflow_sop"
+        scene = "thinking_frame" if pr.get("scene") == "thinking" else (pr.get("scene") or "workflow_sop")
         q = f"{pr.get('title','')} {pr.get('mechanism','')} {pr.get('trigger','')} {pr.get('body','')[:200]}".lower()
         meta_notes = ""
         if pr.get("trigger"):
@@ -909,7 +909,7 @@ def build_weapons() -> str:
         '<button type="button" class="chip" data-tag="coding_audit" data-for-tab="verified candidate">编码审计</button>'
         '<button type="button" class="chip" data-tag="agent_system" data-for-tab="verified candidate">系统提示</button>'
         '<button type="button" class="chip" data-tag="workflow_sop" data-for-tab="verified candidate">工作流 SOP</button>'
-        '<button type="button" class="chip" data-tag="thinking" data-for-tab="verified candidate">思考框架</button>'
+        '<button type="button" class="chip" data-tag="thinking_frame" data-for-tab="verified candidate">思考框架</button>'
     )
 
     body = (
