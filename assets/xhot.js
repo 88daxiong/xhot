@@ -554,7 +554,7 @@
               +'<p class="lr-desc">'+esc(pr.mechanism||'')+'</p>'
               +(pr.trigger?'<p class="lr-sub">何时用：'+esc(pr.trigger)+'</p>':'')+'</div>'
               +'<div class="lr-act">'+srcBtn
-              +'<button type="button" class="btn" data-read-id="'+tid+'" data-read-title="'+esc(pr.display_title||pr.title||'')+'">阅读全文</button>'
+              +'<button type="button" class="btn" data-read-id="'+tid+'" data-read-slug="'+esc(pr.id||('prompt-c-'+i))+'" data-read-stage="'+esc(pr.scene_label||pr.scene||'候选规范')+'" data-read-title="'+esc(pr.display_title||pr.title||'')+'">使用 / 阅读</button>'
               +'<button type="button" class="btn accent" data-copy-id="'+tid+'">复制</button></div>'
               +'<template id="'+tid+'"><pre class="excerpt code">'+esc(pr.body||'')+'</pre></template></div>';
           }).join('');

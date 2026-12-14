@@ -792,7 +792,7 @@ def build_home() -> str:
             f'<p class="rail-desc">{esc(sk["when"])}</p>'
             f'<template id="{tid}"><pre class="excerpt code">{esc(sk["body"])}</pre></template>'
             f'<div class="rail-act">'
-            f'<button type="button" class="btn sm" data-read-id="{tid}" data-read-slug="{esc(sk["id"])}" data-read-title="{esc(sk["title"])}">使用 / 阅读</button>'
+            f'<button type="button" class="btn sm" data-read-id="{tid}" data-read-slug="{esc(sk["id"])}" data-read-stage="{esc(_classify_skill_stage(sk))}" data-read-title="{esc(sk["title"])}">使用 / 阅读</button>'
             f'<button type="button" class="btn accent sm" data-copy-id="{tid}">复制 SKILL.md</button></div></div>'
         )
 
@@ -835,21 +835,24 @@ def build_home() -> str:
     return page_shell(f"XHOT · 观点与工具雷达 ({SITE_DATE})", body, "home", pref="")
 
 
+def _classify_skill_stage(sk: dict) -> str:
+    _probe = f"{sk.get('id','')} {sk.get('title','')}".lower()
+    if any(k in _probe for k in ("clarif", "brain", "plan", "spec", "prd", "leader", "hv", "mattpocock", "需求", "规划", "澄清", "任务书", "研究")):
+        return "需求澄清与规划"
+    if any(k in _probe for k in ("memory", "context", "handoff", "icm", "rag", "recall", "记忆", "上下文", "交接")):
+        return "记忆与上下文"
+    if any(k in _probe for k in ("review", "policy", "eval", "cite", "audit", "guard", "debug", "verify", "tdd", "审查", "门禁", "评测", "校验", "调试")):
+        return "代码审查与门禁"
+    return "编码实现"
+
+
 def build_weapons() -> str:
     rows = []
     full_cnt = sum(1 for s in SKILLS if s["is_full"])
 
     for i, sk in enumerate(SKILLS):
         tid = f"tpl-sk-{i}"
-        _probe = f"{sk.get('id','')} {sk.get('title','')}".lower()
-        if any(k in _probe for k in ("clarif", "brain", "plan", "spec", "prd", "leader", "hv", "mattpocock", "需求", "规划", "澄清", "任务书", "研究")):
-            sk_stage = "需求澄清与规划"
-        elif any(k in _probe for k in ("memory", "context", "handoff", "icm", "rag", "recall", "记忆", "上下文", "交接")):
-            sk_stage = "记忆与上下文"
-        elif any(k in _probe for k in ("review", "policy", "eval", "cite", "audit", "guard", "debug", "verify", "tdd", "审查", "门禁", "评测", "校验", "调试")):
-            sk_stage = "代码审查与门禁"
-        else:
-            sk_stage = "编码实现"
+        sk_stage = _classify_skill_stage(sk)
         q = f"{sk['title']} {sk['id']} {sk['when']} {sk['body'][:300]}".lower()
         size_lbl = f"{sk['lines']} 行 · {sk['chars']/1000:.1f}k 字" if sk["chars"] >= 1000 else f"{sk['lines']} 行 · 极简规则"
         repo_btn = (
@@ -897,7 +900,7 @@ def build_weapons() -> str:
             f'<p class="lr-desc">{esc(pr.get("mechanism",""))}</p>'
             + (f'<p class="lr-sub">何时用：{esc(pr.get("trigger",""))}</p>' if pr.get("trigger") else "")
             + f'</div><div class="lr-act">'
-            f'<button type="button" class="btn" data-read-id="{tid}" data-read-title="{esc(pr.get("title",""))}">阅读全文</button>'
+            f'<button type="button" class="btn" data-read-id="{tid}" data-read-slug="{esc(pr.get("id") or f"prompt-v-{i}")}" data-read-stage="{esc(SCENE_LABEL.get(scene, scene))}" data-read-title="{esc(pr.get("title",""))}">使用 / 阅读</button>'
             f'<button type="button" class="btn accent" data-copy-id="{tid}">复制</button></div>'
             f'<template id="{tid}">{meta_notes}<pre class="excerpt code">{esc(pr.get("body",""))}</pre></template></div>'
         )
@@ -912,6 +915,7 @@ def build_weapons() -> str:
         '<button type="button" class="chip" data-tag="agent_system" data-for-tab="verified candidate">系统提示</button>'
         '<button type="button" class="chip" data-tag="workflow_sop" data-for-tab="verified candidate">工作流 SOP</button>'
         '<button type="button" class="chip" data-tag="thinking_frame" data-for-tab="verified candidate">思考框架</button>'
+        '<button type="button" class="chip" data-tag="info_distill" data-for-tab="verified candidate">信息提炼</button>'
     )
 
     body = (
