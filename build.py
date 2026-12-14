@@ -445,7 +445,9 @@ for _wf in sorted(glob.glob(str(ROOT / "data/weekly/*.json"))):
         if not _buls:
             continue
         _acc = ACCS.get(_u.lower()) or {}
-        _dom = "company" if _acc.get("is_company") else (_acc.get("domain") or "ai")
+        _doms = _acc.get("domains") or []
+        _grps = _acc.get("groups") or []
+        _dom = "company" if "官方机构" in _grps else (_doms[0] if _doms else "ai")
         if _dom not in _groups:
             _dom = "ai"
         _groups[_dom].append((_u.lower(), _acc.get("name") or _u, _buls))
