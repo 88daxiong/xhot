@@ -1,15 +1,26 @@
 #!/usr/bin/env python3
-"""v15 公开数据导出：python3 export_data.py [data]
-与 v14 的区别：**不导出任何推文全文**。tweets/<handle>.json 只含 id / created_at / lang / 指标 / url；
-daily/*.json 去掉 text_orig、text_orig_zh（只保留 excerpt、excerpt_zh、text_zh、gists、summary_zh 等 编辑撰写的字段）；weekly/*.json 原样复制。
-不导出 raw/、xhot.db 或任何密钥。导出后自检：任何 JSON 里出现 text / text_orig* 键或超过 400 字的字符串即报错退出（防止全文泄漏）。"""
-import os,sys,json,sqlite3,glob,shutil
+"""公开数据导出：python3 src/export_data.py [data目录]
+
+写出 build.py 需要的 data/tweets（含 bookmark / impression）、accounts.json、followers_history.json。
+不导出任何推文全文。daily/weekly 默认保留仓库里已有文件，不会因 src/ 下没有副本而被删光。
+
+默认输出目录：仓库根 data/（可用参数覆盖）。
+数据库：$XHOT_DB 或 src/xhot.db。
+"""
+import os,sys,json,sqlite3,glob
 D=os.path.dirname(os.path.abspath(__file__))
-OUT=sys.argv[1] if len(sys.argv)>1 else 'data'
-db=sqlite3.connect(os.environ.get('XHOT_DB') or os.path.join(D,'xhot.db')); W=json.load(open(os.path.join(D,'watchlist.json'),encoding='utf-8'))
+ROOT=os.path.dirname(D)
+OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(ROOT,'data')
+db_path=os.environ.get('XHOT_DB') or os.path.join(D,'xhot.db')
+if not os.path.exists(db_path):
+    alt='/workspace/xhot/xhot.db'
+    if os.path.exists(alt): db_path=alt
+    else: raise SystemExit('ABORT: 找不到 xhot.db（试过 %s）' % db_path)
+db=sqlite3.connect(db_path)
+W=json.load(open(os.path.join(D,'watchlist.json'),encoding='utf-8'))
 STRIP={'text_orig','text_orig_zh','text'}
 def dump(p,o):
-    os.makedirs(os.path.dirname(p),exist_ok=True)
+    os.makedirs(os.path.dirname(p) or '.',exist_ok=True)
     s=json.dumps(o,ensure_ascii=False,indent=2,sort_keys=True)+'\n'
     if not os.path.exists(p) or open(p,encoding='utf-8').read()!=s: open(p,'w',encoding='utf-8').write(s)
 ids={u:i for u,i in db.execute('select username,user_id from followers')}
@@ -44,33 +55,40 @@ def scrub(o):
     if isinstance(o,list): return [scrub(x) for x in o]
     return o
 for sub in ('daily','weekly'):
-    src=glob.glob(os.path.join(D,sub,'*.json')); keep={os.path.basename(f) for f in src}
-    for fp in src: dump(os.path.join(OUT,sub,os.path.basename(fp)),scrub(json.load(open(fp,encoding='utf-8'))))
-    for old in glob.glob(os.path.join(OUT,sub,'*.json')):
-        if os.path.basename(old) not in keep: os.remove(old)
-open(os.path.join(OUT,'README.md'),'w',encoding='utf-8').write('''# XHOT 数据备份（v15：仅 ID 与指标）
+    src_files=glob.glob(os.path.join(D,sub,'*.json'))
+    if src_files:
+        keep={os.path.basename(f) for f in src_files}
+        for fp in src_files:
+            dump(os.path.join(OUT,sub,os.path.basename(fp)),scrub(json.load(open(fp,encoding='utf-8'))))
+        for old in glob.glob(os.path.join(OUT,sub,'*.json')):
+            if os.path.basename(old) not in keep: os.remove(old)
+    else:
+        existing=glob.glob(os.path.join(OUT,sub,'*.json'))
+        print('keep existing %s: %d (src/%s 无副本，跳过覆盖/删除)' % (sub, len(existing), sub))
+open(os.path.join(OUT,'README.md'),'w',encoding='utf-8').write('''# XHOT 数据备份（仅 ID 与指标）
 
-由 `export_data.py` 导出，每天刷新时更新。JSON 键排序固定、缩进 2。**本目录不含任何推文全文**；推文内容请点链接回 X 查看。
+由 src/export_data.py 导出，每天刷新时更新。JSON 键排序固定、缩进 2。本目录不含任何推文全文；推文内容请点链接回 X 查看。
 
-- `accounts.json`：关注列表里的每个账号（handle、user_id、名字、领域/分组、是否中文号、最新粉丝数）。
-- `followers_history.json`：每个账号的粉丝时间序列（北京时间 `YYYYMMDD_HHMMSS`）。
-- `tweets/<handle>.json`：该账号本地存储的原创推文的 **id、created_at、lang、指标（点赞/转推/回复/引用/曝光/收藏）、url**，不含正文。
-- `daily/YYYY-MM-DD.json`：每日要点（三句话、必读重点的中文概括与短摘录、一句话要点、话题/粉丝变化、更新日志）。
-- `weekly/YYYY-Www.json`：每周 Top 人物的「本周要点」。
+- accounts.json：关注列表账号元数据
+- followers_history.json：粉丝时间序列
+- tweets/<handle>.json：id、created_at、lang、指标（含 bookmark/impression）、url
+- daily/ 与 weekly/：编辑撰写的日/周要点（本脚本在 src 无副本时保留仓库现有文件）
 
 数据来源：X API。只做备份和展示，版权归原作者。
 ''')
-# 自检：不得出现全文
 bad=[]
 for f in glob.glob(os.path.join(OUT,'**','*.json'),recursive=True):
     def walk(o,p=''):
         if isinstance(o,dict):
             for k,v in o.items():
-                if k in STRIP: bad.append(f'{f}: key {k}')
+                if k in STRIP: bad.append('%s: key %s' % (f,k))
                 walk(v,p+'/'+k)
         elif isinstance(o,list):
             for x in o: walk(x,p)
-        elif isinstance(o,str) and len(o)>400: bad.append(f'{f}: long string at {p} ({len(o)})')
+        elif isinstance(o,str) and len(o)>400: bad.append('%s: long string at %s (%d)' % (f,p,len(o)))
     walk(json.load(open(f,encoding='utf-8')))
-if bad: print('FAIL 全文泄漏检查：'); print('\n'.join(bad[:10])); sys.exit(1)
-print('accounts',len(acc),'tweets(ids+metrics only)',n,'| 全文泄漏检查 OK')
+if bad:
+    print('FAIL 全文泄漏检查：')
+    print('\n'.join(bad[:10]))
+    sys.exit(1)
+print('accounts',len(acc),'tweets(ids+metrics only)',n,'| out',OUT,'| db',db_path,'| 全文泄漏检查 OK')

@@ -91,7 +91,24 @@ XHOT_TEXT_MODE=hot_full python3 src/x_fetch.py && python3 build.py
 ```
 可选环境变量：`XHOT_DAILY_GENERAL_TOP`（默认 `5`）、`XHOT_DAILY_AGENT_TOP`（默认 `10`）。
 
-### 3. 本地预览与发布到 GitHub Pages
+
+### 4. 采集后写出 feed / 指标 / entities（新站数据链路）
+```bash
+# 1) 本地库写出首页观点流分片（需 xhot.db，含正文摘录）
+XHOT_DB=/path/to/xhot.db python3 src/write_feed.py
+
+# 2) 导出公开指标（bookmark / impression 等）到 data/tweets/
+XHOT_DB=/path/to/xhot.db python3 src/export_data.py
+
+# 3) 安全合并当日 signals / 本周 week_bullets（默认 dry-run，确认后加 --write）
+python3 src/update_entities.py --from-daily --from-weekly --write
+
+# 4) 构建新站（唯一 HTML 入口）
+python3 build.py
+```
+`update_entities.py` 带数量护栏：people / repos / prompts / topics 只增不减；已有 `why_it_matters` 默认保留。旧的 `generate_v15` / `light_run` 发布链路已停用，不可再覆盖本仓库页面。
+
+### 5. 本地预览与发布到 GitHub Pages
 ```bash
 # 本地预览
 python3 -m http.server 8080
