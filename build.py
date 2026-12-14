@@ -420,6 +420,62 @@ for pr in CANDIDATES_V3:
     if pr.get("id"):
         PROMPT_LOOKUP[str(pr["id"])] = {"title": pr.get("display_title", pr.get("title", "")), "body": pr.get("body", "")}
 
+
+# Auto-generate structured weekly reports for data/weekly/*.json weeks without a hand-written report
+_WEEKLY_DOM_ORDER = [
+    ("company", "顶级公司与官方动态"),
+    ("ai", "AI 工程、模型与研究"),
+    ("money", "创业、产品与商业化"),
+    ("growth", "个人成长与思考方法"),
+]
+for _wf in sorted(glob.glob(str(ROOT / "data/weekly/*.json"))):
+    _wd = load_json(os.path.relpath(_wf, ROOT), {})
+    _wslug = str(_wd.get("week") or Path(_wf).stem).strip()
+    if not _wslug:
+        continue
+    _target = ROOT / "deep/reports" / _wslug / "index.html"
+    if _target.exists() and "data-auto-weekly" not in _target.read_text(encoding="utf-8", errors="ignore"):
+        continue
+    _ppl = _wd.get("people") or {}
+    if not isinstance(_ppl, dict) or not _ppl:
+        continue
+    _groups = {k: [] for k, _ in _WEEKLY_DOM_ORDER}
+    for _u, _info in sorted(_ppl.items()):
+        _buls = _info.get("bullets") if isinstance(_info, dict) else []
+        if not _buls:
+            continue
+        _acc = ACCS.get(_u.lower()) or {}
+        _dom = "company" if _acc.get("is_company") else (_acc.get("domain") or "ai")
+        if _dom not in _groups:
+            _dom = "ai"
+        _groups[_dom].append((_u.lower(), _acc.get("name") or _u, _buls))
+    _secs = []
+    _top_names = []
+    for _dk, _dlbl in _WEEKLY_DOM_ORDER:
+        _items = _groups[_dk]
+        if not _items:
+            continue
+        _lis = []
+        for _u, _nm, _buls in _items:
+            if len(_top_names) < 6:
+                _top_names.append(_nm)
+            _p_link = f'<a href="../../../p/{esc(_u)}.html"><strong>{esc(_nm)}</strong></a> (<code>@{esc(_u)}</code>)' if _u in ACCS else f'<strong>{esc(_nm)}</strong> (<code>@{esc(_u)}</code>)'
+            _btxt = "；".join(esc(str(b).strip().rstrip("。")) for b in _buls if str(b).strip())
+            _lis.append(f"<li>{_p_link}：{_btxt}。</li>")
+        _secs.append(f"<h2>{esc(_dlbl)}（{len(_items)} 位）</h2><ul>{''.join(_lis)}</ul>")
+    _lead = f"本期汇总 {_wslug} 最活跃的 {len(_ppl)} 位核心信源（含 {'、'.join(_top_names[:5])} 等）在一周内的关键观点与产品动态，按领域归类并可直达人物主页查阅原帖。"
+    _raw_doc = (
+        f"<!doctype html><html><head><title>{esc(_wslug)} 核心人物周报 · XHOT</title></head><body>"
+        f'<article class="prose" data-v2-prose data-auto-weekly="1">'
+        f"<h1>{esc(_wslug)} 核心人物周报：本周 {len(_ppl)} 位高频信源要点</h1>"
+        f'<p class="meta">weekly_digest · {esc(_wslug)} · 覆盖 {len(_ppl)} 位核心人物</p>'
+        f'<p class="lede">{esc(_lead)}</p>'
+        f'{"".join(_secs)}'
+        f"</article></body></html>"
+    )
+    _target.parent.mkdir(parents=True, exist_ok=True)
+    _target.write_text(_raw_doc, encoding="utf-8")
+
 # Discover Deep Reports (extract desc strictly from article body, never from header/nav chrome)
 REPORTS = []
 for rf in sorted(glob.glob(str(ROOT / "deep/reports/*/index.html")), reverse=True):
@@ -1227,7 +1283,7 @@ def split_report_paragraphs(inner: str) -> str:
     return "".join(parts)
 
 
-def rewrap_article_html(path: Path, active: str, pref: str, back_href: str, back_label: str):
+def rewrap_article_html(path: Path, active: str, pref: str, back_href: str, back_label: str, prev_item=None, next_item=None):
     raw = path.read_text(encoding="utf-8", errors="ignore")
     m_t = re.search(r"<title>(.*?)</title>", raw, re.S)
     title = re.sub(r"<[^>]+>", "", m_t.group(1)).strip() if m_t else path.stem
@@ -1273,10 +1329,18 @@ def rewrap_article_html(path: Path, active: str, pref: str, back_href: str, back
             prompt_snippet = f"请参考「{title.split('·')[0].strip()}」的工程模式改造当前模块：\n{steal_txt}\n约束：先给出最小只读验证命令，再修改文件。"
             anat_bar = f'<div class="anat-act"><button type="button" class="btn accent" data-copy="{esc(prompt_snippet)}">复制偷师规则为 Prompt</button><a class="btn" href="../prompts/index.html">去武器库挂载 Skill →</a></div>'
 
+    chain_parts = []
+    if prev_item:
+        chain_parts.append(f'<a class="btn" href="{esc(prev_item[0])}">← 上一篇：{esc(prev_item[1][:22])}</a>')
+    chain_parts.append(f'<a class="btn subtle" href="{esc(back_href)}">{esc(back_label)}</a>')
+    if next_item:
+        chain_parts.append(f'<a class="btn accent" href="{esc(next_item[0])}">下一篇：{esc(next_item[1][:22])} →</a>')
+    chain_html = f'<nav class="chain-nav" aria-label="上下篇导航">{"".join(chain_parts)}</nav>' if (prev_item or next_item) else ""
+    auto_attr = ' data-auto-weekly="1"' if 'data-auto-weekly="1"' in raw else ""
     body = (
         f'<div class="prose-wrap"><div class="prose-back"><a class="btn" href="{esc(back_href)}">← {esc(back_label)}</a></div>'
         f'{toc_html}{anat_bar}'
-        f'<article class="prose" data-v2-prose>{inner.strip()}</article></div>'
+        f'<article class="prose" data-v2-prose{auto_attr}>{inner.strip()}</article>{chain_html}</div>'
     )
     path.write_text(page_shell(title, body, active, pref=pref), encoding="utf-8")
 
@@ -1519,17 +1583,18 @@ def main():
         write_file(rel, build_person_page(u))
         pub_files.append(rel)
 
-    for r in REPORTS:
-        rewrap_article_html(r["path"], active="deep", pref="../../../", back_href="../../index.html", back_label="返回深解")
+    for idx_r, r in enumerate(REPORTS):
+        prev_r = (f"../{REPORTS[idx_r - 1]['slug']}/index.html", REPORTS[idx_r - 1]["title"]) if idx_r > 0 else None
+        next_r = (f"../{REPORTS[idx_r + 1]['slug']}/index.html", REPORTS[idx_r + 1]["title"]) if idx_r + 1 < len(REPORTS) else None
+        rewrap_article_html(r["path"], active="deep", pref="../../../", back_href="../../index.html", back_label="返回深解", prev_item=prev_r, next_item=next_r)
         pub_files.append(os.path.relpath(r["path"], ROOT))
-    ana_cnt = 0
-    for af in sorted(glob.glob(str(ROOT / "anatomy/*.html"))):
-        p = Path(af)
-        if p.name == "index.html":
-            continue
-        rewrap_article_html(p, active="radar", pref="../", back_href="../radar/index.html", back_label="返回开源雷达")
+    ana_files = [Path(af) for af in sorted(glob.glob(str(ROOT / "anatomy/*.html"))) if Path(af).name != "index.html"]
+    ana_cnt = len(ana_files)
+    for idx_a, p in enumerate(ana_files):
+        prev_a = (ana_files[idx_a - 1].name, ana_files[idx_a - 1].stem) if idx_a > 0 else None
+        next_a = (ana_files[idx_a + 1].name, ana_files[idx_a + 1].stem) if idx_a + 1 < ana_cnt else None
+        rewrap_article_html(p, active="radar", pref="../", back_href="../radar/index.html", back_label="返回开源雷达", prev_item=prev_a, next_item=next_a)
         pub_files.append(os.path.relpath(p, ROOT))
-        ana_cnt += 1
 
     sidx = build_search_index()
     write_file("assets/search_v2.json", json.dumps(sidx, ensure_ascii=False, separators=(",", ":")))
@@ -1538,7 +1603,7 @@ def main():
     sz = {k: round((ROOT / k).stat().st_size / 1024, 1) for k in ("index.html", "prompts/index.html", "radar/index.html", "deep/index.html", "history/index.html")}
     print(
         f"Built XHOT v5.2 successfully! CSS ext={len(CSS_MIN)}B (v={CSS_HASH}) | JS v={JS_HASH} | "
-        f"pages={len(pub_files)} | history={len(DAILIES)}d/{hist_months}m/{hist_hl}hl | sizes_KB={sz}"
+        f"pages={len(pub_files)} | reports={len(REPORTS)} | anatomy={ana_cnt} | history={len(DAILIES)}d/{hist_months}m/{hist_hl}hl | sizes_KB={sz}"
     )
 
 
