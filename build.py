@@ -18,7 +18,9 @@ ROOT = Path(__file__).resolve().parent
 
 
 def esc(s) -> str:
-    return _h.escape(str(s or ""), quote=True)
+    txt = re.sub(r"(?<=\s)\(\s*\)", "", str(s or ""))
+    txt = re.sub(r"  +", " ", txt)
+    return _h.escape(txt, quote=True)
 
 
 def safe_url(u: str) -> str:
@@ -493,7 +495,7 @@ def page_shell(title: str, body: str, active: str, pref: str = "", desc: str = "
         f'<meta charset="utf-8">'
         f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
         f'<meta name="color-scheme" content="light dark">'
-        f'<meta name="description" content="{esc(desc or "XHOT · 大佬观点、Agent Skills 与热门开源雷达")}">'
+        f'<meta name="description" content="{esc(desc or "XHOT · 大佬观点、Agent Skills 与开源雷达")}">'
         f'<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E">'
         f"<title>{esc(title)}</title>"
         f"<script>{PREPAINT_JS}</script>"
@@ -790,13 +792,13 @@ def build_home() -> str:
             f'<p class="rail-desc">{esc(sk["when"])}</p>'
             f'<template id="{tid}"><pre class="excerpt code">{esc(sk["body"])}</pre></template>'
             f'<div class="rail-act">'
-            f'<button type="button" class="btn sm" data-read-id="{tid}" data-read-title="{esc(sk["title"])}">阅读</button>'
+            f'<button type="button" class="btn sm" data-read-id="{tid}" data-read-slug="{esc(sk["id"])}" data-read-title="{esc(sk["title"])}">使用 / 阅读</button>'
             f'<button type="button" class="btn accent sm" data-copy-id="{tid}">复制 SKILL.md</button></div></div>'
         )
 
     body = (
         f'<div class="page-head"><div><h1 class="page-title">今日情报</h1>'
-        f'<p class="page-desc">大佬与顶级公司精选观点、高收藏率信号、热门开源与工程级 Skill。</p></div>'
+        f'<p class="page-desc">大佬与顶级公司精选观点、高收藏率信号、开源雷达与工程级 Skill。</p></div>'
         f'<span class="meta-pill">更新于 {esc(SITE_DATE)} · {len(ACCS)} 位信源</span></div>'
 
         f'<div class="home-grid">'
@@ -823,7 +825,7 @@ def build_home() -> str:
         f"</div>"
         f'<aside class="side-rail" id="homeRail" aria-label="开源与 Skill 速查">'
         f'<section class="rail-box" id="railOss">'
-        f'<h2 class="sec-label"><span>热门开源</span><a href="radar/index.html">全部 {len(repos)} →</a></h2>'
+        f'<h2 class="sec-label"><span>开源雷达</span><a href="radar/index.html">全部 {len(repos)} →</a></h2>'
         f'<div class="rail-list">{"".join(oss_items)}</div></section>'
         f'<section class="rail-box" id="railSkills">'
         f'<h2 class="sec-label"><span>工程级 Skill</span><a href="prompts/index.html">全部 {len(SKILLS)} →</a></h2>'
@@ -1145,6 +1147,7 @@ def build_people_index() -> str:
         f'<div class="list-sheet">{people_cards_html("../")}</div>'
         f'<div class="empty" data-empty hidden>没有匹配的人物。</div></div>'
     )
+    body = '<div class="prose-back"><a class="btn" href="../deep/index.html">← 返回深解</a></div>' + body
     return page_shell("人物与公司雷达 · XHOT", body, "deep", pref="../")
 
 
@@ -1193,7 +1196,7 @@ def build_person_page(u: str) -> str:
         f'<div class="actions">{dom_badges(doms, is_co)}'
         f'<a class="btn" href="https://x.com/{esc(acc.get("handle", u))}" target="_blank" rel="noopener noreferrer">X 主页 ↗</a></div></div>'
         f"{b_html}"
-        f'<h2 class="sec-label"><span>近 30 天站内观点流（共 {len(posts)} 条）</span><a href="../index.html">← 返回首页</a></h2>'
+        f'<h2 class="sec-label"><span>近 30 天站内观点流（共 {len(posts)} 条）</span><a class="btn" href="../people/index.html">← 返回人物与公司</a></h2>'
         f'<div class="sheet">{"".join(p_rows)}</div>'
     )
     return page_shell(f"{acc.get('name', u)} (@{acc.get('handle', u)}) · XHOT", body, "deep", pref="../")
@@ -1295,13 +1298,14 @@ def build_anatomy_index() -> str:
         f'<span class="meta-pill">共 {len(rows)} 篇剖析</span></div>'
         f'<div class="list-sheet">{"".join(rows)}</div>'
     )
+    body = '<div class="prose-back"><a class="btn" href="../radar/index.html">← 返回开源雷达</a></div>' + body
     return page_shell("源码剖析目录 · 开源雷达 · XHOT", body, "radar", pref="../")
 
 
 def build_about() -> str:
     body = (
         f'<div class="page-head"><div><h1 class="page-title">关于 XHOT</h1>'
-        f'<p class="page-desc">纯静态开源情报与工具站：汇聚 X 核心大佬与顶级公司观点、Agent Skills、Prompt 规范与热门开源项目。</p></div></div>'
+        f'<p class="page-desc">纯静态开源情报与工具站：汇聚 X 核心大佬与顶级公司观点、Agent Skills、Prompt 规范与开源雷达项目。</p></div></div>'
         f'<div class="sheet">'
         f'<section class="feed-row"><h2 class="topic-title">信噪比与语言原则</h2>'
         f'<p class="kv-note">以收藏数与收藏率（bookmarks / impressions）过滤廉价点赞噪音；英文原帖始终保留英文原文，仅在存在真实译文时提供切换。深解、议题交锋、关联规格与人物动态均优先在站内完整阅读。</p></section>'
@@ -1309,6 +1313,7 @@ def build_about() -> str:
         f'<p class="kv-note">普通动态展示短摘录与要点；每日双维精选（通用高热 Top 3～5、Agent/AI 高热 Top 5～10，单作者每日限 2 条）在本地收录全文与段落双语精读（付费外链仅保留 X 原文），原文版权归原作者所有。如需撤下内容，请提交 GitHub Issue。</p></section>'
         f"</div>"
     )
+    body = '<div class="prose-back"><a class="btn" href="index.html">← 返回首页</a></div>' + body
     return page_shell("关于 · XHOT", body, "home", pref="")
 
 
