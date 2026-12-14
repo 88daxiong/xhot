@@ -106,9 +106,10 @@ def merge_signals(ent: dict, daily: dict, force_text: bool) -> tuple[int, int]:
             updated += 1
         new_sigs.append(
             {
-                "id": sid,
+                "id": (prev or {}).get("id") or sid,
                 "date": day,
-                "slot": slot_of(h.get("tags"), conclusion),
+                # 同一 URL 已有人工 slot（engineering / prompt / macro 等）时保留，不重新猜测
+                "slot": (prev or {}).get("slot") or slot_of(h.get("tags"), conclusion),
                 "conclusion": conclusion or (prev or {}).get("conclusion") or "",
                 "why_it_matters": why,
                 "url": url,
@@ -180,6 +181,71 @@ def apply_topics_patch(ent: dict, patch_path: Path, force_text: bool) -> int:
     return n
 
 
+
+def merge_repos(ent: dict, repos_path: Path, force_text: bool) -> tuple[int, int]:
+    """开源雷达：按 id（owner/repo，忽略大小写）合并。只新增或补字段，绝不删除已有 repos。
+    已有的 diff_one_liner / tags / anatomy_url 默认保留；解剖链接只在 anatomy/<stem>.html 真实存在时才写入。"""
+    incoming = load_json(repos_path, None)
+    if isinstance(incoming, dict):
+        incoming = incoming.get("repos")
+    if not isinstance(incoming, list):
+        raise SystemExit("ABORT: repos 文件必须是数组或 {\"repos\": [...]}")
+    repos = ent.setdefault("repos", [])
+    by_id = {str(r.get("id") or "").lower(): r for r in repos}
+    added = updated = 0
+    for item in incoming:
+        if not isinstance(item, dict):
+            continue
+        rid = str(item.get("id") or item.get("name") or "").strip()
+        if "/" not in rid:
+            print("skip repo without owner/name:", rid)
+            continue
+        key = rid.lower()
+        anatomy_url = str(item.get("anatomy_url") or "").strip()
+        if anatomy_url:
+            rel = anatomy_url.lstrip("/")
+            if not (ROOT / rel).is_file():
+                print("drop anatomy_url (file missing):", anatomy_url)
+                anatomy_url = ""
+        cur = by_id.get(key)
+        if cur is None:
+            new = {
+                "id": rid,
+                "name": str(item.get("name") or rid),
+                "has_anatomy": bool(anatomy_url),
+                "diff_one_liner": str(item.get("diff_one_liner") or "").strip(),
+                "tags": list(item.get("tags") or []),
+                "prompt_ids": list(item.get("prompt_ids") or []),
+                "anatomy_url": anatomy_url,
+            }
+            if not new["diff_one_liner"]:
+                print("skip new repo without diff_one_liner:", rid)
+                continue
+            repos.append(new)
+            by_id[key] = new
+            added += 1
+            continue
+        changed = False
+        for k in ("diff_one_liner", "tags", "prompt_ids"):
+            v = item.get(k)
+            if v in (None, "", []):
+                continue
+            if cur.get(k) and not force_text:
+                continue
+            if cur.get(k) != v:
+                cur[k] = v
+                changed = True
+        if anatomy_url and (force_text or not cur.get("anatomy_url")):
+            if cur.get("anatomy_url") != anatomy_url:
+                cur["anatomy_url"] = anatomy_url
+                changed = True
+            if not cur.get("has_anatomy"):
+                cur["has_anatomy"] = True
+                changed = True
+        if changed:
+            updated += 1
+    return added, updated
+
 def counts(ent: dict) -> dict:
     return {
         "date": ent.get("date"),
@@ -197,6 +263,7 @@ def main() -> None:
     ap.add_argument("--from-daily", nargs="?", const="LATEST", default=None)
     ap.add_argument("--from-weekly", nargs="?", const="LATEST", default=None)
     ap.add_argument("--topics-patch", type=str, default=None, help="可选：议题补丁 JSON 数组路径")
+    ap.add_argument("--add-repos", type=str, default=None, help="可选：开源雷达新增/补充项目 JSON（数组或 {repos:[...]}）")
     ap.add_argument("--set-date", type=str, default=None)
     ap.add_argument("--force-text", action="store_true", help="覆盖已有 why_it_matters / 议题文案")
     ap.add_argument("--write", action="store_true")
@@ -226,6 +293,9 @@ def main() -> None:
     if args.topics_patch:
         n = apply_topics_patch(ent, Path(args.topics_patch), args.force_text)
         actions.append(f"topics-patch~{n}")
+    if args.add_repos:
+        a, u = merge_repos(ent, Path(args.add_repos), args.force_text)
+        actions.append(f"add-repos +{a}/~{u}")
 
     after = counts(ent)
     for k, v in guard.items():
@@ -238,7 +308,12 @@ def main() -> None:
     if not args.write:
         print("DRY-RUN：未写入。加 --write 才会保存 assets/entities.json")
         return
-    text = json.dumps(ent, ensure_ascii=False, indent=2) + "\n"
+    # 保持仓库原有排版：原来是单行紧凑 JSON 就继续紧凑写，避免无意义的整文件格式变化
+    compact = "\n" not in ENT_PATH.read_text(encoding="utf-8").strip()
+    if compact:
+        text = json.dumps(ent, ensure_ascii=False, separators=(",", ":"))
+    else:
+        text = json.dumps(ent, ensure_ascii=False, indent=2) + "\n"
     ENT_PATH.write_text(text, encoding="utf-8")
     print(f"WROTE {ENT_PATH.relative_to(ROOT)}")
 

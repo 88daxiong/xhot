@@ -65,7 +65,7 @@ for sub in ('daily','weekly'):
     else:
         existing=glob.glob(os.path.join(OUT,sub,'*.json'))
         print('keep existing %s: %d (src/%s 无副本，跳过覆盖/删除)' % (sub, len(existing), sub))
-open(os.path.join(OUT,'README.md'),'w',encoding='utf-8').write('''# XHOT 数据备份（仅 ID 与指标）
+None if os.path.exists(os.path.join(OUT,'README.md')) else open(os.path.join(OUT,'README.md'),'w',encoding='utf-8').write('''# XHOT 数据备份（仅 ID 与指标）
 
 由 src/export_data.py 导出，每天刷新时更新。JSON 键排序固定、缩进 2。本目录不含任何推文全文；推文内容请点链接回 X 查看。
 

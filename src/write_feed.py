@@ -102,9 +102,16 @@ def zts(s: str) -> str:
     return (s or "")[:19] + "Z"
 
 
+BJ = dt.timezone(dt.timedelta(hours=8))
+
+
 def dkey(s: str) -> str:
+    """按北京时间（UTC+8）自然日分片，与仓库现有 feed/YYYY-MM-DD.json 一致。"""
     try:
-        return dt.datetime.fromisoformat(s.replace("Z", "+00:00")).strftime("%Y-%m-%d")
+        d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=dt.timezone.utc)
+        return d.astimezone(BJ).strftime("%Y-%m-%d")
     except Exception:
         return (s or "")[:10]
 
@@ -202,16 +209,38 @@ def build_posts(db: sqlite3.Connection, handles: set[str], takedown: set[str]) -
     return posts
 
 
-def write_shards(posts, out_dir: Path, max_days: int, min_per_day: int, dry_run: bool):
+def write_shards(posts, out_dir: Path, max_days: int, min_per_day: int, dry_run: bool, recent_days: int = 0, allow_shrink: bool = False):
     by = {}
     for p in posts:
         by.setdefault(dkey(p["ts"]), []).append(p)
     written = []
-    for k in sorted(by, reverse=True):
+    days_desc = sorted(by, reverse=True)
+    # recent_days>0：只重写最新 N 个有数据的北京日，历史分片保持原样
+    todo = days_desc[:recent_days] if recent_days and recent_days > 0 else days_desc
+    existing = sorted(f.stem for f in out_dir.glob("*.json")) if out_dir.exists() else []
+    newest_existing = existing[-1] if existing else ""
+    newest_db = days_desc[0] if days_desc else ""
+    if newest_existing and newest_db and newest_db < newest_existing and not allow_shrink:
+        raise SystemExit(
+            f"ABORT: 本地库最新北京日 {newest_db} 早于现有 feed 最新分片 {newest_existing}，"
+            "本地库数据过旧，拒绝写入（先入库新帖；确需覆盖加 --allow-shrink）"
+        )
+    for k in todo:
         if len(by[k]) < min_per_day:
             continue
         if len(written) >= max_days:
             break
+        dest0 = out_dir / f"{k}.json"
+        if dest0.exists() and not allow_shrink:
+            try:
+                old_n = len(json.loads(dest0.read_text(encoding="utf-8")))
+            except Exception:
+                old_n = 0
+            new_n = min(200, len(by[k]))
+            if old_n >= 20 and new_n < old_n * 0.5:
+                raise SystemExit(
+                    f"ABORT: {dest0.name} 现有 {old_n} 行，新生成仅 {new_n} 行，疑似数据缺失，拒绝覆盖（加 --allow-shrink 可强制）"
+                )
         rows = sorted(by[k], key=lambda p: -p["score"])[:200]
         data = [
             [
@@ -258,6 +287,8 @@ def main() -> None:
     ap.add_argument("--max-days", type=int, default=30)
     ap.add_argument("--min-per-day", type=int, default=8)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--recent-days", type=int, default=0, help="只重写最新 N 个北京日（0=按 max-days 全量）")
+    ap.add_argument("--allow-shrink", action="store_true", help="允许覆盖为更少行 / 本地库比现有分片旧")
     args = ap.parse_args()
 
     db_path = find_db()
@@ -267,7 +298,7 @@ def main() -> None:
     db = sqlite3.connect(str(db_path))
     posts = build_posts(db, handles, takedown)
     print(f"posts_scored={len(posts)}")
-    written = write_shards(posts, Path(args.out), args.max_days, args.min_per_day, args.dry_run)
+    written = write_shards(posts, Path(args.out), args.max_days, args.min_per_day, args.dry_run, args.recent_days, args.allow_shrink)
     print(f"shards={len(written)} sample_days={[d for d,_ in written[:5]]}")
     if not written:
         raise SystemExit("ABORT: 没有写出任何分片（检查 DB 是否为空或 min-per-day 过高）")

@@ -108,6 +108,17 @@ python3 build.py
 ```
 `update_entities.py` 带数量护栏：people / repos / prompts / topics 只增不减；已有 `why_it_matters` 默认保留。旧的 `generate_v15` / `light_run` 发布链路已停用，不可再覆盖本仓库页面。
 
+定时任务统一入口 `src/refresh_site.py`（不调用旧生成器，结束后自动检查首页仍是「今日情报」）：
+```bash
+python3 src/refresh_site.py morning    # 同步编辑稿 daily/weekly → 最近 3 个北京日 feed → 指标 → signals/week_bullets → build
+python3 src/refresh_site.py evening    # 最近 2 个北京日 feed → 指标 → build（不改 daily / entities）
+python3 src/refresh_site.py radar --repos new_repos.json   # 开源雷达增量合并
+python3 src/refresh_site.py weekly     # 同步 weekly → week_bullets → build（自动周报落到 deep/reports/）
+python3 src/refresh_site.py check      # 只检查是否仍是新站
+python3 src/refresh_site.py publish --message "..."   # ff-only 拉取、删除保护、敏感扫描、普通 push、线上校验
+```
+`write_feed.py` 按北京时间（UTC+8）分日；本地库比现有 feed 旧、或某天行数骤降时拒绝写入。
+
 ### 5. 本地预览与发布到 GitHub Pages
 ```bash
 # 本地预览
