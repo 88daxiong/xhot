@@ -153,9 +153,26 @@
   var readerBody = document.getElementById('readerBody');
   var readerCopy = document.getElementById('readerCopy');
   var activeRawText = '';
-
   var activeSlug = 'skill';
+  var activeStage = '';
   var activeHost = 'claude';
+  var savedScrollY = 0;
+  var scrollLocked = false;
+  function lockScroll(){
+    if(scrollLocked) return;
+    scrollLocked = true;
+    savedScrollY = window.scrollY || 0;
+    document.body.classList.add('modal-open');
+    document.body.style.top = (-savedScrollY) + 'px';
+  }
+  function unlockScroll(){
+    if(!scrollLocked) return;
+    if((readerModal && !readerModal.hidden) || (modal && !modal.hidden)) return;
+    scrollLocked = false;
+    document.body.classList.remove('modal-open');
+    document.body.style.top = '';
+    window.scrollTo(0, savedScrollY);
+  }
   function hostPath(host, slug){
     var s = String(slug || 'custom-skill').toLowerCase().replace(/[^a-z0-9_-]+/g, '-').replace(/^-|-$/g, '') || 'custom-skill';
     if(host === 'codex') return '.codex/skills/' + s + '/SKILL.md';
@@ -257,8 +274,13 @@
     }
     readerBody.scrollTop = 0;
     readerModal.hidden = false;
+    lockScroll();
   }
-  function closeReader(){ if(readerModal) readerModal.hidden = true; }
+  function closeReader(){
+    if(!readerModal || readerModal.hidden) return;
+    readerModal.hidden = true;
+    unlockScroll();
+  }
   if(readerModal){
     readerModal.addEventListener('click', function(e){
       if(e.target === readerModal || e.target.closest('[data-reader-close]')) closeReader();
@@ -360,10 +382,15 @@
     }
     var clp = e.target.closest('[data-unclamp]');
     if(clp){
+      var box = clp.closest('.orig-box');
       var target = document.getElementById(clp.getAttribute('data-unclamp'));
-      if(target){
-        var full = !target.classList.toggle('clamp');
-        clp.textContent = full ? '收起' : '展开全部';
+      var panes = box ? Array.from(box.querySelectorAll('.orig-txt')) : (target ? [target] : []);
+      if(panes.length){
+        var isExpanded = clp.getAttribute('aria-expanded') === 'true' || !panes[0].classList.contains('clamp');
+        var nextExpanded = !isExpanded;
+        panes.forEach(function(p){ p.classList.toggle('clamp', !nextExpanded); });
+        clp.setAttribute('aria-expanded', nextExpanded ? 'true' : 'false');
+        clp.textContent = nextExpanded ? '收起' : '展开全部';
       }
       return;
     }
@@ -408,8 +435,12 @@
       });
       var deepEl = document.getElementById('deep');
       if(deepEl){
-        if(amode === 'deep') deepEl.setAttribute('open', '');
-        else deepEl.removeAttribute('open');
+        if(amode === 'deep'){
+          deepEl.setAttribute('open', '');
+          deepEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        } else {
+          deepEl.removeAttribute('open');
+        }
       }
       return;
     }
@@ -443,10 +474,24 @@
 
   // 3. Mobile navigation uses the single bottom tabbar
 
+  // Sync <details id="deep"> native toggle with [data-anat-view] switcher
+  var deepDetails = document.getElementById('deep');
+  if(deepDetails){
+    deepDetails.addEventListener('toggle', function(){
+      var isOpen = deepDetails.hasAttribute('open');
+      document.querySelectorAll('[data-anat-view]').forEach(function(b){
+        var on = (b.getAttribute('data-anat-view') === 'deep') === isOpen;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    });
+  }
+
   // 4. Homepage Feed filter + Musk signal sorter (curated / bookmark rate / newest)
   var feedList = document.getElementById('feedList');
   if(feedList){
-    var state = { dom: 'all', person: 'all', sort: 'curated', q: '' };
+    var state = { dom: 'all', person: 'all', sort: 'curated', q: '', limit: 20 };
+    var lastSort = 'curated';
     var domBar = document.getElementById('domFilter');
     var pplBar = document.getElementById('peopleStrip');
     var sortBar = document.getElementById('feedSort');
@@ -454,20 +499,25 @@
     var empty = document.getElementById('feedEmpty');
     function filterFeed(){
       var cards = Array.from(feedList.querySelectorAll('.feed-row,.card'));
-      cards.sort(function(a, b){
-        if(state.sort === 'bm'){
-          return (parseFloat(b.getAttribute('data-bmr')||'0') - parseFloat(a.getAttribute('data-bmr')||'0'))
-              || (parseInt(b.getAttribute('data-bm')||'0',10) - parseInt(a.getAttribute('data-bm')||'0',10));
-        }
-        if(state.sort === 'new'){
-          return (b.getAttribute('data-ts')||'').localeCompare(a.getAttribute('data-ts')||'');
-        }
-        return parseInt(a.getAttribute('data-ord')||'0',10) - parseInt(b.getAttribute('data-ord')||'0',10);
-      });
+      if(state.sort !== lastSort){
+        cards.sort(function(a, b){
+          if(state.sort === 'bm'){
+            return (parseFloat(b.getAttribute('data-bmr')||'0') - parseFloat(a.getAttribute('data-bmr')||'0'))
+                || (parseInt(b.getAttribute('data-bm')||'0',10) - parseInt(a.getAttribute('data-bm')||'0',10));
+          }
+          if(state.sort === 'new'){
+            return (b.getAttribute('data-ts')||'').localeCompare(a.getAttribute('data-ts')||'');
+          }
+          return parseInt(a.getAttribute('data-ord')||'0',10) - parseInt(b.getAttribute('data-ord')||'0',10);
+        });
+        var frag = document.createDocumentFragment();
+        cards.forEach(function(c){ frag.appendChild(c); });
+        feedList.appendChild(frag);
+        lastSort = state.sort;
+      }
       var shown = 0;
       var matched = [];
       cards.forEach(function(c){
-        feedList.appendChild(c);
         var cDom = (c.getAttribute('data-dom') || '').split(' ');
         var cPer = c.getAttribute('data-person') || '';
         var cCore = c.getAttribute('data-core') === '1';
@@ -480,7 +530,7 @@
         if(okDom && okPer && okQ){ matched.push(c); }
         else { c.hidden = true; }
       });
-      var cap = state.limit || 20;
+      var cap = state.q ? 9999 : (state.limit || 20);
       matched.forEach(function(c, idx){
         c.hidden = idx >= cap;
         if(idx < cap) shown++;
@@ -491,7 +541,7 @@
         moreBar.id = 'feedMoreBar';
         moreBar.className = 'load-more-bar';
         feedList.appendChild(moreBar);
-      } else {
+      } else if(moreBar.nextSibling){
         feedList.appendChild(moreBar);
       }
       if(matched.length > cap){
@@ -538,7 +588,7 @@
       });
     }
     if(feedQ){
-      feedQ.addEventListener('input', function(){ state.q = feedQ.value.trim().toLowerCase(); filterFeed(); });
+      feedQ.addEventListener('input', function(){ state.q = feedQ.value.trim().toLowerCase(); state.limit = 20; filterFeed(); });
     }
   }
 
@@ -586,11 +636,14 @@
         if(!moreBar){
           moreBar = document.createElement('div');
           moreBar.className = 'load-more-bar';
+        }
+        if(moreBar.parentNode !== hostSheet || moreBar.nextSibling){
           hostSheet.appendChild(moreBar);
         }
+        var shownCnt = Math.min(cap, matched.length);
         if(matched.length > cap){
           moreBar.hidden = false;
-          moreBar.innerHTML = '<button type="button" class="btn accent" data-list-more>展开更多（已显 ' + cap + ' / 共 ' + matched.length + ' 条）</button>';
+          moreBar.innerHTML = '<button type="button" class="btn accent" data-list-more>展开更多（已显 ' + shownCnt + ' / 共 ' + matched.length + ' 条）</button>';
         } else {
           moreBar.hidden = true;
         }
@@ -609,6 +662,7 @@
         if(!b) return;
         st.tab = tabName;
         st.tag = 'all';
+        st.limit = pageCap || 9999;
         if(chips){
           chips.querySelectorAll('button[data-tag]').forEach(function(c){
             c.classList.toggle('on', c.getAttribute('data-tag') === 'all');
@@ -669,6 +723,7 @@
         var b = e.target.closest('button[data-tag]');
         if(!b) return;
         st.tag = b.getAttribute('data-tag');
+        st.limit = pageCap || 9999;
         chips.querySelectorAll('button').forEach(function(x){ x.classList.toggle('on', x === b); });
         run();
       });
@@ -698,6 +753,7 @@
   function openSearch(){
     if(!modal) return;
     modal.hidden = false;
+    lockScroll();
     if(modalIn){ modalIn.value = ''; modalIn.focus(); }
     if(!idxCache){
       fetch(pref + 'assets/search_v2.json').then(function(r){ return r.json(); }).then(function(d){
@@ -705,11 +761,17 @@
       }).catch(function(){ if(modalRes) modalRes.innerHTML = '<div class="empty">搜索索引加载失败</div>'; });
     } else renderSearch('');
   }
-  function closeSearch(){ if(modal) modal.hidden = true; }
+  function closeSearch(){
+    if(!modal || modal.hidden) return;
+    modal.hidden = true;
+    unlockScroll();
+  }
   var openBtn = document.getElementById('searchBtn');
   if(openBtn) openBtn.addEventListener('click', openSearch);
   if(modal){
-    modal.addEventListener('click', function(e){ if(e.target === modal) closeSearch(); });
+    modal.addEventListener('click', function(e){
+      if(e.target === modal || e.target.closest('[data-search-close]')) closeSearch();
+    });
     if(modalIn) modalIn.addEventListener('input', function(){ renderSearch(modalIn.value); });
   }
   document.addEventListener('keydown', function(e){

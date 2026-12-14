@@ -577,8 +577,8 @@ def page_shell(title: str, body: str, active: str, pref: str = "", desc: str = "
         f'<span><a href="{pref}history/index.html">收录历史 ({len(DAILIES)} 期)</a> · <a href="{pref}people/index.html">{len(ACCS)} 位信源</a> · <a href="{pref}about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>'
         f"</footer>"
         f'<nav class="tabbar" aria-label="底部导航">{m_nav}</nav>'
-        f'<div class="modal" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索">'
-        f'<div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span></div>'
+        f'<div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索">'
+        f'<div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div>'
         f'<div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div>'
         f"</div></div>"
         f'<div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle">'
@@ -608,9 +608,10 @@ def render_orig_box(uid: str, orig_text: str, orig_is_en: bool, zh_trans: str = 
         return ""
     if not orig_text and local_full:
         orig_text = local_full[:220]
-    need_clamp = len(orig_text) > 220 or orig_text.count("\n") >= 4
+    zh_need_clamp = bool(zh_trans) and (len(zh_trans) > 150 or zh_trans.count("\n") >= 4)
+    need_clamp = len(orig_text) > 220 or orig_text.count("\n") >= 4 or zh_need_clamp
     clamp_cls = " clamp" if need_clamp else ""
-    unclamp_btn = f'<button type="button" class="btn subtle sm" data-unclamp="{uid}">展开全部</button>' if need_clamp else ""
+    unclamp_btn = f'<button type="button" class="btn subtle sm" data-unclamp="{uid}" aria-expanded="false">展开全部</button>' if need_clamp else ""
     if local_full:
         tpl_id = f"lf-{uid}"
         meta = LOCAL_META.get(str(full_id or "")) or LOCAL_META.get(str(full_url or "")) or {}
@@ -654,7 +655,7 @@ def render_orig_box(uid: str, orig_text: str, orig_is_en: bool, zh_trans: str = 
             f'<button type="button" data-lang-btn="zh">中文译文</button>'
             f'</div>{unclamp_btn}</div></div>'
             f'<p class="orig-txt{clamp_cls}" id="{uid}" lang="en" data-lang-pane="en">{esc(orig_text)}</p>'
-            f'<p class="orig-txt" lang="zh-CN" data-lang-pane="zh" hidden>{esc(zh_trans)}</p>'
+            f'<p class="orig-txt{clamp_cls}" lang="zh-CN" data-lang-pane="zh" hidden>{esc(zh_trans)}</p>'
             f"</div>"
         )
     label = "EN 原文" if orig_is_en else "中文原文"
