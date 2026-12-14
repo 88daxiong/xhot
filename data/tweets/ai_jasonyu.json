@@ -2,6 +2,48 @@
   "handle": "ai_jasonyu",
   "tweets": [
     {
+      "created_at": "2026-12-13T15:19:06.000Z",
+      "id": "2132133214873583931",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 44,
+        "impression": 4211,
+        "like": 42,
+        "quote": 1,
+        "reply": 6,
+        "retweet": 4
+      },
+      "url": "https://x.com/AI_Jasonyu/status/2132133214873583931"
+    },
+    {
+      "created_at": "2026-12-13T14:21:08.000Z",
+      "id": "2132118628619493845",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2617,
+        "like": 11,
+        "quote": 0,
+        "reply": 6,
+        "retweet": 0
+      },
+      "url": "https://x.com/AI_Jasonyu/status/2132118628619493845"
+    },
+    {
+      "created_at": "2026-12-13T14:10:38.000Z",
+      "id": "2132115985431937044",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1575,
+        "like": 7,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/AI_Jasonyu/status/2132115985431937044"
+    },
+    {
       "created_at": "2026-12-12T12:58:58.000Z",
       "id": "2131735562277310582",
       "lang": "zh",
@@ -2758,48 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/AI_Jasonyu/status/2113138117951803603"
-    },
-    {
-      "created_at": "2026-10-22T05:12:52.000Z",
-      "id": "2113136481594454094",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 743,
-        "like": 4,
-        "quote": 1,
-        "reply": 3,
-        "retweet": 0
-      },
-      "url": "https://x.com/AI_Jasonyu/status/2113136481594454094"
-    },
-    {
-      "created_at": "2026-10-21T15:00:10.000Z",
-      "id": "2112921893355291011",
-      "lang": "",
-      "metrics": {
-        "bookmark": 9,
-        "impression": 1970,
-        "like": 14,
-        "quote": 0,
-        "reply": 9,
-        "retweet": 2
-      },
-      "url": "https://x.com/AI_Jasonyu/status/2112921893355291011"
-    },
-    {
-      "created_at": "2026-10-21T14:28:21.000Z",
-      "id": "2112913886588370958",
-      "lang": "",
-      "metrics": {
-        "bookmark": 8,
-        "impression": 1661,
-        "like": 15,
-        "quote": 0,
-        "reply": 5,
-        "retweet": 1
-      },
-      "url": "https://x.com/AI_Jasonyu/status/2112913886588370958"
     }
   ],
   "user_id": "756319701861601281"

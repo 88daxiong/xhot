@@ -1,0 +1,96 @@
+{
+  "changelog": [],
+  "date": "2026-12-14",
+  "followers_zh": "涨粉：Tibo +24759、MrBeast +10462、OpenAI +6560、Sam Altman +5610；跌粉：Dr Jordan B Peterson -261、Ryan Holiday -56、@jackbutcher -22。",
+  "gists": {
+    "2131919588229104057": "Dickie Bush 分享「2027 年前重启人生的 8 条规则」。",
+    "2131935921562132673": "孙宇晨：他的团队当晚与社区一起到 Fort Hamilton Parkway 地铁站悼念厨师 Jacky Liang，向其家人致意，呼吁以善意、理解与团结相待。",
+    "2131968742959833277": "Logan Kilpatrick：Neon 在 API 中的用量增长迅猛。",
+    "2131969460667863378": "Sam Parr 受 @levelsio 启发重新分享健身照片，回顾自己通过每周 4 天力量训练、每天 1 万步、每天 200 克蛋白质，把体脂维持在约 12%。",
+    "2131973487019589902": "CZ：BNB Chain 正在向后量子安全迁移，演示已就绪，测试网即将上线。",
+    "2131982894872789205": "Tibo：如果担心选错订阅，可以私信他领取一个月免费 Pro 100 试用 GPT-6.3 Astra，共有 500 个兑换码。",
+    "2131983722857795748": "吴说区块链：链上调查员 ZachXBT 指控 Shane Qiu 控制 BTW 99% 的代币供应，通过拉高出货操纵价格，使其完全稀释估值达到 450 亿美元。",
+    "2131988660384076176": "Aravind Srinivas：GPT 6.3 Astra 在 Perplexity 上线一天多外部用量已超 1000 亿 token。",
+    "2132032153450070211": "Daniel Vassallo 发现可以让 Grok bot 安装 Codex、Claude Code 和 Gemini CLI，用已付费的订阅「免费」使用 Fable、Astra 和 Neon。",
+    "2132104573489992038": "Codie Sanchez：和谁结婚是你一生中影响最重大的一个决定。",
+    "2132131851640975713": "Alex Hormozi 回忆当年横穿美国去加州创业做健身生意，没钱住酒店，在加州的联系人邀请他第二天早上去健身房，由此开始。",
+    "2132146535282675872": "McKay Wrigley：GPT 6.3 Astra 是所有模型中「AGI 味道」最浓的，协作方式温暖而有人情味，是一个真正了不起的模型。",
+    "2132162157269876744": "Simon Willison：几周前在 @lennysan 播客上谈过 Fable 5.2 带来的 AI 狂热，Astra 6.3 对他的冲击更大，问还有谁最近睡不着。",
+    "2132162400455708955": "Peter Yang 问 Linear CEO @karrisaarinen：既然什么都能自己做，公司为什么还要为软件付费？对方回答：看到上市公司说要自建工具时，会想作为股东是否真希望如此。",
+    "2132163851630317953": "Paul Graham：一位创始人说喜欢做创业，因为这是他第一次把所知的一切都联系起来的工作；自己创造的工作比别人给你的工作更可能用上你全部所知。",
+    "2132176974999433259": "MrBeast 发起 100 万美元挑战投票：猜对抛硬币、吃光一整家杂货店、开车环游世界，或数到 100 万但出错即失败，问大家选哪个。",
+    "2132179190464340183": "swyx：6 年前写 @coding_career 时没想到，它无意中成了一本关于「假设编程已被解决后还剩下什么」的完美之书；以前重要，现在更重要。书和有声书完全免费。",
+    "2132190247186489765": "Logan Kilpatrick：用 AI 最大的陷阱之一是产出更多粗制滥造，而不是把作品质量和工艺提升 10 倍；2027 年的每个产品都应是顶级工艺、设计和用心之作。",
+    "2132196662814892131": "Aravind Srinivas：善于发挥 AI 能力的人往往也有智识上的谦逊——会问对问题，知道自己不知道什么，并愿意承认在某些方面不如别人。",
+    "2132198167341109454": "Guillermo Rauch：从没写过代码的人已经在做出惊艳的东西，这会让一些「专家」非常不满；工程一直是关于规模化地为客户带来愉悦，乔布斯做 iPhone 也是从终端体验倒推工程。",
+    "2132202069406994826": "Thariq：用智能体做复杂新项目，先写详细规格并让模型采访你，做交互式 HTML 原型，再拆分逐块构建。",
+    "2132208873868292126": "Matt Shumer 分享一段提示词：让模型编排 Codex（GPT-6.3 Astra）智能体，一个负责改进游戏、另一个盲评并与网上真实画面对比，循环迭代直到更好，并可按子模块并行展开。",
+    "2132211833134325855": "Ethan Mollick 提出思想实验：假设未来某个 AI 模型能接手公司任何岗位，接入公司系统与数据后自己学会做这份工作；普通公司会经过哪些流程决定部署它，又要花多久？",
+    "2132216819415228543": "Thariq：很多人关注与智能体协作的最佳方式，他可能几小时后在 X 上直播，展示自己如何开发正在做的电子游戏。",
+    "2132219277780328545": "马斯克发布「Tesla Super Vision」。",
+    "2132220571727618099": "Ethan Mollick 让 GPT-6.3 Astra 遍历 1012 个 NAICS 行业，设想各行业如何被 AI 改造；并非每个想法都好，但能带来启发。",
+    "2132224206087577651": "马斯克：Tesla 造出了很棒的车。"
+  },
+  "hide": [
+    "2132223042386608430",
+    "2132222880838561898",
+    "2131972972210798980",
+    "2132050386957836427",
+    "2132118296053067812",
+    "2132109096656470390"
+  ],
+  "highlights": [
+    {
+      "excerpt": "卧槽！我终于知道怎么让 Codex 也拥有 Claude 的工程能力了！搞完之后变强了70%！\n\n直接让 Codex 学习 Anthropic 官方公开的 Agent 工程技术，把 Claude 背后的设计思路、工具调用、上下文管理和 Harness 架构全部吸收，转化成自己的 Skills\n\n不用花几千块报课，Anthropic 官方就公开了这些技术资料",
+      "handle": "goan999999",
+      "likes": 180,
+      "name": "govin.eth | G哥",
+      "post_id": "2132136165541069104",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "工程/架构：G哥让 Codex 学习 Anthropic 公开的 Agent 工程技术，把设计思路、工具调用、上下文管理和 Harness 架构吸收成自己的 Skills，称能力提升 70%。",
+      "url": "https://x.com/goan999999/status/2132136165541069104"
+    },
+    {
+      "excerpt": "I think the best way to build complex new projects with agents is to:\n\n- write a detailed spec, ask the model to interview you\n- make interactive html mockups that cover the core flows, design, etc (iterate until it feels good)\n- give the agent that context and break down the work, build it piece by piece\n- iterate as…",
+      "excerpt_zh": "我认为用智能体构建复杂新项目的最佳方式是：\n\n- 写一份详细的规格，让模型来采访你\n- 制作覆盖核心流程、设计等的交互式 HTML 原型（反复迭代，直到感觉满意为止）\n- 把这些上下文交给智能体，拆分工作，逐块构建\n- 按需迭代\n- 如果最终偏离太多，就把它扔掉，用你学到的新信息重新开始\n\n从规格（甚至更糟，从一个提示词）一次性生成仍然很糟糕，我通常会后悔这样做，即使模型能做到",
+      "handle": "trq212",
+      "likes": 8418,
+      "name": "Thariq",
+      "post_id": "2132202069406994826",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "方法：Thariq 用智能体做复杂新项目的流程——先写详细规格并让模型采访你，做覆盖核心流程的交互式 HTML 原型反复迭代，再把工作拆开逐块构建；偏离太多就推倒重来，反对从规格或提示词一次性生成。",
+      "url": "https://x.com/trq212/status/2132202069406994826"
+    },
+    {
+      "excerpt": "GPT 6.3 Astra has crossed 100B tokens (external usage) in a little over 24 hours on Perplexity. Growing super fast in terms of users explicitly picking on model selector.",
+      "excerpt_zh": "GPT 6.3 Astra 在 Perplexity 上线一天多一点，外部用量已突破 1000 亿 token。从用户在模型选择器中主动选用的情况看，增长非常快。",
+      "handle": "AravSrinivas",
+      "likes": 690,
+      "name": "Aravind Srinivas",
+      "post_id": "2131988660384076176",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "行业信号：GPT 6.3 Astra 发布后在 Perplexity 上线一天多，外部用量已超过 1000 亿 token；用户主动在模型选择器里选用它的增长很快。",
+      "url": "https://x.com/AravSrinivas/status/2131988660384076176"
+    }
+  ],
+  "pin": [
+    "2132136165541069104",
+    "2132202069406994826",
+    "2131988660384076176"
+  ],
+  "summary_zh": [
+    "Thariq 给出用智能体做复杂新项目的流程：先写详细规格让模型采访你，做交互式原型，再拆分逐块构建。",
+    "G哥让 Codex 学习 Anthropic 公开的 Agent 工程技术，转成 Skills，称提升 70%。",
+    "GPT 6.3 Astra 热度延续：Perplexity 称其用量一天多超 1000 亿 token；Gemini 话题 +111.9%。"
+  ],
+  "topics_zh": "话题：Gemini +111.9%，Dan Koe +32.1%，Kimi +7.5%，Codex +5.5%；Claude Code -20.0%，solopreneur -20.2%，REA -21.3%，monk mode·dopamine detox -23%。"
+}

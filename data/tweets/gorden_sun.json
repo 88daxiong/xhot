@@ -2,6 +2,48 @@
   "handle": "gorden_sun",
   "tweets": [
     {
+      "created_at": "2026-12-13T13:21:04.000Z",
+      "id": "2132103513954308552",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 41,
+        "impression": 2387,
+        "like": 31,
+        "quote": 0,
+        "reply": 17,
+        "retweet": 5
+      },
+      "url": "https://x.com/Gorden_Sun/status/2132103513954308552"
+    },
+    {
+      "created_at": "2026-12-13T03:05:13.000Z",
+      "id": "2131948526271877192",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 8,
+        "impression": 2111,
+        "like": 16,
+        "quote": 0,
+        "reply": 16,
+        "retweet": 1
+      },
+      "url": "https://x.com/Gorden_Sun/status/2131948526271877192"
+    },
+    {
+      "created_at": "2026-12-13T02:35:59.000Z",
+      "id": "2131941172029600192",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 2305,
+        "like": 7,
+        "quote": 1,
+        "reply": 11,
+        "retweet": 0
+      },
+      "url": "https://x.com/Gorden_Sun/status/2131941172029600192"
+    },
+    {
       "created_at": "2026-12-12T15:50:14.000Z",
       "id": "2131778663037444266",
       "lang": "",
@@ -2758,48 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/Gorden_Sun/status/2122730497956806972"
-    },
-    {
-      "created_at": "2026-11-17T15:50:21.000Z",
-      "id": "2122718997657555232",
-      "lang": "",
-      "metrics": {
-        "bookmark": 13,
-        "impression": 1581,
-        "like": 7,
-        "quote": 0,
-        "reply": 3,
-        "retweet": 0
-      },
-      "url": "https://x.com/Gorden_Sun/status/2122718997657555232"
-    },
-    {
-      "created_at": "2026-11-17T07:06:51.000Z",
-      "id": "2122587251016442041",
-      "lang": "",
-      "metrics": {
-        "bookmark": 38,
-        "impression": 3038,
-        "like": 40,
-        "quote": 0,
-        "reply": 15,
-        "retweet": 4
-      },
-      "url": "https://x.com/Gorden_Sun/status/2122587251016442041"
-    },
-    {
-      "created_at": "2026-11-17T02:38:41.000Z",
-      "id": "2122519768259588444",
-      "lang": "",
-      "metrics": {
-        "bookmark": 10,
-        "impression": 9195,
-        "like": 47,
-        "quote": 1,
-        "reply": 4,
-        "retweet": 6
-      },
-      "url": "https://x.com/Gorden_Sun/status/2122519768259588444"
     }
   ],
   "user_id": "1657474831"
