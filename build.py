@@ -417,16 +417,23 @@ for pr in CANDIDATES_V3:
     if pr.get("id"):
         PROMPT_LOOKUP[str(pr["id"])] = {"title": pr.get("display_title", pr.get("title", "")), "body": pr.get("body", "")}
 
-# Discover Deep Reports
+# Discover Deep Reports (extract desc strictly from article body, never from header/nav chrome)
 REPORTS = []
 for rf in sorted(glob.glob(str(ROOT / "deep/reports/*/index.html")), reverse=True):
     slug = Path(rf).parent.name
     txt = Path(rf).read_text(encoding="utf-8", errors="ignore")
-    m_h1 = re.search(r"<h1[^>]*>(.*?)</h1>", txt, re.S)
+    m_prose = re.search(r'<article class="prose"[^>]*>(.*?)</article>', txt, re.S)
+    scope = m_prose.group(1) if m_prose else txt
+    scope_clean = re.sub(r"<(nav|header|footer|script|style)\b[^>]*>.*?</\1>", " ", scope, flags=re.S | re.I)
+    m_h1 = re.search(r"<h1[^>]*>(.*?)</h1>", scope_clean, re.S)
     m_t = re.search(r"<title>(.*?)</title>", txt, re.S)
-    m_p = re.search(r"<p[^>]*>(.*?)</p>", txt, re.S)
     title = re.sub(r"<[^>]+>", "", (m_h1.group(1) if m_h1 else (m_t.group(1) if m_t else slug))).strip()
-    desc = re.sub(r"<[^>]+>", "", m_p.group(1)).strip()[:160] if m_p else ""
+    desc = ""
+    for mp in re.finditer(r"<p[^>]*>(.*?)</p>", scope_clean, re.S):
+        cand = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", mp.group(1))).strip()
+        if len(cand) >= 18 and "⌘K" not in cand and "返回深解" not in cand:
+            desc = cand[:140]
+            break
     kind = "一线实战" if "practice" in slug else "深度周报"
     REPORTS.append({
         "slug": slug,
