@@ -839,12 +839,12 @@ def build_weapons() -> str:
 
     for i, sk in enumerate(SKILLS):
         tid = f"tpl-sk-{i}"
-        _sk_blob = f"{sk.get('id','')} {sk.get('title','')} {sk.get('body','')}".lower()
-        if any(k in _sk_blob for k in ("clarif", "brain", "plan", "spec", "prd", "需求", "规划", "澄清")):
+        _probe = f"{sk.get('id','')} {sk.get('title','')}".lower()
+        if any(k in _probe for k in ("clarif", "brain", "plan", "spec", "prd", "leader", "hv", "mattpocock", "需求", "规划", "澄清", "任务书", "研究")):
             sk_stage = "需求澄清与规划"
-        elif any(k in _sk_blob for k in ("memory", "context", "handoff", "rag", "recall", "记忆", "上下文", "交接")):
+        elif any(k in _probe for k in ("memory", "context", "handoff", "icm", "rag", "recall", "记忆", "上下文", "交接")):
             sk_stage = "记忆与上下文"
-        elif any(k in _sk_blob for k in ("review", "policy", "eval", "cite", "audit", "guard", "debug", "verify", "审查", "门禁", "评测", "校验")):
+        elif any(k in _probe for k in ("review", "policy", "eval", "cite", "audit", "guard", "debug", "verify", "tdd", "审查", "门禁", "评测", "校验", "调试")):
             sk_stage = "代码审查与门禁"
         else:
             sk_stage = "编码实现"
@@ -873,7 +873,7 @@ def build_weapons() -> str:
             f'<span class="lr-owner">{size_lbl}</span></div>'
             f'<p class="lr-desc">{esc(sk["when"])}</p></div>'
             f'<div class="lr-act">{repo_btn}'
-            f'<button type="button" class="btn" data-read-id="{tid}" data-read-slug="{esc(sk["id"])}" data-read-title="{esc(sk["title"])}">使用 / 阅读</button>'
+            f'<button type="button" class="btn" data-read-id="{tid}" data-read-slug="{esc(sk["id"])}" data-read-stage="{esc(sk_stage)}" data-read-title="{esc(sk["title"])}">使用 / 阅读</button>'
             f'<button type="button" class="btn accent" data-copy-id="{tid}">复制</button></div>'
             f'<template id="{tid}">{tpl_inner}</template></div>'
         )

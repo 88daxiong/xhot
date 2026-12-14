@@ -154,7 +154,7 @@
     if(host === 'cursor') return '.cursor/rules/' + s + '.mdc';
     return '.claude/skills/' + s + '/SKILL.md';
   }
-  function splitSkillUsage(md, slug, host){
+  function splitSkillUsage(md, slug, host, explicitStage){
     var sections = {};
     var cur = 'overview';
     sections[cur] = [];
@@ -188,19 +188,22 @@
       if(k && !seen[k] && refs.length < 16){ seen[k] = 1; refs.push(k); }
     });
     var tree = [hostPath(host, slug)].concat(refs.filter(function(r){ return r !== 'SKILL.md'; }));
-    var stage = /clarif|brain|plan|spec|prd|需求|规划|澄清|方案/i.test(md + ' ' + slug)
-      ? '需求澄清与规划'
-      : (/memory|context|handoff|rag|recall|记忆|上下文|交接/i.test(md + ' ' + slug)
-        ? '记忆与上下文'
-        : (/review|policy|eval|cite|audit|guard|debug|verify|审查|门禁|评测|校验|调试/i.test(md + ' ' + slug)
-          ? '代码审查与门禁'
-          : '编码实现'));
+    var stage = explicitStage || (
+      /clarif|brain|plan|spec|prd|leader|hv|mattpocock|需求|规划|澄清|任务书|研究/i.test(slug)
+        ? '需求澄清与规划'
+        : (/memory|context|handoff|icm|rag|recall|记忆|上下文|交接/i.test(slug)
+          ? '记忆与上下文'
+          : (/review|policy|eval|cite|audit|guard|debug|verify|tdd|审查|门禁|评测|校验|调试/i.test(slug)
+            ? '代码审查与门禁'
+            : '编码实现'))
+    );
     var minCall = '请按 `' + hostPath(host, slug) + '` 执行当前任务：先输出触发判定与前置检查，再给出最小改动方案与验证命令。';
     return { stage: stage, trigger: trigger, prereq: prereq, minCall: minCall, tree: tree };
   }
-  function openReader(title, tplEl, slug){
+  function openReader(title, tplEl, slug, stage){
     if(!readerModal || !tplEl) return;
     activeSlug = slug || title || 'custom-skill';
+    activeStage = stage || '';
     if(readerTitle) readerTitle.textContent = title || '详情';
     var rawPres = tplEl.content ? Array.from(tplEl.content.querySelectorAll('pre')) : [];
     var hasMulti = tplEl.content && tplEl.content.querySelector('.file-tabs');
@@ -211,7 +214,7 @@
         if(ch.tagName !== 'PRE') metaHtml += ch.outerHTML;
       });
       var hp = hostPath(activeHost, activeSlug);
-      var parsed = splitSkillUsage(activeRawText, activeSlug, activeHost);
+      var parsed = splitSkillUsage(activeRawText, activeSlug, activeHost, activeStage);
       var treeHtml = parsed.tree.map(function(item){ return '<li><code>' + esc(item) + '</code></li>'; }).join('');
       readerBody.innerHTML =
         '<div class="use-bar">'
@@ -285,7 +288,7 @@
       if(lbl) lbl.textContent = nextHp;
       var treeRoot = document.getElementById('treeRootLbl');
       if(treeRoot) treeRoot.textContent = nextHp;
-      var refreshed = splitSkillUsage(activeRawText, activeSlug, activeHost);
+      var refreshed = splitSkillUsage(activeRawText, activeSlug, activeHost, activeStage);
       var callPre = document.getElementById('minCallPre');
       if(callPre) callPre.textContent = refreshed.minCall;
       var preTxt = document.getElementById('prereqTxt');
@@ -305,7 +308,7 @@
     var rdr = e.target.closest('[data-read-id]');
     if(rdr){
       var tpl = document.getElementById(rdr.getAttribute('data-read-id'));
-      openReader(rdr.getAttribute('data-read-title') || '完整内容', tpl, rdr.getAttribute('data-read-slug') || '');
+      openReader(rdr.getAttribute('data-read-title') || '完整内容', tpl, rdr.getAttribute('data-read-slug') || '', rdr.getAttribute('data-read-stage') || '');
       return;
     }
     var tgl = e.target.closest('[data-toggle]');
