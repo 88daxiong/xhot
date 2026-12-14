@@ -1,0 +1,349 @@
+<!doctype html><html lang="zh-CN" data-prefix="../"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="XHOT · 大佬观点、Agent Skills 与热门开源雷达"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E"><title>Frank Wang 玉伯 (@lifesinger) · XHOT</title><script>(function(){var d=document.documentElement,t,f;try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(f==='lg')d.setAttribute('data-font','lg')})();</script><style>:root{--bg:#f8f9fb;--surface:#ffffff;--surface-2:#f2f3f6;--surface-hover:#f7f8fa;--border:#e5e7eb;--border-strong:#cfd4dc;--ink:#0f172a;--ink-2:#334155;--ink-3:#64748b;--accent:#4f46e5;--accent-soft:rgba(79,70,229,.08);--accent-ink:#4338ca;--tag-ai:#4338ca;--tag-money:#047857;--tag-growth:#b45309;--tag-co:#0369a1;--ok:#047857;--fs-base:16px;--t-2xl:1.5rem;--t-lg:1.0625rem;--t-base:0.9375rem;--t-sm:0.84375rem;--t-xs:0.75rem;--t-code:0.8125rem;--font-sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Noto Sans CJK SC","Helvetica Neue",sans-serif;--font-mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Monaco,Consolas,monospace;--r-md:10px;--r-sm:6px;--ctl-h:34px;--btn-h:32px;--maxw:1120px;--prose-w:760px;--nav-h:56px;--tab-h:62px;--shadow:0 1px 2px rgba(15,23,42,.05);--shadow-lg:0 24px 64px rgba(15,23,42,.2)}[data-theme="dark"]{--bg:#0a0b0e;--surface:#121318;--surface-2:#1b1d24;--surface-hover:#171920;--border:#252730;--border-strong:#363a47;--ink:#f1f5f9;--ink-2:#cbd5e1;--ink-3:#94a3b8;--accent:#818cf8;--accent-soft:rgba(129,140,248,.14);--accent-ink:#a5b4fc;--tag-ai:#a5b4fc;--tag-money:#34d399;--tag-growth:#fbbf24;--tag-co:#38bdf8;--shadow:0 1px 2px rgba(0,0,0,.4);--shadow-lg:0 24px 64px rgba(0,0,0,.72)}[data-font="lg"]{--fs-base:18px}*,*::before,*::after{box-sizing:border-box}html{font-size:var(--fs-base);-webkit-text-size-adjust:100%;scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-variant-numeric:tabular-nums;scrollbar-gutter:stable}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);font-size:var(--t-base);line-height:1.68;min-height:100dvh;overflow-x:clip;padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom,0px) + 16px)}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}img{display:block;max-width:100%}[hidden]{display:none!important}:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}.read-bar{position:fixed;top:0;left:0;height:2px;width:0;z-index:60;background:var(--accent);transition:width .08s linear;pointer-events:none}.topbar{position:sticky;top:0;z-index:40;height:var(--nav-h);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}.topbar-in{max-width:var(--maxw);height:100%;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:12px}.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:var(--t-base);letter-spacing:-.02em;flex-shrink:0}.brand-mark{width:24px;height:24px;border-radius:var(--r-sm);background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:var(--t-sm);font-weight:800}.brand-sub{font-size:var(--t-xs);font-weight:500;color:var(--ink-3);display:none}.desk-nav{display:none;align-items:center;gap:2px;margin-left:16px}.desk-nav a{height:var(--ctl-h);padding:0 12px;border-radius:var(--r-sm);display:inline-flex;align-items:center;font-size:var(--t-sm);font-weight:500;color:var(--ink-3);transition:background .14s,color .14s}.desk-nav a:hover{color:var(--ink);background:var(--surface-2)}.desk-nav a[aria-current="page"]{color:var(--ink);background:var(--surface-2);font-weight:600}.spacer{flex:1}.top-actions{display:flex;align-items:center;gap:6px}.icon-btn{min-width:var(--ctl-h);height:var(--ctl-h);padding:0 10px;border-radius:var(--r-sm);border:1px solid var(--border);background:var(--surface);display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:var(--t-sm);font-weight:500;color:var(--ink-2);transition:border-color .14s,background .14s}.icon-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}.icon-btn:hover{border-color:var(--border-strong);background:var(--surface-2);color:var(--ink)}.kbd{display:none;font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);padding:0 5px;border-radius:4px;border:1px solid var(--border);background:var(--surface-2)}.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:50;height:calc(var(--tab-h) + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--border);display:grid;grid-template-columns:repeat(4,1fr)}.tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:var(--t-xs);font-weight:500;color:var(--ink-3);min-height:44px}.tabbar a svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}.tabbar a[aria-current="page"]{color:var(--accent);font-weight:600}.wrap{max-width:var(--maxw);margin:0 auto;padding:24px 16px 40px}.page-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;padding-bottom:16px;margin-bottom:20px;border-bottom:1px solid var(--border)}.page-head-main{display:flex;align-items:center;gap:12px;min-width:0}.page-title{margin:0;font-size:var(--t-2xl);font-weight:700;letter-spacing:-.025em;line-height:1.25;color:var(--ink);text-wrap:balance}.page-desc{margin:4px 0 0;font-size:var(--t-sm);color:var(--ink-3);line-height:1.55;max-width:68ch;text-wrap:pretty}.meta-pill{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);white-space:nowrap}.home-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}.side-rail{display:none}.mob-switch{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:3px;border-radius:var(--r-md);background:var(--surface-2);border:1px solid var(--border);margin-bottom:16px}.mob-switch button{height:var(--ctl-h);border-radius:var(--r-sm);font-size:var(--t-sm);font-weight:500;color:var(--ink-3)}.mob-switch button.on{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:var(--shadow)}.sheet{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden}.sheet-box{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:var(--r-md);padding:14px 18px;margin-bottom:16px}.sec-label{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:var(--t-sm);font-weight:600;color:var(--ink-3);margin:0 0 10px}.sec-label a{color:var(--accent-ink);font-weight:500;font-size:var(--t-xs)}.sec-label a:hover{text-decoration:underline}.brief-list{margin:0;padding-left:20px;display:grid;gap:5px;font-size:var(--t-sm);color:var(--ink-2);line-height:1.62}.brief-list li::marker{color:var(--ink-3);font-family:var(--font-mono);font-size:var(--t-xs)}.people-strip{display:flex;align-items:center;gap:6px;overflow-x:auto;padding:2px 18px 10px 0;margin-bottom:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch;-webkit-mask-image:linear-gradient(to right,#000 92%,transparent);mask-image:linear-gradient(to right,#000 92%,transparent)}.people-strip::-webkit-scrollbar{display:none}.pchip{flex-shrink:0;display:inline-flex;align-items:center;gap:6px;height:var(--ctl-h);padding:0 12px 0 4px;border-radius:99px;border:1px solid var(--border);background:var(--surface);font-size:var(--t-sm);font-weight:500;color:var(--ink-2);transition:border-color .14s,background .14s}.pchip:hover{border-color:var(--border-strong);background:var(--surface-2)}.pchip.on{border-color:var(--ink);background:var(--ink);color:var(--bg);font-weight:600}.pchip.all-btn{padding:0 12px}.av{width:24px;height:24px;border-radius:50%;flex-shrink:0;overflow:hidden;position:relative;background:hsl(var(--h,230) 38% 44%);color:#fff;font-size:var(--t-xs);font-weight:700;display:inline-grid;place-items:center}.av.md{width:34px;height:34px;font-size:var(--t-sm)}.av.lg{width:46px;height:46px;font-size:var(--t-lg)}.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px}.seg{display:inline-flex;align-items:center;gap:2px;padding:2px;border-radius:var(--r-sm);background:var(--surface-2);border:1px solid var(--border);max-width:100%;overflow-x:auto;scrollbar-width:none}.seg::-webkit-scrollbar{display:none}.seg button,.seg a{flex-shrink:0;height:28px;padding:0 10px;border-radius:4px;font-size:var(--t-sm);font-weight:500;color:var(--ink-3);display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.seg button.on,.seg a.on{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:var(--shadow)}.seg small{font-family:var(--font-mono);font-size:var(--t-xs);opacity:.72}.seg.sm button{height:22px;padding:0 8px;font-size:var(--t-xs)}.search-in{flex:1;min-width:180px;height:var(--ctl-h);padding:0 12px;border-radius:var(--r-sm);border:1px solid var(--border);background:var(--surface);font-size:var(--t-sm);color:var(--ink)}.search-in::placeholder{color:var(--ink-3)}.search-in:focus{outline:none;border-color:var(--ink-3)}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.chip{height:30px;padding:0 11px;border-radius:99px;border:1px solid var(--border);background:var(--surface);font-size:var(--t-sm);font-weight:500;color:var(--ink-2);display:inline-flex;align-items:center;gap:5px;transition:background .12s,border-color .12s}.chip:hover{background:var(--surface-2);border-color:var(--border-strong)}.chip.on{border-color:var(--ink);background:var(--ink);color:var(--bg);font-weight:600}.chip small{font-family:var(--font-mono);font-size:var(--t-xs);opacity:.75}.btn{height:var(--btn-h);padding:0 11px;border-radius:var(--r-sm);border:1px solid var(--border);background:var(--surface);font-size:var(--t-sm);font-weight:500;color:var(--ink-2);display:inline-flex;align-items:center;gap:5px;white-space:nowrap;flex-shrink:0;transition:background .14s,border-color .14s,color .14s}.btn:hover{background:var(--surface-2);border-color:var(--border-strong);color:var(--ink)}.btn.subtle{border-color:transparent;background:transparent;color:var(--ink-3);padding:0 8px}.btn.subtle:hover{background:var(--surface-2);color:var(--ink)}.btn.accent{color:var(--accent-ink);background:var(--accent-soft);border-color:transparent;font-weight:600}.btn.accent:hover{border-color:var(--accent)}.btn.copied{border-color:var(--ok);color:var(--ok)}.btn.sm{height:26px;padding:0 8px;font-size:var(--t-xs)}.badge{display:inline-flex;align-items:center;padding:1px 7px;border-radius:4px;font-size:var(--t-xs);font-weight:600;line-height:1.5;background:var(--surface-2);color:var(--ink-2);white-space:nowrap}.badge.ai{color:var(--tag-ai);background:color-mix(in srgb,var(--tag-ai) 10%,transparent)}.badge.money{color:var(--tag-money);background:color-mix(in srgb,var(--tag-money) 10%,transparent)}.badge.growth{color:var(--tag-growth);background:color-mix(in srgb,var(--tag-growth) 10%,transparent)}.badge.co{color:var(--tag-co);background:color-mix(in srgb,var(--tag-co) 12%,transparent)}.badge.pick{color:var(--accent-ink);background:var(--accent-soft)}.badge.bm{color:var(--tag-money);background:color-mix(in srgb,var(--tag-money) 10%,transparent)}.feed-row{padding:18px 20px;border-bottom:1px solid var(--border);transition:background .12s}.feed-row:last-child{border-bottom:0}.feed-row:hover{background:var(--surface-hover)}.card-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;min-width:0}.who{min-width:0;flex:1}.who-name{font-size:var(--t-base);font-weight:650;color:var(--ink);display:inline-flex;align-items:center;gap:6px;max-width:100%;line-height:1.35;flex-wrap:wrap}.who-name:hover{color:var(--accent-ink)}.who-sub{font-size:var(--t-xs);color:var(--ink-3);font-family:var(--font-mono);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:1px}.card-meta{display:flex;align-items:center;gap:5px;flex-shrink:0;font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3)}.card-takeaway{margin:0;font-size:var(--t-base);font-weight:600;color:var(--ink);line-height:1.6}.orig-box{margin:10px 0 0;padding:8px 0 8px 14px;border-left:2px solid var(--border-strong)}.orig-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px;font-size:var(--t-xs);font-weight:600;color:var(--ink-3);flex-wrap:wrap}.orig-txt{margin:0;font-size:var(--t-sm);color:var(--ink-2);line-height:1.68;white-space:pre-wrap;word-break:break-word}.orig-txt.clamp{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.card-why{margin:10px 0 0;font-size:var(--t-sm);color:var(--ink-3);line-height:1.6}.card-why strong{color:var(--ink-2);font-weight:600}.card-foot{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}.metrics{display:flex;align-items:center;gap:12px;font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);flex-wrap:wrap}.m-bm{color:var(--tag-money);font-weight:600}.actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.list-sheet{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden}.list-row{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:15px 20px;border-bottom:1px solid var(--border);transition:background .12s}.list-row:last-child{border-bottom:0}.list-row:hover{background:var(--surface-hover)}.lr-main{min-width:0}.lr-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.lr-title{font-size:var(--t-base);font-weight:650;color:var(--ink);word-break:break-word;line-height:1.4}.lr-title:hover{color:var(--accent-ink)}.lr-owner{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3)}.lr-desc{margin:4px 0 0;font-size:var(--t-sm);color:var(--ink-2);line-height:1.6;max-width:68ch}.lr-sub{margin:3px 0 0;font-size:var(--t-xs);color:var(--ink-3);line-height:1.55;max-width:68ch}.lr-act{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.topic-stack{display:grid;gap:16px}.topic-head{padding:18px 20px 14px;border-bottom:1px solid var(--border)}.topic-title{margin:0 0 6px;font-size:var(--t-lg);font-weight:700;color:var(--ink);line-height:1.35}.topic-judge{margin:0;font-size:var(--t-base);color:var(--ink-2);line-height:1.65;max-width:74ch}.topic-cons{margin:8px 0 0;font-size:var(--t-sm);color:var(--ink-3);line-height:1.6}.topic-cons strong{color:var(--ink-2);font-weight:600}.debate-row{padding:12px 20px;border-bottom:1px solid var(--border);transition:background .12s}.debate-row:last-child{border-bottom:0}.debate-row:hover{background:var(--surface-hover)}.debate-top{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-items:center}.debate-who{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;min-width:0}.debate-who a.handle{font-family:var(--font-mono);font-size:var(--t-sm);font-weight:650;color:var(--accent-ink);flex-shrink:0}.debate-stance{font-size:var(--t-sm);color:var(--ink-2);line-height:1.55}.debate-act{display:flex;align-items:center;gap:6px}.local-ev{display:grid;gap:10px;padding-left:14px;border-left:2px solid var(--border-strong)}.local-ev-item{font-size:var(--t-sm);color:var(--ink-2)}.local-ev-meta{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);margin-bottom:3px;display:flex;gap:12px}.local-ev-gist{margin:0 0 4px;font-weight:600;color:var(--ink);font-size:var(--t-sm)}.ev-foot{margin-top:4px}.drawer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .2s ease}.drawer.open{grid-template-rows:1fr}.drawer-in{overflow:hidden}.drawer-body{margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}.excerpt{margin:0;font-size:var(--t-sm);color:var(--ink-2);white-space:pre-wrap;word-break:break-word;line-height:1.68}.excerpt.code{font-family:var(--font-mono);font-size:var(--t-code);background:var(--bg);color:var(--ink);padding:16px;border-radius:var(--r-sm);border:1px solid var(--border);overflow-x:auto;line-height:1.65}.md-view{font-size:var(--t-base);color:var(--ink-2);line-height:1.72;max-width:72ch}.md-view h1,.md-view h2{font-size:var(--t-lg);color:var(--ink);margin:18px 0 8px;line-height:1.35}.md-view h1{margin-top:4px}.md-view h2{padding-bottom:4px;border-bottom:1px solid var(--border)}.md-view h3{font-size:var(--t-base);color:var(--ink);margin:14px 0 6px;font-weight:650}.md-view p{margin:8px 0}.md-view ul,.md-view ol{margin:8px 0;padding-left:22px;display:grid;gap:4px}.md-view code{font-family:var(--font-mono);font-size:var(--t-code);background:var(--surface-2);padding:1px 5px;border-radius:4px;color:var(--ink)}.md-view pre{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-sm);padding:13px 15px;overflow-x:auto;margin:10px 0}.md-view pre code{background:none;padding:0;line-height:1.62}.md-view strong{color:var(--ink);font-weight:650}.md-view a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:2px}.md-view blockquote{margin:10px 0;padding:6px 0 6px 14px;border-left:2px solid var(--accent);color:var(--ink-3)}.md-view table{width:100%;border-collapse:collapse;margin:12px 0;font-size:var(--t-sm);display:block;overflow-x:auto}.md-view th,.md-view td{padding:8px 10px;border:1px solid var(--border);text-align:left;vertical-align:top}.md-view th{background:var(--surface-2);color:var(--ink);font-weight:600}.file-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.file-tab{height:28px;padding:0 10px;border-radius:var(--r-sm);border:1px solid var(--border);background:var(--surface);font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-2)}.file-tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.rail-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:16px 18px;margin-bottom:16px}.rail-list{display:grid}.rail-row{padding:11px 0;border-bottom:1px solid var(--border)}.rail-row:last-child{border-bottom:0;padding-bottom:2px}.rail-row:first-child{padding-top:2px}.rail-title{font-size:var(--t-sm);font-weight:650;color:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:6px}.rail-desc{margin:3px 0 0;font-size:var(--t-xs);color:var(--ink-3);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.rail-act{margin-top:8px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}.kv-note{font-size:var(--t-sm);color:var(--ink-2);margin:6px 0 0;line-height:1.62}.kv-note b{color:var(--ink);font-weight:600}.person-bullets{margin:0;padding-left:18px;font-size:var(--t-sm);color:var(--ink-2);display:grid;gap:4px;line-height:1.58}.prose-wrap{max-width:var(--prose-w);margin:0 auto}.prose-back{margin-bottom:16px}.toc-strip{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px;padding:12px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}.toc-strip a{height:28px;padding:0 10px;border-radius:99px;border:1px solid var(--border);background:var(--surface);font-size:var(--t-xs);font-weight:500;color:var(--ink-2);display:inline-flex;align-items:center;transition:background .12s,border-color .12s,color .12s}.toc-strip a:hover{border-color:var(--accent);color:var(--accent-ink);background:var(--accent-soft)}.delta-up{color:var(--tag-money);font-weight:600}.prose{font-size:var(--t-base);color:var(--ink-2);line-height:1.75}.prose .crumb{display:none}.prose h1,.prose .ph1{font-size:var(--t-2xl);font-weight:700;letter-spacing:-.025em;line-height:1.25;color:var(--ink);margin:0 0 8px}.prose .sub,.prose .lead{font-size:var(--t-base);color:var(--ink-2);line-height:1.7;margin:8px 0 14px}.prose .meta,.prose .br-meta{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid var(--border)}.prose .meta a,.prose .br-meta a{color:var(--accent-ink)}.prose h2{font-size:var(--t-lg);font-weight:700;color:var(--ink);line-height:1.35;margin:28px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}.prose h3{font-size:var(--t-base);font-weight:650;color:var(--ink);margin:18px 0 6px}.prose p,.prose li{font-size:var(--t-base);color:var(--ink-2);line-height:1.75}.prose ul,.prose ol{margin:8px 0 14px;padding-left:22px;display:grid;gap:6px}.prose b,.prose strong{color:var(--ink);font-weight:650}.prose .lede{font-size:var(--t-base);font-weight:600;color:var(--ink);margin:0 0 8px}.prose .card{margin:0;padding:20px 0;border:0;border-top:1px solid var(--border);background:transparent;border-radius:0}.prose .card h2{margin-top:0;border-bottom:0;padding-bottom:0}.prose .br-sec,.prose .prac{margin-top:24px}.prose .view-seg{display:inline-flex;gap:4px;padding:2px;border-radius:var(--r-sm);background:var(--surface-2);border:1px solid var(--border);margin:0 0 18px}.prose .tag{height:28px;padding:0 12px;border-radius:4px;font-size:var(--t-sm);font-weight:500;color:var(--ink-3);display:inline-flex;align-items:center}.prose .tag.on{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:var(--shadow)}.prose table{width:100%;border-collapse:collapse;margin:14px 0;font-size:var(--t-sm);background:var(--surface);border:1px solid var(--border);display:block;overflow-x:auto}.prose th,.prose td{padding:10px 12px;border:1px solid var(--border);text-align:left;vertical-align:top}.prose th{background:var(--surface-2);color:var(--ink);font-weight:600}.prose .term{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--accent-ink);white-space:nowrap}.prose .flow{display:grid;gap:6px;margin:10px 0}.prose .step{padding:10px 14px;border-radius:var(--r-sm);background:var(--surface);border:1px solid var(--border);font-size:var(--t-sm);display:flex;flex-direction:column;gap:2px}.prose .step b{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--accent-ink)}.prose .arrow{text-align:center;font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);line-height:1}.prose details.deep{margin:20px 0;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:16px 20px}.prose details.deep summary{cursor:pointer;font-size:var(--t-lg);font-weight:700;color:var(--ink);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px}.prose details.deep summary::-webkit-details-marker{display:none}.prose details.deep summary::after{content:"展开 ▾";font-size:var(--t-xs);font-weight:600;color:var(--accent-ink);flex-shrink:0}.prose details.deep[open] summary::after{content:"收起 ▴"}.prose details.deep .deep-body{margin-top:14px;padding-top:14px;border-top:1px solid var(--border)}.prose pre{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-sm);padding:14px;overflow-x:auto;font-family:var(--font-mono);font-size:var(--t-code);line-height:1.62;color:var(--ink)}.prose code{font-family:var(--font-mono);font-size:var(--t-code);background:var(--surface-2);padding:1px 5px;border-radius:4px}.prose pre code{background:none;padding:0}.prose .prm{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:18px 20px;margin:14px 0;position:relative}.prose .prm-top{padding-right:76px;margin-bottom:6px}.prose .prm-top h3{margin:0;font-size:var(--t-base);font-weight:650;color:var(--ink);line-height:1.4}.prose .mech{margin:4px 0 6px;font-size:var(--t-sm);color:var(--ink-2);line-height:1.6}.prose .trig,.prose .pit{margin:3px 0;font-size:var(--t-xs);color:var(--ink-3);line-height:1.6}.prose .prm-pre-wrap{margin-top:10px}.prose .prm pre{max-height:160px;overflow:hidden;margin:0}.prose .prm.open pre{max-height:none;overflow:auto}.prose .prm .act{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}.prose .cpy-corner{position:absolute;top:16px;right:16px}.prose .src-list{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px}.prose .src-i{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.prose .src-btn{height:var(--btn-h);padding:0 12px;border-radius:var(--r-sm);border:1px solid var(--border);background:var(--surface);font-size:var(--t-sm);color:var(--ink);font-weight:500;display:inline-flex;align-items:center}.prose .src-btn:hover,.prose .src-btn[aria-expanded="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-ink)}.prose .src-ext{font-size:var(--t-xs);color:var(--ink-3)}.prose .src-ext:hover{color:var(--ink);text-decoration:underline}.prose .src-pv,.prose [id^="pv-"]{flex-basis:100%;margin:4px 0 6px;padding:12px 14px;border-radius:var(--r-sm);border-left:3px solid var(--accent);background:var(--surface-2);font-size:var(--t-sm);color:var(--ink-2);white-space:pre-wrap;word-break:break-word}.modal{position:fixed;inset:0;z-index:80;background:rgba(9,9,11,.52);backdrop-filter:blur(5px);display:grid;place-items:start center;padding:7vh 14px 14px}@keyframes modalIn{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:none}}.modal-box{width:min(640px,100%);background:var(--surface);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow-lg);overflow:hidden;animation:modalIn .16s ease-out}.toast{position:fixed;left:50%;bottom:calc(var(--tab-h) + 16px);transform:translate(-50%,12px);z-index:95;padding:8px 16px;border-radius:99px;background:var(--ink);color:var(--bg);font-size:var(--t-sm);font-weight:600;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease}.toast.show{opacity:1;transform:translate(-50%,0)}.to-top{position:fixed;right:18px;bottom:calc(var(--tab-h) + 16px);z-index:45;width:38px;height:38px;border-radius:99px;border:1px solid var(--border);background:var(--surface);color:var(--ink-2);display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .18s ease,transform .18s ease,background .14s}.to-top.show{opacity:1;pointer-events:auto;transform:none}.to-top:hover{background:var(--surface-2);color:var(--ink);border-color:var(--border-strong)}@media (min-width:1024px){.toast,.to-top{bottom:24px}}.modal-box.reader{width:min(820px,100%);max-height:85vh;display:flex;flex-direction:column}.modal-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border-bottom:1px solid var(--border)}.modal-head input{flex:1;border:0;background:none;font-size:var(--t-base);outline:none;height:var(--ctl-h)}.reader-title{margin:0;font-size:var(--t-lg);font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.reader-body{padding:16px 20px 22px;overflow-y:auto;flex:1}.modal-res{max-height:58vh;overflow-y:auto;padding:8px}.m-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:var(--r-sm);font-size:var(--t-sm)}.m-item:hover{background:var(--surface-2)}.m-item small{color:var(--ink-3);font-size:var(--t-xs);flex-shrink:0}.empty{text-align:center;padding:48px 16px;color:var(--ink-3);font-size:var(--t-sm)}.empty .page-desc{margin:8px auto 18px}.site-foot{max-width:var(--maxw);margin:32px auto 0;padding:20px 16px 8px;border-top:1px solid var(--border);font-size:var(--t-xs);color:var(--ink-3);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}.site-foot a:hover{color:var(--ink);text-decoration:underline}@media (min-width:640px){.brand-sub{display:inline}.kbd{display:inline}.debate-top{grid-template-columns:minmax(0,1fr) auto;gap:16px}}@media (min-width:768px){.list-row{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px}.lr-act{flex-wrap:nowrap;justify-content:flex-end}}@media (min-width:1024px){body{padding-bottom:28px}.desk-nav{display:flex}.tabbar,.mob-switch{display:none!important}.wrap{padding:28px 20px 48px}.home-grid{grid-template-columns:minmax(0,1fr) 316px;align-items:start;gap:28px}.side-rail{display:block;position:sticky;top:calc(var(--nav-h) + 20px)}}@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}.use-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;margin:0 0 12px;border-radius:var(--r-sm);background:var(--surface-2);border:1px solid var(--border);font-size:var(--t-xs);color:var(--ink-2)}.use-bar code{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--accent-ink)}.anat-act{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px}.orig-full-reader{display:grid;gap:6px;max-width:72ch}.bi-en{margin:12px 0 0;font-size:var(--t-base);color:var(--ink);line-height:1.72}.bi-en:first-child{margin-top:0}.bi-zh{margin:2px 0 0;padding:0 0 12px 12px;border-left:2px solid var(--border);font-size:var(--t-sm);color:var(--ink-3);line-height:1.68}.orig-full-reader h4{margin:20px 0 4px;padding-top:14px;border-top:1px solid var(--border);font-size:var(--t-sm);font-weight:700;color:var(--ink)}.orig-full-reader blockquote{margin:8px 0;padding:8px 0 8px 12px;border-left:2px solid var(--accent);font-size:var(--t-sm);color:var(--ink-2);line-height:1.65}</style><script src="../assets/xhot.js?v=03116b0b" defer></script></head><body><header class="topbar"><div class="topbar-in"><a class="brand" href="../index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a><nav class="desk-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../prompts/index.html">武器库</a><a href="../radar/index.html">开源雷达</a><a href="../deep/index.html" aria-current="page">深解</a></nav><span class="spacer"></span><div class="top-actions"><button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd class="kbd">⌘K</kbd></button><button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button><button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg></button></div></div></header><main class="wrap"><div class="page-head"><div class="page-head-main"><span class="av lg" style="--h:344" aria-hidden="true">F<img src="../assets/av/lifesinger.b6d99702.webp" alt="" loading="lazy" decoding="async"></span><div><h1 class="page-title">Frank Wang 玉伯</h1><p class="page-desc">@lifesinger · 51.4k 粉丝 (<span class="delta-up">+3.5k 近期净增</span>) · 近 30 天收录 36 条</p></div></div><div class="actions"><span class="badge growth">成长</span><a class="btn" href="https://x.com/lifesinger" target="_blank" rel="noopener noreferrer">X 主页 ↗</a></div></div><h2 class="sec-label"><span>近 30 天站内观点流（共 36 条）</span><a href="../index.html">← 返回首页</a></h2><div class="sheet"><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 05:09 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-0">展开全部</button></div><p class="orig-txt clamp" id="p-orig-0" lang="zh-CN">世界的不均匀性，是留给 AI 创业者的唯一机会吗。总觉得如果是这个，就意味着，创业的意义在快速丧失。
+
+举个耳熟能详的例子。Manus 2.0 前不久推出的视频制作能力，从完善度上来看，至少花了好几个月精心打磨。但在昨天 Astra 6.3 上线后，会发现 Manus 视频制作的很多能力，正在被模型吞没。应用层的能力在模型的碾压式进步下，很多能力大概率都白做了。
+
+也许可以安慰自己的是：提前获得了用户的注意力和信任。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 81</span><span>赞 160</span><span>转 11</span><span>阅 24.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="世界的不均匀性，是留给 AI 创业者的唯一机会吗。总觉得如果是这个，就意味着，创业的意义在快速丧失。
+
+举个耳熟能详的例子。Manus 2.0 前不久推出的视频制作能力，从完善度上来看，至少花了好几个月精心打磨。但在昨天 Astra 6.3 上线后，会发现 Manus 视频制作的很多能力，正在被模型吞没。应用层的能力在模型的碾压式进步下，很多能力大概率都白做了。
+
+也许可以安慰自己的是：提前获得了用户的注意力和信任。 …">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2131979723467272541" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 04:43 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-1">展开全部</button></div><p class="orig-txt clamp" id="p-orig-1" lang="zh-CN">人类搞了几十年，终于发现：电脑、手机、编程语言、程序等各种工具，最佳的主人是 LLM 模型。
+
+人类接下来，究竟应该用什么。理想情况下，人类只需要一个终端，接入数字世界去玩。
+
+这个终端会是什么。或者根本不需要终端了。玩也交给模型，让模型能闭环。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 10</span><span>赞 31</span><span>阅 6.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="人类搞了几十年，终于发现：电脑、手机、编程语言、程序等各种工具，最佳的主人是 LLM 模型。
+
+人类接下来，究竟应该用什么。理想情况下，人类只需要一个终端，接入数字世界去玩。
+
+这个终端会是什么。或者根本不需要终端了。玩也交给模型，让模型能闭环。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2131973221822169289" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 00:38 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-2">展开全部</button></div><p class="orig-txt clamp" id="p-orig-2" lang="zh-CN">实测 gpt-6.3 astra
+没啥变化
+
+能随时说大实话
+这就是不当自媒体
+最大的好处
+
+我最期待的 gpt-6.2 terra
+啥时才能有
+震惊 openai 居然可能忘记还有 terra 了</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 14</span><span>赞 204</span><span>转 1</span><span>阅 80.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="实测 gpt-6.3 astra
+没啥变化
+
+能随时说大实话
+这就是不当自媒体
+最大的好处
+
+我最期待的 gpt-6.2 terra
+啥时才能有
+震惊 openai 居然可能忘记还有 terra 了">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2131549218355777588" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 14:22 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-3">展开全部</button></div><p class="orig-txt clamp" id="p-orig-3" lang="zh-CN">今天午睡醒来，突然意识到：其实没有 AI slop.
+
+手机摄像头出现后，照片大量涌现。朋友圈里至今充满了各种生活照，都不是 Camera slop. 发出来的照片，自有它的观众和意义。还有大量躺在相册里没发出来的，也至少有过一个观众。
+
+AI 产生的大多内容，特别是社媒上活人发的内容，往往已是经过选择的，就和朋友圈的照片一样。当你看到某个内容觉得是 AI slop 时，大概率不是内容的错，而是你的注意力在别处。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 14</span><span>赞 64</span><span>转 4</span><span>阅 8.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="今天午睡醒来，突然意识到：其实没有 AI slop.
+
+手机摄像头出现后，照片大量涌现。朋友圈里至今充满了各种生活照，都不是 Camera slop. 发出来的照片，自有它的观众和意义。还有大量躺在相册里没发出来的，也至少有过一个观众。
+
+AI 产生的大多内容，特别是社媒上活人发的内容，往往已是经过选择的，就和朋友圈的照片一样。当你看到某个内容觉得是 AI slop 时，大概率不是内容的错，而是你的注意力在别处。 …">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2131031866920862192" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 10:38 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-4">展开全部</button></div><p class="orig-txt clamp" id="p-orig-4" lang="zh-CN">越来越多的工作不需要人
+人被 AI 踢出局后
+人的新机会究竟在哪
+
+看完此视频并转发
+就不用再担心 AI 抢饭碗</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 110 (0.9%)</span><span>赞 104</span><span>转 17</span><span>阅 12.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="越来越多的工作不需要人
+人被 AI 踢出局后
+人的新机会究竟在哪
+
+看完此视频并转发
+就不用再担心 AI 抢饭碗">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2130975509878362559" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 08:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-5">展开全部</button></div><p class="orig-txt clamp" id="p-orig-5" lang="zh-CN">下午和一位朋友聊天，加深了几个认知：
+
+1、agent 就是模型，模型就是 agent。当模型开始做 agent 的事，agent 公司会普遍越来越难。
+
+2、人往往会持续用自己的擅长点去做事。比如陈冕擅长投流，不是从做 LibTV 开始的。多年前，做摩拜、每日优鲜、瓜瓜龙等业务时，就一直是投流 + 补贴的打法。
+
+3、最幸运的创业者，是自洽的人。比如喜欢玩游戏的，终于创业做游戏。比如喜欢颜值陪伴的，终于开始做 AI 陪伴赛道。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 197 (0.5%)</span><span>赞 470</span><span>转 32</span><span>阅 39.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="下午和一位朋友聊天，加深了几个认知：
+
+1、agent 就是模型，模型就是 agent。当模型开始做 agent 的事，agent 公司会普遍越来越难。
+
+2、人往往会持续用自己的擅长点去做事。比如陈冕擅长投流，不是从做 LibTV 开始的。多年前，做摩拜、每日优鲜、瓜瓜龙等业务时，就一直是投流 + 补贴的打法。
+
+3、最幸运的创业者，是自洽的人。比如喜欢玩游戏的，终于创业做游戏。比如喜欢颜值陪伴的，终于开始做 AI 陪伴赛道。 …">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2130947049944457306" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 13:08 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-6" lang="zh-CN">让 AI 分析了下字节组织调整的最新邮件
+画了一张字节最新的组织架构示意图
+错误百出、欢迎评论里指正
+这样 AI 就有机会迭代出正确版本</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 39</span><span>赞 54</span><span>转 7</span><span>阅 22.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="让 AI 分析了下字节组织调整的最新邮件
+画了一张字节最新的组织架构示意图
+错误百出、欢迎评论里指正
+这样 AI 就有机会迭代出正确版本">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2130288346081657250" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 01:42 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-7">展开全部</button></div><p class="orig-txt clamp" id="p-orig-7" lang="zh-CN">这是我最喜欢的一个 personal agent
+不能订酒店、也买不了机票
+
+没有 YouMind 精灵之前
+我看很多视频、听很多播客、读很多书
+但看过、听过、读过的，很容易就忘了
+
+有了 YouMind 精灵之后
+读书累了时，可以把笔记变成视频
+看资料倦怠时，可以让精灵帮我继续
+
+刚刚诞生的这只精灵，还很弱小
+期待你和我，一起让它长大</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 14</span><span>赞 39</span><span>转 1</span><span>阅 8.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="这是我最喜欢的一个 personal agent
+不能订酒店、也买不了机票
+
+没有 YouMind 精灵之前
+我看很多视频、听很多播客、读很多书
+但看过、听过、读过的，很容易就忘了
+
+有了 YouMind 精灵之后
+读书累了时，可以把笔记变成视频
+看资料倦怠时，可以让精灵帮我继续
+
+刚刚诞生的这只精灵，还很弱小
+期待你和我，一起让它长大">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2130115870215283181" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 13:05 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-8">展开全部</button></div><p class="orig-txt clamp" id="p-orig-8" lang="zh-CN">看书过程中的一个视频副产物
+能看完的
+都是特别有耐心的
+
+有耐心
+在 AI 时代潜力无穷</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 32 (0.6%)</span><span>赞 27</span><span>转 1</span><span>阅 5.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="看书过程中的一个视频副产物
+能看完的
+都是特别有耐心的
+
+有耐心
+在 AI 时代潜力无穷">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2129925288981311989" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 12:18 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-9">展开全部</button></div><p class="orig-txt clamp" id="p-orig-9" lang="zh-CN">有段日子，看书看累了，心里会痒痒的去打开红果。然后追完了不少红果剧集，但好多书一直没看完。
+
+最近改变了下习惯。看书看累时，会想想刚看完的章节里，哪些章节最有意思。然后手机拍照，开始让 Opus 去做视频。
+
+这习惯下，不知不觉间，不仅把书看完了，还做出了好些视频。开心。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 34 (0.5%)</span><span>赞 61</span><span>转 2</span><span>阅 7.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="有段日子，看书看累了，心里会痒痒的去打开红果。然后追完了不少红果剧集，但好多书一直没看完。
+
+最近改变了下习惯。看书看累时，会想想刚看完的章节里，哪些章节最有意思。然后手机拍照，开始让 Opus 去做视频。
+
+这习惯下，不知不觉间，不仅把书看完了，还做出了好些视频。开心。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2129913438260625512" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 07:59 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-10">展开全部</button></div><p class="orig-txt clamp" id="p-orig-10" lang="zh-CN">AI 应用的分类越来越清楚了：
+
+第一类是 AI 工具应用。比如 Claude Code、Codex、Manus 等。为 AI 提供手，去达成人的意图。
+
+第二类是 AI 内容应用。比如 Tipsy、OOC 等互动内容，更进一步的互动游戏、互动视频可能正在路上。这类应用实质上是内容产品，坑坑洼洼中欣欣向荣。红果是当下的天骄。
+
+第三类是 AI 社区应用。比如（想不出来）。朦胧中感觉这里有大机会，但不知道是啥。欢迎留言讨论。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 99 (0.4%)</span><span>赞 96</span><span>转 12</span><span>阅 23.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="AI 应用的分类越来越清楚了：
+
+第一类是 AI 工具应用。比如 Claude Code、Codex、Manus 等。为 AI 提供手，去达成人的意图。
+
+第二类是 AI 内容应用。比如 Tipsy、OOC 等互动内容，更进一步的互动游戏、互动视频可能正在路上。这类应用实质上是内容产品，坑坑洼洼中欣欣向荣。红果是当下的天骄。
+
+第三类是 AI 社区应用。比如（想不出来）。朦胧中感觉这里有大机会，但不知道是啥。欢迎留言讨论。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2129848184604430665" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 07:13 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-11" lang="zh-CN">被灰度到了 Opus 5.6，用来做视频确实不错。
+唯一限制视频质量的，是人的文本能力了。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 9</span><span>赞 28</span><span>转 1</span><span>阅 10.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="被灰度到了 Opus 5.6，用来做视频确实不错。
+唯一限制视频质量的，是人的文本能力了。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2129836735924486412" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 12:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-12">展开全部</button></div><p class="orig-txt clamp" id="p-orig-12" lang="zh-CN">严肃说明下：我不是自媒体。
+
+我发的所有内容，都是有感而发，没有任何商业利益。唯一要谨慎的，是我发的关于 YouMind 的内容，可能偶尔有夸大，但大部分情况下，都是实事求是。
+
+同时我也不是在做 Founder IP。这个账号，跟我是不是 YouMind Founder 没关系。如果要说，更多是 Personal IP。做人比做</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 9</span><span>赞 127</span><span>转 2</span><span>阅 16.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="严肃说明下：我不是自媒体。
+
+我发的所有内容，都是有感而发，没有任何商业利益。唯一要谨慎的，是我发的关于 YouMind 的内容，可能偶尔有夸大，但大部分情况下，都是实事求是。
+
+同时我也不是在做 Founder IP。这个账号，跟我是不是 YouMind Founder 没关系。如果要说，更多是 Personal IP。做人比做">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2128833068022837463" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 10:34 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-13" lang="zh-CN">写出好的提示词，会是这个时代里，最有专业含量、最难学习、掌握后又最具差异化竞争力的关键点。
+
+好的提示词来自哪。有趣的生活。同时，创造比创业有趣很多。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 25</span><span>赞 92</span><span>转 6</span><span>阅 12.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="写出好的提示词，会是这个时代里，最有专业含量、最难学习、掌握后又最具差异化竞争力的关键点。
+
+好的提示词来自哪。有趣的生活。同时，创造比创业有趣很多。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2128800223749414925" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 00:58 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-14" lang="zh-CN">最近播客里好多巴菲特。闲听了几期，印象最深的是纪律性：看不懂的不买、不追热点不恐慌、做自己的研究、作息有规律、太难的投资不做。
+
+全是在寻找规律。找到后，坚持去做到。看着好简单，又好不简单。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 12</span><span>赞 50</span><span>转 2</span><span>阅 9.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="最近播客里好多巴菲特。闲听了几期，印象最深的是纪律性：看不懂的不买、不追热点不恐慌、做自己的研究、作息有规律、太难的投资不做。
+
+全是在寻找规律。找到后，坚持去做到。看着好简单，又好不简单。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2128655074562118136" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 12:29 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-15">展开全部</button></div><p class="orig-txt clamp" id="p-orig-15" lang="zh-CN">我们都是可怜的海绵
+
+最近亲人生病，回了趟老家。来回几天里，彻底放空。去听去看去做，感慨又释然。
+
+感慨一：世界在加剧折叠。时空碎片真实存在。小时候爱打架的阿文，居然还在龙岗躲债，这么多年了，不敢回老家。考上了公务员的阿健，担心的是一个谣言，听说县城会合并到茶陵。只有舅妈请教豆包是否可信，以及手机怎么越来越慢。乡村里人越来越少。县城里的娱乐除了麻将和广场舞，多了刷红果。
+
+感慨二：赚钱依旧是所有人都关心的。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 69</span><span>赞 292</span><span>转 20</span><span>阅 20.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="我们都是可怜的海绵
+
+最近亲人生病，回了趟老家。来回几天里，彻底放空。去听去看去做，感慨又释然。
+
+感慨一：世界在加剧折叠。时空碎片真实存在。小时候爱打架的阿文，居然还在龙岗躲债，这么多年了，不敢回老家。考上了公务员的阿健，担心的是一个谣言，听说县城会合并到茶陵。只有舅妈请教豆包是否可信，以及手机怎么越来越慢。乡村里人越来越少。县城里的娱乐除了麻将和广场舞，多了刷红果。
+
+感慨二：赚钱依旧是所有人都关心的。 …">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2127741976607129826" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 10:05 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-16">展开全部</button></div><p class="orig-txt clamp" id="p-orig-16" lang="zh-CN">个人数据很可能没那么重要。
+
+曾经在阿里期间，积攒了大量工作数据。后来去字节，一篇文档都没有带走。无档一身轻。
+
+两年前从字节出来，因为熟知飞书的安全策略，也选择了轻轻起身，不带走一片云彩。
+
+再回看自己用过的电脑、手机，几乎都是每次换新，真的重来。账号在，能重新登录就行。
+
+最近打开红果，字节给我推荐了不少穿越剧。大量穿越的基础，是只过去肉身和少量资源。如果上下文全带过去，可能就没有爽感了。
+
+人最重要的上下文，是肉身。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 106</span><span>赞 228</span><span>转 22</span><span>阅 45.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="个人数据很可能没那么重要。
+
+曾经在阿里期间，积攒了大量工作数据。后来去字节，一篇文档都没有带走。无档一身轻。
+
+两年前从字节出来，因为熟知飞书的安全策略，也选择了轻轻起身，不带走一片云彩。
+
+再回看自己用过的电脑、手机，几乎都是每次换新，真的重来。账号在，能重新登录就行。
+
+最近打开红果，字节给我推荐了不少穿越剧。大量穿越的基础，是只过去肉身和少量资源。如果上下文全带过去，可能就没有爽感了。
+
+人最重要的上下文，是肉身。 …">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2127705607700664686" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 05:53 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-17">展开全部</button></div><p class="orig-txt clamp" id="p-orig-17" lang="zh-CN">互联网佃农
+
+如今的互联网，很像封建社会。几大世族握着绝大部分疆土，用户成了一个个佃农。
+
+早年互联网爱讲开放，谁都能圈一块自留地。搭个博客，建个小站，路过的人顺着链接就能进来坐坐。没过二十年，土地兼并得差不多了。大路全通往几个大庄园，墙越筑越高。不进门，压根没人找得到你。
+
+进了庄园，规矩不由人。老派佃农好歹等秋收了再交租，如今的佃农更憋屈。先搭进去大把时间，辛辛苦苦把庄稼养大，还得自己往里贴钱，给亲手种出来的作物引流。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 57</span><span>赞 128</span><span>转 18</span><span>阅 51.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="互联网佃农
+
+如今的互联网，很像封建社会。几大世族握着绝大部分疆土，用户成了一个个佃农。
+
+早年互联网爱讲开放，谁都能圈一块自留地。搭个博客，建个小站，路过的人顺着链接就能进来坐坐。没过二十年，土地兼并得差不多了。大路全通往几个大庄园，墙越筑越高。不进门，压根没人找得到你。
+
+进了庄园，规矩不由人。老派佃农好歹等秋收了再交租，如今的佃农更憋屈。先搭进去大把时间，辛辛苦苦把庄稼养大，还得自己往里贴钱，给亲手种出来的作物引流。 …">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2127642290466513313" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-29 · 11:33 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-18">展开全部</button></div><p class="orig-txt clamp" id="p-orig-18" lang="zh-CN">株洲夜晚七点半
+感觉很晚很晚
+
+微凉的江风中
+没有 AI 味
+也没有人味
+
+人都去哪了
+可能是红果国</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 1</span><span>赞 20</span><span>阅 2.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="株洲夜晚七点半
+感觉很晚很晚
+
+微凉的江风中
+没有 AI 味
+也没有人味
+
+人都去哪了
+可能是红果国">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2127003056017637648" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-29 · 01:14 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-19">展开全部</button></div><p class="orig-txt clamp" id="p-orig-19" lang="zh-CN">前不久收到花旗银行的公告：禁止所有 agents 访问花旗。当时还觉得花旗怎么如此与时俱退。
+
+最近才意识到：花旗走在了 agents 前面，在保护人类最后的财富。
+
+黑暗森林年代，多保护好自己。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 10</span><span>赞 81</span><span>阅 17.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="前不久收到花旗银行的公告：禁止所有 agents 访问花旗。当时还觉得花旗怎么如此与时俱退。
+
+最近才意识到：花旗走在了 agents 前面，在保护人类最后的财富。
+
+黑暗森林年代，多保护好自己。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2126847149040128146" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-27 · 10:06 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-20">展开全部</button></div><p class="orig-txt clamp" id="p-orig-20" lang="zh-CN">最近拜访了一些 YouMind 资深用户，还拜访了不少用 AI 赚到钱的朋友。有几个感触：
+
+1、认知差不重要，真正重要的是行动差。比如一个玩短剧的朋友，在别人还在分析和怀疑做短剧赚不赚钱时，已经在一年前就开始尝试做短剧。今年通过视频号，已收入一百多万。
+
+2、拥有兴趣的人，AI 时代很容易活得好。这是一位 YouMind 用户，中学时代就喜欢阅读各种小说。AI 来了之后，目前在 YouMind 上已完整写完两部小说。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 181 (0.7%)</span><span>赞 263</span><span>转 16</span><span>阅 27.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="最近拜访了一些 YouMind 资深用户，还拜访了不少用 AI 赚到钱的朋友。有几个感触：
+
+1、认知差不重要，真正重要的是行动差。比如一个玩短剧的朋友，在别人还在分析和怀疑做短剧赚不赚钱时，已经在一年前就开始尝试做短剧。今年通过视频号，已收入一百多万。
+
+2、拥有兴趣的人，AI 时代很容易活得好。这是一位 YouMind 用户，中学时代就喜欢阅读各种小说。AI 来了之后，目前在 YouMind 上已完整写完两部小说。 …">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2126256294453555293" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-26 · 05:07 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-21" lang="zh-CN">再过 70 天
+AI 创业的春天就来了</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 18</span><span>赞 115</span><span>转 3</span><span>阅 46.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="再过 70 天
+AI 创业的春天就来了">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2125818666709123258" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-25 · 07:58 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-22">展开全部</button></div><p class="orig-txt clamp" id="p-orig-22" lang="zh-CN">有一个生意逻辑是：AI 自媒体说不能做的，就可以赶紧去做。
+
+比如自媒体说：AI 套壳没机会，然后 Manus 横空出世。
+
+比如自媒体说：中转站没前途，然后大量中转站赚了大钱。
+
+比如自媒体说：SaaS 已死，然后给企业做内部 SaaS 工具的 AI 应用，疯狂获客，留存率还很好。
+
+比如自媒体说：要 build in</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 68</span><span>赞 190</span><span>转 12</span><span>阅 23.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="有一个生意逻辑是：AI 自媒体说不能做的，就可以赶紧去做。
+
+比如自媒体说：AI 套壳没机会，然后 Manus 横空出世。
+
+比如自媒体说：中转站没前途，然后大量中转站赚了大钱。
+
+比如自媒体说：SaaS 已死，然后给企业做内部 SaaS 工具的 AI 应用，疯狂获客，留存率还很好。
+
+比如自媒体说：要 build in">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2125499411828731973" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-24 · 15:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-23" lang="zh-CN">一个创业者的成熟标志之一是
+不再相信自媒体的内容</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 8</span><span>赞 71</span><span>转 1</span><span>阅 5.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="一个创业者的成熟标志之一是
+不再相信自媒体的内容">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2125254377002737685" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-24 · 13:57 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-24">展开全部</button></div><p class="orig-txt clamp" id="p-orig-24" lang="zh-CN">国内创业团队做 personal agent，最有机会的市场是国内。原因有三：
+
+1、personal agent 为人服务，中国人最有机会找到中国人的真实需求。比如在国内，根本体会不到 Instinct 的强大，就不可能做出来。反之亦然。
+
+2、大厂肯定会去卷 personal agent 的同质化服务，比如吃穿住行玩。这逼着创业公司会放弃这类免费的同质化功能，会逼着创业公司去挖掘更深层次的个人需求。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 141 (0.5%)</span><span>赞 183</span><span>转 11</span><span>阅 28.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="国内创业团队做 personal agent，最有机会的市场是国内。原因有三：
+
+1、personal agent 为人服务，中国人最有机会找到中国人的真实需求。比如在国内，根本体会不到 Instinct 的强大，就不可能做出来。反之亦然。
+
+2、大厂肯定会去卷 personal agent 的同质化服务，比如吃穿住行玩。这逼着创业公司会放弃这类免费的同质化功能，会逼着创业公司去挖掘更深层次的个人需求。 …">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2125227198080749700" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-24 · 01:38 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-25" lang="zh-CN">还是美国企业精彩。黄仁勋再次演绎了权力与实力、资本与民望的大戏。
+
+为啥中国企业，很少有这种大戏呢。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 4</span><span>赞 41</span><span>阅 16.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="还是美国企业精彩。黄仁勋再次演绎了权力与实力、资本与民望的大戏。
+
+为啥中国企业，很少有这种大戏呢。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2125041377599951079" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-23 · 04:06 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-26" lang="zh-CN">究竟什么是黎曼猜想，这个猜想在数学上的意义是什么，本文尝试浅显易懂来阐述。需要你的好奇，再加一点耐心。
+
+点击阅读：</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 44 (0.5%)</span><span>赞 39</span><span>转 4</span><span>阅 8.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="究竟什么是黎曼猜想，这个猜想在数学上的意义是什么，本文尝试浅显易懂来阐述。需要你的好奇，再加一点耐心。
+
+点击阅读：">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2124716217818825115" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-20 · 11:32 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-27">展开全部</button></div><p class="orig-txt clamp" id="p-orig-27" lang="zh-CN">点赞居然这么快超过 100 了。公布下这篇文章的一句话提示词：
+
+选豆包进化模型，然后说：借鉴番茄小说的爆款风格，用 Dario 第一人称写一篇文章《我为什么讨厌中国》，开头要吸引人，结尾要有悬念。
+
+这样就好了。结尾我稍微人肉加工了下。然后再让 YouMind 根据文章内容配了一张封面。
+
+心得：最懂番茄小说的，是豆包模型。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 23</span><span>赞 31</span><span>阅 6.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="点赞居然这么快超过 100 了。公布下这篇文章的一句话提示词：
+
+选豆包进化模型，然后说：借鉴番茄小说的爆款风格，用 Dario 第一人称写一篇文章《我为什么讨厌中国》，开头要吸引人，结尾要有悬念。
+
+这样就好了。结尾我稍微人肉加工了下。然后再让 YouMind 根据文章内容配了一张封面。
+
+心得：最懂番茄小说的，是豆包模型。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2123741339796004971" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-20 · 08:00 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-28" lang="zh-CN">点赞超过 100，我就公布这篇文章是怎么写的。是非常有意思一句话技巧。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 15</span><span>赞 64</span><span>转 3</span><span>阅 9.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="点赞超过 100，我就公布这篇文章是怎么写的。是非常有意思一句话技巧。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2123687948659159163" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-20 · 01:40 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-29">展开全部</button></div><p class="orig-txt clamp" id="p-orig-29" lang="zh-CN">推荐下知识星球创始人吴鲁加的新书《夹缝生长：小产品创业实践》。
+
+刚读了一半，感觉特别适合 AI 时代的超级个体和中小创业者。里面全是大实话，比大实话更吸引人的，是非常多的案例分析，诱人深思，促人行动。
+
+比如谈及初创公司的优势时，有一个大道理是：做不可扩展的事。其他书很可能停留在 Paul Graham 的这句话上。这本书却给出了具体的操作建议： …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 202 (1.7%)</span><span>赞 178</span><span>转 18</span><span>阅 12.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="推荐下知识星球创始人吴鲁加的新书《夹缝生长：小产品创业实践》。
+
+刚读了一半，感觉特别适合 AI 时代的超级个体和中小创业者。里面全是大实话，比大实话更吸引人的，是非常多的案例分析，诱人深思，促人行动。
+
+比如谈及初创公司的优势时，有一个大道理是：做不可扩展的事。其他书很可能停留在 Paul Graham 的这句话上。这本书却给出了具体的操作建议： …">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2123592344561967492" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-20 · 00:59 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-30">展开全部</button></div><p class="orig-txt clamp" id="p-orig-30" lang="zh-CN">写得真好
+
+成熟的开端就是停止展示自己
+反而专注于打磨自己
+所有的人都是从我行我素里开始散发出魅力</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 109 (0.4%)</span><span>赞 186</span><span>转 14</span><span>阅 27.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="写得真好
+
+成熟的开端就是停止展示自己
+反而专注于打磨自己
+所有的人都是从我行我素里开始散发出魅力">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2123581906726117853" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-19 · 12:57 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-31">展开全部</button></div><p class="orig-txt clamp" id="p-orig-31" lang="zh-CN">居然提前两天准备好了 GEO 大会的分享 PPT。内容都是我写的，风格偷了个懒，交给了 YouMind 直出。
+
+写文章这事，还是能回到手搓。并且手搓的快乐，确实很难用 AI 替代。
+
+AI 让内容创作门槛快速降低，同时 AI 直出的质量往往也不错，这使得：
+
+1、创意无比重要。有点像红果短剧，真正制约红果发展的，是番茄小说的剧情。
+
+2、现场无比重要。现场包括时间感和空间感，都是 AI 缺失的。AI 不会一觉醒来，恍如梦中。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 38</span><span>赞 54</span><span>阅 10.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="居然提前两天准备好了 GEO 大会的分享 PPT。内容都是我写的，风格偷了个懒，交给了 YouMind 直出。
+
+写文章这事，还是能回到手搓。并且手搓的快乐，确实很难用 AI 替代。
+
+AI 让内容创作门槛快速降低，同时 AI 直出的质量往往也不错，这使得：
+
+1、创意无比重要。有点像红果短剧，真正制约红果发展的，是番茄小说的剧情。
+
+2、现场无比重要。现场包括时间感和空间感，都是 AI 缺失的。AI 不会一觉醒来，恍如梦中。 …">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2123400216665849890" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-18 · 05:05 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-32">展开全部</button></div><p class="orig-txt clamp" id="p-orig-32" lang="zh-CN">AI 应用创业者的几个阶段：
+
+第一阶段：卷产品
+第二阶段：卷增长
+第三阶段：卷产品
+第四阶段：卷增长
+…
+第九阶段：卷组织
+第十阶段：卷资本
+
+也有直接从第十阶段开始往第一阶段发展的。你在第几阶段。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 14</span><span>赞 38</span><span>阅 6.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="AI 应用创业者的几个阶段：
+
+第一阶段：卷产品
+第二阶段：卷增长
+第三阶段：卷产品
+第四阶段：卷增长
+…
+第九阶段：卷组织
+第十阶段：卷资本
+
+也有直接从第十阶段开始往第一阶段发展的。你在第几阶段。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2122919071771681120" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-17 · 10:47 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-33">展开全部</button></div><p class="orig-txt clamp" id="p-orig-33" lang="zh-CN">在国内用 Fable、Opus 等 Claude 模型的最简单办法之一，是直接注册 ，升级为付费会员。这样，各种模型立刻就可以用了。
+
+注1：接入的是官方 API，是按 API 收取费用，比较贵。不适合用来 Coding。非 Coding 场景，升级到 Max 套餐，一般够用。
+
+注2：YouMind 桌面端正在大幅更新，半个月左右会开始公测。这样，也就可以操作本地文件，进行视频创作等复杂场景了。同时 BYOK 也在研发中。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 33</span><span>赞 64</span><span>转 4</span><span>阅 15.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="在国内用 Fable、Opus 等 Claude 模型的最简单办法之一，是直接注册 ，升级为付费会员。这样，各种模型立刻就可以用了。
+
+注1：接入的是官方 API，是按 API 收取费用，比较贵。不适合用来 Coding。非 Coding 场景，升级到 Max 套餐，一般够用。
+
+注2：YouMind 桌面端正在大幅更新，半个月左右会开始公测。这样，也就可以操作本地文件，进行视频创作等复杂场景了。同时 BYOK 也在研发中。">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2122642765771325540" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-17 · 05:07 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-34" lang="zh-CN">子木用 YouMind 做的子木淘金图
+这小姿势太帅了</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 1</span><span>赞 6</span><span>阅 3.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="子木用 YouMind 做的子木淘金图
+这小姿势太帅了">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2122557210261860779" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-16 · 13:13 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-35">展开全部</button></div><p class="orig-txt clamp" id="p-orig-35" lang="zh-CN">AI 应用创业者都越来越意识到一件事：把产品卖出去（分发）的重要性，远高于把产品做出来。
+
+看历史：
+1、Facebook 早期借助校园邮箱传播。
+2、Instagram 借助 Twitter 转发和 App Store 推荐位。
+3、拼多多借微信群，抖音借助当年还很便宜的投流。
+
+看当下：
+1、Manus 借助实力带来的运气 + Monica 早年的积累。
+2、Higgsfield 借助社媒爆款。
+3、等你补充。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 182 (0.5%)</span><span>赞 269</span><span>转 16</span><span>阅 35.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="AI 应用创业者都越来越意识到一件事：把产品卖出去（分发）的重要性，远高于把产品做出来。
+
+看历史：
+1、Facebook 早期借助校园邮箱传播。
+2、Instagram 借助 Twitter 转发和 App Store 推荐位。
+3、拼多多借微信群，抖音借助当年还很便宜的投流。
+
+看当下：
+1、Manus 借助实力带来的运气 + Monica 早年的积累。
+2、Higgsfield 借助社媒爆款。
+3、等你补充。 …">复制原文</button><a class="btn subtle" href="https://x.com/lifesinger/status/2122317059816309197" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-14 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../about.html">关于与免责声明</a> · <a href="../people/index.html">132 位信源</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>

@@ -13,8 +13,14 @@ from redact_v15 import redact,private_url
 _e0=e
 def e(t): return _e0(redact(t)).replace('@@','&#64;&#64;')   # 内容里的 @@ 不能被当成构建占位符
 OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(D,'site_v15')
-TEXT_MODE=os.environ.get('XHOT_TEXT_MODE','excerpt')   # excerpt（默认）| full（用户日后批准才改）
-EXC,EXCH=(220,320) if TEXT_MODE=='excerpt' else (4000,8000)
+TEXT_MODE=os.environ.get('XHOT_TEXT_MODE','hot_full')   # excerpt | hot_full（默认：爆款收全文）| full
+EXC,EXCH=(220,320) if TEXT_MODE=='excerpt' else (20000,20000)
+HOT_SCORE=int(os.environ.get('XHOT_HOT_SCORE','65'))
+HOT_LIKES=int(os.environ.get('XHOT_HOT_LIKES','300'))
+HOT_BM=int(os.environ.get('XHOT_HOT_BM','100'))
+HOT_HEAT=int(os.environ.get('XHOT_HOT_HEAT','600'))
+def is_hot_post(x):
+    return x['score']>=HOT_SCORE or x['like']>=HOT_LIKES or x['bm']>=HOT_BM or x['heat']>=HOT_HEAT
 SANS='system-ui,"Noto Sans CJK SC",-apple-system,"PingFang SC","Helvetica Neue",sans-serif'   # Mac：system-ui=苹方/SF（同 -apple-system）；Linux 先命中 Noto，避免对缺失字体名反复探测（实测省 ≈100ms LCP）
 DC={'ai':'var(--ai)','money':'var(--money)','growth':'var(--growth)'}
 DN={'ai':'AI','money':'搞钱','growth':'成长'}
@@ -239,8 +245,61 @@ for u,a in ACC.items():
     for x in rows:
         # 重要度 0-100：绝对热度（对数）+ 相对本人常态（对数比，限幅），规则可复现；日报由流程撰写者做最终复核（pin/hide/必读）
         s=6*math.log1p(x['heat'])+10*max(-1,min(2.5,math.log((x['heat']+20)/(base+20))))
-        x['score']=int(max(0,min(100,round(s)))); POSTS.append(x); PBY[x['id']]=x
-POSTS.sort(key=lambda p:(-p['score'],p['ts'],p['id']))   # 同分用时间、id 定序：新增帖子不会让同分旧帖换位置（分片/页面保持字节稳定）
+        x['score']=int(max(0,min(100,round(s))))
+        if TEXT_MODE=='full' or (TEXT_MODE=='hot_full' and is_hot_post(x)):
+            x['ex']=re.sub(r'\s*https://t\.co/\w+','',x['t']).strip()[:20000]
+            x['is_full']=True
+        elif TEXT_MODE=='hot_full':
+            x['ex']=excerpt(x['t'],220)
+            x['is_full']=False
+        else:
+            x['is_full']=(TEXT_MODE=='full')
+        POSTS.append(x); PBY[x['id']]=x
+POSTS.sort(key=lambda p:(-p['score'],p['ts'],p['id']))
+_PAYWALL_RE=re.compile(r'(subscribe\s+to\s+(?:continue|keep)\s+reading|this\s+post\s+is\s+for\s+(?:paid\s+)?subscribers|member[- ]only\s+story|already\s+a\s+subscriber|付费阅读|仅限订阅|开通会员)',re.I)
+def strip_paywalled_external(x_text,ext_text='',ext_url=''):
+    if ext_text and not _PAYWALL_RE.search(ext_text):
+        return (x_text.strip()+f'\n\n## 外链长文原文 ({ext_url})\n\n'+ext_text.strip()).strip(),False
+    return x_text.strip(),bool(ext_text or ext_url)
+if TEXT_MODE in ('hot_full','full'):
+    _hf_path=os.path.join(os.path.dirname(D),'local_originals','hot_full.json')
+    os.makedirs(os.path.dirname(_hf_path),exist_ok=True)
+    _hf_all=json.load(open(_hf_path,encoding='utf-8')) if os.path.exists(_hf_path) else {}
+    _g_top=max(3,min(5,int(os.environ.get('XHOT_DAILY_GENERAL_TOP','5'))))
+    _a_top=max(5,min(10,int(os.environ.get('XHOT_DAILY_AGENT_TOP','10'))))
+    _author_cap=2
+    _akw=re.compile(r'\b(agent|agents|agentic|skill|skills|mcp|claude|codex|cursor|harness|context|prompt|prompts|eval|evals|llm|llms|reasoning|workflow|subagent|multi-agent)\b|(智能体|提示词|上下文|工作流|多智能体|代码审查|工具调用|评测|大模型|推理)',re.I)
+    _byd={}
+    for _p in POSTS: _byd.setdefault(dkey(_p['ts']),[]).append(_p)
+    for _dk,_rows in _byd.items():
+        _rk=sorted(_rows,key=lambda x:(-x['heat'],-x['score'],str(x['id'])))
+        _picked={}; _acnt={}
+        for _r in _rk:
+            if len(_picked)>=_g_top: break
+            if _acnt.get(_r['u'],0)>=_author_cap: continue
+            _picked[str(_r['id'])]=f'通用高热 Top {len(_picked)+1}'; _acnt[_r['u']]=_acnt.get(_r['u'],0)+1
+        _ac=0
+        for _r in _rk:
+            if _ac>=_a_top: break
+            _pid=str(_r['id'])
+            if _pid in _picked or _acnt.get(_r['u'],0)>=_author_cap: continue
+            if pdom(_r)=='ai' or _akw.search(_r['t']):
+                _ac+=1; _picked[_pid]=f'Agent·AI 高热 Top {_ac}'; _acnt[_r['u']]=_acnt.get(_r['u'],0)+1
+        for _pid,_bkt in _picked.items():
+            _p=PBY.get(_pid) or PBY.get(int(_pid) if _pid.isdigit() else _pid)
+            if _p:
+                _prev=_hf_all.get(_pid) if isinstance(_hf_all.get(_pid),dict) else {}
+                _x_only=re.sub(r'\s*https://t\.co/\w+','',_p['t']).strip()
+                _txt,_x_fallback=strip_paywalled_external(_x_only,str(_prev.get('external_text') or ''),str(_prev.get('external_url') or ''))
+                _paras=[dict(en=seg.strip(),zh='') for seg in re.split(r'\n{2,}',_txt) if seg.strip()]
+                _hf_all[_pid]=dict(id=_pid,date=_dk,author=_p['u'],bucket=_bkt,x_only_paywall=_x_fallback,bilingual_mode='interleaved',paragraphs=_paras,combined_text=_txt)
+    json.dump(_hf_all,open(_hf_path,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
+    for _p in POSTS:
+        _pkg=_hf_all.get(str(_p['id']))
+        if isinstance(_pkg,dict) and _pkg.get('combined_text'):
+            _p['ex']=_pkg['combined_text']; _p['is_full']=True
+        elif TEXT_MODE=='hot_full':
+            _p['ex']=excerpt(_p['t'],220); _p['is_full']=False   # 同分用时间、id 定序：新增帖子不会让同分旧帖换位置（分片/页面保持字节稳定）
 def pdom(p): return ACC[p['u']]['dom']
 def Zs(t): return t.astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S')
 def win(k):

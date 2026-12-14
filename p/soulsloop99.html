@@ -1,0 +1,477 @@
+<!doctype html><html lang="zh-CN" data-prefix="../"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="XHOT · 大佬观点、Agent Skills 与热门开源雷达"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E"><title>心灵书舫 | SoulSloop (@soulsloop99) · XHOT</title><script>(function(){var d=document.documentElement,t,f;try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(f==='lg')d.setAttribute('data-font','lg')})();</script><style>:root{--bg:#f8f9fb;--surface:#ffffff;--surface-2:#f2f3f6;--surface-hover:#f7f8fa;--border:#e5e7eb;--border-strong:#cfd4dc;--ink:#0f172a;--ink-2:#334155;--ink-3:#64748b;--accent:#4f46e5;--accent-soft:rgba(79,70,229,.08);--accent-ink:#4338ca;--tag-ai:#4338ca;--tag-money:#047857;--tag-growth:#b45309;--tag-co:#0369a1;--ok:#047857;--fs-base:16px;--t-2xl:1.5rem;--t-lg:1.0625rem;--t-base:0.9375rem;--t-sm:0.84375rem;--t-xs:0.75rem;--t-code:0.8125rem;--font-sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Noto Sans CJK SC","Helvetica Neue",sans-serif;--font-mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Monaco,Consolas,monospace;--r-md:10px;--r-sm:6px;--ctl-h:34px;--btn-h:32px;--maxw:1120px;--prose-w:760px;--nav-h:56px;--tab-h:62px;--shadow:0 1px 2px rgba(15,23,42,.05);--shadow-lg:0 24px 64px rgba(15,23,42,.2)}[data-theme="dark"]{--bg:#0a0b0e;--surface:#121318;--surface-2:#1b1d24;--surface-hover:#171920;--border:#252730;--border-strong:#363a47;--ink:#f1f5f9;--ink-2:#cbd5e1;--ink-3:#94a3b8;--accent:#818cf8;--accent-soft:rgba(129,140,248,.14);--accent-ink:#a5b4fc;--tag-ai:#a5b4fc;--tag-money:#34d399;--tag-growth:#fbbf24;--tag-co:#38bdf8;--shadow:0 1px 2px rgba(0,0,0,.4);--shadow-lg:0 24px 64px rgba(0,0,0,.72)}[data-font="lg"]{--fs-base:18px}*,*::before,*::after{box-sizing:border-box}html{font-size:var(--fs-base);-webkit-text-size-adjust:100%;scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-variant-numeric:tabular-nums;scrollbar-gutter:stable}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);font-size:var(--t-base);line-height:1.68;min-height:100dvh;overflow-x:clip;padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom,0px) + 16px)}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}img{display:block;max-width:100%}[hidden]{display:none!important}:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}.read-bar{position:fixed;top:0;left:0;height:2px;width:0;z-index:60;background:var(--accent);transition:width .08s linear;pointer-events:none}.topbar{position:sticky;top:0;z-index:40;height:var(--nav-h);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}.topbar-in{max-width:var(--maxw);height:100%;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:12px}.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:var(--t-base);letter-spacing:-.02em;flex-shrink:0}.brand-mark{width:24px;height:24px;border-radius:var(--r-sm);background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:var(--t-sm);font-weight:800}.brand-sub{font-size:var(--t-xs);font-weight:500;color:var(--ink-3);display:none}.desk-nav{display:none;align-items:center;gap:2px;margin-left:16px}.desk-nav a{height:var(--ctl-h);padding:0 12px;border-radius:var(--r-sm);display:inline-flex;align-items:center;font-size:var(--t-sm);font-weight:500;color:var(--ink-3);transition:background .14s,color .14s}.desk-nav a:hover{color:var(--ink);background:var(--surface-2)}.desk-nav a[aria-current="page"]{color:var(--ink);background:var(--surface-2);font-weight:600}.spacer{flex:1}.top-actions{display:flex;align-items:center;gap:6px}.icon-btn{min-width:var(--ctl-h);height:var(--ctl-h);padding:0 10px;border-radius:var(--r-sm);border:1px solid var(--border);background:var(--surface);display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:var(--t-sm);font-weight:500;color:var(--ink-2);transition:border-color .14s,background .14s}.icon-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}.icon-btn:hover{border-color:var(--border-strong);background:var(--surface-2);color:var(--ink)}.kbd{display:none;font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);padding:0 5px;border-radius:4px;border:1px solid var(--border);background:var(--surface-2)}.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:50;height:calc(var(--tab-h) + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid var(--border);display:grid;grid-template-columns:repeat(4,1fr)}.tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:var(--t-xs);font-weight:500;color:var(--ink-3);min-height:44px}.tabbar a svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}.tabbar a[aria-current="page"]{color:var(--accent);font-weight:600}.wrap{max-width:var(--maxw);margin:0 auto;padding:24px 16px 40px}.page-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;padding-bottom:16px;margin-bottom:20px;border-bottom:1px solid var(--border)}.page-head-main{display:flex;align-items:center;gap:12px;min-width:0}.page-title{margin:0;font-size:var(--t-2xl);font-weight:700;letter-spacing:-.025em;line-height:1.25;color:var(--ink);text-wrap:balance}.page-desc{margin:4px 0 0;font-size:var(--t-sm);color:var(--ink-3);line-height:1.55;max-width:68ch;text-wrap:pretty}.meta-pill{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);white-space:nowrap}.home-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}.side-rail{display:none}.mob-switch{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:3px;border-radius:var(--r-md);background:var(--surface-2);border:1px solid var(--border);margin-bottom:16px}.mob-switch button{height:var(--ctl-h);border-radius:var(--r-sm);font-size:var(--t-sm);font-weight:500;color:var(--ink-3)}.mob-switch button.on{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:var(--shadow)}.sheet{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden}.sheet-box{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:var(--r-md);padding:14px 18px;margin-bottom:16px}.sec-label{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:var(--t-sm);font-weight:600;color:var(--ink-3);margin:0 0 10px}.sec-label a{color:var(--accent-ink);font-weight:500;font-size:var(--t-xs)}.sec-label a:hover{text-decoration:underline}.brief-list{margin:0;padding-left:20px;display:grid;gap:5px;font-size:var(--t-sm);color:var(--ink-2);line-height:1.62}.brief-list li::marker{color:var(--ink-3);font-family:var(--font-mono);font-size:var(--t-xs)}.people-strip{display:flex;align-items:center;gap:6px;overflow-x:auto;padding:2px 18px 10px 0;margin-bottom:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch;-webkit-mask-image:linear-gradient(to right,#000 92%,transparent);mask-image:linear-gradient(to right,#000 92%,transparent)}.people-strip::-webkit-scrollbar{display:none}.pchip{flex-shrink:0;display:inline-flex;align-items:center;gap:6px;height:var(--ctl-h);padding:0 12px 0 4px;border-radius:99px;border:1px solid var(--border);background:var(--surface);font-size:var(--t-sm);font-weight:500;color:var(--ink-2);transition:border-color .14s,background .14s}.pchip:hover{border-color:var(--border-strong);background:var(--surface-2)}.pchip.on{border-color:var(--ink);background:var(--ink);color:var(--bg);font-weight:600}.pchip.all-btn{padding:0 12px}.av{width:24px;height:24px;border-radius:50%;flex-shrink:0;overflow:hidden;position:relative;background:hsl(var(--h,230) 38% 44%);color:#fff;font-size:var(--t-xs);font-weight:700;display:inline-grid;place-items:center}.av.md{width:34px;height:34px;font-size:var(--t-sm)}.av.lg{width:46px;height:46px;font-size:var(--t-lg)}.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px}.seg{display:inline-flex;align-items:center;gap:2px;padding:2px;border-radius:var(--r-sm);background:var(--surface-2);border:1px solid var(--border);max-width:100%;overflow-x:auto;scrollbar-width:none}.seg::-webkit-scrollbar{display:none}.seg button,.seg a{flex-shrink:0;height:28px;padding:0 10px;border-radius:4px;font-size:var(--t-sm);font-weight:500;color:var(--ink-3);display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.seg button.on,.seg a.on{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:var(--shadow)}.seg small{font-family:var(--font-mono);font-size:var(--t-xs);opacity:.72}.seg.sm button{height:22px;padding:0 8px;font-size:var(--t-xs)}.search-in{flex:1;min-width:180px;height:var(--ctl-h);padding:0 12px;border-radius:var(--r-sm);border:1px solid var(--border);background:var(--surface);font-size:var(--t-sm);color:var(--ink)}.search-in::placeholder{color:var(--ink-3)}.search-in:focus{outline:none;border-color:var(--ink-3)}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.chip{height:30px;padding:0 11px;border-radius:99px;border:1px solid var(--border);background:var(--surface);font-size:var(--t-sm);font-weight:500;color:var(--ink-2);display:inline-flex;align-items:center;gap:5px;transition:background .12s,border-color .12s}.chip:hover{background:var(--surface-2);border-color:var(--border-strong)}.chip.on{border-color:var(--ink);background:var(--ink);color:var(--bg);font-weight:600}.chip small{font-family:var(--font-mono);font-size:var(--t-xs);opacity:.75}.btn{height:var(--btn-h);padding:0 11px;border-radius:var(--r-sm);border:1px solid var(--border);background:var(--surface);font-size:var(--t-sm);font-weight:500;color:var(--ink-2);display:inline-flex;align-items:center;gap:5px;white-space:nowrap;flex-shrink:0;transition:background .14s,border-color .14s,color .14s}.btn:hover{background:var(--surface-2);border-color:var(--border-strong);color:var(--ink)}.btn.subtle{border-color:transparent;background:transparent;color:var(--ink-3);padding:0 8px}.btn.subtle:hover{background:var(--surface-2);color:var(--ink)}.btn.accent{color:var(--accent-ink);background:var(--accent-soft);border-color:transparent;font-weight:600}.btn.accent:hover{border-color:var(--accent)}.btn.copied{border-color:var(--ok);color:var(--ok)}.btn.sm{height:26px;padding:0 8px;font-size:var(--t-xs)}.badge{display:inline-flex;align-items:center;padding:1px 7px;border-radius:4px;font-size:var(--t-xs);font-weight:600;line-height:1.5;background:var(--surface-2);color:var(--ink-2);white-space:nowrap}.badge.ai{color:var(--tag-ai);background:color-mix(in srgb,var(--tag-ai) 10%,transparent)}.badge.money{color:var(--tag-money);background:color-mix(in srgb,var(--tag-money) 10%,transparent)}.badge.growth{color:var(--tag-growth);background:color-mix(in srgb,var(--tag-growth) 10%,transparent)}.badge.co{color:var(--tag-co);background:color-mix(in srgb,var(--tag-co) 12%,transparent)}.badge.pick{color:var(--accent-ink);background:var(--accent-soft)}.badge.bm{color:var(--tag-money);background:color-mix(in srgb,var(--tag-money) 10%,transparent)}.feed-row{padding:18px 20px;border-bottom:1px solid var(--border);transition:background .12s}.feed-row:last-child{border-bottom:0}.feed-row:hover{background:var(--surface-hover)}.card-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;min-width:0}.who{min-width:0;flex:1}.who-name{font-size:var(--t-base);font-weight:650;color:var(--ink);display:inline-flex;align-items:center;gap:6px;max-width:100%;line-height:1.35;flex-wrap:wrap}.who-name:hover{color:var(--accent-ink)}.who-sub{font-size:var(--t-xs);color:var(--ink-3);font-family:var(--font-mono);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:1px}.card-meta{display:flex;align-items:center;gap:5px;flex-shrink:0;font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3)}.card-takeaway{margin:0;font-size:var(--t-base);font-weight:600;color:var(--ink);line-height:1.6}.orig-box{margin:10px 0 0;padding:8px 0 8px 14px;border-left:2px solid var(--border-strong)}.orig-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px;font-size:var(--t-xs);font-weight:600;color:var(--ink-3);flex-wrap:wrap}.orig-txt{margin:0;font-size:var(--t-sm);color:var(--ink-2);line-height:1.68;white-space:pre-wrap;word-break:break-word}.orig-txt.clamp{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.card-why{margin:10px 0 0;font-size:var(--t-sm);color:var(--ink-3);line-height:1.6}.card-why strong{color:var(--ink-2);font-weight:600}.card-foot{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}.metrics{display:flex;align-items:center;gap:12px;font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);flex-wrap:wrap}.m-bm{color:var(--tag-money);font-weight:600}.actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.list-sheet{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden}.list-row{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:15px 20px;border-bottom:1px solid var(--border);transition:background .12s}.list-row:last-child{border-bottom:0}.list-row:hover{background:var(--surface-hover)}.lr-main{min-width:0}.lr-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.lr-title{font-size:var(--t-base);font-weight:650;color:var(--ink);word-break:break-word;line-height:1.4}.lr-title:hover{color:var(--accent-ink)}.lr-owner{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3)}.lr-desc{margin:4px 0 0;font-size:var(--t-sm);color:var(--ink-2);line-height:1.6;max-width:68ch}.lr-sub{margin:3px 0 0;font-size:var(--t-xs);color:var(--ink-3);line-height:1.55;max-width:68ch}.lr-act{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.topic-stack{display:grid;gap:16px}.topic-head{padding:18px 20px 14px;border-bottom:1px solid var(--border)}.topic-title{margin:0 0 6px;font-size:var(--t-lg);font-weight:700;color:var(--ink);line-height:1.35}.topic-judge{margin:0;font-size:var(--t-base);color:var(--ink-2);line-height:1.65;max-width:74ch}.topic-cons{margin:8px 0 0;font-size:var(--t-sm);color:var(--ink-3);line-height:1.6}.topic-cons strong{color:var(--ink-2);font-weight:600}.debate-row{padding:12px 20px;border-bottom:1px solid var(--border);transition:background .12s}.debate-row:last-child{border-bottom:0}.debate-row:hover{background:var(--surface-hover)}.debate-top{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-items:center}.debate-who{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;min-width:0}.debate-who a.handle{font-family:var(--font-mono);font-size:var(--t-sm);font-weight:650;color:var(--accent-ink);flex-shrink:0}.debate-stance{font-size:var(--t-sm);color:var(--ink-2);line-height:1.55}.debate-act{display:flex;align-items:center;gap:6px}.local-ev{display:grid;gap:10px;padding-left:14px;border-left:2px solid var(--border-strong)}.local-ev-item{font-size:var(--t-sm);color:var(--ink-2)}.local-ev-meta{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);margin-bottom:3px;display:flex;gap:12px}.local-ev-gist{margin:0 0 4px;font-weight:600;color:var(--ink);font-size:var(--t-sm)}.ev-foot{margin-top:4px}.drawer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .2s ease}.drawer.open{grid-template-rows:1fr}.drawer-in{overflow:hidden}.drawer-body{margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}.excerpt{margin:0;font-size:var(--t-sm);color:var(--ink-2);white-space:pre-wrap;word-break:break-word;line-height:1.68}.excerpt.code{font-family:var(--font-mono);font-size:var(--t-code);background:var(--bg);color:var(--ink);padding:16px;border-radius:var(--r-sm);border:1px solid var(--border);overflow-x:auto;line-height:1.65}.md-view{font-size:var(--t-base);color:var(--ink-2);line-height:1.72;max-width:72ch}.md-view h1,.md-view h2{font-size:var(--t-lg);color:var(--ink);margin:18px 0 8px;line-height:1.35}.md-view h1{margin-top:4px}.md-view h2{padding-bottom:4px;border-bottom:1px solid var(--border)}.md-view h3{font-size:var(--t-base);color:var(--ink);margin:14px 0 6px;font-weight:650}.md-view p{margin:8px 0}.md-view ul,.md-view ol{margin:8px 0;padding-left:22px;display:grid;gap:4px}.md-view code{font-family:var(--font-mono);font-size:var(--t-code);background:var(--surface-2);padding:1px 5px;border-radius:4px;color:var(--ink)}.md-view pre{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-sm);padding:13px 15px;overflow-x:auto;margin:10px 0}.md-view pre code{background:none;padding:0;line-height:1.62}.md-view strong{color:var(--ink);font-weight:650}.md-view a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:2px}.md-view blockquote{margin:10px 0;padding:6px 0 6px 14px;border-left:2px solid var(--accent);color:var(--ink-3)}.md-view table{width:100%;border-collapse:collapse;margin:12px 0;font-size:var(--t-sm);display:block;overflow-x:auto}.md-view th,.md-view td{padding:8px 10px;border:1px solid var(--border);text-align:left;vertical-align:top}.md-view th{background:var(--surface-2);color:var(--ink);font-weight:600}.file-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.file-tab{height:28px;padding:0 10px;border-radius:var(--r-sm);border:1px solid var(--border);background:var(--surface);font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-2)}.file-tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.rail-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:16px 18px;margin-bottom:16px}.rail-list{display:grid}.rail-row{padding:11px 0;border-bottom:1px solid var(--border)}.rail-row:last-child{border-bottom:0;padding-bottom:2px}.rail-row:first-child{padding-top:2px}.rail-title{font-size:var(--t-sm);font-weight:650;color:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:6px}.rail-desc{margin:3px 0 0;font-size:var(--t-xs);color:var(--ink-3);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.rail-act{margin-top:8px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}.kv-note{font-size:var(--t-sm);color:var(--ink-2);margin:6px 0 0;line-height:1.62}.kv-note b{color:var(--ink);font-weight:600}.person-bullets{margin:0;padding-left:18px;font-size:var(--t-sm);color:var(--ink-2);display:grid;gap:4px;line-height:1.58}.prose-wrap{max-width:var(--prose-w);margin:0 auto}.prose-back{margin-bottom:16px}.toc-strip{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px;padding:12px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}.toc-strip a{height:28px;padding:0 10px;border-radius:99px;border:1px solid var(--border);background:var(--surface);font-size:var(--t-xs);font-weight:500;color:var(--ink-2);display:inline-flex;align-items:center;transition:background .12s,border-color .12s,color .12s}.toc-strip a:hover{border-color:var(--accent);color:var(--accent-ink);background:var(--accent-soft)}.delta-up{color:var(--tag-money);font-weight:600}.prose{font-size:var(--t-base);color:var(--ink-2);line-height:1.75}.prose .crumb{display:none}.prose h1,.prose .ph1{font-size:var(--t-2xl);font-weight:700;letter-spacing:-.025em;line-height:1.25;color:var(--ink);margin:0 0 8px}.prose .sub,.prose .lead{font-size:var(--t-base);color:var(--ink-2);line-height:1.7;margin:8px 0 14px}.prose .meta,.prose .br-meta{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid var(--border)}.prose .meta a,.prose .br-meta a{color:var(--accent-ink)}.prose h2{font-size:var(--t-lg);font-weight:700;color:var(--ink);line-height:1.35;margin:28px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}.prose h3{font-size:var(--t-base);font-weight:650;color:var(--ink);margin:18px 0 6px}.prose p,.prose li{font-size:var(--t-base);color:var(--ink-2);line-height:1.75}.prose ul,.prose ol{margin:8px 0 14px;padding-left:22px;display:grid;gap:6px}.prose b,.prose strong{color:var(--ink);font-weight:650}.prose .lede{font-size:var(--t-base);font-weight:600;color:var(--ink);margin:0 0 8px}.prose .card{margin:0;padding:20px 0;border:0;border-top:1px solid var(--border);background:transparent;border-radius:0}.prose .card h2{margin-top:0;border-bottom:0;padding-bottom:0}.prose .br-sec,.prose .prac{margin-top:24px}.prose .view-seg{display:inline-flex;gap:4px;padding:2px;border-radius:var(--r-sm);background:var(--surface-2);border:1px solid var(--border);margin:0 0 18px}.prose .tag{height:28px;padding:0 12px;border-radius:4px;font-size:var(--t-sm);font-weight:500;color:var(--ink-3);display:inline-flex;align-items:center}.prose .tag.on{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:var(--shadow)}.prose table{width:100%;border-collapse:collapse;margin:14px 0;font-size:var(--t-sm);background:var(--surface);border:1px solid var(--border);display:block;overflow-x:auto}.prose th,.prose td{padding:10px 12px;border:1px solid var(--border);text-align:left;vertical-align:top}.prose th{background:var(--surface-2);color:var(--ink);font-weight:600}.prose .term{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--accent-ink);white-space:nowrap}.prose .flow{display:grid;gap:6px;margin:10px 0}.prose .step{padding:10px 14px;border-radius:var(--r-sm);background:var(--surface);border:1px solid var(--border);font-size:var(--t-sm);display:flex;flex-direction:column;gap:2px}.prose .step b{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--accent-ink)}.prose .arrow{text-align:center;font-family:var(--font-mono);font-size:var(--t-xs);color:var(--ink-3);line-height:1}.prose details.deep{margin:20px 0;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:16px 20px}.prose details.deep summary{cursor:pointer;font-size:var(--t-lg);font-weight:700;color:var(--ink);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px}.prose details.deep summary::-webkit-details-marker{display:none}.prose details.deep summary::after{content:"展开 ▾";font-size:var(--t-xs);font-weight:600;color:var(--accent-ink);flex-shrink:0}.prose details.deep[open] summary::after{content:"收起 ▴"}.prose details.deep .deep-body{margin-top:14px;padding-top:14px;border-top:1px solid var(--border)}.prose pre{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-sm);padding:14px;overflow-x:auto;font-family:var(--font-mono);font-size:var(--t-code);line-height:1.62;color:var(--ink)}.prose code{font-family:var(--font-mono);font-size:var(--t-code);background:var(--surface-2);padding:1px 5px;border-radius:4px}.prose pre code{background:none;padding:0}.prose .prm{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:18px 20px;margin:14px 0;position:relative}.prose .prm-top{padding-right:76px;margin-bottom:6px}.prose .prm-top h3{margin:0;font-size:var(--t-base);font-weight:650;color:var(--ink);line-height:1.4}.prose .mech{margin:4px 0 6px;font-size:var(--t-sm);color:var(--ink-2);line-height:1.6}.prose .trig,.prose .pit{margin:3px 0;font-size:var(--t-xs);color:var(--ink-3);line-height:1.6}.prose .prm-pre-wrap{margin-top:10px}.prose .prm pre{max-height:160px;overflow:hidden;margin:0}.prose .prm.open pre{max-height:none;overflow:auto}.prose .prm .act{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}.prose .cpy-corner{position:absolute;top:16px;right:16px}.prose .src-list{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px}.prose .src-i{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.prose .src-btn{height:var(--btn-h);padding:0 12px;border-radius:var(--r-sm);border:1px solid var(--border);background:var(--surface);font-size:var(--t-sm);color:var(--ink);font-weight:500;display:inline-flex;align-items:center}.prose .src-btn:hover,.prose .src-btn[aria-expanded="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-ink)}.prose .src-ext{font-size:var(--t-xs);color:var(--ink-3)}.prose .src-ext:hover{color:var(--ink);text-decoration:underline}.prose .src-pv,.prose [id^="pv-"]{flex-basis:100%;margin:4px 0 6px;padding:12px 14px;border-radius:var(--r-sm);border-left:3px solid var(--accent);background:var(--surface-2);font-size:var(--t-sm);color:var(--ink-2);white-space:pre-wrap;word-break:break-word}.modal{position:fixed;inset:0;z-index:80;background:rgba(9,9,11,.52);backdrop-filter:blur(5px);display:grid;place-items:start center;padding:7vh 14px 14px}@keyframes modalIn{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:none}}.modal-box{width:min(640px,100%);background:var(--surface);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow-lg);overflow:hidden;animation:modalIn .16s ease-out}.toast{position:fixed;left:50%;bottom:calc(var(--tab-h) + 16px);transform:translate(-50%,12px);z-index:95;padding:8px 16px;border-radius:99px;background:var(--ink);color:var(--bg);font-size:var(--t-sm);font-weight:600;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease}.toast.show{opacity:1;transform:translate(-50%,0)}.to-top{position:fixed;right:18px;bottom:calc(var(--tab-h) + 16px);z-index:45;width:38px;height:38px;border-radius:99px;border:1px solid var(--border);background:var(--surface);color:var(--ink-2);display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .18s ease,transform .18s ease,background .14s}.to-top.show{opacity:1;pointer-events:auto;transform:none}.to-top:hover{background:var(--surface-2);color:var(--ink);border-color:var(--border-strong)}@media (min-width:1024px){.toast,.to-top{bottom:24px}}.modal-box.reader{width:min(820px,100%);max-height:85vh;display:flex;flex-direction:column}.modal-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border-bottom:1px solid var(--border)}.modal-head input{flex:1;border:0;background:none;font-size:var(--t-base);outline:none;height:var(--ctl-h)}.reader-title{margin:0;font-size:var(--t-lg);font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.reader-body{padding:16px 20px 22px;overflow-y:auto;flex:1}.modal-res{max-height:58vh;overflow-y:auto;padding:8px}.m-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:var(--r-sm);font-size:var(--t-sm)}.m-item:hover{background:var(--surface-2)}.m-item small{color:var(--ink-3);font-size:var(--t-xs);flex-shrink:0}.empty{text-align:center;padding:48px 16px;color:var(--ink-3);font-size:var(--t-sm)}.empty .page-desc{margin:8px auto 18px}.site-foot{max-width:var(--maxw);margin:32px auto 0;padding:20px 16px 8px;border-top:1px solid var(--border);font-size:var(--t-xs);color:var(--ink-3);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}.site-foot a:hover{color:var(--ink);text-decoration:underline}@media (min-width:640px){.brand-sub{display:inline}.kbd{display:inline}.debate-top{grid-template-columns:minmax(0,1fr) auto;gap:16px}}@media (min-width:768px){.list-row{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px}.lr-act{flex-wrap:nowrap;justify-content:flex-end}}@media (min-width:1024px){body{padding-bottom:28px}.desk-nav{display:flex}.tabbar,.mob-switch{display:none!important}.wrap{padding:28px 20px 48px}.home-grid{grid-template-columns:minmax(0,1fr) 316px;align-items:start;gap:28px}.side-rail{display:block;position:sticky;top:calc(var(--nav-h) + 20px)}}@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}.use-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;margin:0 0 12px;border-radius:var(--r-sm);background:var(--surface-2);border:1px solid var(--border);font-size:var(--t-xs);color:var(--ink-2)}.use-bar code{font-family:var(--font-mono);font-size:var(--t-xs);color:var(--accent-ink)}.anat-act{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px}.orig-full-reader{display:grid;gap:6px;max-width:72ch}.bi-en{margin:12px 0 0;font-size:var(--t-base);color:var(--ink);line-height:1.72}.bi-en:first-child{margin-top:0}.bi-zh{margin:2px 0 0;padding:0 0 12px 12px;border-left:2px solid var(--border);font-size:var(--t-sm);color:var(--ink-3);line-height:1.68}.orig-full-reader h4{margin:20px 0 4px;padding-top:14px;border-top:1px solid var(--border);font-size:var(--t-sm);font-weight:700;color:var(--ink)}.orig-full-reader blockquote{margin:8px 0;padding:8px 0 8px 12px;border-left:2px solid var(--accent);font-size:var(--t-sm);color:var(--ink-2);line-height:1.65}</style><script src="../assets/xhot.js?v=03116b0b" defer></script></head><body><header class="topbar"><div class="topbar-in"><a class="brand" href="../index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a><nav class="desk-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../prompts/index.html">武器库</a><a href="../radar/index.html">开源雷达</a><a href="../deep/index.html" aria-current="page">深解</a></nav><span class="spacer"></span><div class="top-actions"><button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd class="kbd">⌘K</kbd></button><button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button><button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg></button></div></div></header><main class="wrap"><div class="page-head"><div class="page-head-main"><span class="av lg" style="--h:132" aria-hidden="true">心<img src="../assets/av/soulsloop99.6b1c4b2c.webp" alt="" loading="lazy" decoding="async"></span><div><h1 class="page-title">心灵书舫 | SoulSloop</h1><p class="page-desc">@soulsloop99 · 51.4k 粉丝 (<span class="delta-up">+16.3k 近期净增</span>) · 近 30 天收录 77 条</p></div></div><div class="actions"><span class="badge growth">成长</span><a class="btn" href="https://x.com/soulsloop99" target="_blank" rel="noopener noreferrer">X 主页 ↗</a></div></div><h2 class="sec-label"><span>近 30 天站内观点流（共 77 条）</span><a href="../index.html">← 返回首页</a></h2><div class="sheet"><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 16:05 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-0">展开全部</button></div><p class="orig-txt clamp" id="p-orig-0" lang="zh-CN">看完霍启山的婚礼，我才发现，有钱人和豪门完全是两回事。
+
+霍家这次结婚酒会来了800多人，真正吓人的不是花了多少钱，而是来的人都是谁。
+
+现任香港特首李家超来了，曾荫权、梁振英、林郑月娥三任前特首也来了，澳门前特首何厚铧也到场了。
+
+商界这边，李泽楷、何超琼、杨受成、郑志刚。
+
+娱乐圈这边，汪明荃、罗家英、陈百祥、李嘉欣、阿Sa、方力申。
+
+连不丹、卡塔尔等国的王室成员都专程过来道贺。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 2</span><span>赞 1</span><span>转 1</span><span>阅 2.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="看完霍启山的婚礼，我才发现，有钱人和豪门完全是两回事。
+
+霍家这次结婚酒会来了800多人，真正吓人的不是花了多少钱，而是来的人都是谁。
+
+现任香港特首李家超来了，曾荫权、梁振英、林郑月娥三任前特首也来了，澳门前特首何厚铧也到场了。
+
+商界这边，李泽楷、何超琼、杨受成、郑志刚。
+
+娱乐圈这边，汪明荃、罗家英、陈百祥、李嘉欣、阿Sa、方力申。
+
+连不丹、卡塔尔等国的王室成员都专程过来道贺。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2132144827290751316" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 16:03 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-1" lang="zh-CN">这些反常冷知识你都知道吗？</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 3</span><span>赞 7</span><span>转 1</span><span>阅 1.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="这些反常冷知识你都知道吗？">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2132144360615719382" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 09:49 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-2" lang="zh-CN">法医刘良：谈人的寿命长短与灵魂，他直言 身体外形手指长短可看出寿命长短！</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 198 (0.6%)</span><span>赞 154</span><span>转 51</span><span>阅 30.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="法医刘良：谈人的寿命长短与灵魂，他直言 身体外形手指长短可看出寿命长短！">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2132050386957836427" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 09:38 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-3">展开全部</button></div><p class="orig-txt clamp" id="p-orig-3" lang="zh-CN">生活中投资回报率最高的习惯：
+
+• 每天锻炼30分钟（《柳叶刀》）
+• 睡7–9小时（《睡眠革命》）
+• 每周读一本书（耶鲁大学）
+• 每年学一项新技能（马克斯·普朗克学会）
+• 每周见朋友3次（哈佛大学）
+• 睡前写感恩日记（加州大学）
+• 把工资的20%存下来（巴菲特）
+• 把手机调成灰度模式（斯坦福大学）
+• 生气时数到10（卡耐基）
+
+光是知道这些，你就已经领先大多数人了</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 38 (1.2%)</span><span>赞 56</span><span>转 11</span><span>阅 3.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="生活中投资回报率最高的习惯：
+
+• 每天锻炼30分钟（《柳叶刀》）
+• 睡7–9小时（《睡眠革命》）
+• 每周读一本书（耶鲁大学）
+• 每年学一项新技能（马克斯·普朗克学会）
+• 每周见朋友3次（哈佛大学）
+• 睡前写感恩日记（加州大学）
+• 把工资的20%存下来（巴菲特）
+• 把手机调成灰度模式（斯坦福大学）
+• 生气时数到10（卡耐基）
+
+光是知道这些，你就已经领先大多数人了">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2132047495870169298" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 05:27 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-4">展开全部</button></div><p class="orig-txt clamp" id="p-orig-4" lang="zh-CN">成年人必须看透的12条人生真相，越早明白，越少吃亏。
+
+1、停止讨好： 你越怕得罪别人，别人越不怕得罪你。学会拒绝，关系才能有边界。
+
+2、接受失去： 有些人注定只能陪你走一程。该散的关系别强留，体面离开也是一种本事。
+
+3、收起说教： 克制自己纠正别人的欲望。人教人教不会，事教人一次就够。
+
+4、立即行动： 想一万遍不如做一次。很多困难都是自己吓自己，真正开始做了，才知道问题在哪。
+
+5、看淡评价： 别人的嘴决定不了你的人生。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 52 (1.0%)</span><span>赞 58</span><span>转 24</span><span>阅 5.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="成年人必须看透的12条人生真相，越早明白，越少吃亏。
+
+1、停止讨好： 你越怕得罪别人，别人越不怕得罪你。学会拒绝，关系才能有边界。
+
+2、接受失去： 有些人注定只能陪你走一程。该散的关系别强留，体面离开也是一种本事。
+
+3、收起说教： 克制自己纠正别人的欲望。人教人教不会，事教人一次就够。
+
+4、立即行动： 想一万遍不如做一次。很多困难都是自己吓自己，真正开始做了，才知道问题在哪。
+
+5、看淡评价： 别人的嘴决定不了你的人生。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2131984210605007311" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 02:20 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-5">展开全部</button></div><p class="orig-txt clamp" id="p-orig-5" lang="zh-CN">纳瓦尔：选择伴侣只看一条，其它全是噪音
+
+《纳瓦尔宝典》，前面全是搞钱，唯独谈到择偶那几句，让我原地坐了很久。
+
+书里没专门开一章讲婚姻，但把「幸福」「欲望」「长期游戏」三章的线索拼起来，是一套很硬的筛选标准。
+
+① 先认下一个前提：人生只有三个重大决定
+你住哪、你做什么、你和谁在一起。纳瓦尔说，这三件事决定了你人生绝大部分的质量。所以择偶不是&quot;感觉对了就行&quot;，它和你选行业、选城市是同一个量级的决策。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 293 (1.2%)</span><span>赞 321</span><span>转 99</span><span>阅 24.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="纳瓦尔：选择伴侣只看一条，其它全是噪音
+
+《纳瓦尔宝典》，前面全是搞钱，唯独谈到择偶那几句，让我原地坐了很久。
+
+书里没专门开一章讲婚姻，但把「幸福」「欲望」「长期游戏」三章的线索拼起来，是一套很硬的筛选标准。
+
+① 先认下一个前提：人生只有三个重大决定
+你住哪、你做什么、你和谁在一起。纳瓦尔说，这三件事决定了你人生绝大部分的质量。所以择偶不是&quot;感觉对了就行&quot;，它和你选行业、选城市是同一个量级的决策。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2131937239705796817" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 02:19 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-6" lang="zh-CN">每句都是醍醐灌顶呀</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 6</span><span>赞 2</span><span>转 1</span><span>阅 1.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="每句都是醍醐灌顶呀">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2131936904132317258" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 04:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-7">展开全部</button></div><p class="orig-txt clamp" id="p-orig-7" lang="zh-CN">古训劝世语：
+
+钱是人的胆，父是子的威
+贵人扶一步，胜过十年路
+礼多人不怪，油多不坏菜
+守心不出错，守嘴不惹祸
+向上不聊穷，向下不聊富
+自渡是能力，渡人是格局
+荒田无人耕，一耕有人争
+人穷莫入众，言轻莫劝人
+不怕少年苦，就怕老来穷
+不怕学不成，就怕心不恒
+不怕学问浅，就怕志气短</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 39 (0.9%)</span><span>赞 93</span><span>转 13</span><span>阅 4.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="古训劝世语：
+
+钱是人的胆，父是子的威
+贵人扶一步，胜过十年路
+礼多人不怪，油多不坏菜
+守心不出错，守嘴不惹祸
+向上不聊穷，向下不聊富
+自渡是能力，渡人是格局
+荒田无人耕，一耕有人争
+人穷莫入众，言轻莫劝人
+不怕少年苦，就怕老来穷
+不怕学不成，就怕心不恒
+不怕学问浅，就怕志气短">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2131611497772265896" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 00:25 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-8">展开全部</button></div><p class="orig-txt clamp" id="p-orig-8" lang="zh-CN">尽量别总待在家里。
+
+在家久了，人会变迟钝，
+
+除了乏力、空虚、时间飞逝却什么也没留下。
+
+像一潭死水，做什么都提不起劲
+
+朋友辞职在家半年，本想休息学习，结果越待越慌。
+
+后来逼自己每天出门两小时，哪怕去图书馆坐坐，整个人才清爽起来。
+
+她说：人不能把自己关太久。
+
+环境塑造心理。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 114 (0.9%)</span><span>赞 278</span><span>转 36</span><span>阅 12.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="尽量别总待在家里。
+
+在家久了，人会变迟钝，
+
+除了乏力、空虚、时间飞逝却什么也没留下。
+
+像一潭死水，做什么都提不起劲
+
+朋友辞职在家半年，本想休息学习，结果越待越慌。
+
+后来逼自己每天出门两小时，哪怕去图书馆坐坐，整个人才清爽起来。
+
+她说：人不能把自己关太久。
+
+环境塑造心理。">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2131545997784580538" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 15:52 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-9" lang="zh-CN">二十多岁那会，我花了整整两年，一遍遍地啃了整本《资治通鉴》。后来，我还把《毛选》啃了几遍，再加上邓公的一些著作。看了这一堆经典巨著和伟人之作，我得承认，确实能从这些书里找到各种灵感。别说什么夸张的话，这几本书里，想要找的东西几乎都能找到。年轻人多读历史，对未来的人生选择挺有帮助的</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 21 (0.9%)</span><span>赞 13</span><span>转 4</span><span>阅 2.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="二十多岁那会，我花了整整两年，一遍遍地啃了整本《资治通鉴》。后来，我还把《毛选》啃了几遍，再加上邓公的一些著作。看了这一堆经典巨著和伟人之作，我得承认，确实能从这些书里找到各种灵感。别说什么夸张的话，这几本书里，想要找的东西几乎都能找到。年轻人多读历史，对未来的人生选择挺有帮助的">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2131416780828778640" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 01:26 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-10" lang="zh-CN">读心理学的书籍看到这样一个理论：“一个人在不开心的时候，是不会说废话的。一个人说的话，若90％以上是废话她就很快乐。若废话不足50%,人生则快乐感不足。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 11 (0.6%)</span><span>赞 26</span><span>转 4</span><span>阅 1.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="读心理学的书籍看到这样一个理论：“一个人在不开心的时候，是不会说废话的。一个人说的话，若90％以上是废话她就很快乐。若废话不足50%,人生则快乐感不足。">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2131198829953487000" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 01:07 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-11" lang="zh-CN">人生一定要见一次最强版本的自己！
+
+人生总要孤注一掷一次，亲眼见见那个全功率运转的自己——你不必永远冲刺，但只要见过自己的天花板，就再也不会被平庸吓倒。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 8 (0.5%)</span><span>赞 14</span><span>转 3</span><span>阅 1.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="人生一定要见一次最强版本的自己！
+
+人生总要孤注一掷一次，亲眼见见那个全功率运转的自己——你不必永远冲刺，但只要见过自己的天花板，就再也不会被平庸吓倒。">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2131194201178361935" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 13:31 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-12">展开全部</button></div><p class="orig-txt clamp" id="p-orig-12" lang="zh-CN">赌王何鸿燊曾说过一句话，
+让人后背发凉：
+“你赢了2000万想走，
+赌场不会拦你。
+但就在你转身的那一刻……
+
+服务生已经端着一杯价值3800块的香槟，
+等在那儿了。”
+
+你在赌桌上赢了两千万，
+起身想走，赌场绝不会拦你。
+
+这里没有强留，没有威胁，
+甚至满场都是对你的恭维与羡慕。
+
+可就在你转身准备离开的刹那，
+穿着得体的服务生已经端着一杯价值3800元的香槟，
+静静候在一旁，笑意温和，姿态恭敬，
+仿佛这杯酒本就该属于你这样的胜利者。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 394</span><span>赞 548</span><span>转 96</span><span>阅 256.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="赌王何鸿燊曾说过一句话，
+让人后背发凉：
+“你赢了2000万想走，
+赌场不会拦你。
+但就在你转身的那一刻……
+
+服务生已经端着一杯价值3800块的香槟，
+等在那儿了。”
+
+你在赌桌上赢了两千万，
+起身想走，赌场绝不会拦你。
+
+这里没有强留，没有威胁，
+甚至满场都是对你的恭维与羡慕。
+
+可就在你转身准备离开的刹那，
+穿着得体的服务生已经端着一杯价值3800元的香槟，
+静静候在一旁，笑意温和，姿态恭敬，
+仿佛这杯酒本就该属于你这样的胜利者。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2131018875609456885" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 11:52 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-13">展开全部</button></div><p class="orig-txt clamp" id="p-orig-13" lang="zh-CN">人生最重要的事情，是减少系统熵增。
+
+健康：戒烟、控酒、规律睡眠、坚持运动、健康饮食。本质上是在减少身体系统的损耗。
+
+情绪：减少抱怨、减少焦虑、减少愤怒、减少内耗、减少无意义比较。本质上是在减少心理系统的能量泄漏。
+
+认知：减少信息噪音、减少情绪判断、减少思维惯性、减少错误世界模型。本质上是在减少认知系统的失真。
+
+关系：减少消耗型关系、减少无效社交、减少信任破裂、减少长期冲突。本质上是在减少社会系统的摩擦。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 24 (1.2%)</span><span>赞 37</span><span>转 3</span><span>阅 2.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="人生最重要的事情，是减少系统熵增。
+
+健康：戒烟、控酒、规律睡眠、坚持运动、健康饮食。本质上是在减少身体系统的损耗。
+
+情绪：减少抱怨、减少焦虑、减少愤怒、减少内耗、减少无意义比较。本质上是在减少心理系统的能量泄漏。
+
+认知：减少信息噪音、减少情绪判断、减少思维惯性、减少错误世界模型。本质上是在减少认知系统的失真。
+
+关系：减少消耗型关系、减少无效社交、减少信任破裂、减少长期冲突。本质上是在减少社会系统的摩擦。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130993933002182658" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 10:48 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-14">展开全部</button></div><p class="orig-txt clamp" id="p-orig-14" lang="zh-CN">查理·芒格公开场合和股东信里反复推荐的书单，按他提及的次数排了个序，顺便简单聊聊每本到底讲了啥：
+
+• 《穷查理宝典》（推荐15次，他自己参与编订的“官方合集”）
+
+芒格毕生演讲和思考的精华录。核心观点就两件事：跨学科的“多元思维模型”和“反过来想，总是反过来想”。把心理学、物理学、生物学里的基础规律混在一起用，避开人类最常犯的愚蠢错误，财富和好结果只是顺带产生的副产品。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 59 (1.7%)</span><span>赞 32</span><span>转 12</span><span>阅 3.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="查理·芒格公开场合和股东信里反复推荐的书单，按他提及的次数排了个序，顺便简单聊聊每本到底讲了啥：
+
+• 《穷查理宝典》（推荐15次，他自己参与编订的“官方合集”）
+
+芒格毕生演讲和思考的精华录。核心观点就两件事：跨学科的“多元思维模型”和“反过来想，总是反过来想”。把心理学、物理学、生物学里的基础规律混在一起用，避开人类最常犯的愚蠢错误，财富和好结果只是顺带产生的副产品。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130977920114110582" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 06:24 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-15" lang="zh-CN">永不得癌</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 414 (0.7%)</span><span>赞 605</span><span>转 136</span><span>阅 61.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="永不得癌">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130911450566902070" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 05:06 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-16">展开全部</button></div><p class="orig-txt clamp" id="p-orig-16" lang="zh-CN">离婚新规定出台了，大体意思如下：
+
+1、凡是婚内买的房子，车子不管是写谁的名字，都是夫妻共同财产，离婚夫妻平摊。
+
+2、婚内，丈夫工资，奖金，经营的收入，文化产权收益，甚至意外重奖所得，都有全职太太的一份子。
+
+3、不管夫妻俩分居多少年，离婚必须双方协议签字，不存在分居两年自动离婚这一说法。
+
+4、没有拿结婚证，或者拿了结婚证，但是没有共同生活过，反悔的一方，对方给的彩礼必须退回。
+
+5、夫妻离婚，没满两岁的孩子，归母亲抚养。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 169</span><span>赞 175</span><span>转 20</span><span>阅 213.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="离婚新规定出台了，大体意思如下：
+
+1、凡是婚内买的房子，车子不管是写谁的名字，都是夫妻共同财产，离婚夫妻平摊。
+
+2、婚内，丈夫工资，奖金，经营的收入，文化产权收益，甚至意外重奖所得，都有全职太太的一份子。
+
+3、不管夫妻俩分居多少年，离婚必须双方协议签字，不存在分居两年自动离婚这一说法。
+
+4、没有拿结婚证，或者拿了结婚证，但是没有共同生活过，反悔的一方，对方给的彩礼必须退回。
+
+5、夫妻离婚，没满两岁的孩子，归母亲抚养。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130891767394517283" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 22:51 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-17">展开全部</button></div><p class="orig-txt clamp" id="p-orig-17" lang="zh-CN">弘一法师渡人无数的10句话：
+
+1、人的相貌，七年一变化；人的气色，七天一变化；人的神韵，七分钟一变化。所以你想要变得好看，先要学会控制自己的情绪。
+
+2、人是气死的，花是浇死的，凡是大病，必与情绪有关，长期情绪不佳，必定会催生大病，养生不是一味的讲究吃什么，喝什么，养生养的是心态，养的情怀，养的是格局。
+
+3、凡是劝不动，拦不住的，那就是命。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 12 (1.3%)</span><span>赞 15</span><span>转 5</span><span>阅 923</span></div><div class="actions"><button type="button" class="btn" data-copy="弘一法师渡人无数的10句话：
+
+1、人的相貌，七年一变化；人的气色，七天一变化；人的神韵，七分钟一变化。所以你想要变得好看，先要学会控制自己的情绪。
+
+2、人是气死的，花是浇死的，凡是大病，必与情绪有关，长期情绪不佳，必定会催生大病，养生不是一味的讲究吃什么，喝什么，养生养的是心态，养的情怀，养的是格局。
+
+3、凡是劝不动，拦不住的，那就是命。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130797605529792783" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 13:38 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-18">展开全部</button></div><p class="orig-txt clamp" id="p-orig-18" lang="zh-CN">梁杰才表弟吴继明在CBS那段采访，我看了好几遍，说得太好了！他讲起往事时细节满满，带着真切的人情味，全程克制、条理清楚，只是讲到揪心的地方，忍不住低下头，红了眼眶。
+
+​​表弟说，梁杰才过去两三年拼命干活，好不容易把债还完了，日子刚有点盼头，人没了。
+
+​​梁杰才这个人，和国内的大部分中年人一样，42年大概没怎么为自己活过。在后厨站十一个小时，站到脚肿，拿温盐水泡。赚的钱汇回家，养75岁的老母、生病的妻子、11岁的儿子。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 7</span><span>赞 26</span><span>转 6</span><span>阅 3.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="梁杰才表弟吴继明在CBS那段采访，我看了好几遍，说得太好了！他讲起往事时细节满满，带着真切的人情味，全程克制、条理清楚，只是讲到揪心的地方，忍不住低下头，红了眼眶。
+
+​​表弟说，梁杰才过去两三年拼命干活，好不容易把债还完了，日子刚有点盼头，人没了。
+
+​​梁杰才这个人，和国内的大部分中年人一样，42年大概没怎么为自己活过。在后厨站十一个小时，站到脚肿，拿温盐水泡。赚的钱汇回家，养75岁的老母、生病的妻子、11岁的儿子。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130658364724216009" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 11:42 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-19">展开全部</button></div><p class="orig-txt clamp" id="p-orig-19" lang="zh-CN">唐朝有两件事，贯穿千年，至今无人能彻底解释。
+
+作者:烟草味道
+
+第一件，是李淳风观星测天、演算历法，以数理推演天地规律，有据可查、有理可依。
+第二件，是袁天罡窥破人运、洞悉天命，一眼断尽天下人一生祸福，精准到恐怖、诡异到无解。
+如果说李淳风是大唐穿越而来的理科天才，那袁天罡，就是从天外降临、手握人间剧本的天命窥探者。
+后世世人总喜欢把两人混为一谈，合称“唐代双圣”，绑定《推背图》的千年传说。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 79 (0.4%)</span><span>赞 56</span><span>转 8</span><span>阅 19.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="唐朝有两件事，贯穿千年，至今无人能彻底解释。
+
+作者:烟草味道
+
+第一件，是李淳风观星测天、演算历法，以数理推演天地规律，有据可查、有理可依。
+第二件，是袁天罡窥破人运、洞悉天命，一眼断尽天下人一生祸福，精准到恐怖、诡异到无解。
+如果说李淳风是大唐穿越而来的理科天才，那袁天罡，就是从天外降临、手握人间剧本的天命窥探者。
+后世世人总喜欢把两人混为一谈，合称“唐代双圣”，绑定《推背图》的千年传说。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130629220552593514" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 11:38 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-20">展开全部</button></div><p class="orig-txt clamp" id="p-orig-20" lang="zh-CN">余华在《活着》中写道：
+
+曾经以为老去是很遥远的事，突然发现年轻已经是很久以前的事，时光好不经用，抬眼，已是半生。
+
+所谓的中年危机，真正让人焦虑的不是孤单，不是贫穷，更不是衰老，而是人到中年你才发现，你从来没有按照自己喜欢的方式活过。
+
+这烟火人间，事事值得，事事也遗憾，该用多懂事的理智去压抑住心中的不甘与难过。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 18 (0.6%)</span><span>赞 30</span><span>转 3</span><span>阅 2.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="余华在《活着》中写道：
+
+曾经以为老去是很遥远的事，突然发现年轻已经是很久以前的事，时光好不经用，抬眼，已是半生。
+
+所谓的中年危机，真正让人焦虑的不是孤单，不是贫穷，更不是衰老，而是人到中年你才发现，你从来没有按照自己喜欢的方式活过。
+
+这烟火人间，事事值得，事事也遗憾，该用多懂事的理智去压抑住心中的不甘与难过。">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130628033547833656" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 08:15 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-21">展开全部</button></div><p class="orig-txt clamp" id="p-orig-21" lang="zh-CN">北京协和医院一位资深医生曾说：“人到了一定年龄就会生病，生病是主旋律，退休后就是流连于各大医院。也许此时此刻，人们才会明白自己一生孜孜以求、梦寐以求想拥有的，其实都毫无意义了！”
+
+这段话在网络上流传很广，但目前未见北京协和医院官方发布的原始出处，更像是人们面对衰老、病痛和半生追逐时发出的感慨。
+
+它提醒我们健康的珍贵，却不应被简单理解成“人老必病”，更不能因此断言所有努力都毫无意义。
+
+年轻的时候，我们总以为身体是取之不尽的本钱。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 17 (0.4%)</span><span>赞 22</span><span>转 1</span><span>阅 4.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="北京协和医院一位资深医生曾说：“人到了一定年龄就会生病，生病是主旋律，退休后就是流连于各大医院。也许此时此刻，人们才会明白自己一生孜孜以求、梦寐以求想拥有的，其实都毫无意义了！”
+
+这段话在网络上流传很广，但目前未见北京协和医院官方发布的原始出处，更像是人们面对衰老、病痛和半生追逐时发出的感慨。
+
+它提醒我们健康的珍贵，却不应被简单理解成“人老必病”，更不能因此断言所有努力都毫无意义。
+
+年轻的时候，我们总以为身体是取之不尽的本钱。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130577147505066131" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 07:07 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-22">展开全部</button></div><p class="orig-txt clamp" id="p-orig-22" lang="zh-CN">人一定要有3种爱好才能托起你的人生
+
+英国哲学家罗素曾说，一个人喜欢的东西越多，幸福的概率就越大，被命运裹挟的可能性就越小。
+
+大多数人之所以困在人生的瓶颈里，往往不是能力不够、机遇太少，而是长期陷在一成不变的生活状态中。
+
+日复一日的通勤上班、柴米油盐的琐碎日常，让生活只剩下工作与生活的两点一线，精神世界逐渐荒芜。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 75 (1.4%)</span><span>赞 74</span><span>转 16</span><span>阅 5.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="人一定要有3种爱好才能托起你的人生
+
+英国哲学家罗素曾说，一个人喜欢的东西越多，幸福的概率就越大，被命运裹挟的可能性就越小。
+
+大多数人之所以困在人生的瓶颈里，往往不是能力不够、机遇太少，而是长期陷在一成不变的生活状态中。
+
+日复一日的通勤上班、柴米油盐的琐碎日常，让生活只剩下工作与生活的两点一线，精神世界逐渐荒芜。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130559876887937533" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 03:25 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-23" lang="zh-CN">一段非常通透的话：“尽力而为，量力而行，站在属于自己的高度，去看独属于自己的风景。心干净，日子才过得舒服；做人实在，生活才走得踏实。不必纠结别人是善是恶，守住自己心底的温柔与善良就好。”
+人这一生，总在与外界的比较中迷失自己。看见别人攀上高峰，便急于追赶；听见旁人的评价，便反复内耗；遭遇人情冷暖，便怀疑善良的意义。可走过半生才懂得，每个人的出身、际遇、能力与节奏本就不同，不必拿别人的标尺丈量自己的人生。尽力而为，是不辜负自己的努力； …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 17 (1.1%)</span><span>赞 27</span><span>转 2</span><span>阅 1.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="一段非常通透的话：“尽力而为，量力而行，站在属于自己的高度，去看独属于自己的风景。心干净，日子才过得舒服；做人实在，生活才走得踏实。不必纠结别人是善是恶，守住自己心底的温柔与善良就好。”
+人这一生，总在与外界的比较中迷失自己。看见别人攀上高峰，便急于追赶；听见旁人的评价，便反复内耗；遭遇人情冷暖，便怀疑善良的意义。可走过半生才懂得，每个人的出身、际遇、能力与节奏本就不同，不必拿别人的标尺丈量自己的人生。尽力而为，是不辜负自己的努力； …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130503994590302668" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 03:21 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-24">展开全部</button></div><p class="orig-txt clamp" id="p-orig-24" lang="zh-CN">普通人想实现阶层跃迁，建议反复读这12本书。
+
+人与人之间的差距，不仅是存款和收入的差距，还有家庭教育、职业选择、社会资源和资产积累的差距。如果不了解这些差距是如何形成的，就容易把所有希望寄托在努力工作上。真正值得研究的，是如何在现有条件下，为自己创造更多向上发展的机会。
+
+分享12本帮助普通人看懂财富与阶层、建立个人发展体系的好书。
+
+一、阶层认知：看懂人与人之间的起点差距
+
+1.《不平等的童年》 作者：安妮特·拉鲁 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 112 (2.0%)</span><span>赞 76</span><span>转 20</span><span>阅 5.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="普通人想实现阶层跃迁，建议反复读这12本书。
+
+人与人之间的差距，不仅是存款和收入的差距，还有家庭教育、职业选择、社会资源和资产积累的差距。如果不了解这些差距是如何形成的，就容易把所有希望寄托在努力工作上。真正值得研究的，是如何在现有条件下，为自己创造更多向上发展的机会。
+
+分享12本帮助普通人看懂财富与阶层、建立个人发展体系的好书。
+
+一、阶层认知：看懂人与人之间的起点差距
+
+1.《不平等的童年》 作者：安妮特·拉鲁 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130503162822049876" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 03:15 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-25">展开全部</button></div><p class="orig-txt clamp" id="p-orig-25" lang="zh-CN">北京协和医学院的张海敏博士说过一句不太中听的话：光靠走路遛弯就想健康长寿，基本不现实。人真正衰老、真正失去体面，往往是从三样东西悄悄流失开始的——肌肉、骨骼、平衡感。
+
+30岁以后，肌肉每年自然流失，60岁之后流失速度翻倍。散步是低强度有氧，给不了肌肉足够的刺激，挡不住肌少症。
+
+国内老年健康的统计里，肌肉量不足的老人跌倒风险接近两倍。真摔了，髋部骨折，伤后一年死亡率可达两成。晚年的生活质量，就这么一下被摧毁。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 85 (0.9%)</span><span>赞 109</span><span>转 30</span><span>阅 9.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="北京协和医学院的张海敏博士说过一句不太中听的话：光靠走路遛弯就想健康长寿，基本不现实。人真正衰老、真正失去体面，往往是从三样东西悄悄流失开始的——肌肉、骨骼、平衡感。
+
+30岁以后，肌肉每年自然流失，60岁之后流失速度翻倍。散步是低强度有氧，给不了肌肉足够的刺激，挡不住肌少症。
+
+国内老年健康的统计里，肌肉量不足的老人跌倒风险接近两倍。真摔了，髋部骨折，伤后一年死亡率可达两成。晚年的生活质量，就这么一下被摧毁。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130501538170667430" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 00:41 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-26" lang="zh-CN">哈佛医学院已证实：衰老是可以逆转的
+
+27条逆龄行动清单！！！</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 96 (1.1%)</span><span>赞 108</span><span>转 36</span><span>阅 8.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="哈佛医学院已证实：衰老是可以逆转的
+
+27条逆龄行动清单！！！">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130462770747560439" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 05:26 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-27">展开全部</button></div><p class="orig-txt clamp" id="p-orig-27" lang="zh-CN">据说十年前，天涯有个帖子只存活了72小时，标题叫《世家大族从不外传的十条生存逻辑》。
+
+​传闻真假无从考证，但这10条社会生存法则，确实值得普通人反复琢磨。
+
+​1、信息比努力更重要。 遇到问题，先想谁掌握关键信息，而不是只顾埋头苦干。
+
+​2、真正聪明的人懂得藏锋。 有本事不必处处显摆，低调往往比锋芒毕露更安全。
+
+​3、关系不能只靠感情。 长久的合作，既要有信任，也要有共同利益。
+
+​4、情绪稳定是顶级能力。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 72 (1.4%)</span><span>赞 64</span><span>转 13</span><span>阅 5.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="据说十年前，天涯有个帖子只存活了72小时，标题叫《世家大族从不外传的十条生存逻辑》。
+
+​传闻真假无从考证，但这10条社会生存法则，确实值得普通人反复琢磨。
+
+​1、信息比努力更重要。 遇到问题，先想谁掌握关键信息，而不是只顾埋头苦干。
+
+​2、真正聪明的人懂得藏锋。 有本事不必处处显摆，低调往往比锋芒毕露更安全。
+
+​3、关系不能只靠感情。 长久的合作，既要有信任，也要有共同利益。
+
+​4、情绪稳定是顶级能力。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130172147217944634" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 05:01 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-28">展开全部</button></div><p class="orig-txt clamp" id="p-orig-28" lang="zh-CN">纳瓦尔反复推荐的8本书
+
+1. 《无穷的开始》推荐12 次，
+他说「遥遥领先」
+
+2. 《理性乐观派》推荐8 次
+
+3. 《历史的教训》推荐7 次
+
+4. 《费曼讲物理：入门》推荐6 次
+
+5. 《你一生的故事》5 次
+
+6. 《心念的奇迹》5 次
+
+7. 《悉达多》4 次
+
+8. 《雪崩》4 次</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 63 (2.1%)</span><span>赞 62</span><span>转 10</span><span>阅 3.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="纳瓦尔反复推荐的8本书
+
+1. 《无穷的开始》推荐12 次，
+他说「遥遥领先」
+
+2. 《理性乐观派》推荐8 次
+
+3. 《历史的教训》推荐7 次
+
+4. 《费曼讲物理：入门》推荐6 次
+
+5. 《你一生的故事》5 次
+
+6. 《心念的奇迹》5 次
+
+7. 《悉达多》4 次
+
+8. 《雪崩》4 次">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130165888573968496" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 01:18 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-29">展开全部</button></div><p class="orig-txt clamp" id="p-orig-29" lang="zh-CN">人生顶级能力是像战略家一样谋划自己
+
+人生最顶级的能力，是像战略家一样谋划自己。少一点盲目努力，多一点长远布局，让今天的每一步，都成为未来的筹码。
+
+你需要定期盘点自己的资源。包括专业能力、知识储备、身体状态、经济基础、人际关系，以及能够调动的时间。这些都是你经营人生的重要筹码。
+
+然后，判断自己最需要补足的是什么。如果缺乏专业能力，就投入时间学习；如果身体状态不好，就重新建立运动和休息体系； …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 47 (1.6%)</span><span>赞 44</span><span>转 12</span><span>阅 2.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="人生顶级能力是像战略家一样谋划自己
+
+人生最顶级的能力，是像战略家一样谋划自己。少一点盲目努力，多一点长远布局，让今天的每一步，都成为未来的筹码。
+
+你需要定期盘点自己的资源。包括专业能力、知识储备、身体状态、经济基础、人际关系，以及能够调动的时间。这些都是你经营人生的重要筹码。
+
+然后，判断自己最需要补足的是什么。如果缺乏专业能力，就投入时间学习；如果身体状态不好，就重新建立运动和休息体系； …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130109642886045968" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 01:13 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-30">展开全部</button></div><p class="orig-txt clamp" id="p-orig-30" lang="zh-CN">生前有人花1900万美元，只为跟巴菲特吃一顿午饭；去世后，据报道，他的下葬仪式却只有4位至亲参加。
+
+没有政商名流，没有媒体记者，也没有声势浩大的送别仪式。
+
+三个子女和一个妹妹，送完了这位世界级富豪的最后一程。他被安葬在奥马哈，紧挨着第一任妻子苏珊。
+
+想想也挺感慨的。
+
+现实中多少人稍微有点钱、有点地位，就恨不得让所有人知道。买豪车、住豪宅，办个生日宴都要摆几十桌，生怕别人不知道自己混得好。
+
+再看看巴菲特。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 20</span><span>赞 43</span><span>转 7</span><span>阅 5.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="生前有人花1900万美元，只为跟巴菲特吃一顿午饭；去世后，据报道，他的下葬仪式却只有4位至亲参加。
+
+没有政商名流，没有媒体记者，也没有声势浩大的送别仪式。
+
+三个子女和一个妹妹，送完了这位世界级富豪的最后一程。他被安葬在奥马哈，紧挨着第一任妻子苏珊。
+
+想想也挺感慨的。
+
+现实中多少人稍微有点钱、有点地位，就恨不得让所有人知道。买豪车、住豪宅，办个生日宴都要摆几十桌，生怕别人不知道自己混得好。
+
+再看看巴菲特。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130108423018844165" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 22:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-31" lang="zh-CN">哈佛大学研究的最佳抗衰运动，
+
+跑步、瑜伽没有上榜！</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 17 (0.6%)</span><span>赞 28</span><span>转 10</span><span>阅 2.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="哈佛大学研究的最佳抗衰运动，
+
+跑步、瑜伽没有上榜！">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2130071352229142721" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 12:39 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-32">展开全部</button></div><p class="orig-txt clamp" id="p-orig-32" lang="zh-CN">男女关系，刚开始是一个x欲问题，接下来相处是情绪问题。就是男女刚开始性吸引占的比较多，但有了性接触以后，情绪相处就占了主要。性欲比较简单，因为这种偏本能。但情绪相处，就考验两个人是不是比较成熟。这也是短期关系容易，长期关系比较难的原因。
+
+渣男一生最大的乐趣就是：挖掘每一个正经女人背后的不正经…
+
+心与心之间不是只能通过和谐结合在一起，通过伤痛反而能更深地交融。疼痛与疼痛，脆弱与脆弱，让彼此的心相连。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 9</span><span>赞 13</span><span>转 4</span><span>阅 3.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="男女关系，刚开始是一个x欲问题，接下来相处是情绪问题。就是男女刚开始性吸引占的比较多，但有了性接触以后，情绪相处就占了主要。性欲比较简单，因为这种偏本能。但情绪相处，就考验两个人是不是比较成熟。这也是短期关系容易，长期关系比较难的原因。
+
+渣男一生最大的乐趣就是：挖掘每一个正经女人背后的不正经…
+
+心与心之间不是只能通过和谐结合在一起，通过伤痛反而能更深地交融。疼痛与疼痛，脆弱与脆弱，让彼此的心相连。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2129918597590089733" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 12:18 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-33" lang="zh-CN">108种疾病因果对照表。理性看待相信科学|#中医养生</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 117 (1.1%)</span><span>赞 211</span><span>转 58</span><span>阅 11.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="108种疾病因果对照表。理性看待相信科学|#中医养生">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2129913501988884652" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 10:48 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-34">展开全部</button></div><p class="orig-txt clamp" id="p-orig-34" lang="zh-CN">强烈建议你去看一部纪录片——《巴菲特的一天》。
+
+没有豪宅展示，没有私人飞机炫耀，没有成功学煽情，只有一个90多岁的老人，像普通人一样起床出门：一个汉堡，一杯可乐，却撑起一个千亿帝国。
+
+看完之后，你会沉默很久。
+
+因为你突然明白，真正改变命运的，从来不是爆发力，而是日复一日的选择。
+
+他住在奥马哈，几十年前买的房子至今还在，返修过但没有扩建，没有搬迁，更没有升级圈层。世界级富豪，没有把财富变成居住炫耀。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 46 (1.4%)</span><span>赞 28</span><span>转 8</span><span>阅 3.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="强烈建议你去看一部纪录片——《巴菲特的一天》。
+
+没有豪宅展示，没有私人飞机炫耀，没有成功学煽情，只有一个90多岁的老人，像普通人一样起床出门：一个汉堡，一杯可乐，却撑起一个千亿帝国。
+
+看完之后，你会沉默很久。
+
+因为你突然明白，真正改变命运的，从来不是爆发力，而是日复一日的选择。
+
+他住在奥马哈，几十年前买的房子至今还在，返修过但没有扩建，没有搬迁，更没有升级圈层。世界级富豪，没有把财富变成居住炫耀。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2129890841833660757" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 09:15 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-35">展开全部</button></div><p class="orig-txt clamp" id="p-orig-35" lang="zh-CN">富人秘而不宣的30条铁律:
+
+​1.90%创业失败的人，都是因为太仁慈了！
+​
+​2. 条件允许，一定要雇个保姆，富人都明白这个秘密。
+​
+​3. 整天工作的人，是发不了财的，财富是对认知的补偿，而不是对勤奋的奖赏。
+​
+​4. 永远不要去顾及所有人的关系，因为关系都是假象，利益才是真相。别人跟你说的每句话，也只不过是想从你这里得到更多的好处。想办法让别人占你的便宜，这才是赚钱最大的套路。
+​
+​5. …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 326 (1.1%)</span><span>赞 317</span><span>转 65</span><span>阅 30.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="富人秘而不宣的30条铁律:
+
+​1.90%创业失败的人，都是因为太仁慈了！
+​
+​2. 条件允许，一定要雇个保姆，富人都明白这个秘密。
+​
+​3. 整天工作的人，是发不了财的，财富是对认知的补偿，而不是对勤奋的奖赏。
+​
+​4. 永远不要去顾及所有人的关系，因为关系都是假象，利益才是真相。别人跟你说的每句话，也只不过是想从你这里得到更多的好处。想办法让别人占你的便宜，这才是赚钱最大的套路。
+​
+​5. …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2129867260370227363" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 07:48 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-36">展开全部</button></div><p class="orig-txt clamp" id="p-orig-36" lang="zh-CN">2003年，张国荣在跳楼前，曾约前女友毛舜筠喝下午茶，临别前张国荣拉住她的手说:“毛毛，经济上有什么需要帮助的么？”
+ 
+很多人只记住张国荣舞台上风华绝代的模样，却很难想象他被重度抑郁症困住时的煎熬。心理疾病最残忍的地方，就是它会悄悄磨掉人的精气神，哪怕心底依旧柔软善良，身体和情绪早已不受自己控制。
+
+但是，2026年12月2日，不少文娱账号重新梳理张国荣与毛舜筠的这段往事，把多年前那场下午茶的细节再次带入大众视野，引发很多网友的感慨。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 172</span><span>赞 371</span><span>转 37</span><span>阅 164.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="2003年，张国荣在跳楼前，曾约前女友毛舜筠喝下午茶，临别前张国荣拉住她的手说:“毛毛，经济上有什么需要帮助的么？”
+ 
+很多人只记住张国荣舞台上风华绝代的模样，却很难想象他被重度抑郁症困住时的煎熬。心理疾病最残忍的地方，就是它会悄悄磨掉人的精气神，哪怕心底依旧柔软善良，身体和情绪早已不受自己控制。
+
+但是，2026年12月2日，不少文娱账号重新梳理张国荣与毛舜筠的这段往事，把多年前那场下午茶的细节再次带入大众视野，引发很多网友的感慨。 …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2129845519593984143" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 07:33 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-37" lang="zh-CN">一份值得收藏的传世书单，一生慢慢品读！</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 24 (1.1%)</span><span>赞 25</span><span>转 6</span><span>阅 2.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="一份值得收藏的传世书单，一生慢慢品读！">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2129841590004842533" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 07:12 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-38" lang="zh-CN">中医诊断入门，自己了解自己的身体！</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 89 (1.6%)</span><span>赞 121</span><span>转 51</span><span>阅 5.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="中医诊断入门，自己了解自己的身体！">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2129836305068814451" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 06:40 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-39">展开全部</button></div><p class="orig-txt clamp" id="p-orig-39" lang="zh-CN">《纳瓦尔宝典》最经典的7句话，句句一针见血
+
+有人说，现代人最大的两个焦虑，一是来自银行卡余额，二是对健康的担忧。
+
+前者有关财富，后者有关幸福。
+
+这两种焦虑，会让人在很大程度上丧失安全感、稳定感。
+
+绝大多数人辛苦半生，不是赚不到钱，而是得不到幸福，一辈子活得清贫、庸碌、苦难重重。
+
+那有没有什么能让我们在赚钱这件事上获得启发，在追求幸福的路上少踩坑的锦囊妙计呢？ …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 14 (0.6%)</span><span>赞 15</span><span>转 3</span><span>阅 2.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="《纳瓦尔宝典》最经典的7句话，句句一针见血
+
+有人说，现代人最大的两个焦虑，一是来自银行卡余额，二是对健康的担忧。
+
+前者有关财富，后者有关幸福。
+
+这两种焦虑，会让人在很大程度上丧失安全感、稳定感。
+
+绝大多数人辛苦半生，不是赚不到钱，而是得不到幸福，一辈子活得清贫、庸碌、苦难重重。
+
+那有没有什么能让我们在赚钱这件事上获得启发，在追求幸福的路上少踩坑的锦囊妙计呢？ …">复制原文</button><a class="btn subtle" href="https://x.com/soulsloop99/status/2129828257671618947" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-14 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../about.html">关于与免责声明</a> · <a href="../people/index.html">132 位信源</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>

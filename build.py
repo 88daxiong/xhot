@@ -1,0 +1,1419 @@
+#!/usr/bin/env python3
+"""XHOT v3.0 Static Site Generator (Zero external dependencies, Python 3.9+).
+Musk (first-principles signal & truth) x Jobs (typographic restraint & zero rough edges):
+- Joins bookmark & impression metrics from data/tweets/*.json (Bookmark Rate signal + sorting)
+- Joins all 57 data/daily/*.json excerpt_zh translations & gists (strict EN-original / ZH-translation)
+- Deduplicates noisy candidate prompt titles into assets/prompts_candidate_v3.json (leaves upstream JSON untouched)
+- Cross-links Radar repos to related Skills/Prompts via in-page Reader Modal ([排版阅读 | 原始 Markdown])
+"""
+import glob
+import hashlib
+import html as _h
+import json
+import os
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+
+
+def esc(s) -> str:
+    return _h.escape(str(s or ""), quote=True)
+
+
+def safe_url(u: str) -> str:
+    u = str(u or "").strip()
+    return esc(u) if re.match(r"^https?://", u, re.I) else "#"
+
+
+def hue(s: str) -> int:
+    h = 0
+    for ch in str(s or ""):
+        h = (h * 31 + ord(ch)) % 360
+    return h
+
+
+def fmt_num(n) -> str:
+    try:
+        n = int(n)
+    except Exception:
+        return "0"
+    if n >= 1_000_000:
+        return f"{n/1_000_000:.1f}M"
+    if n >= 1000:
+        return f"{n/1000:.1f}k"
+    return str(n)
+
+
+def is_english(text: str) -> bool:
+    t = re.sub(r"https?://\S+|[@#]\w+", "", str(text or ""))
+    cjk = len(re.findall(r"[\u3400-\u9fff]", t))
+    lat = len(re.findall(r"[A-Za-z]", t))
+    return (lat >= 12 and cjk <= max(2, 0.08 * (cjk + lat))) or (lat >= 4 and cjk == 0)
+
+
+def minify_css(css: str) -> str:
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    css = re.sub(r"\s+", " ", css)
+    css = re.sub(r"\s*([{};:,>])\s*", r"\1", css)
+    css = css.replace(";}", "}")
+    return css.strip()
+
+
+def load_json(rel: str, default=None):
+    p = ROOT / rel
+    if not p.exists():
+        return default
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+# --- Data Loading ---
+CSS_MIN = minify_css((ROOT / "assets/xhot.css").read_text(encoding="utf-8"))
+JS_HASH = hashlib.sha1((ROOT / "assets/xhot.js").read_bytes()).hexdigest()[:8]
+ENT = load_json("assets/entities.json", {})
+SKILLS_RAW = load_json("assets/skills_full.json", {})
+PROMPTS_V = load_json("assets/prompts_verified.json", [])
+PROMPTS_C = load_json("assets/prompts_candidate.json", [])
+ACCS_RAW = load_json("data/accounts.json", {})
+ACCS_LIST = ACCS_RAW.get("accounts", []) if isinstance(ACCS_RAW, dict) else []
+
+COMPANIES = {
+    "openai", "anthropicai", "google", "googleai", "googledeepmind", "geminiapp",
+    "nvidia", "claudeai", "deepseek_ai", "huggingface", "minimax_ai", "xai",
+    "cursor_ai", "perplexity_ai", "vercel", "github", "microsoft", "aiatmeta",
+}
+CORE_VIP = {
+    "elonmusk", "thedankoe", "karpathy", "sama", "darioamodei", "paulg", "naval",
+    "hwchase17", "bcherny", "trq212", "alexhormozi", "jamesclear", "andrewyng",
+    "ylecun", "demishassabis", "aravsrinivas", "gdb", "mrbeast", "goan999999",
+}
+
+ACCS = {}
+for a in ACCS_LIST:
+    u = str(a.get("handle", "")).lower()
+    if u:
+        ACCS[u] = a
+
+ENT_PEOPLE = {}
+for p in ENT.get("people", []):
+    u = str(p.get("handle", "")).lower()
+    if u:
+        ENT_PEOPLE[u] = p
+        if u not in ACCS:
+            ACCS[u] = {
+                "handle": p.get("handle", u),
+                "name": p.get("name") or p.get("handle", u),
+                "domains": p.get("domains") or ["ai"],
+                "followers": 0,
+                "groups": [],
+            }
+
+# Compute real follower growth deltas from data/followers_history.json
+FOLLOWER_DELTA = {}
+_fh = load_json("data/followers_history.json", {})
+_hist = _fh.get("history", {}) if isinstance(_fh, dict) else {}
+for _u, _pts in _hist.items():
+    if isinstance(_pts, list) and len(_pts) >= 2:
+        _pts_s = sorted(_pts, key=lambda x: str(x.get("ts", "")))
+        _f0 = int(_pts_s[0].get("followers") or 0)
+        _f1 = int(_pts_s[-1].get("followers") or 0)
+        if _f0 > 0 and _f1 > _f0:
+            FOLLOWER_DELTA[_u.lower()] = _f1 - _f0
+
+# Join true engagement metrics (including bookmarks & impressions) from data/tweets/*.json
+TWEET_METRICS = {}
+for tf in glob.glob(str(ROOT / "data/tweets/*.json")):
+    td = load_json(os.path.relpath(tf, ROOT), {})
+    tlist = td.get("tweets") if isinstance(td, dict) else (td if isinstance(td, list) else [])
+    for tw in tlist or []:
+        tid = str(tw.get("id") or tw.get("post_id") or "")
+        if tid and isinstance(tw.get("metrics"), dict):
+            TWEET_METRICS[tid] = tw["metrics"]
+
+AV_SM = {}
+AV_LG = {}
+av_dir = ROOT / "assets/av"
+if av_dir.exists():
+    for f in sorted(av_dir.iterdir()):
+        if not f.name.endswith(".webp"):
+            continue
+        u = f.name.split(".")[0].lower()
+        if ".s." in f.name:
+            AV_SM[u] = f.name
+        else:
+            AV_LG[u] = f.name
+
+# Harvest gists & excerpt_zh translations across ALL daily JSON files
+daily_files = sorted(glob.glob(str(ROOT / "data/daily/*.json")))
+DAILIES = [load_json(os.path.relpath(f, ROOT), {}) for f in daily_files]
+LATEST_DAILY = DAILIES[-1] if DAILIES else {}
+SITE_DATE = ENT.get("date") or LATEST_DAILY.get("date") or "2026-12-14"
+
+GISTS = {}
+LOCAL_FULL = {}
+LOCAL_META = {}
+for _lf in sorted(glob.glob(str(ROOT / 'local_originals/*.json'))):
+    _ld = load_json(os.path.relpath(_lf, ROOT), {})
+    if isinstance(_ld, dict):
+        for _k, _v in _ld.items():
+            if isinstance(_v, str) and _v.strip():
+                LOCAL_FULL[str(_k)] = _v.strip()
+            elif isinstance(_v, dict) and str(_v.get("combined_text") or "").strip():
+                LOCAL_FULL[str(_k)] = str(_v["combined_text"]).strip()
+                LOCAL_META[str(_k)] = _v
+ZH_TRANS = {}
+HL_BY_ID = {}
+for d in DAILIES:
+    for pid, txt in (d.get("gists") or {}).items():
+        if txt:
+            GISTS[str(pid)] = str(txt).strip()
+    for h in d.get("highlights") or []:
+        pid = str(h.get("post_id") or "")
+        if pid:
+            HL_BY_ID[pid] = h
+            if h.get("excerpt_zh"):
+                ZH_TRANS[pid] = str(h["excerpt_zh"]).strip()
+            if h.get("text_zh") and pid not in GISTS:
+                GISTS[pid] = str(h["text_zh"]).strip()
+
+weekly_files = sorted(glob.glob(str(ROOT / "data/weekly/*.json")))
+WEEKLY = load_json(os.path.relpath(weekly_files[-1], ROOT), {}) if weekly_files else {}
+WEEKLY_PEOPLE = {k.lower(): v for k, v in (WEEKLY.get("people") or {}).items()}
+
+feed_files = sorted(glob.glob(str(ROOT / "feed/*.json")))
+FEED_POSTS = []
+SEEN_POSTS = set()
+for ff in reversed(feed_files):
+    rows = load_json(os.path.relpath(ff, ROOT), [])
+    for r in rows:
+        if not isinstance(r, list) or len(r) < 13:
+            continue
+        pid = str(r[0])
+        if pid in SEEN_POSTS:
+            continue
+        SEEN_POSTS.add(pid)
+        u = str(r[10]).lower()
+        ex = str(r[2] or "").strip()
+        tm = TWEET_METRICS.get(pid, {})
+        views = int(tm.get("impression") or r[7] or 0)
+        bms = int(tm.get("bookmark") or 0)
+        bm_rate = round((bms / views) * 100, 2) if views >= 500 and bms > 0 else 0.0
+        FEED_POSTS.append({
+            "id": pid,
+            "ts": str(r[1]),
+            "excerpt": ex,
+            "like": int(tm.get("like") or r[3] or 0),
+            "rt": int(tm.get("retweet") or r[4] or 0),
+            "reply": int(tm.get("reply") or r[5] or 0),
+            "quote": int(tm.get("quote") or r[6] or 0),
+            "view": views,
+            "bm": bms,
+            "bmr": bm_rate,
+            "heat": int(r[8] or 0),
+            "score": int(r[9] or 0),
+            "u": u,
+            "tags": [t for t in str(r[11] or "").split(",") if t],
+            "is_en": bool(r[12]) or is_english(ex),
+            "gist": GISTS.get(pid, ""),
+            "zh_trans": ZH_TRANS.get(pid, ""),
+        })
+
+
+def clean_md_line(s: str) -> str:
+    s = re.sub(r"\*\*|__|`|\[([^\]]+)\]\([^)]+\)", lambda m: m.group(1) if m.group(1) else "", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def extract_skill_summary(sid: str, md: str) -> str:
+    """Extract a clean, complete 1-2 sentence description from SKILL.md without raw bullets or cutoffs."""
+    if sid == "skill-mattpocock":
+        return "按 engineering / productivity / in-progress 目录规范组织与维护 Agent Skills 仓库。"
+    m_desc = re.search(r"(?mi)^description:\s*(.+)$", md)
+    if m_desc:
+        cand = clean_md_line(m_desc.group(1).strip('"\''))
+        if len(cand) >= 16:
+            return cand[:180]
+    m_when = re.search(r"(?mi)^#{1,3}\s*(?:when to use|何时用)\s*\n+([^\n#`\-*]+)", md)
+    if m_when:
+        cand = clean_md_line(m_when.group(1))
+        if len(cand) >= 8:
+            return cand[:180]
+
+    paras = [p.strip() for p in re.split(r"\n\s*\n", md) if p.strip()]
+    best = ""
+    take_next = False
+    for p in paras:
+        low = p.lower()
+        if p.startswith("---"):
+            continue
+        if re.match(r"^#{1,3}\s+(overview|when to use|何时用|简介)", low):
+            take_next = True
+            continue
+        if p.startswith(("#", "```", "-", "*")):
+            take_next = False
+            continue
+        txt = clean_md_line(p.replace("\n", " "))
+        if len(txt) < 18 or txt.endswith(":"):
+            continue
+        if take_next:
+            best = txt
+            break
+        if not best:
+            best = txt
+    if not best:
+        return "可直接挂载到 Agent / Claude Code / Codex 工作流。"
+    if len(best) <= 165:
+        return best
+    cut = best[:165]
+    m_end = max(cut.rfind("。"), cut.rfind(". "), cut.rfind("；"))
+    if m_end >= 60:
+        return cut[: m_end + 1].strip()
+    return cut.rsplit(" ", 1)[0].rstrip(" ,，、") + "…"
+
+
+# Parse Skills
+SKILL_TITLE_FIX = {
+    "skill-mattpocock": "Matt Pocock · Agent Skills 组织与规划规范",
+}
+SKILLS = []
+for sid, raw in SKILLS_RAW.items():
+    if isinstance(raw, dict):
+        md = str(raw.get("body") or raw.get("skill_md") or "").strip()
+        repo_url = str(raw.get("repo_url") or raw.get("source_url") or "").strip()
+        refs = raw.get("references") or []
+    else:
+        md = str(raw or "").strip()
+        repo_url = ""
+        refs = []
+
+    title = SKILL_TITLE_FIX.get(sid, sid)
+    for l in md.splitlines():
+        ls = l.strip()
+        if ls.startswith("# ") and title == sid:
+            title = clean_md_line(ls[2:])
+            break
+    when = extract_skill_summary(sid, md)
+    if not repo_url:
+        m_url = re.search(r"https?://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", md)
+        if m_url:
+            repo_url = m_url.group(0)
+
+    non_empty_lines = len([l for l in md.splitlines() if l.strip()])
+    is_full = len(md) >= 800
+    cat = "workflow"
+    low = (sid + " " + title + " " + when).lower()
+    if any(k in low for k in ("policy", "audit", "cite", "eval", "guard", "review", "verify")):
+        cat = "audit"
+    elif any(k in low for k in ("memory", "context", "compact", "handoff")):
+        cat = "context"
+    elif any(k in low for k in ("code", "tdd", "debug", "git", "plan", "react", "frontend", "claude")):
+        cat = "coding"
+
+    SKILLS.append({
+        "id": sid,
+        "title": title,
+        "when": when,
+        "cat": cat,
+        "body": md,
+        "chars": len(md),
+        "lines": non_empty_lines,
+        "is_full": is_full,
+        "repo_url": repo_url,
+        "references": refs,
+    })
+
+SKILLS.sort(key=lambda x: (1 if x["is_full"] else 0, x["chars"]), reverse=True)
+
+# Label dictionaries
+DOM_LABEL = {"ai": "AI", "money": "搞钱", "growth": "成长"}
+SCENE_LABEL = {
+    "agent_system": "Agent 系统提示",
+    "coding_audit": "编码与审计",
+    "workflow_sop": "工作流 SOP",
+    "info_distill": "信息提炼",
+    "thinking": "思考框架",
+    "thinking_frame": "思考框架",
+}
+SKILL_CAT_LABEL = {
+    "coding": "编码工作流",
+    "context": "上下文管理",
+    "audit": "质量与门禁",
+    "workflow": "Agent 协作",
+}
+REPO_TAG_LABEL = {
+    "agent": "Agent",
+    "coding": "编码代理",
+    "mcp": "MCP/插件",
+    "infra": "基础设施",
+    "ops": "管理工具",
+    "fun": "好玩",
+}
+
+
+def parse_source_label(src_ref: str) -> str:
+    s = str(src_ref or "").strip()
+    m_gh = re.match(r"https?://github\.com/([^/]+/[^/?#]+)", s)
+    if m_gh:
+        return m_gh.group(1)
+    m_x = re.match(r"https?://(?:x|twitter)\.com/([^/?#]+)", s)
+    if m_x:
+        return "@" + m_x.group(1)
+    return ""
+
+
+def build_clean_candidates():
+    """Transform noisy candidate titles (11x 'AGENTS.md', '从x抽取的候选规格') into distinct, scannable entries."""
+    out = []
+    generic = {"AGENTS.md", "CLAUDE.md", "Agent instructions", "从github_file抽取的候选规格", "从x抽取的候选规格"}
+    for pr in PROMPTS_C:
+        raw_t = str(pr.get("title") or "").strip()
+        src_ref = str(pr.get("source_ref") or "").strip()
+        src_lbl = parse_source_label(src_ref)
+        body = str(pr.get("body") or "").strip()
+        scene = str(pr.get("scene") or "workflow_sop")
+
+        if raw_t in generic or not raw_t:
+            clean_body = re.sub(r"<!--.*?-->", " ", body, flags=re.S)
+            snippet = ""
+            for ln in clean_body.splitlines():
+                ls = clean_md_line(ln.lstrip("#-* ").strip())
+                if ls.startswith(("---", "```")) or "<!--" in ls or "-->" in ls:
+                    continue
+                if len(ls) >= 12 and ls.lower() not in ("agents.md", "claude.md"):
+                    if len(ls) <= 44:
+                        snippet = ls
+                    else:
+                        cut = ls[:44]
+                        snippet = (cut.rsplit(" ", 1)[0] if " " in cut else cut).rstrip(" ,，、:：") + "…"
+                    break
+            if raw_t in ("AGENTS.md", "CLAUDE.md") and src_lbl:
+                disp = f"{src_lbl.split('/')[-1]} · {raw_t}"
+            elif src_lbl and snippet:
+                disp = f"{src_lbl} · {snippet}"
+            elif snippet:
+                disp = snippet
+            else:
+                disp = raw_t or "未命名规格"
+        else:
+            disp = raw_t
+
+        item = dict(pr)
+        item["display_title"] = disp
+        item["source_label"] = src_lbl
+        item["scene_label"] = SCENE_LABEL.get(scene, scene)
+        out.append(item)
+    return out
+
+
+CANDIDATES_V3 = build_clean_candidates()
+PROMPT_LOOKUP = {}
+for pr in PROMPTS_V:
+    if pr.get("id"):
+        PROMPT_LOOKUP[str(pr["id"])] = {"title": pr.get("title", ""), "body": pr.get("body", "")}
+for pr in CANDIDATES_V3:
+    if pr.get("id"):
+        PROMPT_LOOKUP[str(pr["id"])] = {"title": pr.get("display_title", pr.get("title", "")), "body": pr.get("body", "")}
+
+# Discover Deep Reports
+REPORTS = []
+for rf in sorted(glob.glob(str(ROOT / "deep/reports/*/index.html")), reverse=True):
+    slug = Path(rf).parent.name
+    txt = Path(rf).read_text(encoding="utf-8", errors="ignore")
+    m_h1 = re.search(r"<h1[^>]*>(.*?)</h1>", txt, re.S)
+    m_t = re.search(r"<title>(.*?)</title>", txt, re.S)
+    m_p = re.search(r"<p[^>]*>(.*?)</p>", txt, re.S)
+    title = re.sub(r"<[^>]+>", "", (m_h1.group(1) if m_h1 else (m_t.group(1) if m_t else slug))).strip()
+    desc = re.sub(r"<[^>]+>", "", m_p.group(1)).strip()[:160] if m_p else ""
+    kind = "一线实战" if "practice" in slug else "深度周报"
+    REPORTS.append({
+        "slug": slug,
+        "title": title,
+        "desc": desc,
+        "kind": kind,
+        "href": f"deep/reports/{slug}/index.html",
+        "path": Path(rf),
+    })
+
+PREPAINT_JS = (
+    "(function(){var d=document.documentElement,t,f;"
+    "try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}"
+    "t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);"
+    "d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);"
+    "if(f==='lg')d.setAttribute('data-font','lg')})();"
+)
+
+SEARCH_SVG = '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
+THEME_INIT_SVG = '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg>'
+
+ICONS = {
+    "home": '<svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>',
+    "weapons": '<svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>',
+    "radar": '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg>',
+    "deep": '<svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>',
+}
+
+NAVS = [
+    ("home", "首页", "index.html"),
+    ("weapons", "武器库", "prompts/index.html"),
+    ("radar", "开源雷达", "radar/index.html"),
+    ("deep", "深解", "deep/index.html"),
+]
+
+
+def avatar_html(u: str, name: str, pref: str, size: str = "") -> str:
+    u_l = u.lower()
+    fname = AV_LG.get(u_l) if size == "lg" else (AV_SM.get(u_l) or AV_LG.get(u_l))
+    ch = esc((name or u or "?")[:1].upper())
+    img = f'<img src="{pref}assets/av/{fname}" alt="" loading="lazy" decoding="async">' if fname else ""
+    cls = f"av {size}".strip()
+    return f'<span class="{cls}" style="--h:{hue(u_l)}" aria-hidden="true">{ch}{img}</span>'
+
+
+def page_shell(title: str, body: str, active: str, pref: str = "", desc: str = "") -> str:
+    d_nav = "".join(
+        f'<a href="{pref}{href}"' + (' aria-current="page"' if k == active else "") + f">{label}</a>"
+        for k, label, href in NAVS
+    )
+    m_nav = "".join(
+        f'<a href="{pref}{href}"' + (' aria-current="page"' if k == active else "") + f">{ICONS[k]}<span>{label}</span></a>"
+        for k, label, href in NAVS
+    )
+    return (
+        f'<!doctype html><html lang="zh-CN" data-prefix="{pref}"><head>'
+        f'<meta charset="utf-8">'
+        f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+        f'<meta name="color-scheme" content="light dark">'
+        f'<meta name="description" content="{esc(desc or "XHOT · 大佬观点、Agent Skills 与热门开源雷达")}">'
+        f'<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E">'
+        f"<title>{esc(title)}</title>"
+        f"<script>{PREPAINT_JS}</script>"
+        f"<style>{CSS_MIN}</style>"
+        f'<script src="{pref}assets/xhot.js?v={JS_HASH}" defer></script>'
+        f"</head><body>"
+        f'<header class="topbar"><div class="topbar-in">'
+        f'<a class="brand" href="{pref}index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a>'
+        f'<nav class="desk-nav" aria-label="主导航">{d_nav}</nav>'
+        f'<span class="spacer"></span>'
+        f'<div class="top-actions">'
+        f'<button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索">{SEARCH_SVG}<span>搜索</span><kbd class="kbd">⌘K</kbd></button>'
+        f'<button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button>'
+        f'<button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题">{THEME_INIT_SVG}</button>'
+        f"</div></div></header>"
+        f'<main class="wrap">{body}</main>'
+        f'<footer class="site-foot">'
+        f'<span>XHOT · 开源静态情报站 · 更新于 {esc(SITE_DATE)} · 英文原帖保留原文，译文与要点仅供参考</span>'
+        f'<span><a href="{pref}about.html">关于与免责声明</a> · <a href="{pref}people/index.html">{len(ACCS)} 位信源</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>'
+        f"</footer>"
+        f'<nav class="tabbar" aria-label="底部导航">{m_nav}</nav>'
+        f'<div class="modal" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索">'
+        f'<div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span></div>'
+        f'<div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div>'
+        f"</div></div>"
+        f'<div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle">'
+        f'<div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2>'
+        f'<div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button>'
+        f'<button type="button" class="btn" data-reader-close>关闭</button></div></div>'
+        f'<div class="reader-body" id="readerBody"></div>'
+        f"</div></div>"
+        f"</body></html>"
+    )
+
+
+def dom_badges(doms, is_co: bool = False) -> str:
+    out = '<span class="badge co">官方</span>' if is_co else ""
+    out += "".join(
+        f'<span class="badge {esc(d)}">{esc(DOM_LABEL.get(d, d))}</span>'
+        for d in (doms or [])[:2]
+    )
+    return out
+
+
+def render_orig_box(uid: str, orig_text: str, orig_is_en: bool, zh_trans: str = "", full_id: str = "", full_url: str = "") -> str:
+    orig_text = str(orig_text or "").strip()
+    zh_trans = str(zh_trans or "").strip()
+    local_full = LOCAL_FULL.get(str(full_id or ""), "") or LOCAL_FULL.get(str(full_url or ""), "")
+    if not orig_text and not local_full:
+        return ""
+    if not orig_text and local_full:
+        orig_text = local_full[:220]
+    need_clamp = len(orig_text) > 220 or orig_text.count("\n") >= 4
+    clamp_cls = " clamp" if need_clamp else ""
+    unclamp_btn = f'<button type="button" class="btn subtle sm" data-unclamp="{uid}">展开全部</button>' if need_clamp else ""
+    if local_full:
+        tpl_id = f"lf-{uid}"
+        meta = LOCAL_META.get(str(full_id or "")) or LOCAL_META.get(str(full_url or "")) or {}
+        bkt = str(meta.get("bucket") or "").strip()
+        x_only = bool(meta.get("x_only_paywall") or meta.get("paywalled"))
+        bkt_lbl = (f" · {bkt}" if bkt else "") + (" · 仅 X 原文" if x_only else "")
+        paras = meta.get("paragraphs") if isinstance(meta.get("paragraphs"), list) else []
+        if paras:
+            blocks = []
+            for seg in paras:
+                if not isinstance(seg, dict):
+                    continue
+                en_s = str(seg.get("en") or "").strip()
+                zh_s = str(seg.get("zh") or "").strip()
+                if x_only and "## 外链长文原文" in en_s:
+                    continue
+                if en_s.startswith("## "):
+                    blocks.append(f'<h4>{esc(en_s[3:].strip())}</h4>')
+                    continue
+                if en_s.startswith("> "):
+                    blocks.append(f'<blockquote>{esc(en_s[2:].strip())}</blockquote>')
+                    continue
+                if en_s:
+                    blocks.append(f'<p class="bi-en" lang="en">{esc(en_s)}</p>')
+                if zh_s:
+                    blocks.append(f'<p class="bi-zh" lang="zh-CN">{esc(zh_s)}</p>')
+            reader_inner = "".join(blocks) or esc(local_full)
+        else:
+            reader_inner = esc(local_full)
+        unclamp_btn += (
+            f'<button type="button" class="btn subtle sm" data-read-id="{tpl_id}" data-read-title="双语全文精读{esc(bkt_lbl)}">阅读本地全文{esc(bkt_lbl)}</button>'
+            f'<template id="{tpl_id}"><div class="orig-full-reader">{reader_inner}</div></template>'
+        )
+
+    if orig_is_en and zh_trans and zh_trans != orig_text:
+        return (
+            f'<div class="orig-box">'
+            f'<div class="orig-head"><span>EN 原文 · 可切中文译文</span>'
+            f'<div class="actions"><div class="seg sm">'
+            f'<button type="button" class="on" data-lang-btn="en">EN 原文</button>'
+            f'<button type="button" data-lang-btn="zh">中文译文</button>'
+            f'</div>{unclamp_btn}</div></div>'
+            f'<p class="orig-txt{clamp_cls}" id="{uid}" lang="en" data-lang-pane="en">{esc(orig_text)}</p>'
+            f'<p class="orig-txt" lang="zh-CN" data-lang-pane="zh" hidden>{esc(zh_trans)}</p>'
+            f"</div>"
+        )
+    label = "EN 原文" if orig_is_en else "中文原文"
+    lang_attr = ' lang="en"' if orig_is_en else ' lang="zh-CN"'
+    return (
+        f'<div class="orig-box">'
+        f'<div class="orig-head"><span>{label}</span>{unclamp_btn}</div>'
+        f'<p class="orig-txt{clamp_cls}" id="{uid}"{lang_attr}>{esc(orig_text)}</p>'
+        f"</div>"
+    )
+
+
+def metric_bar_html(likes: int, bms: int = 0, bmr: float = 0.0, rts: int = 0, views: int = 0) -> str:
+    parts = []
+    if bms > 0:
+        bm_txt = f"收藏 {fmt_num(bms)}" + (f" ({bmr:.1f}%)" if bmr >= 0.4 else "")
+        parts.append(f'<span class="m-bm">{bm_txt}</span>')
+    parts.append(f"<span>赞 {fmt_num(likes)}</span>")
+    if rts > 0:
+        parts.append(f"<span>转 {fmt_num(rts)}</span>")
+    if views > 0:
+        parts.append(f"<span>阅 {fmt_num(views)}</span>")
+    return "".join(parts)
+
+
+def build_home() -> str:
+    summary = LATEST_DAILY.get("summary_zh") or []
+    brief_html = ""
+    if summary:
+        lis = "".join(f"<li>{esc(s)}</li>" for s in summary[:3])
+        brief_html = (
+            f'<section class="sheet-box">'
+            f'<h2 class="sec-label"><span>今日 30 秒速览 · {esc(SITE_DATE)}</span>'
+            f'<a href="deep/index.html">深度周报 →</a></h2>'
+            f'<ol class="brief-list">{lis}</ol></section>'
+        )
+
+    cards_html = []
+    used_ids = set()
+    active_handles = []
+    ord_seq = 0
+
+    sig_by_url = {s.get("url"): s for s in ENT.get("signals", [])}
+    hls = LATEST_DAILY.get("highlights") or []
+    for idx, h in enumerate(hls):
+        u = str(h.get("handle", "")).lower()
+        pid = str(h.get("post_id", "") or f"hl-{idx}")
+        used_ids.add(pid)
+        active_handles.append(u)
+        acc = ACCS.get(u, {"handle": h.get("handle", u), "name": h.get("name", u), "domains": ["ai"]})
+        url = h.get("url") or f"https://x.com/{acc.get('handle', u)}/status/{pid}"
+        sig = sig_by_url.get(url, {})
+        why = sig.get("why_it_matters") or ""
+        ex_orig = str(h.get("excerpt") or "").strip()
+        ex_zh = str(h.get("excerpt_zh") or ZH_TRANS.get(pid) or "").strip()
+        orig_en = is_english(ex_orig)
+        doms = acc.get("domains") or ["ai"]
+        is_co = u in COMPANIES
+        tm = TWEET_METRICS.get(pid, {})
+        likes = int(tm.get("like") or h.get("likes") or 0)
+        bms = int(tm.get("bookmark") or 0)
+        views = int(tm.get("impression") or 0)
+        rts = int(tm.get("retweet") or 0)
+        bmr = round((bms / views) * 100, 2) if views >= 500 and bms > 0 else 0.0
+        bm_badge = '<span class="badge bm">高收藏率</span>' if (bms >= 100 and bmr >= 0.8) else ""
+
+        orig_block = render_orig_box(f"hl-orig-{idx}", ex_orig, orig_en, ex_zh, full_id=pid, full_url=url)
+        copy_text = f"{h.get('text_zh','')}\n\n{ex_orig}\n{url}"
+        q_blob = f"{acc.get('name','')} {acc.get('handle','')} {h.get('text_zh','')} {why} {ex_orig}".lower()
+        ord_seq += 1
+
+        cards_html.append(
+            f'<article class="feed-row" data-ord="{ord_seq}" data-ts="{esc(SITE_DATE)}" data-bm="{bms}" data-bmr="{bmr}" '
+            f'data-dom="{" ".join(doms)}" data-person="{esc(u)}" data-core="1" data-co="{"1" if is_co else "0"}" data-q="{esc(q_blob)}">'
+            f'<div class="card-head">{avatar_html(u, acc.get("name", u), "")}'
+            f'<div class="who"><a class="who-name" href="p/{esc(u)}.html">{esc(acc.get("name", u))} <span class="badge pick">今日必看</span>{bm_badge}</a>'
+            f'<span class="who-sub">@{esc(acc.get("handle", u))} · {esc(SITE_DATE)}</span></div>'
+            f'<div class="card-meta">{dom_badges(doms, is_co)}</div></div>'
+            f'<p class="card-takeaway">{esc(h.get("text_zh", ""))}</p>'
+            f"{orig_block}"
+            + (f'<p class="card-why"><strong>为什么重要：</strong>{esc(why)}</p>' if why else "")
+            + f'<div class="card-foot"><div class="metrics">{metric_bar_html(likes, bms, bmr, rts, views)}</div>'
+            f'<div class="actions">'
+            f'<button type="button" class="btn" data-copy="{esc(copy_text)}">复制要点</button>'
+            f'<a class="btn subtle" href="{safe_url(url)}" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a>'
+            f"</div></div></article>"
+        )
+
+    def feed_rank(p):
+        u = p["u"]
+        ep = ENT_PEOPLE.get(u, {})
+        is_core = (u in CORE_VIP) or (ep.get("tier") == "core")
+        is_co = u in COMPANIES
+        has_gist = 1 if p["gist"] else 0
+        bm_boost = min(30, int(p["bmr"] * 12)) if p["bm"] >= 50 else 0
+        recency = 15 if p["ts"][:10] >= "2026-12-10" else (8 if p["ts"][:10] >= "2026-12-01" else 0)
+        return (has_gist * 35 + bm_boost + (26 if is_core else 0) + (22 if is_co else 0) + recency + p["score"], p["ts"])
+
+    ranked_feed = sorted([p for p in FEED_POSTS if p["id"] not in used_ids], key=feed_rank, reverse=True)
+    per_author = {}
+    selected_feed = []
+    marquee = ["elonmusk", "thedankoe", "openai", "anthropicai", "google", "sama", "paulg", "karpathy", "darioamodei", "naval"]
+    for mu in marquee:
+        for p in [x for x in ranked_feed if x["u"] == mu][:3]:
+            if p["id"] not in used_ids:
+                used_ids.add(p["id"])
+                per_author[mu] = per_author.get(mu, 0) + 1
+                selected_feed.append(p)
+    for p in ranked_feed:
+        if p["id"] in used_ids:
+            continue
+        u = p["u"]
+        cap = 4 if (u in CORE_VIP or u in COMPANIES) else 2
+        if per_author.get(u, 0) >= cap:
+            continue
+        used_ids.add(p["id"])
+        per_author[u] = per_author.get(u, 0) + 1
+        selected_feed.append(p)
+        if len(selected_feed) >= 60:
+            break
+
+    selected_feed.sort(key=lambda p: (1 if p["gist"] else 0, p["bmr"] if p["bm"] >= 50 else 0, p["ts"][:10]), reverse=True)
+
+    for idx, p in enumerate(selected_feed):
+        u = p["u"]
+        active_handles.append(u)
+        acc = ACCS.get(u, {"handle": u, "name": u, "domains": ["ai"]})
+        ep = ENT_PEOPLE.get(u, {})
+        is_core = (u in CORE_VIP) or (ep.get("tier") == "core")
+        is_co = u in COMPANIES
+        doms = acc.get("domains") or ["ai"]
+        url = f"https://x.com/{acc.get('handle', u)}/status/{p['id']}"
+        headline = p["gist"] if p["gist"] else ""
+        date_short = p["ts"][5:10]
+        bm_badge = '<span class="badge bm">高收藏率</span>' if (p["bm"] >= 100 and p["bmr"] >= 0.8) else ""
+        copy_txt = f"{acc.get('name', u)} (@{acc.get('handle', u)}): {headline or p['excerpt']}\n{url}"
+        q_blob = f"{acc.get('name','')} {acc.get('handle','')} {headline} {p['excerpt']}".lower()
+        ord_seq += 1
+
+        orig_block = render_orig_box(f"fd-orig-{idx}", p["excerpt"], p["is_en"], p["zh_trans"], full_id=str(p["id"]), full_url=url)
+        cards_html.append(
+            f'<article class="feed-row" data-ord="{ord_seq}" data-ts="{esc(p["ts"])}" data-bm="{p["bm"]}" data-bmr="{p["bmr"]}" '
+            f'data-dom="{" ".join(doms)}" data-person="{esc(u)}" data-core="{"1" if is_core else "0"}" data-co="{"1" if is_co else "0"}" data-q="{esc(q_blob)}">'
+            f'<div class="card-head">{avatar_html(u, acc.get("name", u), "")}'
+            f'<div class="who"><a class="who-name" href="p/{esc(u)}.html">{esc(acc.get("name", u))}{bm_badge}</a>'
+            f'<span class="who-sub">@{esc(acc.get("handle", u))} · {esc(date_short)}</span></div>'
+            f'<div class="card-meta">{dom_badges(doms, is_co)}</div></div>'
+            + (f'<p class="card-takeaway">{esc(headline)}</p>' if headline else "")
+            + orig_block
+            + f'<div class="card-foot"><div class="metrics">{metric_bar_html(p["like"], p["bm"], p["bmr"], p["rt"], p["view"])}</div>'
+            f'<div class="actions">'
+            f'<a class="btn" href="p/{esc(u)}.html">站内主页</a>'
+            f'<button type="button" class="btn" data-copy="{esc(copy_txt)}">复制</button>'
+            f'<a class="btn subtle" href="{safe_url(url)}" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a>'
+            f"</div></div></article>"
+        )
+
+    present_set = set(active_handles)
+    vip_order = ["elonmusk", "thedankoe", "openai", "anthropicai", "google", "sama", "paulg", "karpathy", "darioamodei", "naval", "trq212", "aravsrinivas", "goan999999", "alexhormozi"]
+    strip_people = [u for u in vip_order if u in present_set]
+    for u in active_handles:
+        if u not in strip_people and len(strip_people) < 16:
+            strip_people.append(u)
+    pchips = ['<button type="button" class="pchip all-btn on" data-person="all">全部人物/公司</button>']
+    for u in strip_people:
+        acc = ACCS.get(u, {"name": u, "handle": u})
+        pchips.append(
+            f'<button type="button" class="pchip" data-person="{esc(u)}">'
+            f'{avatar_html(u, acc.get("name", u), "")}<span>{esc(acc.get("name", u))}</span></button>'
+        )
+    people_strip = f'<div class="people-strip" id="peopleStrip" aria-label="按人物或公司快筛">{"".join(pchips)}</div>'
+
+    repos = ENT.get("repos", [])
+    top_repos = sorted(repos, key=lambda r: (1 if r.get("has_anatomy") else 0), reverse=True)[:6]
+    oss_items = []
+    for r in top_repos:
+        name = r.get("name", "")
+        gh_url = f"https://github.com/{name}"
+        ana_link = f'<a class="btn accent sm" href="{esc(r["anatomy_url"].lstrip("/"))}">源码剖析</a>' if (r.get("has_anatomy") and r.get("anatomy_url")) else ""
+        oss_items.append(
+            f'<div class="rail-row">'
+            f'<div class="rail-title"><span>{esc(name.split("/")[-1])}</span>'
+            f'<span class="lr-owner">{esc(name.split("/")[0])}</span></div>'
+            f'<p class="rail-desc">{esc(r.get("diff_one_liner", ""))}</p>'
+            f'<div class="rail-act">{ana_link}'
+            f'<a class="btn subtle sm" href="{safe_url(gh_url)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>'
+        )
+
+    skill_items = []
+    for idx, sk in enumerate(SKILLS[:6]):
+        tid = f"rail-tpl-{idx}"
+        skill_items.append(
+            f'<div class="rail-row">'
+            f'<div class="rail-title"><span>{esc(sk["title"])}</span><span class="lr-owner">{sk["lines"]}行</span></div>'
+            f'<p class="rail-desc">{esc(sk["when"])}</p>'
+            f'<template id="{tid}"><pre class="excerpt code">{esc(sk["body"])}</pre></template>'
+            f'<div class="rail-act">'
+            f'<button type="button" class="btn sm" data-read-id="{tid}" data-read-title="{esc(sk["title"])}">阅读</button>'
+            f'<button type="button" class="btn accent sm" data-copy-id="{tid}">复制 SKILL.md</button></div></div>'
+        )
+
+    body = (
+        f'<div class="page-head"><div><h1 class="page-title">今日情报</h1>'
+        f'<p class="page-desc">大佬与顶级公司精选观点、高收藏率信号、热门开源与工程级 Skill。</p></div>'
+        f'<span class="meta-pill">更新于 {esc(SITE_DATE)} · {len(ACCS)} 位信源</span></div>'
+        f'<div class="mob-switch" id="mobSwitch" role="tablist" aria-label="首页视图切换">'
+        f'<button type="button" class="on" data-pane="feed">观点流</button>'
+        f'<button type="button" data-pane="oss">热门开源</button>'
+        f'<button type="button" data-pane="skills">精选 Skill</button></div>'
+        f'<div class="home-grid">'
+        f'<div id="homeMain">'
+        f"{brief_html}"
+        f'<h2 class="sec-label"><span>大佬与顶级公司动态</span><a href="people/index.html">全部 {len(ACCS)} 位信源 →</a></h2>'
+        f"{people_strip}"
+        f'<div class="toolbar">'
+        f'<div class="seg" id="domFilter" role="group" aria-label="维度筛选">'
+        f'<button type="button" class="on" data-dom="all">全部</button>'
+        f'<button type="button" data-dom="core">核心大佬</button>'
+        f'<button type="button" data-dom="company">顶级公司</button>'
+        f'<button type="button" data-dom="ai">AI</button>'
+        f'<button type="button" data-dom="money">搞钱</button>'
+        f'<button type="button" data-dom="growth">成长</button></div>'
+        f'<div class="seg" id="feedSort" role="group" aria-label="排序方式">'
+        f'<button type="button" class="on" data-sort="curated">精选</button>'
+        f'<button type="button" data-sort="bm">高收藏率</button>'
+        f'<button type="button" data-sort="new">最新</button></div>'
+        f'<input type="search" id="feedSearch" class="search-in" placeholder="过滤观点、人名、公司、关键词…" autocomplete="off">'
+        f"</div>"
+        f'<div class="sheet" id="feedList">{"".join(cards_html)}</div>'
+        f'<div class="empty" id="feedEmpty" hidden>当前筛选条件下没有观点，试试切回「全部」。</div>'
+        f"</div>"
+        f'<aside class="side-rail" id="homeRail" aria-label="开源与 Skill 速查">'
+        f'<section class="rail-box" id="railOss">'
+        f'<h2 class="sec-label"><span>热门开源</span><a href="radar/index.html">全部 {len(repos)} →</a></h2>'
+        f'<div class="rail-list">{"".join(oss_items)}</div></section>'
+        f'<section class="rail-box" id="railSkills">'
+        f'<h2 class="sec-label"><span>工程级 Skill</span><a href="prompts/index.html">全部 {len(SKILLS)} →</a></h2>'
+        f'<div class="rail-list">{"".join(skill_items)}</div></section>'
+        f"</aside></div>"
+    )
+    return page_shell(f"XHOT · 观点与工具雷达 ({SITE_DATE})", body, "home", pref="")
+
+
+def build_weapons() -> str:
+    rows = []
+    full_cnt = sum(1 for s in SKILLS if s["is_full"])
+
+    for i, sk in enumerate(SKILLS):
+        tid = f"tpl-sk-{i}"
+        _sk_blob = f"{sk.get('id','')} {sk.get('title','')} {sk.get('body','')}".lower()
+        if any(k in _sk_blob for k in ("clarif", "brain", "plan", "spec", "prd", "需求", "规划", "澄清")):
+            sk_stage = "需求澄清与规划"
+        elif any(k in _sk_blob for k in ("memory", "context", "handoff", "rag", "recall", "记忆", "上下文", "交接")):
+            sk_stage = "记忆与上下文"
+        elif any(k in _sk_blob for k in ("review", "policy", "eval", "cite", "audit", "guard", "debug", "verify", "审查", "门禁", "评测", "校验")):
+            sk_stage = "代码审查与门禁"
+        else:
+            sk_stage = "编码实现"
+        q = f"{sk['title']} {sk['id']} {sk['when']} {sk['body'][:300]}".lower()
+        size_lbl = f"{sk['lines']} 行 · {sk['chars']/1000:.1f}k 字" if sk["chars"] >= 1000 else f"{sk['lines']} 行 · 极简规则"
+        repo_btn = (
+            f'<a class="btn subtle" href="{safe_url(sk["repo_url"])}" target="_blank" rel="noopener noreferrer">源仓库 ↗</a>'
+            if sk["repo_url"] else ""
+        )
+        if sk["references"]:
+            ftabs = ['<button type="button" class="file-tab on" data-file-tab="0">SKILL.md</button>']
+            fpanes = [f'<pre class="excerpt code" data-file-pane="0">{esc(sk["body"])}</pre>']
+            for ri, ref in enumerate(sk["references"], 1):
+                rname = ref.get("name") or f"reference-{ri}.md"
+                ftabs.append(f'<button type="button" class="file-tab" data-file-tab="{ri}">{esc(rname)}</button>')
+                fpanes.append(f'<pre class="excerpt code" data-file-pane="{ri}" hidden>{esc(ref.get("content",""))}</pre>')
+            tpl_inner = f'<div class="file-tabs">{"".join(ftabs)}</div>{"".join(fpanes)}'
+        else:
+            tpl_inner = f'<pre class="excerpt code">{esc(sk["body"])}</pre>'
+
+        rows.append(
+            f'<div class="list-row" data-item data-tab="skills" data-tags="{esc(sk["cat"])} {esc(sk_stage)}" data-q="{esc(q)}">'
+            f'<div class="lr-main"><div class="lr-top">'
+            f'<span class="lr-title">{esc(sk["title"])}</span>'
+            f'<span class="badge">{esc(sk_stage)}</span>'
+            f'<span class="lr-owner">{size_lbl}</span></div>'
+            f'<p class="lr-desc">{esc(sk["when"])}</p></div>'
+            f'<div class="lr-act">{repo_btn}'
+            f'<button type="button" class="btn" data-read-id="{tid}" data-read-slug="{esc(sk["id"])}" data-read-title="{esc(sk["title"])}">使用 / 阅读</button>'
+            f'<button type="button" class="btn accent" data-copy-id="{tid}">复制</button></div>'
+            f'<template id="{tid}">{tpl_inner}</template></div>'
+        )
+
+    for i, pr in enumerate(PROMPTS_V):
+        tid = f"tpl-pv-{i}"
+        scene = pr.get("scene") or "workflow_sop"
+        q = f"{pr.get('title','')} {pr.get('mechanism','')} {pr.get('trigger','')} {pr.get('body','')[:200]}".lower()
+        meta_notes = ""
+        if pr.get("trigger"):
+            meta_notes += f'<p class="kv-note"><b>何时用：</b>{esc(pr["trigger"])}</p>'
+        if pr.get("pitfall"):
+            meta_notes += f'<p class="kv-note"><b>常见踩坑：</b>{esc(pr["pitfall"])}</p>'
+        rows.append(
+            f'<div class="list-row" data-item data-tab="verified" data-tags="{esc(scene)}" data-q="{esc(q)}">'
+            f'<div class="lr-main"><div class="lr-top">'
+            f'<span class="lr-title">{esc(pr.get("title",""))}</span>'
+            f'<span class="badge">{esc(SCENE_LABEL.get(scene, scene))}</span></div>'
+            f'<p class="lr-desc">{esc(pr.get("mechanism",""))}</p>'
+            + (f'<p class="lr-sub">何时用：{esc(pr.get("trigger",""))}</p>' if pr.get("trigger") else "")
+            + f'</div><div class="lr-act">'
+            f'<button type="button" class="btn" data-read-id="{tid}" data-read-title="{esc(pr.get("title",""))}">阅读全文</button>'
+            f'<button type="button" class="btn accent" data-copy-id="{tid}">复制</button></div>'
+            f'<template id="{tid}">{meta_notes}<pre class="excerpt code">{esc(pr.get("body",""))}</pre></template></div>'
+        )
+
+    chips = (
+        '<button type="button" class="chip on" data-tag="all">全部环节</button>'
+        '<button type="button" class="chip" data-tag="需求澄清与规划" data-for-tab="skills">需求澄清与规划</button>'
+        '<button type="button" class="chip" data-tag="编码实现" data-for-tab="skills">编码实现</button>'
+        '<button type="button" class="chip" data-tag="代码审查与门禁" data-for-tab="skills">代码审查与门禁</button>'
+        '<button type="button" class="chip" data-tag="记忆与上下文" data-for-tab="skills">记忆与上下文</button>'
+        '<button type="button" class="chip" data-tag="coding_audit" data-for-tab="verified candidate">编码审计</button>'
+        '<button type="button" class="chip" data-tag="agent_system" data-for-tab="verified candidate">系统提示</button>'
+        '<button type="button" class="chip" data-tag="workflow_sop" data-for-tab="verified candidate">工作流 SOP</button>'
+        '<button type="button" class="chip" data-tag="thinking" data-for-tab="verified candidate">思考框架</button>'
+    )
+
+    body = (
+        f'<div class="page-head"><div><h1 class="page-title">武器库</h1>'
+        f'<p class="page-desc">{full_cnt} 个工程级 Skill 置顶；点「使用 / 阅读」可切换 Claude Code / Codex / Cursor 落盘路径并一键复制终端写入命令。</p></div>'
+        f'<span class="meta-pill">{len(SKILLS)} Skills · {len(PROMPTS_V)} Verified · {len(CANDIDATES_V3)} 候选</span></div>'
+        f'<div data-filter-root data-default-tab="skills" data-cand-src="../assets/prompts_candidate_v3.json">'
+        f'<div class="toolbar">'
+        f'<div class="seg" data-tabs role="tablist">'
+        f'<button type="button" class="on" data-tab="skills">Skills <small>{len(SKILLS)}</small></button>'
+        f'<button type="button" data-tab="verified">主力 Verified <small>{len(PROMPTS_V)}</small></button>'
+        f'<button type="button" data-tab="candidate">候选库 <small>{len(CANDIDATES_V3)}</small></button>'
+        f"</div>"
+        f'<input type="search" class="search-in" data-search placeholder="搜索 Skill、Prompt、仓库、机制…" autocomplete="off">'
+        f"</div>"
+        f'<div class="chips" data-chips>{chips}</div>'
+        f'<div class="list-sheet">{"".join(rows)}</div>'
+        f'<div class="empty" data-empty hidden>当前筛选条件下没有匹配的武器，试试点「全部类别」。</div>'
+        f"</div>"
+    )
+    return page_shell("武器库 · Skills 与 Prompt · XHOT", body, "weapons", pref="../")
+
+
+def build_radar() -> str:
+    repos = ENT.get("repos", [])
+    repos_sorted = sorted(
+        repos,
+        key=lambda r: (1 if r.get("has_anatomy") else 0, 1 if (r.get("prompt_ids") or []) else 0),
+        reverse=True,
+    )
+    tag_counts = {}
+    ana_cnt = 0
+    rows = []
+    tpl_seq = 0
+    for r in repos_sorted:
+        name = r.get("name", "")
+        owner, repo_name = (name.split("/", 1) + [""])[:2]
+        tags = list(r.get("tags") or [])
+        has_ana = bool(r.get("has_anatomy"))
+        if has_ana:
+            ana_cnt += 1
+            tags.append("anatomy")
+        for t in tags:
+            tag_counts[t] = tag_counts.get(t, 0) + 1
+        gh_url = f"https://github.com/{name}"
+        ana_btn = (
+            f'<a class="btn accent" href="../{esc(r["anatomy_url"].lstrip("/"))}">源码剖析 →</a>'
+            if (has_ana and r.get("anatomy_url")) else ""
+        )
+        # Cross-link related Prompt/Skill directly inside Reader Modal
+        spec_btn = ""
+        spec_tpl = ""
+        for pid in r.get("prompt_ids") or []:
+            if str(pid) in PROMPT_LOOKUP:
+                tpl_seq += 1
+                tid = f"repo-spec-{tpl_seq}"
+                sp = PROMPT_LOOKUP[str(pid)]
+                spec_btn = f'<button type="button" class="btn" data-read-id="{tid}" data-read-title="{esc(sp["title"])}">关联规格</button>'
+                spec_tpl = f'<template id="{tid}"><pre class="excerpt code">{esc(sp["body"])}</pre></template>'
+                break
+        tbadges = "".join(
+            f'<span class="badge">{esc(REPO_TAG_LABEL.get(t, t))}</span>'
+            for t in (r.get("tags") or [])[:2]
+        )
+        q = f"{name} {r.get('diff_one_liner','')} {' '.join(tags)}".lower()
+        rows.append(
+            f'<div class="list-row" data-item data-tab="all" data-tags="{" ".join(tags)}" data-q="{esc(q)}">'
+            f'<div class="lr-main"><div class="lr-top">'
+            f'<span class="lr-title">{esc(repo_name or name)}</span>'
+            f'<span class="lr-owner">{esc(owner)}</span>{tbadges}</div>'
+            f'<p class="lr-desc">{esc(r.get("diff_one_liner") or "暂无一句话摘要")}</p></div>'
+            f'<div class="lr-act">{ana_btn}{spec_btn}'
+            f'<a class="btn" href="{safe_url(gh_url)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>'
+            f'<button type="button" class="btn subtle" data-copy="{safe_url(gh_url)}">复制</button></div>{spec_tpl}</div>'
+        )
+
+    chips = [f'<button type="button" class="chip on" data-tag="all">全部 <small>{len(repos)}</small></button>']
+    if ana_cnt:
+        chips.append(f'<button type="button" class="chip" data-tag="anatomy">有源码剖析 <small>{ana_cnt}</small></button>')
+    for k, label in REPO_TAG_LABEL.items():
+        if tag_counts.get(k):
+            chips.append(f'<button type="button" class="chip" data-tag="{k}">{label} <small>{tag_counts[k]}</small></button>')
+
+    body = (
+        f'<div class="page-head"><div><h1 class="page-title">开源雷达</h1>'
+        f'<p class="page-desc">右栏对齐的极简清单，直连站内源码剖析与关联 Agent 规格，无需跳出站外即可深读。</p></div>'
+        f'<span class="meta-pill">{len(repos)} 个项目 · {ana_cnt} 篇源码剖析</span></div>'
+        f'<div data-filter-root data-default-tab="all">'
+        f'<div class="toolbar"><input type="search" class="search-in" data-search placeholder="搜索仓库名、用途、标签…" autocomplete="off"></div>'
+        f'<div class="chips" data-chips>{"".join(chips)}</div>'
+        f'<div class="list-sheet">{"".join(rows)}</div>'
+        f'<div class="empty" data-empty hidden>没有匹配的开源项目。</div>'
+        f"</div>"
+    )
+    return page_shell("开源雷达 · GitHub 热门与源码剖析 · XHOT", body, "radar", pref="../")
+
+
+def people_cards_html(pref: str) -> str:
+    def p_sort(u):
+        ep = ENT_PEOPLE.get(u, {})
+        acc = ACCS[u]
+        tier = 2 if (u in CORE_VIP or u in COMPANIES) else (1 if ep.get("tier") == "core" else 0)
+        return (-tier, -int(acc.get("followers") or 0))
+
+    cards = []
+    for u in sorted(ACCS.keys(), key=p_sort):
+        acc = ACCS[u]
+        ep = ENT_PEOPLE.get(u, {})
+        bullets = ep.get("week_bullets") or (WEEKLY_PEOPLE.get(u, {}).get("bullets") or [])
+        doms = acc.get("domains") or ["ai"]
+        is_co = u in COMPANIES
+        p_cnt = sum(1 for p in FEED_POSTS if p["u"] == u)
+        desc_txt = bullets[0] if bullets else f"近 30 天收录 {p_cnt} 条本地动态，点击进入站内完整时间线。"
+        q = f"{acc.get('name','')} {acc.get('handle','')} {' '.join(bullets)}".lower()
+        cards.append(
+            f'<div class="list-row" data-item data-tab="people" data-tags="{" ".join(doms)}{" company" if is_co else ""}" data-q="{esc(q)}">'
+            f'<div class="lr-main"><div class="lr-top">{avatar_html(u, acc.get("name", u), pref)}'
+            f'<a class="lr-title" href="{pref}p/{esc(u)}.html">{esc(acc.get("name", u))}</a>'
+            f'<span class="lr-owner">@{esc(acc.get("handle", u))} · {fmt_num(acc.get("followers", 0))} 粉丝' + (f' · <span class="delta-up">+{fmt_num(FOLLOWER_DELTA[u])}</span>' if FOLLOWER_DELTA.get(u, 0) >= 100 else '') + f' · {p_cnt} 帖</span>'
+            f'{dom_badges(doms, is_co)}</div>'
+            f'<p class="lr-desc">{esc(desc_txt)}</p></div>'
+            f'<div class="lr-act"><a class="btn" href="{pref}p/{esc(u)}.html">站内动态 →</a></div></div>'
+        )
+    return "".join(cards)
+
+
+def build_deep() -> str:
+    rep_rows = []
+    for r in REPORTS:
+        rep_rows.append(
+            f'<div class="list-row">'
+            f'<div class="lr-main"><div class="lr-top">'
+            f'<a class="lr-title" href="../{esc(r["href"])}">{esc(r["title"])}</a>'
+            f'<span class="badge pick">{esc(r["kind"])}</span>'
+            f'<span class="lr-owner">{esc(r["slug"])}</span></div>'
+            + (f'<p class="lr-desc">{esc(r["desc"])}</p>' if r["desc"] else "")
+            + f'</div><div class="lr-act">'
+            f'<a class="btn accent" href="../{esc(r["href"])}">站内阅读全文 →</a></div></div>'
+        )
+
+    topic_sheets = []
+    ev_seq = 0
+    for t in ENT.get("topics", []):
+        deb_rows = []
+        for d in t.get("debates") or []:
+            ev_seq += 1
+            did = f"deb-ev-{ev_seq}"
+            h = str(d.get("handle", ""))
+            u = h.lower()
+            src_url = d.get("source_url", "")
+            ep = ENT_PEOPLE.get(u, {})
+            bullets = ep.get("week_bullets") or (WEEKLY_PEOPLE.get(u, {}).get("bullets") or [])
+            local_posts = sorted([p for p in FEED_POSTS if p["u"] == u], key=lambda x: x["ts"], reverse=True)[:3]
+
+            ev_parts = []
+            if bullets:
+                ev_parts.append(
+                    f'<div class="local-ev-item"><div class="local-ev-meta"><span>站内本周核心观点</span></div>'
+                    f'<ul class="person-bullets">{"".join(f"<li>{esc(b)}</li>" for b in bullets)}</ul></div>'
+                )
+            for lp in local_posts:
+                lang_lbl = "EN 原文" if lp["is_en"] else "中文原文"
+                lang_attr = ' lang="en"' if lp["is_en"] else ' lang="zh-CN"'
+                bm_lbl = f"收藏 {fmt_num(lp['bm'])} · " if lp["bm"] > 0 else ""
+                ev_parts.append(
+                    f'<div class="local-ev-item"><div class="local-ev-meta"><span>{esc(lp["ts"][:10])} · {lang_lbl}</span><span>{bm_lbl}赞 {fmt_num(lp["like"])}</span></div>'
+                    + (f'<p class="local-ev-gist">{esc(lp["gist"])}</p>' if lp["gist"] else "")
+                    + f'<p class="orig-txt"{lang_attr}>{esc(lp["excerpt"])}</p></div>'
+                )
+            if not ev_parts:
+                ev_parts.append('<div class="local-ev-item">站内近期未抓到该账号的独立原帖，可直接查看其站内档案或前往 X 原帖。</div>')
+
+            ev_parts.append(
+                f'<div class="actions ev-foot">'
+                f'<a class="btn sm" href="../p/{esc(u)}.html">查看 @{esc(h)} 全部站内动态 →</a>'
+                + (f'<a class="btn subtle sm" href="{safe_url(src_url)}" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a>' if src_url else "")
+                + "</div>"
+            )
+
+            deb_rows.append(
+                f'<div class="debate-row"><div class="debate-top">'
+                f'<div class="debate-who"><a class="handle" href="../p/{esc(u)}.html">@{esc(h)}</a>'
+                f'<span class="debate-stance">{esc(d.get("stance",""))}</span></div>'
+                f'<div class="debate-act">'
+                f'<button type="button" class="btn" data-toggle="{did}" data-open="收起依据" data-close="站内看依据" aria-expanded="false">站内看依据</button>'
+                f'</div></div>'
+                f'<div class="drawer" id="{did}"><div class="drawer-in"><div class="drawer-body"><div class="local-ev">{"".join(ev_parts)}</div></div></div></div>'
+                f"</div>"
+            )
+
+        topic_sheets.append(
+            f'<article class="sheet">'
+            f'<div class="topic-head"><h2 class="topic-title">{esc(t.get("topic_title",""))}</h2>'
+            f'<p class="topic-judge">{esc(t.get("judgment",""))}</p>'
+            f'<p class="topic-cons"><strong>主流共识：</strong>{esc(t.get("consensus",""))}</p></div>'
+            f'{"".join(deb_rows)}</article>'
+        )
+
+    body = (
+        f'<div class="page-head"><div><h1 class="page-title">深解</h1>'
+        f'<p class="page-desc">深度周报、一线实战与核心议题交锋——全部支持站内直接阅读依据与原文，非必要不跳出站外。</p></div>'
+        f'<span class="meta-pill">{len(REPORTS)} 篇报告 · {len(ENT.get("topics",[]))} 个核心议题 · {len(ACCS)} 位信源</span></div>'
+        f'<div data-filter-root data-default-tab="reports">'
+        f'<div class="toolbar"><div class="seg" data-tabs role="tablist">'
+        f'<button type="button" class="on" data-tab="reports">深度报告 <small>{len(REPORTS)}</small></button>'
+        f'<button type="button" data-tab="topics">议题交锋 <small>{len(ENT.get("topics",[]))}</small></button>'
+        f'<button type="button" data-tab="people">人物与公司 <small>{len(ACCS)}</small></button>'
+        f"</div></div>"
+        f'<section data-tab-pane="reports"><div class="list-sheet">{"".join(rep_rows)}</div></section>'
+        f'<section data-tab-pane="topics" hidden><div class="topic-stack">{"".join(topic_sheets)}</div></section>'
+        f'<section data-tab-pane="people" hidden>'
+        f'<div class="toolbar"><input type="search" class="search-in" data-search placeholder="搜索大佬、公司、@handle 或本周观点…" autocomplete="off"></div>'
+        f'<div class="list-sheet">{people_cards_html("../")}</div>'
+        f'<div class="empty" data-empty hidden>没有找到匹配的人物。</div></section>'
+        f"</div>"
+    )
+    return page_shell("深解 · 报告、议题与人物 · XHOT", body, "deep", pref="../")
+
+
+def build_people_index() -> str:
+    body = (
+        f'<div class="page-head"><div><h1 class="page-title">人物与公司雷达</h1>'
+        f'<p class="page-desc">追踪的 AI、创业搞钱与个人成长领域核心人物及顶级公司，点击进入站内完整时间线。</p></div>'
+        f'<span class="meta-pill">共 {len(ACCS)} 位信源</span></div>'
+        f'<div data-filter-root data-default-tab="people">'
+        f'<div class="toolbar"><input type="search" class="search-in" data-search placeholder="搜索大佬、公司或 @handle…" autocomplete="off"></div>'
+        f'<div class="chips" data-chips>'
+        f'<button type="button" class="chip on" data-tag="all">全部</button>'
+        f'<button type="button" class="chip" data-tag="company">顶级公司</button>'
+        f'<button type="button" class="chip" data-tag="ai">AI</button>'
+        f'<button type="button" class="chip" data-tag="money">搞钱</button>'
+        f'<button type="button" class="chip" data-tag="growth">成长</button></div>'
+        f'<div class="list-sheet">{people_cards_html("../")}</div>'
+        f'<div class="empty" data-empty hidden>没有匹配的人物。</div></div>'
+    )
+    return page_shell("人物与公司雷达 · XHOT", body, "deep", pref="../")
+
+
+def build_person_page(u: str) -> str:
+    acc = ACCS[u]
+    ep = ENT_PEOPLE.get(u, {})
+    bullets = ep.get("week_bullets") or (WEEKLY_PEOPLE.get(u, {}).get("bullets") or [])
+    doms = acc.get("domains") or ["ai"]
+    is_co = u in COMPANIES
+    posts = [p for p in FEED_POSTS if p["u"] == u]
+    posts.sort(key=lambda x: x["ts"], reverse=True)
+
+    b_html = ""
+    if bullets:
+        b_html = (
+            f'<section class="sheet-box"><h2 class="sec-label"><span>本周核心要点</span></h2>'
+            f'<ul class="brief-list">{"".join(f"<li>{esc(b)}</li>" for b in bullets)}</ul></section>'
+        )
+
+    p_rows = []
+    for idx, p in enumerate(posts[:40]):
+        url = f"https://x.com/{acc.get('handle', u)}/status/{p['id']}"
+        headline = p["gist"] if p["gist"] else ""
+        orig_block = render_orig_box(f"p-orig-{idx}", p["excerpt"], p["is_en"], p["zh_trans"], full_id=str(p["id"]), full_url=url)
+        bm_badge = '<span class="badge bm">高收藏率</span>' if (p["bm"] >= 100 and p["bmr"] >= 0.8) else ""
+        p_rows.append(
+            f'<article class="feed-row">'
+            f'<div class="card-head"><div class="who"><span class="who-sub">{esc(p["ts"][:10])} · {esc(p["ts"][11:16])} UTC</span></div>'
+            f'<div class="card-meta">{bm_badge}</div></div>'
+            + (f'<p class="card-takeaway">{esc(headline)}</p>' if headline else "")
+            + orig_block
+            + f'<div class="card-foot"><div class="metrics">{metric_bar_html(p["like"], p["bm"], p["bmr"], p["rt"], p["view"])}</div>'
+            f'<div class="actions">'
+            f'<button type="button" class="btn" data-copy="{esc(p["excerpt"])}">复制原文</button>'
+            f'<a class="btn subtle" href="{safe_url(url)}" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a>'
+            f"</div></div></article>"
+        )
+    if not p_rows:
+        p_rows.append('<div class="empty">近 30 天暂无抓取到的原创发言，可前往 X 主页查看历史动态。</div>')
+
+    body = (
+        f'<div class="page-head">'
+        f'<div class="page-head-main">{avatar_html(u, acc.get("name", u), "../", "lg")}'
+        f'<div><h1 class="page-title">{esc(acc.get("name", u))}</h1>'
+        f'<p class="page-desc">@{esc(acc.get("handle", u))} · {fmt_num(acc.get("followers", 0))} 粉丝' + (f' (<span class="delta-up">+{fmt_num(FOLLOWER_DELTA[u])} 近期净增</span>)' if FOLLOWER_DELTA.get(u, 0) >= 100 else '') + f' · 近 30 天收录 {len(posts)} 条</p></div></div>'
+        f'<div class="actions">{dom_badges(doms, is_co)}'
+        f'<a class="btn" href="https://x.com/{esc(acc.get("handle", u))}" target="_blank" rel="noopener noreferrer">X 主页 ↗</a></div></div>'
+        f"{b_html}"
+        f'<h2 class="sec-label"><span>近 30 天站内观点流（共 {len(posts)} 条）</span><a href="../index.html">← 返回首页</a></h2>'
+        f'<div class="sheet">{"".join(p_rows)}</div>'
+    )
+    return page_shell(f"{acc.get('name', u)} (@{acc.get('handle', u)}) · XHOT", body, "deep", pref="../")
+
+
+def split_report_paragraphs(inner: str) -> str:
+    """Split raw double-newline text inside <p> tags into proper separate <p> elements (skipping <pre>)."""
+    parts = re.split(r"(<pre\b[^>]*>.*?</pre>)", inner, flags=re.S)
+    for i in range(0, len(parts), 2):
+        def _split_p(m):
+            attrs, content = m.group(1), m.group(2)
+            if "\n\n" not in content:
+                return m.group(0)
+            chunks = [c.strip() for c in re.split(r"\n\s*\n", content) if c.strip()]
+            return "".join(f"<p{attrs}>{c}</p>" for c in chunks)
+        parts[i] = re.sub(r"<p([^>]*)>(.*?)</p>", _split_p, parts[i], flags=re.S)
+    return "".join(parts)
+
+
+def rewrap_article_html(path: Path, active: str, pref: str, back_href: str, back_label: str):
+    raw = path.read_text(encoding="utf-8", errors="ignore")
+    m_t = re.search(r"<title>(.*?)</title>", raw, re.S)
+    title = re.sub(r"<[^>]+>", "", m_t.group(1)).strip() if m_t else path.stem
+
+    m_prose = re.search(r'<article class="prose" data-v2-prose>(.*?)</article>', raw, re.S)
+    if m_prose:
+        inner = m_prose.group(1)
+    else:
+        m_main = re.search(r"<main[^>]*>(.*?)</main>", raw, re.S)
+        inner = m_main.group(1) if m_main else raw
+        inner = re.sub(r'<footer class="ft".*?</footer>', "", inner, flags=re.S)
+        inner = re.sub(r'<i id="rdy"[^>]*></i>', "", inner)
+    inner = re.sub(r'<nav class="crumb"[^>]*>.*?</nav>', "", inner, flags=re.S)
+    inner = re.sub(r'<p class="foot"[^>]*>.*?</p>', "", inner, flags=re.S)
+    inner = inner.replace('href="../prompts/"', 'href="../prompts/index.html"')
+    inner = split_report_paragraphs(inner)
+    sec_links = []
+    sec_i = 0
+
+    def _add_h2_id(m):
+        nonlocal sec_i
+        attrs, htxt = m.group(1), m.group(2)
+        plain = re.sub(r"<[^>]+>", "", htxt).strip()
+        if not plain or len(sec_links) >= 10:
+            return m.group(0)
+        sec_i += 1
+        sid = f"sec-{sec_i}"
+        short = plain if len(plain) <= 18 else plain[:17] + "…"
+        mid = re.search(r'id="([^"]+)"', attrs)
+        if mid:
+            sec_links.append(f'<a href="#{esc(mid.group(1))}">{esc(short)}</a>')
+            return m.group(0)
+        sec_links.append(f'<a href="#{sid}">{esc(short)}</a>')
+        return f'<h2{attrs} id="{sid}">{htxt}</h2>'
+
+    inner = re.sub(r"<h2([^>]*)>(.*?)</h2>", _add_h2_id, inner, flags=re.S)
+    toc_html = f'<nav class="toc-strip" aria-label="章节直达">{"".join(sec_links)}</nav>' if len(sec_links) >= 3 else ""
+    anat_bar = ""
+    if active == "radar":
+        m_steal = re.search(r"<h3>可偷师模式</h3>\s*<p>(.*?)</p>", inner, re.S)
+        steal_txt = re.sub(r"<[^>]+>", "", m_steal.group(1)).strip() if m_steal else ""
+        if steal_txt:
+            prompt_snippet = f"请参考「{title.split('·')[0].strip()}」的工程模式改造当前模块：\n{steal_txt}\n约束：先给出最小只读验证命令，再修改文件。"
+            anat_bar = f'<div class="anat-act"><button type="button" class="btn accent" data-copy="{esc(prompt_snippet)}">复制偷师规则为 Prompt</button><a class="btn" href="../prompts/index.html">去武器库挂载 Skill →</a></div>'
+
+    body = (
+        f'<div class="prose-wrap"><div class="prose-back"><a class="btn" href="{esc(back_href)}">← {esc(back_label)}</a></div>'
+        f'{toc_html}{anat_bar}'
+        f'<article class="prose" data-v2-prose>{inner.strip()}</article></div>'
+    )
+    path.write_text(page_shell(title, body, active, pref=pref), encoding="utf-8")
+
+
+def build_anatomy_index() -> str:
+    repos = [r for r in ENT.get("repos", []) if r.get("has_anatomy") and r.get("anatomy_url")]
+    rows = []
+    for r in repos:
+        name = r.get("name", "")
+        owner, repo_name = (name.split("/", 1) + [""])[:2]
+        slug = r["anatomy_url"].rstrip("/").split("/")[-1]
+        gh_url = f"https://github.com/{name}"
+        tbadges = "".join(
+            f'<span class="badge">{esc(REPO_TAG_LABEL.get(t, t))}</span>'
+            for t in (r.get("tags") or [])[:2]
+        )
+        rows.append(
+            f'<div class="list-row">'
+            f'<div class="lr-main"><div class="lr-top">'
+            f'<a class="lr-title" href="{esc(slug)}">{esc(repo_name or name)}</a>'
+            f'<span class="lr-owner">{esc(owner)}</span>{tbadges}</div>'
+            f'<p class="lr-desc">{esc(r.get("diff_one_liner") or "")}</p></div>'
+            f'<div class="lr-act">'
+            f'<a class="btn accent" href="{esc(slug)}">阅读剖析 →</a>'
+            f'<a class="btn" href="{safe_url(gh_url)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>'
+        )
+    body = (
+        f'<div class="page-head"><div><h1 class="page-title">源码剖析目录</h1>'
+        f'<p class="page-desc">用白话拆解热门 Agent 开源库的核心机制、关键取舍与失效边界，直达源码证据。</p></div>'
+        f'<span class="meta-pill">共 {len(rows)} 篇剖析</span></div>'
+        f'<div class="list-sheet">{"".join(rows)}</div>'
+    )
+    return page_shell("源码剖析目录 · 开源雷达 · XHOT", body, "radar", pref="../")
+
+
+def build_about() -> str:
+    body = (
+        f'<div class="page-head"><div><h1 class="page-title">关于 XHOT</h1>'
+        f'<p class="page-desc">纯静态开源情报与工具站：汇聚 X 核心大佬与顶级公司观点、Agent Skills、Prompt 规范与热门开源项目。</p></div></div>'
+        f'<div class="sheet">'
+        f'<section class="feed-row"><h2 class="topic-title">信噪比与语言原则</h2>'
+        f'<p class="kv-note">以收藏数与收藏率（bookmarks / impressions）过滤廉价点赞噪音；英文原帖始终保留英文原文，仅在存在真实译文时提供切换。深解、议题交锋、关联规格与人物动态均优先在站内完整阅读。</p></section>'
+        f'<section class="feed-row"><h2 class="topic-title">版权与免责声明</h2>'
+        f'<p class="kv-note">普通动态展示短摘录与要点；每日双维精选（通用高热 Top 3～5、Agent/AI 高热 Top 5～10，单作者每日限 2 条）在本地收录全文与段落双语精读（付费外链仅保留 X 原文），原文版权归原作者所有。如需撤下内容，请提交 GitHub Issue。</p></section>'
+        f"</div>"
+    )
+    return page_shell("关于 · XHOT", body, "home", pref="")
+
+
+def build_404() -> str:
+    body = (
+        '<div class="empty">'
+        '<h1 class="page-title">404 · 页面不存在</h1>'
+        '<p class="page-desc">这个链接可能已归档或移动。</p>'
+        '<a class="btn accent" href="index.html">返回首页</a></div>'
+    )
+    return page_shell("404 · XHOT", body, "home", pref="")
+
+
+def build_search_index():
+    idx = []
+    for u, acc in ACCS.items():
+        idx.append({
+            "t": f"{acc.get('name', u)} (@{acc.get('handle', u)})",
+            "k": "公司" if u in COMPANIES else "人物",
+            "u": f"p/{u}.html",
+            "q": f"{acc.get('name','')} {acc.get('handle','')} {u}".lower(),
+        })
+    for sk in SKILLS:
+        idx.append({
+            "t": f"{sk['title']} ({sk['lines']}行)",
+            "k": "Skill",
+            "u": "prompts/index.html",
+            "q": f"{sk['title']} {sk['id']} {sk['when']}".lower(),
+        })
+    for pr in PROMPTS_V:
+        idx.append({
+            "t": pr.get("title", ""),
+            "k": "Prompt",
+            "u": "prompts/index.html",
+            "q": f"{pr.get('title','')} {pr.get('mechanism','')}".lower(),
+        })
+    for pr in CANDIDATES_V3:
+        t = pr.get("display_title") or pr.get("title") or ""
+        idx.append({
+            "t": t,
+            "k": "候选规格",
+            "u": "prompts/index.html#candidate",
+            "q": f"{t} {pr.get('mechanism','')} {pr.get('source_label','')}".lower(),
+        })
+    for rep in REPORTS:
+        idx.append({
+            "t": rep["title"],
+            "k": rep["kind"],
+            "u": rep["href"],
+            "q": f"{rep['title']} {rep['desc']} {rep['slug']}".lower(),
+        })
+    for tp in ENT.get("topics", []):
+        tt = tp.get("topic_title", "")
+        idx.append({
+            "t": tt,
+            "k": "议题交锋",
+            "u": "deep/index.html#topics",
+            "q": f"{tt} {tp.get('judgment','')} {tp.get('consensus','')}".lower(),
+        })
+    for r in ENT.get("repos", []):
+        name = r.get("name", "")
+        idx.append({
+            "t": f"{name} — {r.get('diff_one_liner','')[:40]}",
+            "k": "开源",
+            "u": r["anatomy_url"].lstrip("/") if r.get("has_anatomy") and r.get("anatomy_url") else f"https://github.com/{name}",
+            "q": f"{name} {r.get('diff_one_liner','')} {' '.join(r.get('tags') or [])}".lower(),
+        })
+    return idx
+
+
+def write_file(rel: str, content: str):
+    p = ROOT / rel
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(content, encoding="utf-8")
+
+
+def main():
+    write_file("assets/prompts_candidate_v3.json", json.dumps(CANDIDATES_V3, ensure_ascii=False, separators=(",", ":")))
+    write_file("index.html", build_home())
+    write_file("prompts/index.html", build_weapons())
+    write_file("radar/index.html", build_radar())
+    write_file("deep/index.html", build_deep())
+    write_file("people/index.html", build_people_index())
+    write_file("anatomy/index.html", build_anatomy_index())
+    write_file("about.html", build_about())
+    write_file("404.html", build_404())
+
+    for u in ACCS:
+        write_file(f"p/{u}.html", build_person_page(u))
+
+    for r in REPORTS:
+        rewrap_article_html(r["path"], active="deep", pref="../../../", back_href="../../index.html", back_label="返回深解")
+    ana_cnt = 0
+    for af in sorted(glob.glob(str(ROOT / "anatomy/*.html"))):
+        p = Path(af)
+        if p.name == "index.html":
+            continue
+        rewrap_article_html(p, active="radar", pref="../", back_href="../radar/index.html", back_label="返回开源雷达")
+        ana_cnt += 1
+
+    sidx = build_search_index()
+    write_file("assets/search_v2.json", json.dumps(sidx, ensure_ascii=False, separators=(",", ":")))
+
+    print(
+        f"Built XHOT v5.1 successfully! CSS inline={len(CSS_MIN)}B | JS v={JS_HASH} | "
+        f"tweet_metrics={len(TWEET_METRICS)} | skills={len(SKILLS)} | cand_v3={len(CANDIDATES_V3)} | "
+        f"reports={len(REPORTS)} | anatomy={ana_cnt}"
+    )
+
+
+if __name__ == "__main__":
+    main()

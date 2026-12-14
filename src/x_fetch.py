@@ -14,7 +14,7 @@ API='https://api.x.com/2'; TOK=os.environ.get('X_BEARER_TOKEN','').strip()
 MAX=int(os.environ.get('MAX_CALLS','400')); HOT_N=int(os.environ.get('HOT_N','60')); calls=0; last=0.0
 W=json.load(open('watchlist.json',encoding='utf-8')); DOMS=[k for k in W if not k.startswith('_')]
 UF='created_at,description,public_metrics,verified,profile_image_url'
-TF='created_at,public_metrics,note_tweet,lang,author_id'
+TF='created_at,public_metrics,note_tweet,lang,author_id,conversation_id,entities,referenced_tweets'
 def get(path,params):
     global calls,last
     if calls>=MAX: raise SystemExit(f'达到本次调用上限 MAX_CALLS={MAX}')
