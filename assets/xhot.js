@@ -401,28 +401,7 @@
     }
   });
 
-  // 3. Mobile homepage view switch
-  var mobSw = document.getElementById('mobSwitch');
-  if(mobSw){
-    mobSw.addEventListener('click', function(e){
-      var b = e.target.closest('button[data-pane]');
-      if(!b) return;
-      var pane = b.getAttribute('data-pane');
-      mobSw.querySelectorAll('button').forEach(function(x){ x.classList.toggle('on', x === b); });
-      var main = document.getElementById('homeMain');
-      var rail = document.getElementById('homeRail');
-      var oss = document.getElementById('railOss');
-      var sk = document.getElementById('railSkills');
-      if(pane === 'feed'){
-        main.hidden = false; rail.style.display = '';
-        if(oss) oss.hidden = false; if(sk) sk.hidden = false;
-      } else {
-        main.hidden = true; rail.style.display = 'block';
-        if(oss) oss.hidden = pane !== 'oss';
-        if(sk) sk.hidden = pane !== 'skills';
-      }
-    });
-  }
+  // 3. Mobile navigation uses the single bottom tabbar
 
   // 4. Homepage Feed filter + Musk signal sorter (curated / bookmark rate / newest)
   var feedList = document.getElementById('feedList');

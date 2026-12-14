@@ -798,10 +798,7 @@ def build_home() -> str:
         f'<div class="page-head"><div><h1 class="page-title">今日情报</h1>'
         f'<p class="page-desc">大佬与顶级公司精选观点、高收藏率信号、热门开源与工程级 Skill。</p></div>'
         f'<span class="meta-pill">更新于 {esc(SITE_DATE)} · {len(ACCS)} 位信源</span></div>'
-        f'<div class="mob-switch" id="mobSwitch" role="tablist" aria-label="首页视图切换">'
-        f'<button type="button" class="on" data-pane="feed">观点流</button>'
-        f'<button type="button" data-pane="oss">热门开源</button>'
-        f'<button type="button" data-pane="skills">精选 Skill</button></div>'
+
         f'<div class="home-grid">'
         f'<div id="homeMain">'
         f"{brief_html}"

@@ -140,12 +140,6 @@ img{display:block;max-width:100%}
 /* Homepage 2-col layout */
 .home-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
 .side-rail{display:none}
-.mob-switch{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:3px;
-  border-radius:var(--r-md);background:var(--surface-2);border:1px solid var(--border);margin-bottom:16px;
-}
-.mob-switch button{height:var(--ctl-h);border-radius:var(--r-sm);font-size:var(--t-sm);font-weight:500;color:var(--ink-3)}
-.mob-switch button.on{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:var(--shadow)}
 
 /* Unified Surface Sheet (ONE visual grammar across Home Feed, Weapons, Radar, Deep, People!) */
 .sheet{
@@ -517,7 +511,7 @@ img{display:block;max-width:100%}
 @media (min-width:1024px){
   body{padding-bottom:28px}
   .desk-nav{display:flex}
-  .tabbar,.mob-switch{display:none!important}
+  .tabbar{display:none!important}
   .wrap{padding:28px 20px 48px}
   .home-grid{grid-template-columns:minmax(0,1fr) 316px;align-items:start;gap:28px}
   .side-rail{display:block;position:sticky;top:calc(var(--nav-h) + 20px)}
@@ -538,7 +532,6 @@ img{display:block;max-width:100%}
 .orig-full-reader blockquote{margin:8px 0;padding:8px 0 8px 12px;border-left:2px solid var(--accent);font-size:var(--t-sm);color:var(--ink-2);line-height:1.65}
 @media (max-width:639px){
   .page-desc{display:none}
-  .mob-switch{margin-bottom:10px}
   .sheet-box{padding:12px 14px;margin-bottom:12px}
   .feed-row,.list-row{padding:14px}
   .toolbar{gap:6px;margin-bottom:10px}
