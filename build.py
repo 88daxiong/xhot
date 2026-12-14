@@ -74,6 +74,7 @@ def load_json(rel: str, default=None):
 
 # --- Data Loading ---
 CSS_MIN = minify_css((ROOT / "assets/xhot.css").read_text(encoding="utf-8"))
+CSS_HASH = hashlib.sha1(CSS_MIN.encode("utf-8")).hexdigest()[:8]
 JS_HASH = hashlib.sha1((ROOT / "assets/xhot.js").read_bytes()).hexdigest()[:8]
 ENT = load_json("assets/entities.json", {})
 SKILLS_RAW = load_json("assets/skills_full.json", {})
@@ -476,7 +477,8 @@ def avatar_html(u: str, name: str, pref: str, size: str = "") -> str:
     u_l = u.lower()
     fname = AV_LG.get(u_l) if size == "lg" else (AV_SM.get(u_l) or AV_LG.get(u_l))
     ch = esc((name or u or "?")[:1].upper())
-    img = f'<img src="{pref}assets/av/{fname}" alt="" loading="lazy" decoding="async">' if fname else ""
+    dim = 46 if size == "lg" else (34 if size == "md" else 24)
+    img = f'<img src="{pref}assets/av/{fname}" alt="" width="{dim}" height="{dim}" loading="lazy" decoding="async">' if fname else ""
     cls = f"av {size}".strip()
     return f'<span class="{cls}" style="--h:{hue(u_l)}" aria-hidden="true">{ch}{img}</span>'
 
@@ -499,7 +501,7 @@ def page_shell(title: str, body: str, active: str, pref: str = "", desc: str = "
         f'<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E">'
         f"<title>{esc(title)}</title>"
         f"<script>{PREPAINT_JS}</script>"
-        f"<style>{CSS_MIN}</style>"
+        f'<link rel="stylesheet" href="{pref}assets/xhot.min.css?v={CSS_HASH}">'
         f'<script src="{pref}assets/xhot.js?v={JS_HASH}" defer></script>'
         f"</head><body>"
         f'<header class="topbar"><div class="topbar-in">'
@@ -514,7 +516,7 @@ def page_shell(title: str, body: str, active: str, pref: str = "", desc: str = "
         f'<main class="wrap">{body}</main>'
         f'<footer class="site-foot">'
         f'<span>XHOT · 开源静态情报站 · 更新于 {esc(SITE_DATE)} · 英文原帖保留原文，译文与要点仅供参考</span>'
-        f'<span><a href="{pref}about.html">关于与免责声明</a> · <a href="{pref}people/index.html">{len(ACCS)} 位信源</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>'
+        f'<span><a href="{pref}history/index.html">收录历史 ({len(DAILIES)} 期)</a> · <a href="{pref}people/index.html">{len(ACCS)} 位信源</a> · <a href="{pref}about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>'
         f"</footer>"
         f'<nav class="tabbar" aria-label="底部导航">{m_nav}</nav>'
         f'<div class="modal" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索">'
@@ -785,21 +787,19 @@ def build_home() -> str:
 
     skill_items = []
     for idx, sk in enumerate(SKILLS[:6]):
-        tid = f"rail-tpl-{idx}"
         skill_items.append(
             f'<div class="rail-row">'
             f'<div class="rail-title"><span>{esc(sk["title"])}</span><span class="lr-owner">{sk["lines"]}行</span></div>'
             f'<p class="rail-desc">{esc(sk["when"])}</p>'
-            f'<template id="{tid}"><pre class="excerpt code">{esc(sk["body"])}</pre></template>'
             f'<div class="rail-act">'
-            f'<button type="button" class="btn sm" data-read-id="{tid}" data-read-slug="{esc(sk["id"])}" data-read-stage="{esc(_classify_skill_stage(sk))}" data-read-title="{esc(sk["title"])}">使用 / 阅读</button>'
-            f'<button type="button" class="btn accent sm" data-copy-id="{tid}">复制 SKILL.md</button></div></div>'
+            f'<button type="button" class="btn sm" data-skill-key="{esc(sk["id"])}" data-read-slug="{esc(sk["id"])}" data-read-stage="{esc(_classify_skill_stage(sk))}" data-read-title="{esc(sk["title"])}">使用 / 阅读</button>'
+            f'<button type="button" class="btn accent sm" data-skill-key="{esc(sk["id"])}" data-copy-skill>复制 SKILL.md</button></div></div>'
         )
 
     body = (
         f'<div class="page-head"><div><h1 class="page-title">今日情报</h1>'
         f'<p class="page-desc">大佬与顶级公司精选观点、高收藏率信号、开源雷达与工程级 Skill。</p></div>'
-        f'<span class="meta-pill">更新于 {esc(SITE_DATE)} · {len(ACCS)} 位信源</span></div>'
+        f'<span class="meta-pill">更新于 {esc(SITE_DATE)} · <a href="history/index.html" style="color:var(--accent-ink);font-weight:600">收录历史 ({len(DAILIES)} 期) →</a></span></div>'
 
         f'<div class="home-grid">'
         f'<div id="homeMain">'
@@ -867,8 +867,17 @@ def build_weapons() -> str:
                 ftabs.append(f'<button type="button" class="file-tab" data-file-tab="{ri}">{esc(rname)}</button>')
                 fpanes.append(f'<pre class="excerpt code" data-file-pane="{ri}" hidden>{esc(ref.get("content",""))}</pre>')
             tpl_inner = f'<div class="file-tabs">{"".join(ftabs)}</div>{"".join(fpanes)}'
+            act_html = (
+                f'<button type="button" class="btn" data-read-id="{tid}" data-read-slug="{esc(sk["id"])}" data-read-stage="{esc(sk_stage)}" data-read-title="{esc(sk["title"])}">使用 / 阅读</button>'
+                f'<button type="button" class="btn accent" data-copy-id="{tid}">复制</button>'
+            )
+            tpl_html = f'<template id="{tid}">{tpl_inner}</template>'
         else:
-            tpl_inner = f'<pre class="excerpt code">{esc(sk["body"])}</pre>'
+            act_html = (
+                f'<button type="button" class="btn" data-skill-key="{esc(sk["id"])}" data-read-slug="{esc(sk["id"])}" data-read-stage="{esc(sk_stage)}" data-read-title="{esc(sk["title"])}">使用 / 阅读</button>'
+                f'<button type="button" class="btn accent" data-skill-key="{esc(sk["id"])}" data-copy-skill>复制</button>'
+            )
+            tpl_html = ""
 
         rows.append(
             f'<div class="list-row" data-item data-tab="skills" data-tags="{esc(sk["cat"])} {esc(sk_stage)}" data-q="{esc(q)}">'
@@ -877,10 +886,8 @@ def build_weapons() -> str:
             f'<span class="badge">{esc(sk_stage)}</span>'
             f'<span class="lr-owner">{size_lbl}</span></div>'
             f'<p class="lr-desc">{esc(sk["when"])}</p></div>'
-            f'<div class="lr-act">{repo_btn}'
-            f'<button type="button" class="btn" data-read-id="{tid}" data-read-slug="{esc(sk["id"])}" data-read-stage="{esc(sk_stage)}" data-read-title="{esc(sk["title"])}">使用 / 阅读</button>'
-            f'<button type="button" class="btn accent" data-copy-id="{tid}">复制</button></div>'
-            f'<template id="{tid}">{tpl_inner}</template></div>'
+            f'<div class="lr-act">{repo_btn}{act_html}</div>'
+            f'{tpl_html}</div>'
         )
 
     for i, pr in enumerate(PROMPTS_V):
@@ -1003,7 +1010,7 @@ def build_radar() -> str:
         f'<div class="page-head"><div><h1 class="page-title">开源雷达</h1>'
         f'<p class="page-desc">右栏对齐的极简清单，直连站内源码剖析与关联 Agent 规格，无需跳出站外即可深读。</p></div>'
         f'<span class="meta-pill">{len(repos)} 个项目 · {ana_cnt} 篇源码剖析</span></div>'
-        f'<div data-filter-root data-default-tab="all">'
+        f'<div data-filter-root data-default-tab="all" data-page-size="30">'
         f'<div class="toolbar"><input type="search" class="search-in" data-search placeholder="搜索仓库名、用途、标签…" autocomplete="off"></div>'
         f'<div class="chips" data-chips>{"".join(chips)}</div>'
         f'<div class="list-sheet">{"".join(rows)}</div>'
@@ -1117,7 +1124,7 @@ def build_deep() -> str:
     body = (
         f'<div class="page-head"><div><h1 class="page-title">深解</h1>'
         f'<p class="page-desc">深度周报、一线实战与核心议题交锋——全部支持站内直接阅读依据与原文，非必要不跳出站外。</p></div>'
-        f'<span class="meta-pill">{len(REPORTS)} 篇报告 · {len(ENT.get("topics",[]))} 个核心议题 · {len(ACCS)} 位信源</span></div>'
+        f'<span class="meta-pill">{len(REPORTS)} 篇报告 · {len(ENT.get("topics",[]))} 个议题 · <a href="../history/index.html" style="color:var(--accent-ink);font-weight:600">收录历史 ({len(DAILIES)} 期) →</a></span></div>'
         f'<div data-filter-root data-default-tab="reports">'
         f'<div class="toolbar"><div class="seg" data-tabs role="tablist">'
         f'<button type="button" class="on" data-tab="reports">深度报告 <small>{len(REPORTS)}</small></button>'
@@ -1140,7 +1147,7 @@ def build_people_index() -> str:
         f'<div class="page-head"><div><h1 class="page-title">人物与公司雷达</h1>'
         f'<p class="page-desc">追踪的 AI、创业搞钱与个人成长领域核心人物及顶级公司，点击进入站内完整时间线。</p></div>'
         f'<span class="meta-pill">共 {len(ACCS)} 位信源</span></div>'
-        f'<div data-filter-root data-default-tab="people">'
+        f'<div data-filter-root data-default-tab="people" data-page-size="30">'
         f'<div class="toolbar"><input type="search" class="search-in" data-search placeholder="搜索大佬、公司或 @handle…" autocomplete="off"></div>'
         f'<div class="chips" data-chips>'
         f'<button type="button" class="chip on" data-tag="all">全部</button>'
@@ -1385,7 +1392,102 @@ def build_search_index():
             "u": r["anatomy_url"].lstrip("/") if r.get("has_anatomy") and r.get("anatomy_url") else f"https://github.com/{name}",
             "q": f"{name} {r.get('diff_one_liner','')} {' '.join(r.get('tags') or [])}".lower(),
         })
+    for d in sorted(DAILIES, key=lambda x: str(x.get("date") or ""), reverse=True):
+        dt = str(d.get("date") or "").strip()
+        if dt:
+            idx.append({
+                "t": f"收录历史 · {dt} ({len(d.get('highlights') or [])} 条)",
+                "k": "历史",
+                "u": f"history/index.html#{dt}",
+                "q": f"{dt} 历史 归档 {str(d.get('summary_zh') or '')[:120]}".lower(),
+            })
     return idx
+
+
+
+def build_history_assets_and_page() -> tuple[str, int, int]:
+    """Generate scalable monthly JSON shards under assets/history/ and lightweight history/index.html."""
+    months: dict[str, list[dict]] = {}
+    total_hl = 0
+    for d in sorted(DAILIES, key=lambda x: str(x.get("date") or ""), reverse=True):
+        dt = str(d.get("date") or "").strip()
+        if not dt or len(dt) < 7:
+            continue
+        ym = dt[:7]
+        hls = []
+        for h in (d.get("highlights") or []):
+            hls.append({
+                "name": str(h.get("name") or h.get("handle") or ""),
+                "handle": str(h.get("handle") or ""),
+                "likes": str(h.get("likes") or ""),
+                "text_zh": str(h.get("text_zh") or ""),
+                "excerpt": str(h.get("excerpt") or "")[:240],
+                "url": str(h.get("url") or ""),
+            })
+        total_hl += len(hls)
+        months.setdefault(ym, []).append({
+            "date": dt,
+            "summary": str(d.get("summary_zh") or "").strip(),
+            "highlights": hls,
+        })
+
+    manifest = []
+    for ym in sorted(months.keys(), reverse=True):
+        days = months[ym]
+        write_file(
+            f"assets/history/{ym}.json",
+            json.dumps({"month": ym, "days": days}, ensure_ascii=False, separators=(",", ":")),
+        )
+        manifest.append({"month": ym, "days": len(days), "highlights": sum(len(x["highlights"]) for x in days)})
+    write_file("assets/history/index.json", json.dumps({"months": manifest}, ensure_ascii=False, separators=(",", ":")))
+
+    default_ym = manifest[0]["month"] if manifest else ""
+    m_btns = "".join(
+        f'<button type="button" class="{"on" if i == 0 else ""}" data-month="{esc(m["month"])}">{esc(m["month"])} <small>{m["days"]}天</small></button>'
+        for i, m in enumerate(manifest)
+    )
+    body = (
+        '<div class="prose-back"><a class="btn" href="../deep/index.html">← 返回深解</a>'
+        ' <a class="btn subtle" href="../index.html">首页</a></div>'
+        '<div class="page-head"><div><h1 class="page-title">收录历史</h1>'
+        f'<p class="page-desc">按月分片按需加载，共归档 {len(DAILIES)} 期每日情报与 {total_hl} 条精选观点，支持按月浏览与关键词速查。</p></div>'
+        f'<span class="meta-pill">{len(DAILIES)} 期 · {total_hl} 条精选</span></div>'
+        f'<div data-history-root data-default-month="{esc(default_ym)}">'
+        '<div class="toolbar">'
+        f'<div class="seg" data-hist-months role="group" aria-label="归档月份">{m_btns}</div>'
+        '<input class="search-in" type="search" data-hist-search placeholder="在当前月份中筛选日期、作者或关键词…">'
+        '</div>'
+        '<div class="sheet" data-hist-list><div class="empty">加载归档中…</div></div>'
+        '<div class="empty" data-hist-empty hidden>当前月份没有匹配的归档记录。</div>'
+        '</div>'
+    )
+    return page_shell("收录历史 · 每日归档 · XHOT", body, "deep", pref="../"), len(manifest), total_hl
+
+
+def verify_build(pub_files: list[str]) -> None:
+    """Built-in post-build stability & consistency gate."""
+    assert CSS_MIN.count("{") == CSS_MIN.count("}"), "CSS brace mismatch!"
+    assert (ROOT / "assets/xhot.min.css").exists(), "Missing assets/xhot.min.css!"
+    pub_set = set(pub_files)
+    broken = []
+    attr_re = re.compile(r'(?:href|src)="([^"#?]+)')
+    for rel in pub_files:
+        txt = (ROOT / rel).read_text(encoding="utf-8")
+        assert f"assets/xhot.min.css?v={CSS_HASH}" in txt, f"CSS hash mismatch in {rel}"
+        assert f"assets/xhot.js?v={JS_HASH}" in txt, f"JS hash mismatch in {rel}"
+        tpls = set(re.findall(r'<template[^>]+id="([^"]+)"', txt))
+        for tid in re.findall(r'data-(?:read|copy)-id="([^"]+)"', txt):
+            assert tid in tpls, f"Dangling template {tid} in {rel}"
+        base = os.path.dirname(rel)
+        for raw in attr_re.findall(txt):
+            if raw.startswith(("http://", "https://", "mailto:", "data:", "javascript:", "/")):
+                continue
+            cand = os.path.normpath(os.path.join(base, raw))
+            if cand.endswith("/") or raw.endswith("/"):
+                cand = os.path.normpath(os.path.join(cand, "index.html"))
+            if not (ROOT / cand).exists() and cand not in pub_set:
+                broken.append((rel, raw, cand))
+    assert not broken, f"Broken local links detected: {broken[:5]}"
 
 
 def write_file(rel: str, content: str):
@@ -1395,36 +1497,48 @@ def write_file(rel: str, content: str):
 
 
 def main():
+    write_file("assets/xhot.min.css", CSS_MIN)
     write_file("assets/prompts_candidate_v3.json", json.dumps(CANDIDATES_V3, ensure_ascii=False, separators=(",", ":")))
+    pub_files = [
+        "index.html", "prompts/index.html", "radar/index.html", "deep/index.html",
+        "people/index.html", "anatomy/index.html", "history/index.html", "about.html", "404.html",
+    ]
     write_file("index.html", build_home())
     write_file("prompts/index.html", build_weapons())
     write_file("radar/index.html", build_radar())
     write_file("deep/index.html", build_deep())
     write_file("people/index.html", build_people_index())
     write_file("anatomy/index.html", build_anatomy_index())
+    hist_html, hist_months, hist_hl = build_history_assets_and_page()
+    write_file("history/index.html", hist_html)
     write_file("about.html", build_about())
     write_file("404.html", build_404())
 
     for u in ACCS:
-        write_file(f"p/{u}.html", build_person_page(u))
+        rel = f"p/{u}.html"
+        write_file(rel, build_person_page(u))
+        pub_files.append(rel)
 
     for r in REPORTS:
         rewrap_article_html(r["path"], active="deep", pref="../../../", back_href="../../index.html", back_label="返回深解")
+        pub_files.append(os.path.relpath(r["path"], ROOT))
     ana_cnt = 0
     for af in sorted(glob.glob(str(ROOT / "anatomy/*.html"))):
         p = Path(af)
         if p.name == "index.html":
             continue
         rewrap_article_html(p, active="radar", pref="../", back_href="../radar/index.html", back_label="返回开源雷达")
+        pub_files.append(os.path.relpath(p, ROOT))
         ana_cnt += 1
 
     sidx = build_search_index()
     write_file("assets/search_v2.json", json.dumps(sidx, ensure_ascii=False, separators=(",", ":")))
+    verify_build(pub_files)
 
+    sz = {k: round((ROOT / k).stat().st_size / 1024, 1) for k in ("index.html", "prompts/index.html", "radar/index.html", "deep/index.html", "history/index.html")}
     print(
-        f"Built XHOT v5.1 successfully! CSS inline={len(CSS_MIN)}B | JS v={JS_HASH} | "
-        f"tweet_metrics={len(TWEET_METRICS)} | skills={len(SKILLS)} | cand_v3={len(CANDIDATES_V3)} | "
-        f"reports={len(REPORTS)} | anatomy={ana_cnt}"
+        f"Built XHOT v5.2 successfully! CSS ext={len(CSS_MIN)}B (v={CSS_HASH}) | JS v={JS_HASH} | "
+        f"pages={len(pub_files)} | history={len(DAILIES)}d/{hist_months}m/{hist_hl}hl | sizes_KB={sz}"
     )
 
 
