@@ -677,6 +677,16 @@
       pane.querySelectorAll('.list-sheet').forEach(function(sh){
         sh.hidden = !Array.from(sh.querySelectorAll('[data-item]')).some(function(el){ return !el.hidden; });
       });
+      pane.querySelectorAll('details.insp-more, details.insp-topic').forEach(function(dt){
+        if(st.q){
+          var hit = Array.from(dt.querySelectorAll('[data-item]')).some(function(el){ return !el.hidden; });
+          if(hit && !dt.open){ dt.open = true; dt.setAttribute('data-auto-open', '1'); }
+          if(!hit) dt.hidden = true;
+        } else {
+          dt.hidden = false;
+          if(dt.getAttribute('data-auto-open')){ dt.open = false; dt.removeAttribute('data-auto-open'); }
+        }
+      });
       var ie = pane.querySelector('[data-insp-empty]');
       if(ie) ie.hidden = shown > 0;
       if(empty) empty.hidden = true;

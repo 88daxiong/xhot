@@ -636,3 +636,10 @@ body.modal-open{position:fixed;left:0;right:0;width:100%;overflow:hidden}
 .insp-changed{margin:2px 0 0;font-size:var(--t-xs);color:var(--ink-2);line-height:1.55}
 .insp-links{margin:4px 0 0;font-size:var(--t-xs)}
 .insp-method .lr-main,.insp-frame .lr-main{min-width:0}
+
+.insp-more{margin:8px 0 4px;border:1px solid var(--border);border-radius:var(--r-md);background:var(--surface);padding:6px 10px}
+.insp-more>summary,.insp-topic>summary{cursor:pointer;font-size:var(--t-sm);font-weight:700;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.insp-more>summary small,.insp-topic>summary small{color:var(--ink-3);font-weight:600}
+.insp-topic{margin:6px 0 2px;padding:4px 0 2px 10px;border-left:2px solid var(--border)}
+.insp-topic .list-sheet{margin-top:4px}
+.insp-extra .insp-variants{margin-top:6px}

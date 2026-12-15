@@ -6,7 +6,10 @@
   - 人工收录（origin=manual）只读不改、不删；自动条目（origin=auto）只追加。
   - 只收原作者自己发出的原帖：正文以「RT @」开头的转发直接排除；正文被截断（以 … 结尾）或找不到全文的不收。
   - 同一玩法（神经可塑性文章 + 让 AI 结合聊天记录自查）的改写，归入置顶条目的「同类变体」，不单独占卡。
-  - 其他疑似「让 AI 帮你看清自己或一件事」的提示词帖只写入 auto_candidates，留给人工判断是否收录、放哪一组。
+  - 识别范围（扩充后）：可直接使用的提示词、Skill、方法总结、技术长文。命中的原帖按组追加到 collections 里的「定时新收录」主题，页面默认折叠显示。
+  - 同一玩法的改写（把一篇文章交给了解你的 AI、学习提示词清单、苏格拉底式追问）归入对应条目的同类变体。
+  - 转述、翻译、搬运（转译、[译]、据说、整理了以下、有人分享 等）写入 auto_candidates，留给人工判断，不直接上页。
+  - 线索帖（主帖只说「👇」而正文在回复里）、转发、截断文本不收。
   - 每个检查过的帖子记入 auto_checked，避免重复处理。
 用法：python3 src/update_inspire.py [--db PATH] [--dry-run]
 """
@@ -32,6 +35,86 @@ SELF_RX = re.compile(
     re.I,
 )
 FAMILY_RX = re.compile(r"神经可塑性|neuroplasticity", re.I)
+# 扩充后的识别规则
+USE_RX = re.compile(
+    r"提示词|prompt|skill|技能|方法论|思维模型|心智模型|第一性原理|费曼|苏格拉底|元认知|复盘|盲区|"
+    r"框架|学习法|决策|追问|interview me|mental model|first principles",
+    re.I,
+)
+USABLE_RX = re.compile(r"[「“\"']|提示词[:：]|prompt[:：]|SKILL\.md|步骤|①|1[.、]|•|\n-", re.I)
+RETELL_RX = re.compile(r"转译|\[译\]|【译】|据说|有人整理|大佬整理|搬运|有人分享|刷到一位|看到一位", re.I)
+TEASER_RX = re.compile(r"(👇|↓)\s*$")
+SELF_GROUP_RX = re.compile(r"盲区|自我|审视自己|了解我|对我的了解|回避|人生复盘|认知复盘|blind spot|about me", re.I)
+FRAME_GROUP_RX = re.compile(r"思维模型|心智模型|决策|第一性原理|元认知|苏格拉底|批判|反驳|mental model|first principles|framework", re.I)
+ARTICLE_PLAY_RX = re.compile(r"文章|长文|article", re.I)
+ARTICLE_SELF_RX = re.compile(r"对我的了解|了解我|结合你对我|know about me|knows about me|based on everything you know|all you know about me", re.I)
+LEARN_LIST_RX = re.compile(r"学习|learn", re.I)
+LIST_RX = re.compile(r"\d+\s*(个|条)\s*(提示词|prompt)|prompts", re.I)
+SOCRATIC_RX = re.compile(r"苏格拉底|反向提问|interview me|one question at a time", re.I)
+AUTO_TOPIC = "定时新收录"
+LEARN_CORE_RX = re.compile(r"费曼|主动回忆|间隔重复|learn anything|学会任何|学任何东西|学习效率|快速学习", re.I)
+# 只有能直接拿来用的提示词 / Skill / 方法帖才自动上页；只是提到 skill、prompt 的资讯帖进候选
+DIRECT_RX = re.compile(
+    r"提示词[:：]|prompt[:：]|^prompt|这段提示词|这句提示词|下面这段|复制这|直接复制|SKILL\.md|提示词模板|"
+    r"\d+\s*(个|条)[^\n]{0,6}(提示词|prompts?)|prompts?\s+(to|that|for)|思维模型|方法论",
+    re.I | re.M,
+)
+NOISE_RX = re.compile(r"changelog|system prompt updates|破甲|jailbreak", re.I)
+GROUP_LABEL = {"self": "自我审视", "frames": "思考框架", "methods": "长文与方法"}
+
+
+def classify(t: str) -> str | None:
+    """返回 family / article_play / retell / inspire / None。"""
+    if FAMILY_RX.search(t) and QUOTE_RX.search(t):
+        return "family"
+    if ARTICLE_PLAY_RX.search(t) and ARTICLE_SELF_RX.search(t) and QUOTE_RX.search(t):
+        return "article_play"
+    if PROMPT_RX.search(t) and SELF_RX.search(t) and QUOTE_RX.search(t):
+        return "self_old"
+    if NOISE_RX.search(t):
+        return None
+    if DIRECT_RX.search(t) and USABLE_RX.search(t) and len(t) >= 80:
+        return "retell" if RETELL_RX.search(t) else "inspire"
+    if USE_RX.search(t) and len(t) >= 80:
+        return "weak"
+    return None
+
+
+def group_of(t: str) -> str:
+    if SELF_GROUP_RX.search(t):
+        return "self"
+    if FRAME_GROUP_RX.search(t):
+        return "frames"
+    return "methods"
+
+
+def title_of(t: str) -> str:
+    line = next((x.strip() for x in t.splitlines() if x.strip()), t.strip())
+    return line[:48] + ("…" if len(line) > 48 else "")
+
+
+def find_variant_host(d: dict, kind: str, t: str) -> dict | None:
+    items = [i for c in d.get("collections", []) or [] for i in c.get("items", []) or []]
+    if kind == "article_play":
+        return next((i for i in items if i.get("post_id") == "2128487002337333409"), None)
+    if LEARN_LIST_RX.search(t) and LIST_RX.search(t) and LEARN_CORE_RX.search(t):
+        return next((i for i in items if i.get("post_id") == "2126459559799918970"), None)
+    if SOCRATIC_RX.search(t):
+        return next((i for i in items if i.get("post_id") == "2110579708610158769"), None)
+    return None
+
+
+def append_auto(d: dict, group: str, entry: dict) -> None:
+    cols = d.setdefault("collections", [])
+    col = next((c for c in cols if c.get("group") == group and c.get("topic") == AUTO_TOPIC), None)
+    if col is None:
+        col = {"group": group, "topic": AUTO_TOPIC, "items": []}
+        # 放在该组最后一个主题之后
+        idx = max((n for n, c in enumerate(cols) if c.get("group") == group), default=len(cols) - 1)
+        cols.insert(idx + 1, col)
+    col.setdefault("items", []).append(entry)
+
+
 ANGLES = [
     (re.compile(r"5\s*年后|五年后"), "加入推演若干年后的结局"),
     (re.compile(r"商业|变现|收入|赚钱"), "改成商业 / 收入角度的诊断"),
@@ -40,6 +123,14 @@ ANGLES = [
     (re.compile(r"14\s*天"), "改为 14 天计划"),
     (re.compile(r"21\s*天"), "改为 21 天计划"),
 ]
+
+
+def _manual_item(i: dict) -> dict:
+    mv = [v for v in i.get("variants", []) or [] if v.get("origin") == "manual"]
+    out = {k: v for k, v in i.items() if k != "variants"}
+    if mv:
+        out["variants"] = mv
+    return out
 
 
 def find_db(arg: str | None) -> Path | None:
@@ -67,6 +158,10 @@ def known_ids(d: dict) -> set[str]:
     ids |= {str(m.get("post_id", "")) for m in d.get("methods", [])}
     ids |= {str(c.get("post_id", "")) for c in d.get("auto_candidates", [])}
     ids |= {str(c.get("post_id", "")) for c in d.get("auto_excluded", [])}
+    for c in d.get("collections", []) or []:
+        for it in c.get("items", []) or []:
+            ids.add(str(it.get("post_id", "")))
+            ids |= {str(v.get("post_id", "")) for v in it.get("variants", []) or []}
     ids.discard("")
     return ids
 
@@ -89,7 +184,13 @@ def main() -> None:
     def manual_snapshot(dd: dict) -> str:
         return json.dumps(
             {k: [x for x in (dd.get(k) or []) if x.get("origin") == "manual"] for k in ("variants", "methods")}
-            | {"pinned": dd.get("pinned"), "frames": dd.get("frames")},
+            | {"pinned": dd.get("pinned"), "frames": dd.get("frames")}
+            | {"collections_manual": [
+                rows for rows in (
+                    [_manual_item(i) for i in c.get("items", []) or [] if i.get("origin") == "manual"]
+                    for c in dd.get("collections", []) or []
+                ) if rows
+            ]},
             ensure_ascii=False, sort_keys=True)
 
     manual_before = manual_snapshot(d)
@@ -110,16 +211,21 @@ def main() -> None:
 
     seen = known_ids(d) | set(d.get("auto_checked") or [])
     checked = list(d.get("auto_checked") or [])
-    added_var = added_cand = excluded = 0
+    added_var = added_cand = excluded = added_auto = 0
     for pid, text in sorted(texts.items()):
         if pid in seen:
             continue
         t = (text or "").strip()
         if not t:
             continue
-        is_family = bool(FAMILY_RX.search(t) and QUOTE_RX.search(t))
-        is_self = bool(PROMPT_RX.search(t) and SELF_RX.search(t) and QUOTE_RX.search(t))
-        if not (is_family or is_self):
+        if t.startswith("RT @"):
+            if classify(t) or USE_RX.search(t):
+                checked.append(pid)
+                d.setdefault("auto_excluded", []).append({"post_id": pid, "reason": "转发（RT），未追溯到原帖，不收"})
+                excluded += 1
+            continue
+        kind = classify(t)
+        if not kind:
             continue
         checked.append(pid)
         url, ca = meta.get(pid, ("", ""))
@@ -128,29 +234,58 @@ def main() -> None:
             d.setdefault("auto_excluded", []).append({"post_id": pid, "reason": "转发（RT），未追溯到原帖，不收"})
             excluded += 1
             continue
-        if t.endswith("…") or t.endswith("...") or len(t) < 60 or not h:
+        if t.endswith("…") or t.endswith("...") or len(t) < 40 or not h:
             d.setdefault("auto_excluded", []).append({"post_id": pid, "reason": "全文或作者链接缺失，不收"})
             excluded += 1
             continue
-        if is_family:
+        if TEASER_RX.search(t) and len(t) < 160:
+            d.setdefault("auto_excluded", []).append({"post_id": pid, "reason": "线索帖，正文在回复或图片里，不收"})
+            excluded += 1
+            continue
+        link = f"https://x.com/{h}/status/{pid}"
+        if kind == "family":
             d.setdefault("variants", []).append({
-                "post_id": pid, "author_name": h, "handle": h, "url": f"https://x.com/{h}/status/{pid}",
+                "post_id": pid, "author_name": h, "handle": h, "url": link,
                 "created_bj": bj(ca), "changed": angle(t), "text": t, "post_kind": "original", "origin": "auto",
             })
             added_var += 1
-        else:
+            continue
+        if kind in ("article_play", "inspire"):
+            host = find_variant_host(d, kind, t)
+            if host is not None:
+                if not isinstance(host.get("variants"), list):
+                    host["variants"] = []
+                host["variants"].append({
+                    "post_id": pid, "author_name": h, "handle": h, "url": link, "created_bj": bj(ca),
+                    "changed": "同一玩法的改写（定时收录）", "text": t, "post_kind": "original", "origin": "auto",
+                })
+                added_var += 1
+                continue
+        if kind in ("retell", "weak"):
+            if kind == "weak" and not (SELF_GROUP_RX.search(t) or FRAME_GROUP_RX.search(t) or PROMPT_RX.search(t)):
+                continue
             d.setdefault("auto_candidates", []).append({
-                "post_id": pid, "handle": h, "url": f"https://x.com/{h}/status/{pid}", "created_bj": bj(ca),
-                "excerpt": t[:160], "origin": "auto",
+                "post_id": pid, "handle": h, "url": link, "created_bj": bj(ca),
+                "excerpt": t[:160], "origin": "auto", "note": "疑似转述或翻译，需人工确认原作者" if kind == "retell" else "相关但不确定能否直接使用，需人工判断",
             })
             added_cand += 1
+            continue
+        g = "self" if kind in ("article_play", "self_old") else group_of(t)
+        append_auto(d, g, {
+            "id": f"insp-{pid}", "group": g, "topic": AUTO_TOPIC,
+            "type": "提示词" if PROMPT_RX.search(t) else ("Skill" if re.search(r"skill", t, re.I) else "方法"),
+            "title": title_of(t), "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+            "author_name": h, "handle": h, "post_id": pid, "url": link, "created_bj": bj(ca),
+            "post_kind": "original", "text": t, "origin": "auto",
+        })
+        added_auto += 1
     d["auto_checked"] = checked
 
     if manual_before != manual_snapshot(d):
         raise SystemExit("ABORT: inspire 人工收录被改动")
-    changed = added_var or added_cand or excluded or len(checked) != len(d.get("auto_checked") or [])
-    print(f"inspire: 新增同类变体 {added_var}，待人工判断候选 {added_cand}，排除 {excluded}，同类变体共 {len(d.get('variants', []))}")
-    if (added_var or added_cand or excluded or checked) and not a.dry_run:
+    changed = added_var or added_auto or added_cand or excluded or len(checked) != len(d.get("auto_checked") or [])
+    print(f"inspire: 新增同类变体 {added_var}，定时新收录 {added_auto}，待人工判断候选 {added_cand}，排除 {excluded}，同类变体共 {len(d.get('variants', []))}")
+    if (added_var or added_auto or added_cand or excluded or checked) and not a.dry_run:
         DATA.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 

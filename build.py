@@ -928,7 +928,68 @@ def _eh(s) -> str:
 def _inspire_count() -> int:
     if not INSPIRE:
         return 0
-    return (1 if INSPIRE.get("pinned") else 0) + len(INSPIRE.get("frames") or []) + len(INSPIRE.get("methods") or [])
+    extra = sum(len(c.get("items") or []) for c in (INSPIRE.get("collections") or []))
+    extra += sum(len(i.get("variants") or []) for c in (INSPIRE.get("collections") or []) for i in (c.get("items") or []))
+    return (1 if INSPIRE.get("pinned") else 0) + len(INSPIRE.get("frames") or []) + len(INSPIRE.get("methods") or []) + extra
+
+
+def _insp_variants(variants: list, label: str = "同类变体") -> str:
+    if not variants:
+        return ""
+    lis = []
+    for v in variants:
+        who = f'{_eh(v.get("author_name") or v.get("handle"))} @{_eh(v.get("handle"))}'
+        lis.append(
+            f'<li class="insp-var" data-item data-tab="inspire" data-q="{_eh((str(v.get("author_name","")) + " " + str(v.get("handle","")) + " " + str(v.get("changed","")) + " " + str(v.get("text",""))).lower())}">'
+            f'<div class="insp-var-top"><b>{who}</b><span class="insp-date">{_eh(v.get("created_bj",""))}</span></div>'
+            f'<p class="insp-changed">{_eh(v.get("changed",""))}</p>'
+            f'<details class="insp-full"><summary>看该作者原帖全文</summary>'
+            f'<pre class="excerpt insp-text">{_eh(v.get("text",""))}</pre>'
+            f'<p class="insp-links"><a href="{safe_url(v.get("url"))}" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></p>'
+            f"</details></li>"
+        )
+    return (
+        f'<details class="insp-variants"><summary>{_eh(label)} <small>{len(variants)}</small>'
+        f'<span class="insp-note">同一玩法的其他改写，各自回到该作者的原帖</span></summary>'
+        f'<ul class="insp-var-list">{"".join(lis)}</ul></details>'
+    )
+
+
+def _insp_collection(group: str) -> str:
+    """扩充收录：按主题分组，主题与条目都默认折叠。"""
+    cols = [c for c in (INSPIRE.get("collections") or []) if c.get("group") == group and c.get("items")]
+    if not cols:
+        return ""
+    blocks = []
+    total = sum(len(c["items"]) for c in cols)
+    for c in cols:
+        rows = []
+        for it in c["items"]:
+            text = str(it.get("text") or "")
+            q = " ".join(str(it.get(k, "")) for k in ("title", "insight", "author_name", "handle", "topic")) + " " + text
+            copy = (
+                f'<div class="insp-act"><button type="button" class="btn" data-copy="{_eh(text)}">复制全文</button></div>'
+                if str(it.get("type", "")).startswith("提示词") else ""
+            )
+            rows.append(
+                f'<div class="list-row insp-method insp-extra" id="{_eh(it.get("id",""))}" data-item data-tab="inspire" data-q="{_eh(q.lower())}">'
+                f'<div class="lr-main"><div class="lr-top"><span class="lr-title">{_eh(it.get("title",""))}</span><span class="badge">{_eh(it.get("type",""))}</span></div>'
+                f'<p class="lr-desc">{_eh(it.get("insight",""))}</p>'
+                f'<p class="lr-sub insp-src">来源：{_eh(it.get("author_name",""))} @{_eh(it.get("handle",""))} · {_eh(it.get("created_bj",""))} 北京时间 · '
+                f'<a href="{safe_url(it.get("url"))}" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>'
+                f'<details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">{_eh(text)}</pre>{copy}</details>'
+                f'{_insp_variants(it.get("variants") or [])}'
+                "</div></div>"
+            )
+        blocks.append(
+            f'<details class="insp-topic"><summary>{_eh(c.get("topic",""))} <small>{len(c["items"])}</small></summary>'
+            f'<div class="list-sheet">{ "".join(rows) }</div></details>'
+        )
+    return (
+        f'<details class="insp-more"><summary>扩充收录 <small>{total} 条</small>'
+        f'<span class="insp-note">2026-09 至 12 月 · 按主题分组，点开再看</span></summary>'
+        f'{"".join(blocks)}</details>'
+    )
 
 
 def build_inspire_pane() -> str:
@@ -1025,10 +1086,13 @@ def build_inspire_pane() -> str:
         f'<section class="insp-pane" data-tab-pane="inspire" hidden>'
         f'<p class="insp-criteria">收录标准：有明确来源、能直接拿来用，并且和「让 AI 帮你看清自己或一件事」有关。只收原作者自己发出的原帖；同一玩法的改写收进「同类变体」，不单独占卡。</p>'
         f'<h2 class="sec-label insp-sec"><span>自我审视</span></h2>{pinned_html}'
+        f'{_insp_collection("self")}'
         f'<h2 class="sec-label insp-sec"><span>思考框架</span><small>武器库已有条目，只做链接</small></h2>'
         f'<div class="list-sheet">{"".join(frame_rows)}</div>'
+        f'{_insp_collection("frames")}'
         f'<h2 class="sec-label insp-sec"><span>长文与方法</span><small>{len(methods)} 条 · 全文点开再看</small></h2>'
         f'<div class="list-sheet">{"".join(m_rows)}</div>'
+        f'{_insp_collection("methods")}'
         f'<div class="empty" data-insp-empty hidden>没有匹配的启发条目。</div>'
         f"</section>"
     )
