@@ -157,6 +157,14 @@ def step_fulltext(db: Path, dry: bool) -> None:
     run(cmd, env=dict(os.environ, XHOT_DB=str(db)))
 
 
+def step_inspire(db: Path, dry: bool) -> None:
+    """武器库「启发」：从已入库的全文与本地库识别新内容，只追加，不改人工收录。"""
+    cmd = [sys.executable, "src/update_inspire.py", "--db", str(db)]
+    if dry:
+        cmd.append("--dry-run")
+    run(cmd)
+
+
 def step_export(db: Path, dry: bool) -> None:
     if dry:
         say("DRY export_data.py（跳过写入）")
@@ -335,6 +343,7 @@ def main() -> None:
         step_feed(db, recent, a.dry_run)
         step_fulltext(db, a.dry_run)
         step_export(db, a.dry_run)
+        step_inspire(db, a.dry_run)
         if a.cmd == "morning":
             cmd = [sys.executable, "src/update_entities.py", "--from-daily", "--from-weekly"]
             if not a.dry_run:

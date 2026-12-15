@@ -160,6 +160,7 @@ LOCAL_FULL = {}
 LOCAL_META = {}
 # 推特全文（data/post_full.json，由 src/write_fulltext.py 维护）。feed/ 与日报里的 excerpt 只是约 220 字摘录，
 # 「原文」区域优先展示这里的全文。
+INSPIRE = load_json("data/inspire.json", {}) or {}
 POST_FULL = {str(k): str(v) for k, v in (load_json("data/post_full.json", {}) or {}).items() if str(v or "").strip()}
 
 
@@ -919,6 +920,120 @@ def _classify_skill_stage(sk: dict) -> str:
     return "编码实现"
 
 
+def _eh(s) -> str:
+    """原样转义：不合并空格，保证收录的原文逐字不变。"""
+    return _h.escape(str(s or ""), quote=True)
+
+
+def _inspire_count() -> int:
+    if not INSPIRE:
+        return 0
+    return (1 if INSPIRE.get("pinned") else 0) + len(INSPIRE.get("frames") or []) + len(INSPIRE.get("methods") or [])
+
+
+def build_inspire_pane() -> str:
+    """武器库「启发」标签：自我审视 / 思考框架 / 长文与方法。"""
+    if not INSPIRE:
+        return ""
+    pin = INSPIRE.get("pinned") or {}
+    src = pin.get("source") or {}
+    art = pin.get("article") or {}
+    variants = INSPIRE.get("variants") or []
+    frames = INSPIRE.get("frames") or []
+    methods = INSPIRE.get("methods") or []
+    prompt = str(pin.get("prompt") or "")
+
+    var_html = ""
+    if variants:
+        lis = []
+        for v in variants:
+            who = f'{_eh(v.get("author_name") or v.get("handle"))} @{_eh(v.get("handle"))}'
+            site = (
+                f'<a href="{_eh(v["site_url"])}">站内人物页</a> · ' if v.get("site_url") else ""
+            )
+            lis.append(
+                f'<li class="insp-var" data-item data-tab="inspire" data-q="{_eh((str(v.get("author_name","")) + " " + str(v.get("handle","")) + " " + str(v.get("changed","")) + " " + str(v.get("text",""))).lower())}">'
+                f'<div class="insp-var-top"><b>{who}</b><span class="insp-date">{_eh(v.get("created_bj",""))}</span></div>'
+                f'<p class="insp-changed">{_eh(v.get("changed",""))}</p>'
+                f'<details class="insp-full"><summary>看该作者原帖全文</summary>'
+                f'<pre class="excerpt insp-text">{_eh(v.get("text",""))}</pre>'
+                f'<p class="insp-links">{site}<a href="{safe_url(v.get("url"))}" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></p>'
+                f"</details></li>"
+            )
+        var_html = (
+            f'<details class="insp-variants"><summary>同类变体 <small>{len(variants)}</small>'
+            f'<span class="insp-note">同一篇文章的其他改写，各自回到该作者的原帖</span></summary>'
+            f'<ul class="insp-var-list">{"".join(lis)}</ul></details>'
+        )
+
+    pin_q = " ".join([str(pin.get("title","")), prompt, str(src.get("handle","")), str(art.get("title",""))]).lower()
+    pinned_html = (
+        f'<article class="insp-card insp-pinned" data-item data-tab="inspire" data-q="{_eh(pin_q)}">'
+        f'<div class="lr-top"><span class="badge insp-pin">置顶</span><span class="lr-title">{_eh(pin.get("title",""))}</span>'
+        f'<span class="badge">{_eh(pin.get("kind","提示词"))}</span></div>'
+        f'<pre class="excerpt code insp-prompt">{_eh(prompt)}</pre>'
+        f'<div class="insp-meta">'
+        f'<span>来源帖：{_eh(src.get("name",""))} @{_eh(src.get("handle",""))} · {_eh(src.get("created_bj",""))} 北京时间 · '
+        f'<a href="{safe_url(src.get("url"))}" target="_blank" rel="noopener noreferrer">原帖 ↗</a></span>'
+        f'<span>配套文章：{_eh(art.get("author_name",""))} @{_eh(art.get("handle",""))} · '
+        f'<a href="{safe_url(art.get("url"))}" target="_blank" rel="noopener noreferrer">{_eh(art.get("title",""))} ↗</a></span>'
+        f"</div>"
+        f'<div class="insp-act"><button type="button" class="btn accent" data-copy="{_eh(prompt)}">复制提示词</button>'
+        f'<details class="insp-full"><summary>看来源帖全文</summary><pre class="excerpt insp-text">{_eh(src.get("post_text",""))}</pre></details></div>'
+        f"{var_html}</article>"
+    )
+
+    frame_rows = []
+    vmap = {str(pr.get("id")): pr for pr in PROMPTS_V}
+    for f in frames:
+        pid = str(f.get("prompt_id"))
+        pr = vmap.get(pid, {})
+        title = pr.get("title") or f.get("title", "")
+        frame_rows.append(
+            f'<div class="list-row insp-frame" data-item data-tab="inspire" data-q="{_eh((title + " " + str(pr.get("mechanism",""))).lower())}">'
+            f'<div class="lr-main"><div class="lr-top"><span class="lr-title">{_eh(title)}</span><span class="badge">思考框架</span></div>'
+            f'<p class="lr-desc">{_eh(pr.get("mechanism",""))}</p></div>'
+            f'<div class="lr-act"><a class="btn" href="index.html#{_eh(pid)}" data-goto-tab="verified" data-goto-id="{_eh(pid)}">在主力 Verified 中查看 →</a></div></div>'
+        )
+
+    m_rows = []
+    for m in methods:
+        text = str(m.get("text") or "")
+        if m.get("skill_id"):
+            raw = SKILLS_RAW.get(m["skill_id"])
+            text = str((raw.get("body") or raw.get("skill_md") or "") if isinstance(raw, dict) else (raw or "")).strip()
+        rel = m.get("related") or {}
+        rel_html = (
+            f' · <a href="{safe_url(rel.get("url"))}" target="_blank" rel="noopener noreferrer">{_eh(rel.get("label",""))} ↗</a>' if rel else ""
+        )
+        skill_html = (
+            f' · <a href="index.html#{_eh(m["skill_id"])}" data-goto-tab="skills" data-goto-id="{_eh(m["skill_id"])}">在 Skills 中查看</a>'
+            if m.get("skill_id") else ""
+        )
+        date = f' · {_eh(m["created_bj"])}' if m.get("created_bj") else ""
+        m_rows.append(
+            f'<div class="list-row insp-method" data-item data-tab="inspire" data-q="{_eh((str(m.get("title","")) + " " + str(m.get("insight","")) + " " + str(m.get("source_label",""))).lower())}">'
+            f'<div class="lr-main"><div class="lr-top"><span class="lr-title">{_eh(m.get("title",""))}</span><span class="badge">{_eh(m.get("type",""))}</span></div>'
+            f'<p class="lr-desc">{_eh(m.get("insight",""))}</p>'
+            f'<p class="lr-sub insp-src">来源：{_eh(m.get("source_label",""))}{date} · <a href="{safe_url(m.get("url"))}" target="_blank" rel="noopener noreferrer">原文 ↗</a>{rel_html}{skill_html}</p>'
+            + (f'<details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">{_eh(text)}</pre></details>' if text else "")
+            + "</div></div>"
+        )
+
+    n = _inspire_count()
+    return (
+        f'<section class="insp-pane" data-tab-pane="inspire" hidden>'
+        f'<p class="insp-criteria">收录标准：有明确来源、能直接拿来用，并且和「让 AI 帮你看清自己或一件事」有关。只收原作者自己发出的原帖；同一玩法的改写收进「同类变体」，不单独占卡。</p>'
+        f'<h2 class="sec-label insp-sec"><span>自我审视</span></h2>{pinned_html}'
+        f'<h2 class="sec-label insp-sec"><span>思考框架</span><small>武器库已有条目，只做链接</small></h2>'
+        f'<div class="list-sheet">{"".join(frame_rows)}</div>'
+        f'<h2 class="sec-label insp-sec"><span>长文与方法</span><small>{len(methods)} 条 · 全文点开再看</small></h2>'
+        f'<div class="list-sheet">{"".join(m_rows)}</div>'
+        f'<div class="empty" data-insp-empty hidden>没有匹配的启发条目。</div>'
+        f"</section>"
+    )
+
+
 def build_weapons() -> str:
     rows = []
     full_cnt = sum(1 for s in SKILLS if s["is_full"])
@@ -953,7 +1068,7 @@ def build_weapons() -> str:
             tpl_html = ""
 
         rows.append(
-            f'<div class="list-row" data-item data-tab="skills" data-tags="{esc(sk["cat"])} {esc(sk_stage)}" data-q="{esc(q)}">'
+            f'<div class="list-row" id="{esc(sk["id"])}" data-item data-tab="skills" data-tags="{esc(sk["cat"])} {esc(sk_stage)}" data-q="{esc(q)}">'
             f'<div class="lr-main"><div class="lr-top">'
             f'<span class="lr-title">{esc(sk["title"])}</span>'
             f'<span class="badge">{esc(sk_stage)}</span>'
@@ -973,7 +1088,7 @@ def build_weapons() -> str:
         if pr.get("pitfall"):
             meta_notes += f'<p class="kv-note"><b>常见踩坑：</b>{esc(pr["pitfall"])}</p>'
         rows.append(
-            f'<div class="list-row" data-item data-tab="verified" data-tags="{esc(scene)}" data-q="{esc(q)}">'
+            f'<div class="list-row" id="{esc(pr.get("id") or f"prompt-v-{i}")}" data-item data-tab="verified" data-tags="{esc(scene)}" data-q="{esc(q)}">'
             f'<div class="lr-main"><div class="lr-top">'
             f'<span class="lr-title">{esc(pr.get("title",""))}</span>'
             f'<span class="badge">{esc(SCENE_LABEL.get(scene, scene))}</span></div>'
@@ -1008,13 +1123,15 @@ def build_weapons() -> str:
         f'<button type="button" class="on" data-tab="skills">Skills <small>{len(SKILLS)}</small></button>'
         f'<button type="button" data-tab="verified">主力 Verified <small>{len(PROMPTS_V)}</small></button>'
         f'<button type="button" data-tab="candidate">候选库 <small>{len(CANDIDATES_V3)}</small></button>'
-        f"</div>"
+        + (f'<button type="button" data-tab="inspire">启发 <small>{_inspire_count()}</small></button>' if INSPIRE else "")
+        + f"</div>"
         f'<input type="search" class="search-in" data-search placeholder="搜索 Skill、Prompt、仓库、机制…" autocomplete="off">'
         f"</div>"
         f'<div class="chips" data-chips>{chips}</div>'
         f'<div class="list-sheet">{"".join(rows)}</div>'
         f'<div class="empty" data-empty hidden>当前筛选条件下没有匹配的武器，试试点「全部类别」。</div>'
-        f"</div>"
+        + build_inspire_pane()
+        + f"</div>"
     )
     return page_shell("武器库 · Skills 与 Prompt · XHOT", body, "weapons", pref="../")
 
