@@ -2,6 +2,48 @@
   "handle": "openaidevs",
   "tweets": [
     {
+      "created_at": "2026-12-14T19:31:37.000Z",
+      "id": "2132559152346231000",
+      "lang": "",
+      "metrics": {
+        "bookmark": 13,
+        "impression": 14438,
+        "like": 87,
+        "quote": 3,
+        "reply": 8,
+        "retweet": 3
+      },
+      "url": "https://x.com/OpenAIDevs/status/2132559152346231000"
+    },
+    {
+      "created_at": "2026-12-14T19:31:34.000Z",
+      "id": "2132559140262416852",
+      "lang": "",
+      "metrics": {
+        "bookmark": 443,
+        "impression": 138874,
+        "like": 2360,
+        "quote": 59,
+        "reply": 120,
+        "retweet": 163
+      },
+      "url": "https://x.com/OpenAIDevs/status/2132559140262416852"
+    },
+    {
+      "created_at": "2026-12-14T19:07:37.000Z",
+      "id": "2132553110375780528",
+      "lang": "",
+      "metrics": {
+        "bookmark": 61,
+        "impression": 50676,
+        "like": 1063,
+        "quote": 7,
+        "reply": 33,
+        "retweet": 32
+      },
+      "url": "https://x.com/OpenAIDevs/status/2132553110375780528"
+    },
+    {
       "created_at": "2026-12-11T23:50:05.000Z",
       "id": "2131537032006762719",
       "lang": "en",
@@ -2758,48 +2800,6 @@
         "retweet": 74
       },
       "url": "https://x.com/OpenAIDevs/status/2107927072165548276"
-    },
-    {
-      "created_at": "2026-10-07T19:21:22.000Z",
-      "id": "2107914197170577783",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 9365,
-        "like": 8,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 1
-      },
-      "url": "https://x.com/OpenAIDevs/status/2107914197170577783"
-    },
-    {
-      "created_at": "2026-10-07T19:21:19.000Z",
-      "id": "2107914185296453950",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 9074,
-        "like": 10,
-        "quote": 0,
-        "reply": 4,
-        "retweet": 1
-      },
-      "url": "https://x.com/OpenAIDevs/status/2107914185296453950"
-    },
-    {
-      "created_at": "2026-10-07T19:21:16.000Z",
-      "id": "2107914173397242177",
-      "lang": "",
-      "metrics": {
-        "bookmark": 1,
-        "impression": 1707,
-        "like": 8,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 3
-      },
-      "url": "https://x.com/OpenAIDevs/status/2107914173397242177"
     }
   ],
   "user_id": "1633874951508721686"

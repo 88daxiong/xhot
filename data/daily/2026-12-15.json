@@ -1,0 +1,103 @@
+{
+  "changelog": [],
+  "date": "2026-12-15",
+  "followers_zh": "涨粉：Tibo +46233、MrBeast +18623、DeepSeek +18589、OpenAI +14950、Dan Koe +9091；跌粉：Dr Jordan B Peterson -168、@jackbutcher -16、Brian Tracy -12、Tim Ferriss -12。",
+  "gists": {
+    "2132270276008153198": "马斯克转发评论：「说得好！」",
+    "2132272355691172071": "Alex Hormozi：在你做到之前，没人在乎你说要做什么；既然如此，不如跳过说，直接去做。",
+    "2132275296040558768": "马斯克发帖：「Magnificent Magnitude」，附带一张图片或视频。",
+    "2132279869530886156": "心灵书舫整理「怎样最大程度延长寿命」的 19 条生活习惯，包括远离致癌物、减少无谓社交、注意安全、多喝水、快走、饮食清淡、早睡等。",
+    "2132281813284602212": "Thariq：得给 Codex 做一个「主播模式」了。",
+    "2132287860523118694": "Thariq：「反 vibe coding 的 vibe coding 俱乐部」，附带图片。",
+    "2132309904459534502": "桑达尔·皮查伊：很高兴在 G20 见到莫迪总理，双方讨论了印度的发展势头，以及 Google 模型如何在医疗、农业和教育方面帮助印度民众，并提到维萨卡帕特南 Google AI Hub 的持续合作。",
+    "2132331120750735799": "Peter Yang：这位 16 岁少年关于 Jacky 和当前事件的演讲比任何政客都好。",
+    "2132339476580172101": "Tibo：再来一次发放兑换码，这次私信完全开放，否则不公平；他还有 500 个兑换码要送出。",
+    "2132359245895246115": "Gorden Sun 预测：2028 年 Anthropic 很可能达到 AGI，再过两年美国会出现通用量子计算机、室温超导、定制化癌症疫苗、寿命延长、可控核聚变等技术，中国晚一年左右。",
+    "2132375249044042232": "Tibo：与以往模型相比，人们用 GPT-6.3 Astra 做了更多科学和数学，也创作了更多动画和电子游戏。",
+    "2132417765940314564": "CZ 发帖：「那种感觉……」，附带图片或视频。",
+    "2132418915561283850": "CZ：「我们本该治愈癌症、探索银河……」",
+    "2132424199679656384": "G哥整理 GitHub 上 5 个累计超 15 万 Star 的开源安全工具（mitmproxy、Trivy、Gitleaks、Promptfoo、ZAP），建议结合 GPT、Claude、Gemini 探索 AI 自动化安全审计流程，并注明仅限授权安全测试与研究。",
+    "2132452693746864478": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，主打更自主、更省力，智能体能力更强、任务完成更快，已在网页、App 和 API 上线。",
+    "2132452707676094917": "DeepSeek：一如既往地开源，DeepSeek-V4.1-Flash-1214 已在 Hugging Face 和 ModelScope 上线。",
+    "2132457802182578306": "OpenRouter：DeepSeek 新的 V4.1 Flash 已在 OpenRouter 上线。",
+    "2132492682094133596": "MiniMax M4 Highspeed 上线：保持 M4 的智能水平，推理更快，输出速度 200+ TPS、快 2–3 倍，价格为每百万输入 token 1.60 美元、输出 6.20 美元，API 已开放。",
+    "2132504035223908663": "Huberman 引用 节目嘉宾的建议：少说、准备好、到场，并学会倾听直觉与内心来指引行动和言语。",
+    "2132504862579716497": "Aravind Srinivas 发布 Perplexity 年终进展：收入同比增长 4.5 倍，烧钱减少 47%，毛利率提升 19 个百分点，超过 50% 的收入来自按用量计费；上一轮融资估值 350 亿美元，NVIDIA 为重要投资方。",
+    "2132515722815316160": "Paul Graham：揭穿造假的科学论文只是开始，等 AI 把注意力转向人文和社会科学论文时更值得关注——这些领域至今没被揭穿，只是因为没人读，而这一点即将改变。",
+    "2132521556450701476": "Google 推出新的 Gemini 智能体：个人化、主动、强大，打字或语音都在一段连续对话中进行，今天起陆续推送。",
+    "2132522045238051174": "Gemini 智能体新功能：所有事放在一段持续对话中，可随时接着上次进度并交办任务；Gemini 在后台工作或等待输入时会有视觉提示。",
+    "2132523506436903388": "Google 介绍新的 Gemini 智能体：快速提问、持续规划和后台事务都在一段连续对话中，能记住上次进度。",
+    "2132534213522149429": "Claude 支持自制主屏幕小组件：描述想看的内容（如下次会议的笔记或匹克球记分板），Claude 就会生成；小组件可从已连接的应用取数并保持更新，iOS 和 Android 测试版已上线。",
+    "2132537083780825269": "ChatGPT 把 Chat 和 Work 合并为统一体验：在同一段对话里就能从提问到建站、做幻灯片或在网上办事；Instant 模式下遇到复杂任务可自动启用更高推理强度，也可用滑块调节；启用更高推理后任何模型都能使用内置浏览器并在云端创建或编辑文件。今天起先向 Pro 用户推送，本周晚些时候面向 Plus 和 Business。",
+    "2132542267714060732": "McKay Wrigley 发了一条玩梗帖：假设你是 xQc 的「超级蜂群」之一，收到一条新的 rageprompt。",
+    "2132542403407994948": "Tim Ferriss 引用伊恩·麦克尤恩小说中的话：人间天堂是整天独自工作，期待晚上与有趣的人相聚。",
+    "2132548735767036077": "OpenAI：「以思维的速度使用你的电脑。」",
+    "2132549608811421988": "Perplexity 最新研究：多智能体协作在智能体任务上可胜过模型路由；强模型把简单子任务交给更便宜的模型，组合比使用同样两个模型的路由器高约 12 个百分点，成本不到一半。",
+    "2132553126859391464": "McKay Wrigley：OpenAI Skydive 是他见过最惊艳的技术演示，认为电脑从此彻底改变。",
+    "2132554507712434652": "Matt Shumer 试用 OpenAI Skydive 的感受：速度惊人，顺利时像钢铁侠用贾维斯；但底层模型有点笨，常犯低级错误或绕远路。",
+    "2132557293476823050": "OpenAI 推出 ChatGPT 里的 Skydive：用语音或文字说出需求，它就能高速操控电脑完成任务。",
+    "2132559140262416852": "OpenAI 开发者账号：现在可以用 ChatGPT 和 Codex 里的 Skydive 实时操控电脑，随时用语音或文字介入改变下一步；例如翻查云控制台、测试本地构建、操作不熟悉的工具。",
+    "2132616627472732374": "NVIDIA 纠正品牌读音：应读 en-VID-ee-uh，而不是 nuh-VID-ee-uh。"
+  },
+  "hide": [
+    "2132275296040558768",
+    "2132270276008153198",
+    "2132616627472732374",
+    "2132417765940314564",
+    "2132418915561283850",
+    "2132542267714060732"
+  ],
+  "highlights": [
+    {
+      "excerpt": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed. …",
+      "excerpt_zh": "你开口，Skydive 动手。\n\nChatGPT 推出 Skydive：一种使用电脑的全新方式。只需用说话或打字告诉它你想要什么，然后看着它以闪电般的速度完成。\n\n今天起在 macOS 版 ChatGPT 桌面应用中，向 EEA、英国和瑞士以外的 Pro 用户，以及所有地区的 Business Premium 用户推送。",
+      "handle": "OpenAI",
+      "likes": 57576,
+      "name": "OpenAI",
+      "post_id": "2132557293476823050",
+      "tags": [
+        "product"
+      ],
+      "text_zh": "产品：OpenAI 推出 ChatGPT 里的 Skydive，一种用电脑的新方式——用语音或文字告诉它要做什么，它会高速执行；今天起向 macOS 桌面版的 Pro 用户（EEA、英国、瑞士除外）和各地 Business Premium 用户推送。",
+      "url": "https://x.com/OpenAI/status/2132557293476823050"
+    },
+    {
+      "excerpt": "🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.\n\nNow live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.\n\nV4.1-Flash-1214 systematically addresses key limitations of its predecessor and",
+      "handle": "deepseek_ai",
+      "likes": 41808,
+      "name": "DeepSeek",
+      "post_id": "2132452693746864478",
+      "tags": [
+        "model",
+        "agent"
+      ],
+      "text_zh": "模型/智能体：DeepSeek 发布 DeepSeek-V4.1-Flash-1214，主打「更自主、更省力」，称智能体能力更强、任务完成更快，已在网页、App 和 API 上线，API 调用方式不变；官方同步在 Hugging Face 和 ModelScope 开源。",
+      "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+    },
+    {
+      "excerpt": "Introducing the new Gemini agent: personal, proactive & powerful, now in one continuous conversation, whether you’re typing or talking.\n\nRolling out starting today, it’s a big step towards our vision of making Gemini a universal AI assistant.\n\nWhat's new & what’s not changing 👇",
+      "excerpt_zh": "隆重推出全新 Gemini 智能体：个人化、主动且强大，现在无论你打字还是说话，都在一段连续的对话中完成。\n\n今天起陆续推送，这是我们朝着把 Gemini 打造成通用 AI 助手愿景迈出的一大步。\n\n有哪些新变化、哪些保持不变 👇",
+      "handle": "GeminiApp",
+      "likes": 16504,
+      "name": "Google Gemini",
+      "post_id": "2132521556450701476",
+      "tags": [
+        "model",
+        "agent"
+      ],
+      "text_zh": "产品/智能体：Google 推出新的 Gemini 智能体，定位个人化、主动、强大，无论打字还是语音都在一段连续对话中完成；今天起陆续推送，被称为迈向「通用 AI 助手」的一大步。",
+      "url": "https://x.com/GeminiApp/status/2132521556450701476"
+    }
+  ],
+  "pin": [
+    "2132557293476823050",
+    "2132452693746864478",
+    "2132521556450701476"
+  ],
+  "summary_zh": [
+    "OpenAI 在 ChatGPT 推出 Skydive：用语音或文字说出需求，就能实时操控电脑，先向 macOS 桌面版的 Pro 用户（EEA、英国、瑞士除外）和各地 Business Premium 用户开放。",
+    "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，称智能体能力和任务完成速度更强，已在网页、App 和 API 上线并同步开源；Google 推出新的 Gemini 智能体，主打个人化、主动式，整合进一段连续对话。",
+    "Claude 上线自制主屏幕小组件（iOS/Android 测试版）；话题热度：DeepSeek +219.7%，Dan Koe +100.7%，GLM 智谱 +87.9%。"
+  ],
+  "topics_zh": "话题：DeepSeek +219.7%，Dan Koe +100.7%，GLM 智谱 +87.9%，vibe coding +30.8%，Codex +28.5%，Qwen 千问 +24.3%；Gemini -7.5%，REA -8.4%，monk mode·dopamine detox -8.5%。"
+}

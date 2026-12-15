@@ -2,6 +2,118 @@
   "handle": "openai",
   "tweets": [
     {
+      "created_at": "2026-12-14T23:05:21.000Z",
+      "id": "2132612939320553826",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 603,
+        "impression": 170620,
+        "like": 1692,
+        "quote": 89,
+        "reply": 137,
+        "retweet": 142
+      },
+      "url": "https://x.com/OpenAI/status/2132612939320553826"
+    },
+    {
+      "created_at": "2026-12-14T20:55:01.000Z",
+      "id": "2132580140375040288",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 733,
+        "impression": 395458,
+        "like": 5777,
+        "quote": 230,
+        "reply": 192,
+        "retweet": 509
+      },
+      "url": "https://x.com/OpenAI/status/2132580140375040288"
+    },
+    {
+      "created_at": "2026-12-14T19:24:15.000Z",
+      "id": "2132557299093017008",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 103,
+        "impression": 327658,
+        "like": 1350,
+        "quote": 21,
+        "reply": 71,
+        "retweet": 30
+      },
+      "url": "https://x.com/OpenAI/status/2132557299093017008"
+    },
+    {
+      "created_at": "2026-12-14T19:24:15.000Z",
+      "id": "2132557296790298748",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 211,
+        "impression": 416241,
+        "like": 1567,
+        "quote": 7,
+        "reply": 30,
+        "retweet": 64
+      },
+      "url": "https://x.com/OpenAI/status/2132557296790298748"
+    },
+    {
+      "created_at": "2026-12-14T19:24:14.000Z",
+      "id": "2132557295125139942",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 475,
+        "impression": 551680,
+        "like": 2792,
+        "quote": 56,
+        "reply": 56,
+        "retweet": 109
+      },
+      "url": "https://x.com/OpenAI/status/2132557295125139942"
+    },
+    {
+      "created_at": "2026-12-14T19:24:14.000Z",
+      "id": "2132557293476823050",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 21853,
+        "impression": 10046483,
+        "like": 57576,
+        "quote": 6306,
+        "reply": 2532,
+        "retweet": 4830
+      },
+      "url": "https://x.com/OpenAI/status/2132557293476823050"
+    },
+    {
+      "created_at": "2026-12-14T18:50:14.000Z",
+      "id": "2132548735767036077",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 5492,
+        "impression": 3331558,
+        "like": 9868,
+        "quote": 921,
+        "reply": 602,
+        "retweet": 733
+      },
+      "url": "https://x.com/OpenAI/status/2132548735767036077"
+    },
+    {
+      "created_at": "2026-12-14T16:30:13.000Z",
+      "id": "2132513502808182876",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1563,
+        "impression": 2636349,
+        "like": 10759,
+        "quote": 848,
+        "reply": 939,
+        "retweet": 657
+      },
+      "url": "https://x.com/OpenAI/status/2132513502808182876"
+    },
+    {
       "created_at": "2026-12-11T20:01:52.000Z",
       "id": "2131479599213351401",
       "lang": "",

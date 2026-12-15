@@ -28,6 +28,7 @@ import datetime as dt
 import json
 import os
 import re
+from collections import Counter
 import shutil
 import subprocess
 import sys
@@ -159,6 +160,78 @@ def git(*a, extra=None):
     return subprocess.run(["git", "-C", str(ROOT), *(extra or []), *a], text=True, capture_output=True)
 
 
+def _blob(spec: str) -> str | None:
+    """读取 git 对象内容；不存在返回 None。解码失败按替换字符处理（不会漏掉 ASCII 模式）。"""
+    r = subprocess.run(["git", "-C", str(ROOT), "cat-file", "blob", spec], capture_output=True)
+    if r.returncode != 0:
+        return None
+    return r.stdout.decode("utf-8", "replace")
+
+
+SENSITIVE_VALUE_CHARS = re.compile(r"[A-Za-z0-9_.@+/\-]*")
+SENSITIVE_VALUE_MAX = 80
+
+
+def sensitive_matches(text: str, pattern: str) -> "Counter[str]":
+    """某模式在文本中的匹配多重集合。
+
+    键 = 匹配本身 + 紧随其后的「值」字符（字母、数字、_ . @ + -，最多 80 个），
+    例如本地用户目录前缀后面的用户名、token 前缀后面的 token 片段。
+    只看紧跟匹配的值，不看更远的上下文，因此同一敏感串所在行被整体改写、
+    或前后无关文字变化时，不会被误判为新增；而换成另一个用户名/token、
+    或同一匹配次数变多，都会体现为新的键或更多的次数。
+    """
+    out: Counter[str] = Counter()
+    for m in re.finditer(pattern, text):
+        tail = SENSITIVE_VALUE_CHARS.match(text, m.end()).group(0)[:SENSITIVE_VALUE_MAX]
+        out[m.group(0) + tail] += 1
+    return out
+
+
+def new_sensitive_hits(head_text: str, staged_text: str, patterns: list[str]) -> list[tuple[str, str]]:
+    """返回暂存版本相对 HEAD 版本「真正新增」的敏感匹配（新出现的匹配，或同一匹配次数变多）。"""
+    hits = []
+    for p in patterns:
+        extra = sensitive_matches(staged_text, p) - sensitive_matches(head_text, p)
+        for key, n in extra.items():
+            hits.append((p, f"x{n} {key[:100]}"))
+    return hits
+
+
+def scan_staged_sensitive(patterns: list[str]) -> list[tuple[str, str, str]]:
+    """按文件比较暂存区与 HEAD：修改文件比较两边的匹配多重集合；新增文件按 HEAD 为空处理。
+
+    任何无法读取/无法判定的情况都按失败处理（fail closed）。
+    """
+    r = git("diff", "--cached", "--name-status", "-z", "--no-renames", "--diff-filter=ACMT")
+    if r.returncode != 0:
+        return [("*", "scan-error", "git diff --cached 失败")]
+    fields = r.stdout.split("\0")
+    hits: list[tuple[str, str, str]] = []
+    i = 0
+    while i < len(fields) - 1:
+        status, path = fields[i], fields[i + 1]
+        i += 2
+        if not status or not path:
+            continue
+        staged = _blob(":" + path)
+        if staged is None:
+            hits.append((path, "scan-error", "无法读取暂存版本"))
+            continue
+        if status.startswith("A"):
+            head = ""
+        else:
+            head_blob = _blob("HEAD:" + path)
+            if head_blob is None:
+                # 无法取得 HEAD 版本时按新增文件严格检查
+                head = ""
+            else:
+                head = head_blob
+        for p, info in new_sensitive_hits(head, staged, patterns):
+            hits.append((path, p, info))
+    return hits
+
+
 def publish(message: str | None, no_push: bool) -> None:
     check_site()
     r = git("fetch", "origin")
@@ -183,10 +256,8 @@ def publish(message: str | None, no_push: bool) -> None:
     if bad_del:
         git("reset", "-q")
         raise SystemExit(f"ABORT: 暂存区删除了新站关键文件 {bad_del[:10]}")
-    diff = git("diff", "--cached").stdout
-    added = [l for l in diff.split("\n") if l.startswith("+") and not l.startswith("+++")]
     patterns = [r"ghp_[A-Za-z0-9]", r"github_pat_", r"XHOT_GITHUB_TOKEN", r"X_BEARER_TOKEN\s*=", r"/workspace/", r"/home/", r"/Users/", r"dingxiong"]
-    hits = [(p, l[:80]) for p in patterns for l in added if re.search(p, l)]
+    hits = scan_staged_sensitive(patterns)
     if hits:
         git("reset", "-q")
         raise SystemExit(f"ABORT: 暂存区发现敏感模式 {hits[:5]}")
