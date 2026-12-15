@@ -2,6 +2,20 @@
   "handle": "rauchg",
   "tweets": [
     {
+      "created_at": "2026-12-15T02:28:10.000Z",
+      "id": "2132663978543534086",
+      "lang": "hu",
+      "metrics": {
+        "bookmark": 39,
+        "impression": 69228,
+        "like": 759,
+        "quote": 40,
+        "reply": 71,
+        "retweet": 9
+      },
+      "url": "https://x.com/rauchg/status/2132663978543534086"
+    },
+    {
       "created_at": "2026-12-14T23:13:35.000Z",
       "id": "2132615010811851148",
       "lang": "en",
@@ -2786,20 +2800,6 @@
         "retweet": 4
       },
       "url": "https://x.com/rauchg/status/2110788647998153156"
-    },
-    {
-      "created_at": "2026-10-15T17:34:34.000Z",
-      "id": "2110786422907257021",
-      "lang": "",
-      "metrics": {
-        "bookmark": 34,
-        "impression": 18309,
-        "like": 350,
-        "quote": 2,
-        "reply": 25,
-        "retweet": 6
-      },
-      "url": "https://x.com/rauchg/status/2110786422907257021"
     }
   ],
   "user_id": "15540222"

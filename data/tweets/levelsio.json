@@ -2,6 +2,48 @@
   "handle": "levelsio",
   "tweets": [
     {
+      "created_at": "2026-12-15T11:29:34.000Z",
+      "id": "2132800226461401493",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 115,
+        "impression": 19994,
+        "like": 278,
+        "quote": 8,
+        "reply": 62,
+        "retweet": 13
+      },
+      "url": "https://x.com/levelsio/status/2132800226461401493"
+    },
+    {
+      "created_at": "2026-12-15T10:10:41.000Z",
+      "id": "2132780376246366301",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 910,
+        "impression": 43889,
+        "like": 698,
+        "quote": 8,
+        "reply": 65,
+        "retweet": 19
+      },
+      "url": "https://x.com/levelsio/status/2132780376246366301"
+    },
+    {
+      "created_at": "2026-12-15T08:59:39.000Z",
+      "id": "2132762498046779520",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1381,
+        "impression": 114209,
+        "like": 1750,
+        "quote": 25,
+        "reply": 256,
+        "retweet": 65
+      },
+      "url": "https://x.com/levelsio/status/2132762498046779520"
+    },
+    {
       "created_at": "2026-12-14T15:29:44.000Z",
       "id": "2132498280869462037",
       "lang": "en",
@@ -2758,48 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/levelsio/status/2124810393461940518"
-    },
-    {
-      "created_at": "2026-11-23T10:15:32.000Z",
-      "id": "2124809062022095119",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 43,
-        "impression": 30403,
-        "like": 216,
-        "quote": 9,
-        "reply": 28,
-        "retweet": 16
-      },
-      "url": "https://x.com/levelsio/status/2124809062022095119"
-    },
-    {
-      "created_at": "2026-11-23T10:06:06.000Z",
-      "id": "2124806688947781738",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 48,
-        "impression": 44851,
-        "like": 517,
-        "quote": 9,
-        "reply": 32,
-        "retweet": 14
-      },
-      "url": "https://x.com/levelsio/status/2124806688947781738"
-    },
-    {
-      "created_at": "2026-11-22T22:11:41.000Z",
-      "id": "2124626900454687214",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 73,
-        "impression": 38159,
-        "like": 205,
-        "quote": 0,
-        "reply": 14,
-        "retweet": 2
-      },
-      "url": "https://x.com/levelsio/status/2124626900454687214"
     }
   ],
   "user_id": "1577241403"

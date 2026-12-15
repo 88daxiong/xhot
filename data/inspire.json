@@ -216,7 +216,35 @@
       "origin": "manual"
     }
   ],
-  "auto_candidates": [],
+  "auto_candidates": [
+    {
+      "post_id": "2132658235547251051",
+      "handle": "Pluvio9yte",
+      "url": "https://x.com/Pluvio9yte/status/2132658235547251051",
+      "created_bj": "2026-12-15 10:05",
+      "excerpt": "做 AI 旅拍，最怕的是角色一致性问题\n\n有时候脸对了，衣服又变了。好不容易凑齐几个能用的镜头，还得自己剪片子、配旁白、补环境音。\n\n这次提前试了下 @PixVerse V7，我把 9 个分镜、台词和环境音全写进一条 Prompt，再给它一张在电影院拍的人像作为参考图，看看能不能直接出一条完整的旅拍。\n\n结果就是下面这",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2132658248797007959",
+      "handle": "Pluvio9yte",
+      "url": "https://x.com/Pluvio9yte/status/2132658248797007959",
+      "created_bj": "2026-12-15 10:05",
+      "excerpt": "PixVerse V7 体验链接 👇\nhttps://t.co/hpkexnKOvx\n\n订阅时输入优惠码 V7X1215，享 75 折，还能获得 V7 免费生成额度。\n\n想用自己的照片试试，可以选 V7 的「参考」模式，上传一张人物照作为 @image1，参数选 16:9、1080P、20 秒。\n\n这次我把要保留的衣服",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2132666410589679773",
+      "handle": "yhslgg",
+      "url": "https://x.com/yhslgg/status/2132666410589679773",
+      "created_bj": "2026-12-15 10:37",
+      "excerpt": "卧槽，这条 20 秒的托特包大片，模特、街景、夕阳全是 AI 生成的，老杨一个镜头都没拍。\n\nPixVerse 新模型 V7 上线，老杨拿它跑了一条，兄弟们开着声音看：\n\n1、夕阳下一身黑西装，单肩背着走，再换成手拎\n2、镜头怼到皮面和肩带上，皮纹和针脚一针一针看得清\n3、俯拍装包，电脑、文件夹、本子、水杯、雨伞、化妆",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    }
+  ],
   "auto_excluded": [],
   "auto_checked": [
     "1707027536150929689",
@@ -16092,7 +16120,12 @@
     "2132627641627033717",
     "2132627792122741180",
     "2132628132104745428",
-    "2132629309814874388"
+    "2132629309814874388",
+    "2132658235547251051",
+    "2132658248797007959",
+    "2132666410589679773",
+    "2132704646091206897",
+    "2132717372863815933"
   ],
   "collections": [
     {
@@ -17109,6 +17142,28 @@
           "post_kind": "original",
           "text": "这就是阅读的意义：\n\n阅读和其他媒介的根本区别是将动态的思考过程以静态的方式呈现出来：从基本概念、举出实例，到推理论述，将整个由点至面的思维过程展开于字里行间，供所有人审阅和验证，避免简单结论。\n\n如培根所说，阅读使人丰富，写作使人精确。书面文字是理性思考和系统知识的载体，只要人类文明没有退化衰败，阅读就是受教育者应当具备的核心能力。\n\n若我们要建立可靠的个人知识体系，就需要针对信息细节进行重审和验证，从而做到去伪存真，去粗取精，筛选高质量的信息。",
           "origin": "manual"
+        }
+      ]
+    },
+    {
+      "group": "methods",
+      "topic": "定时新收录",
+      "items": [
+        {
+          "id": "insp-2132704646091206897",
+          "group": "methods",
+          "topic": "定时新收录",
+          "type": "提示词",
+          "title": "Prompt: an entirely new game about Imminence. so…",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "emollick",
+          "handle": "emollick",
+          "post_id": "2132704646091206897",
+          "url": "https://x.com/emollick/status/2132704646091206897",
+          "created_bj": "2026-12-15 13:09",
+          "post_kind": "original",
+          "text": "Prompt: an entirely new game about Imminence. something very big, very strange is happening. a suburb. but a vast and unknowable presence is also arriving. not horror, exactly, but the eschaton, in some form or another. make it, it should be 3D the graphics should be exceptional, it should invoke the feeling of the end of all things coming, inevitably, but also not sad or scary, at least not in the way games typically portray them. deploy to netlify. make this special. but think hard about concepts first\n\nIt took a little over an hour in persistent mode. Used 1.5% of my weekly token budget on Pro",
+          "origin": "auto"
         }
       ]
     }

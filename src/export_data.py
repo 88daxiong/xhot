@@ -76,8 +76,12 @@ None if os.path.exists(os.path.join(OUT,'README.md')) else open(os.path.join(OUT
 
 数据来源：X API。只做备份和展示，版权归原作者。
 ''')
+# 有意公开全文的站内数据（「原文」区域与武器库「启发」），不属于备份数据，不参与全文泄漏检查。
+# 按相对 OUT 的路径精确匹配，其他文件（accounts、followers、tweets、daily、weekly 等）照常检查。
+FULLTEXT_PUBLIC={'inspire.json','post_full.json','post_archive.json'}
 bad=[]
 for f in glob.glob(os.path.join(OUT,'**','*.json'),recursive=True):
+    if os.path.relpath(f,OUT).replace(os.sep,'/') in FULLTEXT_PUBLIC: continue
     def walk(o,p=''):
         if isinstance(o,dict):
             for k,v in o.items():
