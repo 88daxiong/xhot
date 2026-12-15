@@ -199,6 +199,13 @@ def main() -> None:
             if isinstance(v, dict) and v.get("code") == 200 and v.get("text"):
                 cands.setdefault(str(pid), []).append(norm(v["text"]))
 
+    # 公开存档（Wayback Machine 保存的原帖 JSON）里的全文：原帖已被作者删除、公开接口 404 时使用
+    arch = ROOT / "data" / "post_archive.json"
+    if arch.is_file():
+        for pid, t in json.loads(arch.read_text(encoding="utf-8")).items():
+            if t:
+                cands.setdefault(str(pid), []).append(norm(t))
+
     articles = {}
     if a.articles:
         articles = json.loads(Path(a.articles).read_text(encoding="utf-8"))

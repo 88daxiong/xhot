@@ -148,6 +148,7 @@
   }, { passive: true });
 
   // Reader modal with [排版阅读 | 原始 Markdown] switcher
+  var skillOpenSeq = 0;
   var readerModal = document.getElementById('readerModal');
   var readerTitle = document.getElementById('readerTitle');
   var readerBody = document.getElementById('readerBody');
@@ -264,9 +265,9 @@
         + '<h3>4. 完整 SKILL.md 与 reference 文件树</h3><ul>'
         + parsed.tree.map(function(item, idx){ return '<li><code' + (idx === 0 ? ' id="treeRootLbl"' : '') + '>' + esc(item) + '</code></li>'; }).join('')
         + '</ul>'
-        + '<details class="deep"><summary>展开完整 SKILL.md 原文</summary><div class="deep-body">' + renderMd(activeRawText) + '</div></details>'
+        + '<details class="deep" data-lazy-md="1"><summary>展开完整 SKILL.md 原文</summary><div class="deep-body"></div></details>'
         + '</div>'
-        + '<pre class="excerpt code" data-md-pane="raw" hidden>' + esc(activeRawText) + '</pre>';
+        + '<pre class="excerpt code" data-md-pane="raw" data-lazy-raw="1" hidden></pre>';
     } else {
       readerBody.innerHTML = tplEl.innerHTML;
       var firstPre = readerBody.querySelector('pre');
@@ -278,6 +279,7 @@
   }
   function closeReader(){
     if(!readerModal || readerModal.hidden) return;
+    skillOpenSeq++;
     readerModal.hidden = true;
     unlockScroll();
   }
@@ -300,13 +302,40 @@
     });
   }
 
+  // 阅读层里「展开完整 SKILL.md 原文」首次展开时才渲染 Markdown，避免打开阅读层时提前渲染整篇
+  document.addEventListener('toggle', function(e){
+    var d = e.target;
+    if(!d || !d.matches || !d.matches('details.deep[data-lazy-md]') || !d.open) return;
+    var body = d.querySelector('.deep-body');
+    if(body) body.innerHTML = renderMd(activeRawText);
+    d.removeAttribute('data-lazy-md');
+  }, true);
+
+  // 页面空闲时预取 Skill 全文，首次点「使用 / 阅读」不必等网络
+  if(document.querySelector('[data-skill-key]')){
+    var prefetchSkills = function(){
+      if(window.__xhotSkillsFull) return;
+      fetch(pref + 'assets/skills_full.json').then(function(r){ return r.json(); }).then(function(d){
+        if(!window.__xhotSkillsFull) window.__xhotSkillsFull = d || {};
+      }).catch(function(){});
+    };
+    if(window.requestIdleCallback) requestIdleCallback(prefetchSkills, { timeout: 2500 });
+    else setTimeout(prefetchSkills, 800);
+  }
+
   // 2. Unified Click Delegation
   document.addEventListener('click', function(e){
     var mdBtn = e.target.closest('[data-md-mode]');
     if(mdBtn && readerBody){
       var mode = mdBtn.getAttribute('data-md-mode');
       readerBody.querySelectorAll('[data-md-mode]').forEach(function(b){ b.classList.toggle('on', b === mdBtn); });
-      readerBody.querySelectorAll('[data-md-pane]').forEach(function(p){ p.hidden = p.getAttribute('data-md-pane') !== mode; });
+      readerBody.querySelectorAll('[data-md-pane]').forEach(function(p){
+        if(mode === 'raw' && p.getAttribute('data-md-pane') === 'raw' && p.hasAttribute('data-lazy-raw')){
+          p.textContent = activeRawText;
+          p.removeAttribute('data-lazy-raw');
+        }
+        p.hidden = p.getAttribute('data-md-pane') !== mode;
+      });
       return;
     }
     var hBtn = e.target.closest('[data-host-btn]');
@@ -356,12 +385,35 @@
         });
         return;
       }
-      withSkillsFull(function(map){
+      var skTitle = rdrSkill.getAttribute('data-read-title') || skKey;
+      var skSlug = rdrSkill.getAttribute('data-read-slug') || skKey;
+      var skStage = rdrSkill.getAttribute('data-read-stage') || '';
+      var fillSkill = function(map){
         var txt = map[skKey] || '';
         var fakeTpl = document.createElement('template');
         fakeTpl.innerHTML = '<pre class="excerpt code">' + esc(txt) + '</pre>';
-        openReader(rdrSkill.getAttribute('data-read-title') || skKey, fakeTpl, rdrSkill.getAttribute('data-read-slug') || skKey, rdrSkill.getAttribute('data-read-stage') || '');
-      });
+        openReader(skTitle, fakeTpl, skSlug, skStage);
+      };
+      var cachedSkills = window.__xhotSkillsFull;
+      if(cachedSkills){
+        fillSkill(cachedSkills);
+      } else {
+        // 全文还没到：先立刻打开阅读层并提示加载，到达后再填入，避免点击后看起来没反应
+        skillOpenSeq++;
+        var mySeq = skillOpenSeq;
+        if(readerModal && readerBody){
+          if(readerTitle) readerTitle.textContent = skTitle;
+          readerBody.innerHTML = '<p class="kv-note" data-skill-loading>正在加载全文…</p>';
+          readerBody.scrollTop = 0;
+          readerModal.hidden = false;
+          lockScroll();
+        }
+        withSkillsFull(function(map){
+          if(mySeq !== skillOpenSeq) return;
+          if(readerModal && readerModal.hidden) return;
+          fillSkill(map);
+        });
+      }
       return;
     }
     var rdr = e.target.closest('[data-read-id]');
