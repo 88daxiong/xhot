@@ -158,6 +158,18 @@ SITE_DATE = ENT.get("date") or LATEST_DAILY.get("date") or "2026-12-14"
 GISTS = {}
 LOCAL_FULL = {}
 LOCAL_META = {}
+# 推特全文（data/post_full.json，由 src/write_fulltext.py 维护）。feed/ 与日报里的 excerpt 只是约 220 字摘录，
+# 「原文」区域优先展示这里的全文。
+POST_FULL = {str(k): str(v) for k, v in (load_json("data/post_full.json", {}) or {}).items() if str(v or "").strip()}
+
+
+def post_full_text(pid: str, shown: str) -> str:
+    """若有更完整的本地全文则返回全文，否则返回原展示文本。"""
+    shown = str(shown or "").strip()
+    full = str(POST_FULL.get(str(pid or ""), "") or "").strip()
+    if full and len(full) > len(shown.rstrip("… .")):
+        return full
+    return shown
 for _lf in sorted(glob.glob(str(ROOT / 'local_originals/*.json'))):
     _ld = load_json(os.path.relpath(_lf, ROOT), {})
     if isinstance(_ld, dict):
@@ -603,6 +615,8 @@ def dom_badges(doms, is_co: bool = False) -> str:
 def render_orig_box(uid: str, orig_text: str, orig_is_en: bool, zh_trans: str = "", full_id: str = "", full_url: str = "") -> str:
     orig_text = str(orig_text or "").strip()
     zh_trans = str(zh_trans or "").strip()
+    if full_id:
+        orig_text = post_full_text(str(full_id), orig_text)
     local_full = LOCAL_FULL.get(str(full_id or ""), "") or LOCAL_FULL.get(str(full_url or ""), "")
     if not orig_text and not local_full:
         return ""
@@ -1149,7 +1163,7 @@ def build_deep() -> str:
                 ev_parts.append(
                     f'<div class="local-ev-item"><div class="local-ev-meta"><span>{esc(lp["ts"][:10])} · {lang_lbl}</span><span>{bm_lbl}赞 {fmt_num(lp["like"])}</span></div>'
                     + (f'<p class="local-ev-gist">{esc(lp["gist"])}</p>' if lp["gist"] else "")
-                    + f'<p class="orig-txt"{lang_attr}>{esc(lp["excerpt"])}</p></div>'
+                    + f'<p class="orig-txt"{lang_attr}>{esc(post_full_text(str(lp["id"]), lp["excerpt"]))}</p></div>'
                 )
             if not ev_parts:
                 ev_parts.append('<div class="local-ev-item">站内近期未抓到该账号的独立原帖，可直接查看其站内档案或前往 X 原帖。</div>')
@@ -1251,7 +1265,7 @@ def build_person_page(u: str) -> str:
             + orig_block
             + f'<div class="card-foot"><div class="metrics">{metric_bar_html(p["like"], p["bm"], p["bmr"], p["rt"], p["view"])}</div>'
             f'<div class="actions">'
-            f'<button type="button" class="btn" data-copy="{esc(p["excerpt"])}">复制原文</button>'
+            f'<button type="button" class="btn" data-copy="{esc(post_full_text(str(p["id"]), p["excerpt"]))}">复制原文</button>'
             f'<a class="btn subtle" href="{safe_url(url)}" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a>'
             f"</div></div></article>"
         )

@@ -16,13 +16,25 @@
 
 · llms.txt 和各种“AI 专用标记”：Google 搜索不用它们，做了不加分也不减分
 · 把内容切成小块：没有这个要求，也没有理想的页面长度
-· 专门为 AI 重写：不需要…</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 48 (1.2%)</span><span>赞 24</span><span>转 7</span><span>阅 4.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="Google 亲自给 GEO 泼冷水：llms.txt、内容切块、专门为 AI 改写，在 Google 这边都不用做
+· 专门为 AI 重写：不需要，也不用担心长尾词不够
+· 刷“提及”、迷信结构化数据：刷来的提及没有看上去那么有用；结构化数据不是 AI 搜索的门槛
+
+官方的定性：在 Google 这边，优化 AI 搜索还是 SEO。硬门槛只有两条，页面被收录且能出摘要，网站在 Search Console 里纳入了生成式 AI 功能：
+https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+
+但要辩证看，这只是 Google 一家的口径。原文也说，给用得上的其他服务维护 llms.txt 完全没问题；结构化数据也建议照样做，有助于拿到富媒体结果。别家确实在看：12 月我们两个站的日志里，OpenAI 的 GPTBot 和 OAI-SearchBot 都来取过 llms.txt（IP 核对过），但各只有 1 次；Googlebot 也来取过，可 Google 明说搜索不用它。来取不等于会用：留着不亏，别指望靠它。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 48 (1.2%)</span><span>赞 24</span><span>转 7</span><span>阅 4.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="Google 亲自给 GEO 泼冷水：llms.txt、内容切块、专门为 AI 改写，在 Google 这边都不用做
 
 做 GEO 的人天天被各种“技巧”轰炸。Google 12 月初更新的官方指南专门列了一节：这些事你不需要做。
 
 · llms.txt 和各种“AI 专用标记”：Google 搜索不用它们，做了不加分也不减分
 · 把内容切成小块：没有这个要求，也没有理想的页面长度
-· 专门为 AI 重写：不需要…">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2131960651899891895" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 03:07 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-3" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-3" lang="zh-CN">Google 在研究怎么把「想操控 AI 的页面」挡在 AI 回答外面了👀
+· 专门为 AI 重写：不需要，也不用担心长尾词不够
+· 刷“提及”、迷信结构化数据：刷来的提及没有看上去那么有用；结构化数据不是 AI 搜索的门槛
+
+官方的定性：在 Google 这边，优化 AI 搜索还是 SEO。硬门槛只有两条，页面被收录且能出摘要，网站在 Search Console 里纳入了生成式 AI 功能：
+https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+
+但要辩证看，这只是 Google 一家的口径。原文也说，给用得上的其他服务维护 llms.txt 完全没问题；结构化数据也建议照样做，有助于拿到富媒体结果。别家确实在看：12 月我们两个站的日志里，OpenAI 的 GPTBot 和 OAI-SearchBot 都来取过 llms.txt（IP 核对过），但各只有 1 次；Googlebot 也来取过，可 Google 明说搜索不用它。来取不等于会用：留着不亏，别指望靠它。">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2131960651899891895" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 03:07 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-3" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-3" lang="zh-CN">Google 在研究怎么把「想操控 AI 的页面」挡在 AI 回答外面了👀
 
 论文叫 SearchInject，Google 和哈佛的研究员一起做的
 
@@ -35,7 +47,27 @@
 1、标题堆词
 2、门页 doorway pages
 3、近似重复内容
-4、隐藏元数据 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 2</span><span>赞 4</span><span>转 1</span><span>阅 962</span></div><div class="actions"><button type="button" class="btn" data-copy="Google 在研究怎么把「想操控 AI 的页面」挡在 AI 回答外面了👀
+4、隐藏元数据
+
+结果👇
+· 不过滤：Top10 来源里混进可疑页面的比例 84.5%–94.1%
+· 加上 SearchInject：降到 13.8%–15.8%
+· 最难拦的是门页，还有 20.7%–23.3% 漏过去
+
+注意⚠️：
+这只是研究，没有迹象表明已经用在 AI Overviews / AI Mode
+测试用的是 300 个查询 + 5,183 篇科学摘要，不是真实网页
+
+但有两点值得记住：
+1、按单个页面剔除，不是罚整站
+2、正常页面也有 0.59%–0.65% 被误伤
+
+想靠白字藏 prompt、批量门页去「骗 AI 推荐」的
+这条路会越来越窄
+
+GEO 还是老老实实把 query 答好🫥
+
+https://searchengineland.com/google-system-combat-ai-search-spam-504125</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 2</span><span>赞 4</span><span>转 1</span><span>阅 962</span></div><div class="actions"><button type="button" class="btn" data-copy="Google 在研究怎么把「想操控 AI 的页面」挡在 AI 回答外面了👀
 
 论文叫 SearchInject，Google 和哈佛的研究员一起做的
 
@@ -48,27 +80,117 @@
 1、标题堆词
 2、门页 doorway pages
 3、近似重复内容
-4、隐藏元数据 …">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2131948987985068246" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 07:34 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-4" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-4" lang="zh-CN">新词雷达、外链检测，累计服务了好多人
+4、隐藏元数据
 
-目前已经上线deepseek harness插件市场、ClawHub、LobeHub、魔搭 Skill、、Glama、 等知名skills、mcp商店
+结果👇
+· 不过滤：Top10 来源里混进可疑页面的比例 84.5%–94.1%
+· 加上 SearchInject：降到 13.8%–15.8%
+· 最难拦的是门页，还有 20.7%–23.3% 漏过去
+
+注意⚠️：
+这只是研究，没有迹象表明已经用在 AI Overviews / AI Mode
+测试用的是 300 个查询 + 5,183 篇科学摘要，不是真实网页
+
+但有两点值得记住：
+1、按单个页面剔除，不是罚整站
+2、正常页面也有 0.59%–0.65% 被误伤
+
+想靠白字藏 prompt、批量门页去「骗 AI 推荐」的
+这条路会越来越窄
+
+GEO 还是老老实实把 query 答好🫥
+
+https://searchengineland.com/google-system-combat-ai-search-spam-504125">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2131948987985068246" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 07:34 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-4" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-4" lang="zh-CN">新词雷达、外链检测，累计服务了好多人
+
+目前已经上线deepseek harness插件市场、ClawHub、LobeHub、魔搭 Skill、http://grok-build.directory、Glama、http://agentskillshub.top 等知名skills、mcp商店
 
 1️⃣ DSH插件市场：新词雷达在全部 34,278 个里排第 83，在通用工具分类 7,201 个里排第 24
 
-2️⃣</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 28 (1.7%)</span><span>赞 18</span><span>转 2</span><span>阅 1.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="新词雷达、外链检测，累计服务了好多人
+2️⃣ http://skills.sh：新词雷达，146 次安装
 
-目前已经上线deepseek harness插件市场、ClawHub、LobeHub、魔搭 Skill、、Glama、 等知名skills、mcp商店
+3️⃣ ClawHub：新词雷达，安全检查标的是 Clean
+
+4️⃣ LobeHub：新词雷达，A 级、已认领，96 次安装
+
+5️⃣ MCP Market：新词雷达
+
+6️⃣ ModelScope MCP：新词雷达
+
+7️⃣ http://mcpservers.org ：新词雷达
+
+8️⃣ http://grok-build.directory ：新词雷达
+
+9️⃣ LobeHub：外链检测，A 级，25 次安装</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 28 (1.7%)</span><span>赞 18</span><span>转 2</span><span>阅 1.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="新词雷达、外链检测，累计服务了好多人
+
+目前已经上线deepseek harness插件市场、ClawHub、LobeHub、魔搭 Skill、http://grok-build.directory、Glama、http://agentskillshub.top 等知名skills、mcp商店
 
 1️⃣ DSH插件市场：新词雷达在全部 34,278 个里排第 83，在通用工具分类 7,201 个里排第 24
 
-2️⃣">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2131653793192530039" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 09:25 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-5" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-5" lang="zh-CN">看到网易有道 @LobsterAIYoudao 3.0 宣布放弃 OpenClaw，全面切到国产 DeepSeek Harness（DSH）生态，我的第一反应是：这步棋走得很聪明
+2️⃣ http://skills.sh：新词雷达，146 次安装
+
+3️⃣ ClawHub：新词雷达，安全检查标的是 Clean
+
+4️⃣ LobeHub：新词雷达，A 级、已认领，96 次安装
+
+5️⃣ MCP Market：新词雷达
+
+6️⃣ ModelScope MCP：新词雷达
+
+7️⃣ http://mcpservers.org ：新词雷达
+
+8️⃣ http://grok-build.directory ：新词雷达
+
+9️⃣ LobeHub：外链检测，A 级，25 次安装">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2131653793192530039" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 09:25 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-5" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-5" lang="zh-CN">看到网易有道 @LobsterAIYoudao 3.0 宣布放弃 OpenClaw，全面切到国产 DeepSeek Harness（DSH）生态，我的第一反应是：这步棋走得很聪明
 
 openclaw那时候我写了百万流量的教程，但后续hermes，再到如今的personal agent
 
-网易直接拿 29 万 Star 的 DSH</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 15</span><span>赞 52</span><span>转 1</span><span>阅 13.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="看到网易有道 @LobsterAIYoudao 3.0 宣布放弃 OpenClaw，全面切到国产 DeepSeek Harness（DSH）生态，我的第一反应是：这步棋走得很聪明
+网易直接拿 29 万 Star 的 DSH 做开源底座，把开发者命令行里的插件生态，包成了普通职场人双击就能用的桌面和手机 Agent，微信、飞书、钉钉、企微全都能远程指挥
+
+从官方公布的 3.0 实测对比看，换掉臃肿旧引擎后的收益非常直接：
+• Token 消耗降低 21.8%：精简了系统提示词并与 DeepSeek 上下文缓存深度适配。国内绝大多数重度用户日常都在跑 DeepSeek，长任务省两成多 Token 就是实打实省钱
+• 速度提升 64%：秒启动，改配置和装 DSH 插件直接热生效，告别重启 Gateway
+• 任务交付率提升 10.7%：支持 Office 本地实时编辑，直通 DSH 插件生态
+
+而且它是真 MIT 全链路开源，连刚上的 iOS / Android 端源码都在 GitHub 仓库里，默认关掉上游遥测、数据留本机 SQLite，代码随时可查
+
+GitHub：https://github.com/netease-youdao/LobsterAI
+
+大家平时跑桌面办公 Agent，更看重省 Token 还是跨 IM 远程派活？
+
+我让LobsterAI给我的百万曝光skills集合站agent skills hub看看，需要做什么改进
+1、变现：先修临门一脚，不是拉新流量
+2、索引：分母太大，是天花板
+3、可信度：安全审计的口径必须换
+4、稳定性：现在没有任何停机探针
+
+新用户首次登录填写，可领 300 积分（秒到）+ 专属邀请码可加赠 1000 积分（2 个工作日内到账）+ 每月签到 3000 积分
+
+下载地址放评论区👇</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 15</span><span>赞 52</span><span>转 1</span><span>阅 13.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="看到网易有道 @LobsterAIYoudao 3.0 宣布放弃 OpenClaw，全面切到国产 DeepSeek Harness（DSH）生态，我的第一反应是：这步棋走得很聪明
 
 openclaw那时候我写了百万流量的教程，但后续hermes，再到如今的personal agent
 
-网易直接拿 29 万 Star 的 DSH">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2131319349478883552" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 07:00 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-6" lang="zh-CN">3个月gsc曝光百万
+网易直接拿 29 万 Star 的 DSH 做开源底座，把开发者命令行里的插件生态，包成了普通职场人双击就能用的桌面和手机 Agent，微信、飞书、钉钉、企微全都能远程指挥
+
+从官方公布的 3.0 实测对比看，换掉臃肿旧引擎后的收益非常直接：
+• Token 消耗降低 21.8%：精简了系统提示词并与 DeepSeek 上下文缓存深度适配。国内绝大多数重度用户日常都在跑 DeepSeek，长任务省两成多 Token 就是实打实省钱
+• 速度提升 64%：秒启动，改配置和装 DSH 插件直接热生效，告别重启 Gateway
+• 任务交付率提升 10.7%：支持 Office 本地实时编辑，直通 DSH 插件生态
+
+而且它是真 MIT 全链路开源，连刚上的 iOS / Android 端源码都在 GitHub 仓库里，默认关掉上游遥测、数据留本机 SQLite，代码随时可查
+
+GitHub：https://github.com/netease-youdao/LobsterAI
+
+大家平时跑桌面办公 Agent，更看重省 Token 还是跨 IM 远程派活？
+
+我让LobsterAI给我的百万曝光skills集合站agent skills hub看看，需要做什么改进
+1、变现：先修临门一脚，不是拉新流量
+2、索引：分母太大，是天花板
+3、可信度：安全审计的口径必须换
+4、稳定性：现在没有任何停机探针
+
+新用户首次登录填写，可领 300 积分（秒到）+ 专属邀请码可加赠 1000 积分（2 个工作日内到账）+ 每月签到 3000 积分
+
+下载地址放评论区👇">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2131319349478883552" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 07:00 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-6" lang="zh-CN">3个月gsc曝光百万
 
 下个目标 单月曝光百万</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 4</span><span>赞 14</span><span>转 3</span><span>阅 2.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="3个月gsc曝光百万
 
@@ -77,12 +199,58 @@ openclaw那时候我写了百万流量的教程，但后续hermes，再到如今
 12.1 Search Console 一口气加了 4 个东西：
 
 1、AI 查询组 + 展示份额：在 AI Overviews / AI Mode 里，用户问哪类问题时出现了你，这类回答里有几成带了你的链接
-2、AI 点击和 CTR：生成式 AI 报告以前只有展示，现在有点击了</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 212 (1.7%)</span><span>赞 113</span><span>转 24</span><span>阅 12.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="做 GEO 的，这篇 Google 官方更新必须看
+2、AI 点击和 CTR：生成式 AI 报告以前只有展示，现在有点击了
+3、平台资源也算：YouTube、Instagram、TikTok、X 上的内容，在 AI 功能里的表现也能看
+4、资源组：官网 + 社媒 + 视频，一个总览
+
+最有意思的是第 1 条
+
+AI 搜索的 query 又长又独特，Google 说为了隐私不能给单条 query
+所以给的是「查询组」，相似的问题归成一组
+
+展示份额分 5 档：0–20% 一直到 80–100%
+（展示超过 100 次的组才显示）
+
+说人话：
+以前只知道 AI 给你带了多少曝光
+现在能看到，同一类问题，AI 有几成回答带了你
+
+这就是 GEO 一直缺的那个分母
+
+查询组还在灰度，先开放给一部分站
+
+第三方工具都拿不到 Google 的内部数据，GSC 才是唯一可信的来源
+现在这个来源又补了一块👀
+
+https://developers.google.com/search/blog/2026/12/search-generative-ai-insights</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 212 (1.7%)</span><span>赞 113</span><span>转 24</span><span>阅 12.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="做 GEO 的，这篇 Google 官方更新必须看
 
 12.1 Search Console 一口气加了 4 个东西：
 
 1、AI 查询组 + 展示份额：在 AI Overviews / AI Mode 里，用户问哪类问题时出现了你，这类回答里有几成带了你的链接
-2、AI 点击和 CTR：生成式 AI 报告以前只有展示，现在有点击了">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2130865608732664093" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 09:16 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-8" lang="zh-CN">这就是cloudfare worker 5$的代价！！！
+2、AI 点击和 CTR：生成式 AI 报告以前只有展示，现在有点击了
+3、平台资源也算：YouTube、Instagram、TikTok、X 上的内容，在 AI 功能里的表现也能看
+4、资源组：官网 + 社媒 + 视频，一个总览
+
+最有意思的是第 1 条
+
+AI 搜索的 query 又长又独特，Google 说为了隐私不能给单条 query
+所以给的是「查询组」，相似的问题归成一组
+
+展示份额分 5 档：0–20% 一直到 80–100%
+（展示超过 100 次的组才显示）
+
+说人话：
+以前只知道 AI 给你带了多少曝光
+现在能看到，同一类问题，AI 有几成回答带了你
+
+这就是 GEO 一直缺的那个分母
+
+查询组还在灰度，先开放给一部分站
+
+第三方工具都拿不到 Google 的内部数据，GSC 才是唯一可信的来源
+现在这个来源又补了一块👀
+
+https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2130865608732664093" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 09:16 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-8" lang="zh-CN">这就是cloudfare worker 5$的代价！！！
 
 做好后台的资源监控，很重要</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 67 (0.8%)</span><span>赞 35</span><span>转 8</span><span>阅 8.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="这就是cloudfare worker 5$的代价！！！
 
@@ -90,23 +258,105 @@ openclaw那时候我写了百万流量的教程，但后续hermes，再到如今
 
 有些导航站你可以换个语言去投你想要打的市场
 
-打榜（类似 Product Hunt 的发布平台）也有很多，比如 、
+打榜（类似 Product Hunt 的发布平台）也有很多，比如http://comingup.io 、http://openhunts.com还有很多
 
-还可以赞助开源项目，比如：openrouter：赞助 TanStack Query 的作者，换来</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 24 (1.1%)</span><span>赞 8</span><span>转 3</span><span>阅 2.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="外链大家投的更多的是付费 AI 导航站
+还可以赞助开源项目，比如：openrouter：赞助 TanStack Query 的作者，换来 http://tanstack.com 上的链接
+
+内页文章有的还能进维基、grokipedia
+
+能力强的还能写论文，挂huggiface上拿source回链
+
+甚至有些站长，他只需要你给测试额度，他试用一下
+
+你还能写客座文章、社区发帖
+
+但唯一不要做的是，去买不知名的高dr链接包反噬</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 24 (1.1%)</span><span>赞 8</span><span>转 3</span><span>阅 2.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="外链大家投的更多的是付费 AI 导航站
 
 有些导航站你可以换个语言去投你想要打的市场
 
-打榜（类似 Product Hunt 的发布平台）也有很多，比如 、
+打榜（类似 Product Hunt 的发布平台）也有很多，比如http://comingup.io 、http://openhunts.com还有很多
 
-还可以赞助开源项目，比如：openrouter：赞助 TanStack Query 的作者，换来">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2130269510079062370" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 05:40 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-10" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-10" lang="zh-CN">发现有些人 真的太无聊啦（最后声明！）
+还可以赞助开源项目，比如：openrouter：赞助 TanStack Query 的作者，换来 http://tanstack.com 上的链接
+
+内页文章有的还能进维基、grokipedia
+
+能力强的还能写论文，挂huggiface上拿source回链
+
+甚至有些站长，他只需要你给测试额度，他试用一下
+
+你还能写客座文章、社区发帖
+
+但唯一不要做的是，去买不知名的高dr链接包反噬">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2130269510079062370" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 05:40 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-10" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-10" lang="zh-CN">发现有些人 真的太无聊啦（最后声明！）
 
 7月就做了水系模型，和别人合伙创业了两个项目，我自己开始手动加外链，发坐客，但项目没气色，截止现在我们停了，大家一共亏了20w
 
-8月有些对dr这个东西有点疑问发了条推文，因为我看到抄我的站</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 13</span><span>赞 9</span><span>阅 4.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="发现有些人 真的太无聊啦（最后声明！）
+8月有些对dr这个东西有点疑问发了条推文，因为我看到抄我的站 https://www.6erskills.com 排在我前面，且dr很高（之前大概dr50+），是借助vercel部署的网站子页堆起来的，评论区机缘巧合认识了Loki，他解答了我的疑惑，不要看dr；也第一次知道eeat这个词，学习到了perfect page = perfect ranking，他能打canvas的子页面，至此我对seo开启了浓厚兴趣
+
+9-10月我们没有任何沟通，10.6汇报了下学习心得（学习完深圳seo ppt和google圣经）：ppt skills，dr13 也能排到第三
+
+10月做了新词雷达（其实是aff合作项目），开源出来，从第一版是社媒角度如何抓热点做的（迭代了9版）：https://github.com/zhuyansen/new-term-radar
+- 去看看之前，有谁分享app store商店免费可以拉数据
+- 去看看之前，有谁分享trustmrr后台有api可以啦
+
+外链检测开源：https://github.com/zhuyansen/backlink-guard
+
+得知11月有清迈seo，而且我就在清迈，自费报名参会清迈seo和llm mystery，每场会都拍照ppt+录音笔记（花了1200$+），知道了大概的seo派别，还有黑帽、灰帽、白帽，我的体感是大家的打法好像都不一样
+
+并在会议期间11.14进行了cig分享（因为有群友在用新词雷达推荐的），当时我的claude刚好被封了
+
+两场会议结束后，我就疯狂学习大家讲的ppt、录音，看Hank推荐的Eli Schwartz的书《Product-Led SEO》，并在11.19就订阅了substack，在书中我学到的是关键词是红海，需求是蓝海（最近在看书里面推荐的其他三本书）
+
+这让我联想到之前我还没看完的书《冷启动》、《定位》
+- 冷启动讲的是网络效应
+- 定位讲的是品牌相关
+
+为什么切到实体，因为品牌/产品/人就是某个实体（不信去搜搜吴信东：长江学者，我们之前的科学院院长）
+- 我做过知识图谱问答，上海地铁工单项目、湖南电网、山东电网等
+- 我做过搜索电商，suggest词推荐
+- 我做过数据科学，我知道怎么做ab实验
+我的cv：https://yansenzhu.cv/（去找个背调公司背调下，我有没有干过，别信口开河）
+
+承认别人优秀，很难吗？
+允许新人进场，很难吗？
+
+动不动就代表中文seo圈，抱歉在此之前，我就根本不知道你是谁，我关注你纯粹从loki的关注名单一一关注过去的，我都没看过你的内容，直到你昨天发了那篇文章（前天收藏了图谱的那篇，还没来得及看）
+
+我也转发说明了，贴了聊天记录，没完没了，还拉粉丝开盒，block了</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 13</span><span>赞 9</span><span>阅 4.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="发现有些人 真的太无聊啦（最后声明！）
 
 7月就做了水系模型，和别人合伙创业了两个项目，我自己开始手动加外链，发坐客，但项目没气色，截止现在我们停了，大家一共亏了20w
 
-8月有些对dr这个东西有点疑问发了条推文，因为我看到抄我的站">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2129813271977091392" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-06 · 13:27 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-11" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-11" lang="zh-CN">可不敢说 出海前辈👀 我怕被围攻
+8月有些对dr这个东西有点疑问发了条推文，因为我看到抄我的站 https://www.6erskills.com 排在我前面，且dr很高（之前大概dr50+），是借助vercel部署的网站子页堆起来的，评论区机缘巧合认识了Loki，他解答了我的疑惑，不要看dr；也第一次知道eeat这个词，学习到了perfect page = perfect ranking，他能打canvas的子页面，至此我对seo开启了浓厚兴趣
+
+9-10月我们没有任何沟通，10.6汇报了下学习心得（学习完深圳seo ppt和google圣经）：ppt skills，dr13 也能排到第三
+
+10月做了新词雷达（其实是aff合作项目），开源出来，从第一版是社媒角度如何抓热点做的（迭代了9版）：https://github.com/zhuyansen/new-term-radar
+- 去看看之前，有谁分享app store商店免费可以拉数据
+- 去看看之前，有谁分享trustmrr后台有api可以啦
+
+外链检测开源：https://github.com/zhuyansen/backlink-guard
+
+得知11月有清迈seo，而且我就在清迈，自费报名参会清迈seo和llm mystery，每场会都拍照ppt+录音笔记（花了1200$+），知道了大概的seo派别，还有黑帽、灰帽、白帽，我的体感是大家的打法好像都不一样
+
+并在会议期间11.14进行了cig分享（因为有群友在用新词雷达推荐的），当时我的claude刚好被封了
+
+两场会议结束后，我就疯狂学习大家讲的ppt、录音，看Hank推荐的Eli Schwartz的书《Product-Led SEO》，并在11.19就订阅了substack，在书中我学到的是关键词是红海，需求是蓝海（最近在看书里面推荐的其他三本书）
+
+这让我联想到之前我还没看完的书《冷启动》、《定位》
+- 冷启动讲的是网络效应
+- 定位讲的是品牌相关
+
+为什么切到实体，因为品牌/产品/人就是某个实体（不信去搜搜吴信东：长江学者，我们之前的科学院院长）
+- 我做过知识图谱问答，上海地铁工单项目、湖南电网、山东电网等
+- 我做过搜索电商，suggest词推荐
+- 我做过数据科学，我知道怎么做ab实验
+我的cv：https://yansenzhu.cv/（去找个背调公司背调下，我有没有干过，别信口开河）
+
+承认别人优秀，很难吗？
+允许新人进场，很难吗？
+
+动不动就代表中文seo圈，抱歉在此之前，我就根本不知道你是谁，我关注你纯粹从loki的关注名单一一关注过去的，我都没看过你的内容，直到你昨天发了那篇文章（前天收藏了图谱的那篇，还没来得及看）
+
+我也转发说明了，贴了聊天记录，没完没了，还拉粉丝开盒，block了">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2129813271977091392" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-06 · 13:27 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-11" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-11" lang="zh-CN">可不敢说 出海前辈👀 我怕被围攻
 
 今天和石墨文档前CTO友顺聊了一会
 
@@ -143,36 +393,150 @@ AI能干的太多了。。。不要局限">复制原文</button><a class="btn su
 一套接近 0 运维、几乎免费的边缘方案，用 5% 的运维成本就能拿到 80% 的 GEO/SEO 核心价值：
 
 1、Cloudflare Worker → Analytics Engine
-边缘非阻塞 writeDataPoint()，0ms 拖慢、免费额度极高，直接用 SQL API 实时查近 90 天 GPTBot /…</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 19 (1.2%)</span><span>赞 12</span><span>转 1</span><span>阅 1.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="独立开发者想监控 AI 爬虫和抓取预算，其实根本不需要在 VPS 上常驻一个上百张表的 Postgres
+边缘非阻塞 writeDataPoint()，0ms 拖慢、免费额度极高，直接用 SQL API 实时查近 90 天 GPTBot / ClaudeBot / PerplexityBot / Googlebot 都在读哪些页
+
+2、Worker 内置一份静态官方 CIDR JSON
+顺手拿 OpenAI / Anthropic / Google 官方 IP 段做轻量验真，把伪造 User-Agent 的假爬虫直接筛掉
+
+3、KV / D1 每月归档 1 次聚合快照
+完美绕开 Analytics Engine 的 90 天过期上限，永久留存「瘦身前 vs 瘦身后」的月度 MoM 对比基线
+
+重型数据库只适合做「AI 爬虫 → 人类引荐 Session → 收入转化」全链路归因；
+
+如果只是盯紧爬虫预算有没有被垃圾页吃光，这套无库架构真的太香了。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 19 (1.2%)</span><span>赞 12</span><span>转 1</span><span>阅 1.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="独立开发者想监控 AI 爬虫和抓取预算，其实根本不需要在 VPS 上常驻一个上百张表的 Postgres
 
 一套接近 0 运维、几乎免费的边缘方案，用 5% 的运维成本就能拿到 80% 的 GEO/SEO 核心价值：
 
 1、Cloudflare Worker → Analytics Engine
-边缘非阻塞 writeDataPoint()，0ms 拖慢、免费额度极高，直接用 SQL API 实时查近 90 天 GPTBot /…">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128716914155479310" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 04:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-16" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-16" lang="zh-CN">HeyGen、Synthesia、D-ID 三家在 Google 美国的自然流量，按广告点击价算，合计值 $66 万/月
+边缘非阻塞 writeDataPoint()，0ms 拖慢、免费额度极高，直接用 SQL API 实时查近 90 天 GPTBot / ClaudeBot / PerplexityBot / Googlebot 都在读哪些页
+
+2、Worker 内置一份静态官方 CIDR JSON
+顺手拿 OpenAI / Anthropic / Google 官方 IP 段做轻量验真，把伪造 User-Agent 的假爬虫直接筛掉
+
+3、KV / D1 每月归档 1 次聚合快照
+完美绕开 Analytics Engine 的 90 天过期上限，永久留存「瘦身前 vs 瘦身后」的月度 MoM 对比基线
+
+重型数据库只适合做「AI 爬虫 → 人类引荐 Session → 收入转化」全链路归因；
+
+如果只是盯紧爬虫预算有没有被垃圾页吃光，这套无库架构真的太香了。">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128716914155479310" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 04:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-16" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-16" lang="zh-CN">HeyGen、Synthesia、D-ID 三家在 Google 美国的自然流量，按广告点击价算，合计值 $66 万/月
 
 这是它们几年 SEO 试出来的结果。我让 agent 把三家的词全拉下来对了一遍，账单 $0.30
 
 用的是 Glasserai，数字全部来自这次运行 🧵
 
-（1）Google 美国，月预估访问： …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 12</span><span>赞 20</span><span>阅 21.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="HeyGen、Synthesia、D-ID 三家在 Google 美国的自然流量，按广告点击价算，合计值 $66 万/月
+（1）Google 美国，月预估访问：
+
+· HeyGen：11,997 个词，7.5 万访问
+· D-ID：1,859 个词，3.9 万访问
+· Synthesia：7,830 个词，2.7 万访问
+
+1️⃣ 出海的 HeyGen 是三家里最大的：
+- 它靠的不是博客，是工具页：/translate 一页带来 9,899 访问，「video translator」（1.48 万/月）排第 1。
+
+2️⃣ Synthesia 有 4,272 个词是 HeyGen 完全没排名的，D-ID 有 1,332 个。
+
+最大的一块我没想到：圣诞老人：
+- Synthesia 的 /santa 页是它全站非品牌流量第一的页面，5,933 访问/月，「video from santa」（2,900/月）排第 3。
+
+HeyGen 一个都没吃到，同样是 HeyGen 没排名的词：
+
+· can chatgpt make videos：1.21 万/月，难度 4，Synthesia 第 4
+· video training：1.48 万/月，难度 9，Synthesia 第 4
+· artificial intelligence for training：9,900/月，难度 0
+· generator avatar：9,900/月，难度 11，两个对手都在榜
+· what is a vsl：1,600/月，难度 0，D-ID 第 4
+
+（2）难度满分 100，这些都是个位数到十几；
+
+我查了两层：
+1、实时搜「heygen」「synthesia」「d-id」「heygen alternative」「synthesia alternative」，5 个结果页里 0 条广告
+
+2、再查三家各自在买的词：HeyGen 0 个，D-ID 0 个，Synthesia 2 个，全是它自己的品牌词。
+
+这次没看到有人截流，Synthesia 在花钱守自己的名字
+
+🌟 照这份数据，HeyGen 该先做的 5 个页面：
+
+1. 圣诞老人视频生成页（现在就是旺季）
+2. 「ChatGPT 能做视频吗」答疑页
+3. AI 培训视频专题页
+4. 「最佳 AI avatar 生成器」榜单
+5. VSL 是什么 + 视频脚本模板
+
+13 次调用，$0.30
+
+想自己跑：先从这里注册 https://link.glasser.ai/GoSailGlobalX1130 ，再到 get-started 选 agent、复制 setup prompt 粘进去</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 12</span><span>赞 20</span><span>阅 21.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="HeyGen、Synthesia、D-ID 三家在 Google 美国的自然流量，按广告点击价算，合计值 $66 万/月
 
 这是它们几年 SEO 试出来的结果。我让 agent 把三家的词全拉下来对了一遍，账单 $0.30
 
 用的是 Glasserai，数字全部来自这次运行 🧵
 
-（1）Google 美国，月预估访问： …">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128714692055244813" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 03:19 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-17" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-17" lang="zh-CN">很多人还在批量用 AI 铺站，觉得“正文润色一下、标个来源就安全了”。
+（1）Google 美国，月预估访问：
+
+· HeyGen：11,997 个词，7.5 万访问
+· D-ID：1,859 个词，3.9 万访问
+· Synthesia：7,830 个词，2.7 万访问
+
+1️⃣ 出海的 HeyGen 是三家里最大的：
+- 它靠的不是博客，是工具页：/translate 一页带来 9,899 访问，「video translator」（1.48 万/月）排第 1。
+
+2️⃣ Synthesia 有 4,272 个词是 HeyGen 完全没排名的，D-ID 有 1,332 个。
+
+最大的一块我没想到：圣诞老人：
+- Synthesia 的 /santa 页是它全站非品牌流量第一的页面，5,933 访问/月，「video from santa」（2,900/月）排第 3。
+
+HeyGen 一个都没吃到，同样是 HeyGen 没排名的词：
+
+· can chatgpt make videos：1.21 万/月，难度 4，Synthesia 第 4
+· video training：1.48 万/月，难度 9，Synthesia 第 4
+· artificial intelligence for training：9,900/月，难度 0
+· generator avatar：9,900/月，难度 11，两个对手都在榜
+· what is a vsl：1,600/月，难度 0，D-ID 第 4
+
+（2）难度满分 100，这些都是个位数到十几；
+
+我查了两层：
+1、实时搜「heygen」「synthesia」「d-id」「heygen alternative」「synthesia alternative」，5 个结果页里 0 条广告
+
+2、再查三家各自在买的词：HeyGen 0 个，D-ID 0 个，Synthesia 2 个，全是它自己的品牌词。
+
+这次没看到有人截流，Synthesia 在花钱守自己的名字
+
+🌟 照这份数据，HeyGen 该先做的 5 个页面：
+
+1. 圣诞老人视频生成页（现在就是旺季）
+2. 「ChatGPT 能做视频吗」答疑页
+3. AI 培训视频专题页
+4. 「最佳 AI avatar 生成器」榜单
+5. VSL 是什么 + 视频脚本模板
+
+13 次调用，$0.30
+
+想自己跑：先从这里注册 https://link.glasser.ai/GoSailGlobalX1130 ，再到 get-started 选 agent、复制 setup prompt 粘进去">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128714692055244813" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 03:19 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-17" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-17" lang="zh-CN">很多人还在批量用 AI 铺站，觉得“正文润色一下、标个来源就安全了”。
 
 Google 10 月更新的生成式 AI 内容指南，直接划了三条硬红线：
 
 1️⃣ AI 不是在“查事实”，是在按概率“猜下一个词”，天然自带幻觉
 2️⃣ 人工核查不只针对正文——官方明确点名：AI 生成的 &lt;title&gt;、meta description、结构化数据（Schema）和图片 alt，只要有幻觉全算你的锅
-3️⃣ 判定标准直接挂钩质量评估员指南…</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 15 (1.0%)</span><span>赞 12</span><span>转 2</span><span>阅 1.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="很多人还在批量用 AI 铺站，觉得“正文润色一下、标个来源就安全了”。
+3️⃣ 判定标准直接挂钩质量评估员指南 4.6.5（批量内容滥用）和 4.6.6（几乎零原创、零附加值）
+
+很多站被降权，不是因为“用了 AI”，而是把没校验的 AI Title / Schema / 薄页直接推上线。
+
+AI 适合拿来做调研、搭结构和写初稿；但把未核验的批量内容直接发布，等于亲手给自己埋雷。
+
+官方原文 👇 https://developers.google.com/search/docs/fundamentals/using-gen-ai-content</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 15 (1.0%)</span><span>赞 12</span><span>转 2</span><span>阅 1.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="很多人还在批量用 AI 铺站，觉得“正文润色一下、标个来源就安全了”。
 
 Google 10 月更新的生成式 AI 内容指南，直接划了三条硬红线：
 
 1️⃣ AI 不是在“查事实”，是在按概率“猜下一个词”，天然自带幻觉
 2️⃣ 人工核查不只针对正文——官方明确点名：AI 生成的 &lt;title&gt;、meta description、结构化数据（Schema）和图片 alt，只要有幻觉全算你的锅
-3️⃣ 判定标准直接挂钩质量评估员指南…">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128690686258245779" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 03:14 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-18" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-18" lang="zh-CN">博客站 首破 5000订阅
+3️⃣ 判定标准直接挂钩质量评估员指南 4.6.5（批量内容滥用）和 4.6.6（几乎零原创、零附加值）
+
+很多站被降权，不是因为“用了 AI”，而是把没校验的 AI Title / Schema / 薄页直接推上线。
+
+AI 适合拿来做调研、搭结构和写初稿；但把未核验的批量内容直接发布，等于亲手给自己埋雷。
+
+官方原文 👇 https://developers.google.com/search/docs/fundamentals/using-gen-ai-content">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128690686258245779" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 03:14 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-18" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-18" lang="zh-CN">博客站 首破 5000订阅
 
 7天浏览量飙升+31%
 
@@ -186,31 +550,97 @@ Google 10 月更新的生成式 AI 内容指南，直接划了三条硬红线：
 2、按 User-Agent 筛：GPTBot、OAI-SearchBot、ChatGPT-User、PerplexityBot、ClaudeBot、Claude-SearchBot
 3、分成三类：AI 搜索 / 训练 / 用户实时抓取
 4、按页面排个序，看它们最常读哪些
-5、丢给 Claude 问：哪些重要页面 AI 一次都没来过，为什么 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 71 (1.7%)</span><span>赞 47</span><span>转 5</span><span>阅 4.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="这个 GEO 小技巧，我真的爱了
+5、丢给 Claude 问：哪些重要页面 AI 一次都没来过，为什么
+
+我自己站跑了一遍（10-26 到 11-25，UTC）：
+
+· AI 爬虫 69,348 次，占全部爬虫的 27%
+· 62% 读的是提示词库页面
+· llms.txt 只被读了 32 次
+
+你以为 AI 在看你的首页
+其实它在看你没想到的地方
+
+完整日志👉 http://jasonzhu.ai/zh/research/ai-crawlers</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 71 (1.7%)</span><span>赞 47</span><span>转 5</span><span>阅 4.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="这个 GEO 小技巧，我真的爱了
 
 1、打开服务器或 CDN 的访问日志（最近 30 天）
 2、按 User-Agent 筛：GPTBot、OAI-SearchBot、ChatGPT-User、PerplexityBot、ClaudeBot、Claude-SearchBot
 3、分成三类：AI 搜索 / 训练 / 用户实时抓取
 4、按页面排个序，看它们最常读哪些
-5、丢给 Claude 问：哪些重要页面 AI 一次都没来过，为什么 …">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128682260287373800" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 14:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-20" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-20" lang="zh-CN">Google 已经明明白白告诉你，你在 AI 搜索里占多少份额了
+5、丢给 Claude 问：哪些重要页面 AI 一次都没来过，为什么
+
+我自己站跑了一遍（10-26 到 11-25，UTC）：
+
+· AI 爬虫 69,348 次，占全部爬虫的 27%
+· 62% 读的是提示词库页面
+· llms.txt 只被读了 32 次
+
+你以为 AI 在看你的首页
+其实它在看你没想到的地方
+
+完整日志👉 http://jasonzhu.ai/zh/research/ai-crawlers">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128682260287373800" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 14:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-20" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-20" lang="zh-CN">Google 已经明明白白告诉你，你在 AI 搜索里占多少份额了
 
 12 月 1 日 Search Console 更新，照着看👇
 
 1、打开 Insights 报告
 2、找到「Queries leading to your site」
 3、看新的 Generative AI features 卡片：语义相近的查询被归成组，分 top / 上升 / 下降
-4、看每组的 impression share：AI Overviews /…</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 19 (0.9%)</span><span>赞 21</span><span>转 2</span><span>阅 2.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="Google 已经明明白白告诉你，你在 AI 搜索里占多少份额了
+4、看每组的 impression share：AI Overviews / AI Mode 的回答里，有多少比例带了你的链接（5 档区间，查询组超过 100 次展示才显示）
+5、再去生成式 AI 效果报告，现在有点击和 CTR 了
+
+怎么用：
+· 份额 0–20% 的查询组，就是你该补内容的地方
+· 份额高、CTR 也高的页面，拆开看它做对了什么
+
+我自己站看了一眼，AI 的点击率是普通搜索的 2 倍多
+
+注意：查询组卡片是灰度上线，不是每个站都有
+
+第三方工具猜不到的数据，Google 自己给了
+https://developers.google.com/search/blog/2026/12/search-generative-ai-insights</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 19 (0.9%)</span><span>赞 21</span><span>转 2</span><span>阅 2.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="Google 已经明明白白告诉你，你在 AI 搜索里占多少份额了
 
 12 月 1 日 Search Console 更新，照着看👇
 
 1、打开 Insights 报告
 2、找到「Queries leading to your site」
 3、看新的 Generative AI features 卡片：语义相近的查询被归成组，分 top / 上升 / 下降
-4、看每组的 impression share：AI Overviews /…">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128497225269694705" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 11:10 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-21" lang="zh-CN">昨天发完 GEO 内容工厂那篇拿到 9600 浏览和 141 收藏，评论区和私信好多人问能不能把全套 Skills 直接打包带走
+4、看每组的 impression share：AI Overviews / AI Mode 的回答里，有多少比例带了你的链接（5 档区间，查询组超过 100 次展示才显示）
+5、再去生成式 AI 效果报告，现在有点击和 CTR 了
 
-干脆把我们跑出海站点沉淀下来的全部 11 套 GEO / SEO Agent Skills 整理成了一个 MIT 开源 GitHub 仓库，并在 顶栏开了专门的 GEO Skills 入口 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 93 (2.5%)</span><span>赞 45</span><span>转 6</span><span>阅 3.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="昨天发完 GEO 内容工厂那篇拿到 9600 浏览和 141 收藏，评论区和私信好多人问能不能把全套 Skills 直接打包带走
+怎么用：
+· 份额 0–20% 的查询组，就是你该补内容的地方
+· 份额高、CTR 也高的页面，拆开看它做对了什么
 
-干脆把我们跑出海站点沉淀下来的全部 11 套 GEO / SEO Agent Skills 整理成了一个 MIT 开源 GitHub 仓库，并在 顶栏开了专门的 GEO Skills 入口 …">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128446662389674064" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 06:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-22" lang="zh-CN">《英文SEO实战派》年终分享 深圳见
+我自己站看了一眼，AI 的点击率是普通搜索的 2 倍多
+
+注意：查询组卡片是灰度上线，不是每个站都有
+
+第三方工具猜不到的数据，Google 自己给了
+https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128497225269694705" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 11:10 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-21" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-21" lang="zh-CN">昨天发完 GEO 内容工厂那篇拿到 9600 浏览和 141 收藏，评论区和私信好多人问能不能把全套 Skills 直接打包带走
+
+干脆把我们跑出海站点沉淀下来的全部 11 套 GEO / SEO Agent Skills 整理成了一个 MIT 开源 GitHub 仓库，并在 http://jasonzhu.ai 顶栏开了专门的 GEO Skills 入口
+
+从实证到落地全覆盖：
+• 实体与收录：知识图谱实体缺口诊断、llms.txt 校验、AI 爬虫 robots.txt 审计、Schema @graph
+• 流量与归因：4 引擎 AEO 月榜、GA4 ChatGPT 流量追踪、GSC 品牌词光环归因
+• 内容与技术：GEO 内容工厂质检（含冻结锁和同质化检查）、技术 SEO 抓取预算、图片剪枝、Reddit GEO
+
+适配 Claude Code / Cursor / Codex，终端一行命令直接全装：
+npx skills add zhuyansen/geo-seo-skills
+
+你现在做 SEO 或 GEO 最卡壳的是哪个环节？仓库和在线中文指南放评论区👇</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 93 (2.5%)</span><span>赞 45</span><span>转 6</span><span>阅 3.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="昨天发完 GEO 内容工厂那篇拿到 9600 浏览和 141 收藏，评论区和私信好多人问能不能把全套 Skills 直接打包带走
+
+干脆把我们跑出海站点沉淀下来的全部 11 套 GEO / SEO Agent Skills 整理成了一个 MIT 开源 GitHub 仓库，并在 http://jasonzhu.ai 顶栏开了专门的 GEO Skills 入口
+
+从实证到落地全覆盖：
+• 实体与收录：知识图谱实体缺口诊断、llms.txt 校验、AI 爬虫 robots.txt 审计、Schema @graph
+• 流量与归因：4 引擎 AEO 月榜、GA4 ChatGPT 流量追踪、GSC 品牌词光环归因
+• 内容与技术：GEO 内容工厂质检（含冻结锁和同质化检查）、技术 SEO 抓取预算、图片剪枝、Reddit GEO
+
+适配 Claude Code / Cursor / Codex，终端一行命令直接全装：
+npx skills add zhuyansen/geo-seo-skills
+
+你现在做 SEO 或 GEO 最卡壳的是哪个环节？仓库和在线中文指南放评论区👇">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128446662389674064" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 06:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-22" lang="zh-CN">《英文SEO实战派》年终分享 深圳见
 
 欢迎来学习GEO😁</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 5</span><span>赞 28</span><span>阅 2.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="《英文SEO实战派》年终分享 深圳见
 
@@ -223,38 +653,276 @@ Google 10 月更新的生成式 AI 内容指南，直接划了三条硬红线：
 核心就三句，从传统蓝色链接、图片视频到 AI 体验全套同一套标准：
 · 用户第一：以对当前查询的实用性为准，不给任何特定网站开后门
 · 所有形态统一标准：不管经典排名、深度学习还是生成式 AI，都遵循同一套实用性准则
-· 别信“花钱投广告能提自然排名”：广告和自然搜索系统完全隔离 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 46 (1.3%)</span><span>赞 35</span><span>转 3</span><span>阅 3.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="市面上动不动就传「200 个 Google 排名因素表」，结果 Google 11 月专门新开了一个 /ranking 官方板块，把底牌摊开了。
+· 别信“花钱投广告能提自然排名”：广告和自然搜索系统完全隔离
+
+做 SEO / GEO 之前先把这篇总纲读完，能省掉 80% 瞎折腾：
+https://developers.google.com/search/docs/ranking/principles-for-ranking-results</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 46 (1.3%)</span><span>赞 35</span><span>转 3</span><span>阅 3.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="市面上动不动就传「200 个 Google 排名因素表」，结果 Google 11 月专门新开了一个 /ranking 官方板块，把底牌摊开了。
 
 核心就三句，从传统蓝色链接、图片视频到 AI 体验全套同一套标准：
 · 用户第一：以对当前查询的实用性为准，不给任何特定网站开后门
 · 所有形态统一标准：不管经典排名、深度学习还是生成式 AI，都遵循同一套实用性准则
-· 别信“花钱投广告能提自然排名”：广告和自然搜索系统完全隔离 …">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128048879514120672" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-02 · 07:26 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-27" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-27" lang="zh-CN">跑完 657 条 AI 回答、47 道无品牌题，拿到硬实证：
+· 别信“花钱投广告能提自然排名”：广告和自然搜索系统完全隔离
+
+做 SEO / GEO 之前先把这篇总纲读完，能省掉 80% 瞎折腾：
+https://developers.google.com/search/docs/ranking/principles-for-ranking-results">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128048879514120672" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-02 · 07:26 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-27" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-27" lang="zh-CN">跑完 657 条 AI 回答、47 道无品牌题，拿到硬实证：
 • 进 Google 前 20：ChatGPT 引用 56%
 • 没进前 20：0%（p=0.0002）
 
-把 Gemini 4 Neon + OpenSEO MCP 搭成 GEO 工厂：CSV 交接、冻结锁与跨页同质化质检，开源 SKILL.md 见评论区👇</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 96 (1.6%)</span><span>赞 46</span><span>转 10</span><span>阅 6.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="跑完 657 条 AI 回答、47 道无品牌题，拿到硬实证：
+把 Gemini 4 Neon + OpenSEO MCP 搭成 GEO 工厂：CSV 交接、冻结锁与跨页同质化质检，开源 SKILL.md 见评论区👇
+
+【X 文章】把 Gemini 4 Neon + OpenSEO MCP 改造成 GEO 内容工厂（657 条 ChatGPT 实测，p = 0.0002）
+
+最近 X 上几乎每周都会爆出一篇“AI SEO 自动化工厂”教程——给你 10 段 Prompt、吹一套无限发文的流水线，却拿不出一条真实统计证据证明它能拉起 AI 搜索引用。
+在把 Gemini 4 Neon 接到我们自研二开的 106 工具 OpenSEO MCP 之前，我们先拿 657 条真实 AI 回答、47 道完全不带品牌词的买家提问做了一次对照实验，只验证一个最核心的问题：
+Google 首页排名，到底能不能直接拉起 ChatGPT 引用？还是说 GEO 和 SEO 是两套玄学？
+实测结果非常硬：
+- 在 47 道无品牌提问里，目标子查询进入 Google 前 20 的题目，ChatGPT 引用率高达 56%；
+- 没进 Google 前 20 的题目，ChatGPT 引用率直接是 0%；
+- 精确置换检验（Permutation Test）：p = 0.0002。
+
+这一张图直接击碎了 90% 的 GEO 焦虑营销，也点明了真正的高杠杆动作：
+- 在 Google 子查询里隐身的页面，几乎不可能被 ChatGPT 凭空引用。 把一个已有页面从 Google 第 12 名推到第 4 名，往往是全网 ROI 最高的 GEO 动作。
+- 就算进了首页，实体（Entity）和知识图谱（KG）烂掉，依然会把 AI 引用拱手让给更小的对手。（下面给你看我们实测 Paddle、Commenda、Cognition 的真机数据。）
+- 如果没有“反自相残杀门禁”和“跨页同质化质检（Sameness Test）”，用 AI 批量发文只会直接撞上 Google 的 Scaled Content Abuse 惩罚，把 SEO 和 AI 引用一起清零。
+下面这套完整打法，吸收了 ChatSEO 联创 Nicholas Dulait（$40K MRR）那篇 7.3 万浏览爆文里最精华的 CSV 流水线架构，并用我们的 OpenSEO MCP（#16–#19） 把它升级成了带实体诊断、冻结页护栏与自动化同质化质检的 GEO 内容工厂——整套规范也已 MIT 开源成第 11 个 SKILL.md。
+## 一、底层架构：模型做流水线，MCP 做大脑，人做质检员
+跑长链路 AI 内容工程，最稳的分工是三权分立：
+- Gemini 4 Neon 是装配流水线： 100 万上下文，输入 $3/1M，缓存输入只要 $0.15/1M（直接打 0.5 折），专门优化了长程工具调用，不会跑到第 240 行就把第 1 行的规则忘干净。
+- OpenSEO MCP 是真值大脑： 严禁大模型靠“感觉”瞎猜搜索量、GSC 点击、实时 SERP、Google 知识图谱 ID 或冻结实验名单——每个工位必须直接调 MCP 拉真值。
+- 人类运营是总质检员： 你负责写好 brief.md 里的一手原创证据库、每 5 篇人眼精读 1 篇、并死守 60 天编辑冷却期。
+为什么只有“CSV 文件交接”，Prompt Caching 才真正省钱？
+很多人用 AI 写 SEO 越跑越贵、越写越水，根源在于每次开一个新对话从零聊起——缓存完全打不中，还每次都要重新解释业务。正确做法是把稳定上下文写死进 brief.md，每个工位只交付一张确定性的 CSV 表格给下一站：
+brief.md（原创证据 + 实体真值 + 冻结名单）
+→ 1a inventory.csv + 1b technical.csv（low 思考深度）
+→ 2a topics.csv + Entity KG 实体缺口审计（medium 思考深度）
+→ 2b plan.csv（严格一页一裁决 + 冻结锁）
+→ 3a Improve 改旧页（10 页/批，high 思考深度）
+→ 3b Create 建新页（5 页/批，high 思考深度）+ links.csv
+→ 4a 单页 7 项门禁 + 4b 跨页 Sameness Test
+→ 4c 人工 1/5 抽检 + 60 天冻结冷却
+思考深度分档（省钱又不降质）：
+- 工位 1a/1b（全站盘点与技术抓取）开 low；
+- 每周一 1 小时 GSC 巡检开 medium；
+- 只有工位 3a/3b（改写与新建正文）才开 high；
+- 任何超过 10 个 URL 的批量任务，跑前必须让 Agent 先报 Token 和 MCP 额度账单。
+## 二、纯 SEO 工厂看不见的盲区：真机实测 Paddle、Commenda、Cognition 实体缺口
+传统 SEO 工厂只看关键词和字数；但在 AI 搜索里，Google Knowledge Graph（知识图谱）实体消歧决定了 ChatGPT、Perplexity、Gemini 是把你放进正确的行业货架，还是把你当成同名银行。
+我们用 OpenSEO MCP #17 工具（check_entity_association_gaps） 实测了一批正在高薪招聘 AEO/GEO Lead 的海外 SaaS，挑 3 个最刺眼的真实诊断：
+- Paddle（paddle.com）： Google KG 完备度仅 29/100、首页 0 个 JSON-LD 节点、/llms.txt 返回 404。在我们持续追踪的出海支付 / MoR 月榜（jasonzhu.ai/en/geo/payments-mor）里，行业老大哥 Paddle 只拿到 33 次 AI 引用，直接输给更小的 Creem（49） 和 Dodo Payments（45）。
+- Commenda（commenda.io）： Google KG 把这家 B2B 财税合规 SaaS 误识别成了 “Commenda Capital, LLC · Bank”——典型同名实体污染，AI 检索底层被“银行/资本”先验拉偏。
+- Cognition（cognition.ai）： Google KG 得分 29/100，与通用词典及同名代理机构严重碰撞，缺少严格的 Organization @id + 双向 sameAs + 垂直行业共引锚点。
+所以我们的流水线在工位 2 就强制把 Entity KG 实体缺口 和 AI Fan-out 子查询缺口 合并进选词和改页计划里——每改一页，既冲 Google 首页，又顺手给知识图谱补锚点。
+## 三、工位 0：brief.md 里的第 2 个问题，决定你是造资产还是造垃圾
+动手前，在项目根目录建一份 1 页纸的 brief.md，只写 5 段：
+- ICP 与触发痛点： 谁掏钱、搜索前 10 分钟刚踩了什么坑、什么废话会让他秒关网页。
+- 一手原创证据清单（生死线）： 列出你手里 Google 前 3 名全都没有的硬证据——实测费率表、真实爬虫日志、报错截图、可复现数据集、统计检验结果。如果这一条是空的，立刻停手——没原创证据的 AI 流水线只会更高效地量产垃圾。
+- 实体与作者真值： 唯一的 Person @id、Organization @id、消歧全名、已验证外部主页。
+- 冻结页与 60 天冷却清单： 正在跑对照实验、或过去 60 天内刚改过的 URL。
+- 禁用废话黑名单： 团队明令禁止的 AI 腔调和空洞形容词。
+## 四、工位 1 &amp; 工位 2：用 OpenSEO #19 一键生成零自相残杀的 plan.csv
+绝大多数 AI SEO 流程都会死在工位 2：你问大模型“下一步该干嘛”，它默认给你吐出“新建 20 篇博客”——结果新页面和老页面抢同一个词，权重越拆越碎。
+为此，我们直接在 OpenSEO MCP 里写好了 #19 工具 generate_action_plan_csv，把整套裁决规则写成了 100% 确定性代码：
+- 每条 URL 严格只发 1 张标签： FROZEN_HOLD / IMPROVE / MERGE / CUT / KEEP / CREATE。
+- 硬锁定冻结页与 60 天冷却： 自动合并项目里的 manage_geo_frozen_pages（#12/#16）锁与 60 天编辑冷却期，直接标 FROZEN_HOLD，绝不误改正在观察期的实验页。
+- 自动抓自相残杀聚类： 同 contentHash、同 topQuery、同标题核心词干的多个页面，只留最强规范页，其余自动标 MERGE 并给出 merge_target。
+- 新建前强拦截： 任何想进 CREATE 队列的新选题，先和存量 URL、标题、GSC 词做重合度校验——已有承接页就直接 拦截 CREATE，导回旧页做 IMPROVE。
+- 强制先改后建： 自动把 IMPROVE（10 页/批） 全部排在 CREATE（5 页/批） 之前，并把 Google 第 5–20 名“临门一脚页” 置顶（直接吃 56% vs 0% 的 ChatGPT 引用红利）。
+直接可复制的工位 2 Prompt：
+使用 OpenSEO MCP（thinking=medium）：
+1. 调用 check_entity_association_gaps (#17) 排查项目的 KG 锚点实体与同名缺口；
+2. 调用 get_ai_fanout_actions (#11) 拉出我们没进 Google 首页的 AI 子查询；
+3. 调用 generate_action_plan_csv (#19)，开启 includeAuditPages=true、cooldownDays=60、improveBatchSize=10、createBatchSize=5，传入带 brief.md 原创证据的候选 plannedTopics；
+4. 把返回的 CSV 原样保存为 plan.csv，并汇报：保护了多少个 FROZEN_HOLD 冻结页、哪几组重复页需要 MERGE、哪几个候选 CREATE 被自动拦截（改为优化旧页）。
+## 五、工位 3 &amp; 工位 4：单页 7 项门禁 + 跨页「同质化质检（Sameness Test）」
+拿到 plan.csv 后，切到 high 思考深度，严格先跑完 IMPROVE-B1（10 页），再碰 CREATE-B1（5 页），每页顺手往 links.csv 补 3–5 条描述性内链并认领至少 1 个孤岛页。任何没查证的数字一律标 [CHECK]，严禁编造。
+上线前必须过两道硬质检：
+工位 4a：单页 7 项门禁（上线后对线上 URL 再复检一次）
+- 至少包含 1 条 Google 前 3 名没有的一手原创证据；
+- 全文 0 个残留 [CHECK] / [TODO] 占位符；
+- 全页严格 1 个 H1 标题；
+- 唯一 Title 控制在 60 字符以内；
+- 至少 2 条上下文站内入链（零孤岛）；
+- 合法 Schema.org JSON-LD（@graph 指向规范 @id）；
+- 发布当天线上返回 HTTP 200、进入 /sitemap.xml 并推送 IndexNow。
+工位 4b：跨页 Sameness Test（专门抓单页质检漏掉的“套模板”）
+这是整套流水线最值钱的一道防火墙：30 篇文章可以每一篇都 100% 通过上面 7 项单页检查，合在一起看却只是“把牙医换成水管工”的填空模板。 Google 的 Scaled Content Abuse 判定看的正是跨页同质化。
+我们把这道质检做成了 OpenSEO MCP #19b 工具：check_content_sameness——
+- 自动剥离导航栏与页脚，只抽 main / article 主体正文；
+- 把专有名词、URL 行业词、数字全部掩码后计算 模板骨架 3-gram 相似度，叠加 4-gram Shingle Jaccard 与 H2/H3 大纲相似度；
+- 同时统计每 500 字的原创证据密度与残留 [CHECK]；
+- 一旦命中 FAIL_TEMPLATE_RISK（综合相似度 ≥ 0.72），立刻停发，并直接给出该合并到哪个核心汇总页。
+我们在自己的两个线上站真机实测了一遍：
+- jasonzhu.ai 抽检 5 个 /en/skills/* 页面 → PASS（最高两两相似度 0.38，0 告警）；
+- agentskillshub.top 200 页盘点 + 跨页抽检 → PASS（最高相似度 0.018）。
+工位 4c：人眼抽检 1/5 + 60 天冻结期
+每 5 篇草稿你必须亲自通读 1 篇——连你自己都不想收藏的稿子，立刻回头修 Prompt。上线后把核心测试页写进 manage_geo_frozen_pages，60 天内绝不手痒反复微调，避免打断 Google 和 ChatGPT 的评估窗口。
+## 六、常态化节奏：周一 1 小时 + 周五 5 行简报
+- 每周一 1 小时（medium 思考深度）只查 GSC 4 件事： ① 第 5–15 名离首页一步之遥的页；② 高曝光低 CTR 前 5 个改 Title；③ 近 28 天点击下滑页；④ 曝光落错 URL 的词进下周 plan.csv。
+- 每周五 5 分钟： 直接调 OpenSEO MCP generate_geo_weekly_brief（#16），把 GA4 AI 转化（#13）、GSC 原生品牌词归因（#18a）、多引擎 AI 面板（#10/#15）汇总成一份零黑话的 5 行周报 和 SCALE / HOLD / ITERATE / KILL 决策表。
+## 七、诚实声明：我可能哪里判断错了，以及还没验证的部分
+如果一篇 SEO/GEO 长文不写边界和局限，可以直接划走。我们自己目前有 3 个明确边界：
+- p = 0.0002 的样本范围： 这组 56% vs 0% 来自我们面板里 3 个垂直领域的 47 道无品牌提问（657 条回答），不是一万个域名的全网普查。方向性机制（ChatGPT 联网检索强依赖搜索引擎头部结果）极其扎实，但具体引用比例会随行业竞争度波动。
+- jasonzhu.ai 的 32 个对照实验页仍在冻结期： 我们的 15 个 fan-out 缺口实验页全部锁在 frozen-pages 护栏里直到 2027-01-01，在解冻拿到因果数据前，我们绝不提前开香槟。
+- 内容工厂造不出品牌信任： 如果是一个零站外共引、零 Reddit/GitHub/媒体提及、也没有任何一手产品数据的全新域名，这套 CSV 流水线只能保证你不踩惩罚红线，不能替代你去做出值得别人引用的真研究和真产品。
+## 八、整套流水线已 MIT 开源（一行命令装进 Claude Code / Cursor）
+我们已经把这篇长文里的 brief.md 模板、plan.csv 裁决规则、单页 7 项门禁、跨页 Sameness Test 以及 OpenSEO #19 调用链，完整打包成了第 11 个开源 SKILL.md，支持 Claude Code、Cursor、Codex 一行安装：
+mkdir -p .claude/skills/seo-content-factory-audit &amp;&amp; curl -fsSL https://jasonzhu.ai/skills/seo-content-factory-audit/skill.md -o .claude/skills/seo-content-factory-audit/SKILL.md
+- 本篇配套 SKILL.md 落地页： jasonzhu.ai/zh/skills/seo-content-factory-audit
+- 全部 11 套开源 GEO/SEO Skills 库： jasonzhu.ai/zh/skills
+- 免费跑一次 26 项 AI 可读性与实体扫描： jasonzhu.ai/zh/go-global/ai-readiness
+- 查看出海支付 / MoR 多引擎 AI 推荐月榜： jasonzhu.ai/zh/geo/payments-mor
+如果你的出海 SaaS 或 AI 工具团队正在做 GEO、Google 知识图谱实体消歧或 AI 搜索获客，欢迎直接评论或发域名到 [邮箱已隐藏]，我用 OpenSEO MCP #17 + #19 给你跑一份 免费的 1 页实体与 AI 搜索缺口诊断书。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 96 (1.6%)</span><span>赞 46</span><span>转 10</span><span>阅 6.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="跑完 657 条 AI 回答、47 道无品牌题，拿到硬实证：
 • 进 Google 前 20：ChatGPT 引用 56%
 • 没进前 20：0%（p=0.0002）
 
-把 Gemini 4 Neon + OpenSEO MCP 搭成 GEO 工厂：CSV 交接、冻结锁与跨页同质化质检，开源 SKILL.md 见评论区👇">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128028109480096134" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 17:14 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-28" lang="en">I open-sourced 4 production GEO &amp; technical SEO SKILL.md playbooks for Claude Code, Cursor, and Codex (MIT):
+把 Gemini 4 Neon + OpenSEO MCP 搭成 GEO 工厂：CSV 交接、冻结锁与跨页同质化质检，开源 SKILL.md 见评论区👇
 
-1. geo-entity-gap-audit — Knowledge Graph &amp; @id / sameAs hygiene + name-collision disambiguation
-2. …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 12 (1.5%)</span><span>赞 9</span><span>转 1</span><span>阅 803</span></div><div class="actions"><button type="button" class="btn" data-copy="I open-sourced 4 production GEO &amp; technical SEO SKILL.md playbooks for Claude Code, Cursor, and Codex (MIT):
+【X 文章】把 Gemini 4 Neon + OpenSEO MCP 改造成 GEO 内容工厂（657 条 ChatGPT 实测，p = 0.0002）
 
-1. geo-entity-gap-audit — Knowledge Graph &amp; @id / sameAs hygiene + name-collision disambiguation
-2. …">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2127813527343903028" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 16:14 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-29" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-29" lang="zh-CN">&quot;出海创始人台上都讲同一句话：「我们不看对手，只听用户。」
+最近 X 上几乎每周都会爆出一篇“AI SEO 自动化工厂”教程——给你 10 段 Prompt、吹一套无限发文的流水线，却拿不出一条真实统计证据证明它能拉起 AI 搜索引用。
+在把 Gemini 4 Neon 接到我们自研二开的 106 工具 OpenSEO MCP 之前，我们先拿 657 条真实 AI 回答、47 道完全不带品牌词的买家提问做了一次对照实验，只验证一个最核心的问题：
+Google 首页排名，到底能不能直接拉起 ChatGPT 引用？还是说 GEO 和 SEO 是两套玄学？
+实测结果非常硬：
+- 在 47 道无品牌提问里，目标子查询进入 Google 前 20 的题目，ChatGPT 引用率高达 56%；
+- 没进 Google 前 20 的题目，ChatGPT 引用率直接是 0%；
+- 精确置换检验（Permutation Test）：p = 0.0002。
+
+这一张图直接击碎了 90% 的 GEO 焦虑营销，也点明了真正的高杠杆动作：
+- 在 Google 子查询里隐身的页面，几乎不可能被 ChatGPT 凭空引用。 把一个已有页面从 Google 第 12 名推到第 4 名，往往是全网 ROI 最高的 GEO 动作。
+- 就算进了首页，实体（Entity）和知识图谱（KG）烂掉，依然会把 AI 引用拱手让给更小的对手。（下面给你看我们实测 Paddle、Commenda、Cognition 的真机数据。）
+- 如果没有“反自相残杀门禁”和“跨页同质化质检（Sameness Test）”，用 AI 批量发文只会直接撞上 Google 的 Scaled Content Abuse 惩罚，把 SEO 和 AI 引用一起清零。
+下面这套完整打法，吸收了 ChatSEO 联创 Nicholas Dulait（$40K MRR）那篇 7.3 万浏览爆文里最精华的 CSV 流水线架构，并用我们的 OpenSEO MCP（#16–#19） 把它升级成了带实体诊断、冻结页护栏与自动化同质化质检的 GEO 内容工厂——整套规范也已 MIT 开源成第 11 个 SKILL.md。
+## 一、底层架构：模型做流水线，MCP 做大脑，人做质检员
+跑长链路 AI 内容工程，最稳的分工是三权分立：
+- Gemini 4 Neon 是装配流水线： 100 万上下文，输入 $3/1M，缓存输入只要 $0.15/1M（直接打 0.5 折），专门优化了长程工具调用，不会跑到第 240 行就把第 1 行的规则忘干净。
+- OpenSEO MCP 是真值大脑： 严禁大模型靠“感觉”瞎猜搜索量、GSC 点击、实时 SERP、Google 知识图谱 ID 或冻结实验名单——每个工位必须直接调 MCP 拉真值。
+- 人类运营是总质检员： 你负责写好 brief.md 里的一手原创证据库、每 5 篇人眼精读 1 篇、并死守 60 天编辑冷却期。
+为什么只有“CSV 文件交接”，Prompt Caching 才真正省钱？
+很多人用 AI 写 SEO 越跑越贵、越写越水，根源在于每次开一个新对话从零聊起——缓存完全打不中，还每次都要重新解释业务。正确做法是把稳定上下文写死进 brief.md，每个工位只交付一张确定性的 CSV 表格给下一站：
+brief.md（原创证据 + 实体真值 + 冻结名单）
+→ 1a inventory.csv + 1b technical.csv（low 思考深度）
+→ 2a topics.csv + Entity KG 实体缺口审计（medium 思考深度）
+→ 2b plan.csv（严格一页一裁决 + 冻结锁）
+→ 3a Improve 改旧页（10 页/批，high 思考深度）
+→ 3b Create 建新页（5 页/批，high 思考深度）+ links.csv
+→ 4a 单页 7 项门禁 + 4b 跨页 Sameness Test
+→ 4c 人工 1/5 抽检 + 60 天冻结冷却
+思考深度分档（省钱又不降质）：
+- 工位 1a/1b（全站盘点与技术抓取）开 low；
+- 每周一 1 小时 GSC 巡检开 medium；
+- 只有工位 3a/3b（改写与新建正文）才开 high；
+- 任何超过 10 个 URL 的批量任务，跑前必须让 Agent 先报 Token 和 MCP 额度账单。
+## 二、纯 SEO 工厂看不见的盲区：真机实测 Paddle、Commenda、Cognition 实体缺口
+传统 SEO 工厂只看关键词和字数；但在 AI 搜索里，Google Knowledge Graph（知识图谱）实体消歧决定了 ChatGPT、Perplexity、Gemini 是把你放进正确的行业货架，还是把你当成同名银行。
+我们用 OpenSEO MCP #17 工具（check_entity_association_gaps） 实测了一批正在高薪招聘 AEO/GEO Lead 的海外 SaaS，挑 3 个最刺眼的真实诊断：
+- Paddle（paddle.com）： Google KG 完备度仅 29/100、首页 0 个 JSON-LD 节点、/llms.txt 返回 404。在我们持续追踪的出海支付 / MoR 月榜（jasonzhu.ai/en/geo/payments-mor）里，行业老大哥 Paddle 只拿到 33 次 AI 引用，直接输给更小的 Creem（49） 和 Dodo Payments（45）。
+- Commenda（commenda.io）： Google KG 把这家 B2B 财税合规 SaaS 误识别成了 “Commenda Capital, LLC · Bank”——典型同名实体污染，AI 检索底层被“银行/资本”先验拉偏。
+- Cognition（cognition.ai）： Google KG 得分 29/100，与通用词典及同名代理机构严重碰撞，缺少严格的 Organization @id + 双向 sameAs + 垂直行业共引锚点。
+所以我们的流水线在工位 2 就强制把 Entity KG 实体缺口 和 AI Fan-out 子查询缺口 合并进选词和改页计划里——每改一页，既冲 Google 首页，又顺手给知识图谱补锚点。
+## 三、工位 0：brief.md 里的第 2 个问题，决定你是造资产还是造垃圾
+动手前，在项目根目录建一份 1 页纸的 brief.md，只写 5 段：
+- ICP 与触发痛点： 谁掏钱、搜索前 10 分钟刚踩了什么坑、什么废话会让他秒关网页。
+- 一手原创证据清单（生死线）： 列出你手里 Google 前 3 名全都没有的硬证据——实测费率表、真实爬虫日志、报错截图、可复现数据集、统计检验结果。如果这一条是空的，立刻停手——没原创证据的 AI 流水线只会更高效地量产垃圾。
+- 实体与作者真值： 唯一的 Person @id、Organization @id、消歧全名、已验证外部主页。
+- 冻结页与 60 天冷却清单： 正在跑对照实验、或过去 60 天内刚改过的 URL。
+- 禁用废话黑名单： 团队明令禁止的 AI 腔调和空洞形容词。
+## 四、工位 1 &amp; 工位 2：用 OpenSEO #19 一键生成零自相残杀的 plan.csv
+绝大多数 AI SEO 流程都会死在工位 2：你问大模型“下一步该干嘛”，它默认给你吐出“新建 20 篇博客”——结果新页面和老页面抢同一个词，权重越拆越碎。
+为此，我们直接在 OpenSEO MCP 里写好了 #19 工具 generate_action_plan_csv，把整套裁决规则写成了 100% 确定性代码：
+- 每条 URL 严格只发 1 张标签： FROZEN_HOLD / IMPROVE / MERGE / CUT / KEEP / CREATE。
+- 硬锁定冻结页与 60 天冷却： 自动合并项目里的 manage_geo_frozen_pages（#12/#16）锁与 60 天编辑冷却期，直接标 FROZEN_HOLD，绝不误改正在观察期的实验页。
+- 自动抓自相残杀聚类： 同 contentHash、同 topQuery、同标题核心词干的多个页面，只留最强规范页，其余自动标 MERGE 并给出 merge_target。
+- 新建前强拦截： 任何想进 CREATE 队列的新选题，先和存量 URL、标题、GSC 词做重合度校验——已有承接页就直接 拦截 CREATE，导回旧页做 IMPROVE。
+- 强制先改后建： 自动把 IMPROVE（10 页/批） 全部排在 CREATE（5 页/批） 之前，并把 Google 第 5–20 名“临门一脚页” 置顶（直接吃 56% vs 0% 的 ChatGPT 引用红利）。
+直接可复制的工位 2 Prompt：
+使用 OpenSEO MCP（thinking=medium）：
+1. 调用 check_entity_association_gaps (#17) 排查项目的 KG 锚点实体与同名缺口；
+2. 调用 get_ai_fanout_actions (#11) 拉出我们没进 Google 首页的 AI 子查询；
+3. 调用 generate_action_plan_csv (#19)，开启 includeAuditPages=true、cooldownDays=60、improveBatchSize=10、createBatchSize=5，传入带 brief.md 原创证据的候选 plannedTopics；
+4. 把返回的 CSV 原样保存为 plan.csv，并汇报：保护了多少个 FROZEN_HOLD 冻结页、哪几组重复页需要 MERGE、哪几个候选 CREATE 被自动拦截（改为优化旧页）。
+## 五、工位 3 &amp; 工位 4：单页 7 项门禁 + 跨页「同质化质检（Sameness Test）」
+拿到 plan.csv 后，切到 high 思考深度，严格先跑完 IMPROVE-B1（10 页），再碰 CREATE-B1（5 页），每页顺手往 links.csv 补 3–5 条描述性内链并认领至少 1 个孤岛页。任何没查证的数字一律标 [CHECK]，严禁编造。
+上线前必须过两道硬质检：
+工位 4a：单页 7 项门禁（上线后对线上 URL 再复检一次）
+- 至少包含 1 条 Google 前 3 名没有的一手原创证据；
+- 全文 0 个残留 [CHECK] / [TODO] 占位符；
+- 全页严格 1 个 H1 标题；
+- 唯一 Title 控制在 60 字符以内；
+- 至少 2 条上下文站内入链（零孤岛）；
+- 合法 Schema.org JSON-LD（@graph 指向规范 @id）；
+- 发布当天线上返回 HTTP 200、进入 /sitemap.xml 并推送 IndexNow。
+工位 4b：跨页 Sameness Test（专门抓单页质检漏掉的“套模板”）
+这是整套流水线最值钱的一道防火墙：30 篇文章可以每一篇都 100% 通过上面 7 项单页检查，合在一起看却只是“把牙医换成水管工”的填空模板。 Google 的 Scaled Content Abuse 判定看的正是跨页同质化。
+我们把这道质检做成了 OpenSEO MCP #19b 工具：check_content_sameness——
+- 自动剥离导航栏与页脚，只抽 main / article 主体正文；
+- 把专有名词、URL 行业词、数字全部掩码后计算 模板骨架 3-gram 相似度，叠加 4-gram Shingle Jaccard 与 H2/H3 大纲相似度；
+- 同时统计每 500 字的原创证据密度与残留 [CHECK]；
+- 一旦命中 FAIL_TEMPLATE_RISK（综合相似度 ≥ 0.72），立刻停发，并直接给出该合并到哪个核心汇总页。
+我们在自己的两个线上站真机实测了一遍：
+- jasonzhu.ai 抽检 5 个 /en/skills/* 页面 → PASS（最高两两相似度 0.38，0 告警）；
+- agentskillshub.top 200 页盘点 + 跨页抽检 → PASS（最高相似度 0.018）。
+工位 4c：人眼抽检 1/5 + 60 天冻结期
+每 5 篇草稿你必须亲自通读 1 篇——连你自己都不想收藏的稿子，立刻回头修 Prompt。上线后把核心测试页写进 manage_geo_frozen_pages，60 天内绝不手痒反复微调，避免打断 Google 和 ChatGPT 的评估窗口。
+## 六、常态化节奏：周一 1 小时 + 周五 5 行简报
+- 每周一 1 小时（medium 思考深度）只查 GSC 4 件事： ① 第 5–15 名离首页一步之遥的页；② 高曝光低 CTR 前 5 个改 Title；③ 近 28 天点击下滑页；④ 曝光落错 URL 的词进下周 plan.csv。
+- 每周五 5 分钟： 直接调 OpenSEO MCP generate_geo_weekly_brief（#16），把 GA4 AI 转化（#13）、GSC 原生品牌词归因（#18a）、多引擎 AI 面板（#10/#15）汇总成一份零黑话的 5 行周报 和 SCALE / HOLD / ITERATE / KILL 决策表。
+## 七、诚实声明：我可能哪里判断错了，以及还没验证的部分
+如果一篇 SEO/GEO 长文不写边界和局限，可以直接划走。我们自己目前有 3 个明确边界：
+- p = 0.0002 的样本范围： 这组 56% vs 0% 来自我们面板里 3 个垂直领域的 47 道无品牌提问（657 条回答），不是一万个域名的全网普查。方向性机制（ChatGPT 联网检索强依赖搜索引擎头部结果）极其扎实，但具体引用比例会随行业竞争度波动。
+- jasonzhu.ai 的 32 个对照实验页仍在冻结期： 我们的 15 个 fan-out 缺口实验页全部锁在 frozen-pages 护栏里直到 2027-01-01，在解冻拿到因果数据前，我们绝不提前开香槟。
+- 内容工厂造不出品牌信任： 如果是一个零站外共引、零 Reddit/GitHub/媒体提及、也没有任何一手产品数据的全新域名，这套 CSV 流水线只能保证你不踩惩罚红线，不能替代你去做出值得别人引用的真研究和真产品。
+## 八、整套流水线已 MIT 开源（一行命令装进 Claude Code / Cursor）
+我们已经把这篇长文里的 brief.md 模板、plan.csv 裁决规则、单页 7 项门禁、跨页 Sameness Test 以及 OpenSEO #19 调用链，完整打包成了第 11 个开源 SKILL.md，支持 Claude Code、Cursor、Codex 一行安装：
+mkdir -p .claude/skills/seo-content-factory-audit &amp;&amp; curl -fsSL https://jasonzhu.ai/skills/seo-content-factory-audit/skill.md -o .claude/skills/seo-content-factory-audit/SKILL.md
+- 本篇配套 SKILL.md 落地页： jasonzhu.ai/zh/skills/seo-content-factory-audit
+- 全部 11 套开源 GEO/SEO Skills 库： jasonzhu.ai/zh/skills
+- 免费跑一次 26 项 AI 可读性与实体扫描： jasonzhu.ai/zh/go-global/ai-readiness
+- 查看出海支付 / MoR 多引擎 AI 推荐月榜： jasonzhu.ai/zh/geo/payments-mor
+如果你的出海 SaaS 或 AI 工具团队正在做 GEO、Google 知识图谱实体消歧或 AI 搜索获客，欢迎直接评论或发域名到 [邮箱已隐藏]，我用 OpenSEO MCP #17 + #19 给你跑一份 免费的 1 页实体与 AI 搜索缺口诊断书。">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2128028109480096134" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 17:14 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-28" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-28" lang="en">I open-sourced 4 production GEO &amp; technical SEO SKILL.md playbooks for Claude Code, Cursor, and Codex (MIT):
+
+1. geo-entity-gap-audit — Knowledge Graph &amp; http://Schema.org @id / sameAs hygiene + name-collision disambiguation
+2. aeo-answer-index — reproducible 20-prompt, 4-engine AI Answer Index + CC BY 4.0 Dataset JSON-LD
+3. gsc-genai-branded-halo — GSC native brandedClassification + GA4 ChatGPT/Perplexity referral regex
+4. seo-image-chisel — zero stock-slop image spec (&lt;=220KB WebP, deterministic SVGs) + RAG content chisel
+
+One curl command to install any of them into .claude/skills, plus raw /skill.md endpoints.
+
+Links &amp; 1-liner below ↓</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 12 (1.5%)</span><span>赞 9</span><span>转 1</span><span>阅 803</span></div><div class="actions"><button type="button" class="btn" data-copy="I open-sourced 4 production GEO &amp; technical SEO SKILL.md playbooks for Claude Code, Cursor, and Codex (MIT):
+
+1. geo-entity-gap-audit — Knowledge Graph &amp; http://Schema.org @id / sameAs hygiene + name-collision disambiguation
+2. aeo-answer-index — reproducible 20-prompt, 4-engine AI Answer Index + CC BY 4.0 Dataset JSON-LD
+3. gsc-genai-branded-halo — GSC native brandedClassification + GA4 ChatGPT/Perplexity referral regex
+4. seo-image-chisel — zero stock-slop image spec (&lt;=220KB WebP, deterministic SVGs) + RAG content chisel
+
+One curl command to install any of them into .claude/skills, plus raw /skill.md endpoints.
+
+Links &amp; 1-liner below ↓">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2127813527343903028" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 16:14 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-29" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-29" lang="zh-CN">&quot;出海创始人台上都讲同一句话：「我们不看对手，只听用户。」
 
 台下打开他们的 Notion：每个美国对手一个 tab，广告库截图、定价页改动记录、一星差评逐条翻译。
 
 调研是真的在做，尴尬的是全靠手工。四个平台，查半天，一周后就过期。
 
-@Glasserai 把这件事变成了问 agent 四个问题：广告、关键词、评价、ChatGPT 在推荐谁。一份报告，带来源链接。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 12</span><span>赞 16</span><span>阅 6.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="&quot;出海创始人台上都讲同一句话：「我们不看对手，只听用户。」
+@Glasserai 把这件事变成了问 agent 四个问题：广告、关键词、评价、ChatGPT 在推荐谁。一份报告，带来源链接。
+
+Gamma 在 Meta 上挂着约 100 条广告，只有 2 条跑过了 60 天。它花钱试出来的答案，我花 $0.33 就读完了
+
+1️⃣ 广告在投列表
+2️⃣ 关键词
+3️⃣ 评价
+4️⃣ 40 个 AI 回答里 Gamma 被提到 39 次，29 次排第一</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 12</span><span>赞 16</span><span>阅 6.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="&quot;出海创始人台上都讲同一句话：「我们不看对手，只听用户。」
 
 台下打开他们的 Notion：每个美国对手一个 tab，广告库截图、定价页改动记录、一星差评逐条翻译。
 
 调研是真的在做，尴尬的是全靠手工。四个平台，查半天，一周后就过期。
 
-@Glasserai 把这件事变成了问 agent 四个问题：广告、关键词、评价、ChatGPT 在推荐谁。一份报告，带来源链接。 …">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2127798531763449913" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 15:23 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-30" lang="zh-CN">生成式AI，上了点击率
+@Glasserai 把这件事变成了问 agent 四个问题：广告、关键词、评价、ChatGPT 在推荐谁。一份报告，带来源链接。
+
+Gamma 在 Meta 上挂着约 100 条广告，只有 2 条跑过了 60 天。它花钱试出来的答案，我花 $0.33 就读完了
+
+1️⃣ 广告在投列表
+2️⃣ 关键词
+3️⃣ 评价
+4️⃣ 40 个 AI 回答里 Gamma 被提到 39 次，29 次排第一">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2127798531763449913" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 15:23 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-30" lang="zh-CN">生成式AI，上了点击率
 
 这点击率是普通搜索的2倍多啊。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 24 (0.9%)</span><span>赞 22</span><span>阅 2.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="生成式AI，上了点击率
 
@@ -306,11 +974,23 @@ llms.txt，AI 爬虫只来了 32 次
 
 只要读者点一下把你的网站加入偏好信源：
 · 你的文章在 Top Stories 会带「preferred」徽章优先出现
-· 连 AI Mode 和 AI Overviews 里，也会给选过你的用户高亮展示 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 122 (1.4%)</span><span>赞 74</span><span>转 12</span><span>阅 8.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="很多站长还不知道，Google 悄悄开放了一个官方增长按钮：Preferred Sources（偏好信源）。
+· 连 AI Mode 和 AI Overviews 里，也会给选过你的用户高亮展示
+
+两个容易踩的门槛：
+· 只支持根域名或子域名（http://example.com），/blog 这种子目录不行
+ · Search Console 里必须开启生成式 AI 功能纳入
+
+官方已经给了现成的 JS 按钮代码，直接嵌到网站就行： https://developers.google.com/search/docs/appearance/preferred-sources</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 122 (1.4%)</span><span>赞 74</span><span>转 12</span><span>阅 8.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="很多站长还不知道，Google 悄悄开放了一个官方增长按钮：Preferred Sources（偏好信源）。
 
 只要读者点一下把你的网站加入偏好信源：
 · 你的文章在 Top Stories 会带「preferred」徽章优先出现
-· 连 AI Mode 和 AI Overviews 里，也会给选过你的用户高亮展示 …">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2127650983186756072" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 16:33 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-34" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-34" lang="zh-CN">最近很多站长 被惩罚了
+· 连 AI Mode 和 AI Overviews 里，也会给选过你的用户高亮展示
+
+两个容易踩的门槛：
+· 只支持根域名或子域名（http://example.com），/blog 这种子目录不行
+ · Search Console 里必须开启生成式 AI 功能纳入
+
+官方已经给了现成的 JS 按钮代码，直接嵌到网站就行： https://developers.google.com/search/docs/appearance/preferred-sources">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2127650983186756072" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 16:33 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-34" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-34" lang="zh-CN">最近很多站长 被惩罚了
 
 几乎归零
 
@@ -333,7 +1013,16 @@ llms.txt，AI 爬虫只来了 32 次
 ┃ ┗ 实测：知识图谱打法，实体识别两天跑通
 ┃
 ┣ 📂 L3 检索 / fan-out
-┃ ┣ AI…</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 14 (0.6%)</span><span>赞 7</span><span>转 2</span><span>阅 2.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="📂 GEO 被 AI 推荐的 4 层，我的学习地图：
+┃ ┣ AI 会把一个问题拆成多条更长的搜索词
+┃ ┗ 实测：ChatGPT 替用户写的搜索词中位数 11 个词；用中文问，99.6% 发出去的是英文搜索词
+┃
+┗ 📂 L4 重排 / 生成
+ ┣ 哪一段内容被选进答案
+ ┗ 实测：40 个问题里，Perplexity 首推 9 → 15
+
+每周一个闭环实验，一层一层补
+
+你现在卡在哪一层👀</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 14 (0.6%)</span><span>赞 7</span><span>转 2</span><span>阅 2.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="📂 GEO 被 AI 推荐的 4 层，我的学习地图：
 
 ┣ 📂 L1 抓取 / 索引
 ┃ ┣ AI 爬虫进不进得来，读不读得到原始 HTML
@@ -344,7 +1033,16 @@ llms.txt，AI 爬虫只来了 32 次
 ┃ ┗ 实测：知识图谱打法，实体识别两天跑通
 ┃
 ┣ 📂 L3 检索 / fan-out
-┃ ┣ AI…">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2127404466739826725" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 12:40 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-37" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-37" lang="zh-CN">给独立开发们 问候了下Creem
+┃ ┣ AI 会把一个问题拆成多条更长的搜索词
+┃ ┗ 实测：ChatGPT 替用户写的搜索词中位数 11 个词；用中文问，99.6% 发出去的是英文搜索词
+┃
+┗ 📂 L4 重排 / 生成
+ ┣ 哪一段内容被选进答案
+ ┗ 实测：40 个问题里，Perplexity 首推 9 → 15
+
+每周一个闭环实验，一层一层补
+
+你现在卡在哪一层👀">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2127404466739826725" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 12:40 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-37" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-37" lang="zh-CN">给独立开发们 问候了下Creem
 
 是否忘记了初心
 
@@ -360,11 +1058,73 @@ llms.txt，AI 爬虫只来了 32 次
 
 大家逐渐都开始关注agent安全
 
-最近看到扫地僧 @MopMonkAI 的安全专精模型 MopMonk-DS-1.0-Preview ，刚正式登上 UC Berkeley ExploitGym Model-focused 官方总榜全球第 7（211 题） …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 22</span><span>赞 35</span><span>转 5</span><span>阅 14.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="最近Deepseek harness、T3等数据问题频发，还有之前agent漏洞等问题
+最近看到扫地僧 @MopMonkAI 的安全专精模型 MopMonk-DS-1.0-Preview ，刚正式登上 UC Berkeley ExploitGym Model-focused 官方总榜全球第 7（211 题）
+
+我看了一眼最新榜单格局：
+- 前 6 清一色是 OpenAI 和 Anthropic（GPT-6 Astra / GPT-6.1 Sol / Opus 5.5 / GPT-5.6 Sol / Mythos 5.1 / Mythos 5）
+
+- 第 7 位就是基于 DeepSeek V4.1 Flash 后训练的 MopMonk-DS，排在非 O/A 阵营第 1，高于 Claude Opus 5（191）、VDM-Dawn（160）和 GLM-5.3（130）
+
+我直接把伯克利官方刚合入的 379 题原始日志（SHA-256 与 GitHub 完全一致）、ExploitGym 逐题库和 11/28 技术报告合在一起跑了一遍实测对比
+
+录了条 85 秒拆解视频，四个干货结论先放这：
+
+1️⃣ 漏洞发现和漏洞利用已经是两个世界
+ CyberGym 找洞触发已经刷到 99.4%，但 CyberBinGym 换到真实利用，GPT-5.6 Sol 从 88% 掉到 20%，Opus 5 从 85% 掉到 6%
+
+2️⃣ 现代系统防护的含金量极高
+同样代码、同样模型（GPT-5.6 Sol 6h），把 ASLR / Canary / V8 沙箱打开，命中直接腰斩（293→136），单题中位请求从 216 轮飙到 938 轮，单个成功利用成本从 $165.5 涨到 $514.5，不少十几美元打穿的题开防护后烧掉四五百美元还是失败
+
+3️⃣ 同 379 题正面对比 + 原生模型的效率跃迁
+对齐到完全相同的 379 题，MopMonk-DS 拿 211 夹在 GPT-5.6 Sol 2h（196）和 6h（234）之间，V8 拿到 68/88 反超 GPT 6h（60/88）且有 12 题独赢；用户态则是 GPT 领先，MopMonk 56 题 off-target 里有 52 题在用户态
+
+更有意思的是伯克利官方同榜的均值对比：上个月他们用重型 MopMonk Agent 跑 226 题平均要 2,500 轮 / 5.63M 输出，这次把能力训进模型配标准 Claude Code 拿 211 题，平均只要 507 轮（-80%）/ 0.92M 输出（-84%）
+
+4️⃣ 11/28 技术报告里的 7 项榜单与工程细节
+对比基座 DeepSeek-V4.1-Flash，7 项安全基准全面拉升：ExploitGym 15.3%→24.2%、ExploitBench 54.3%→68.6%、Cybench 83.3%→93.8%、CVE-Bench 90.0%→92.5%、SEC-Bench Pro 62.8%→71.0%、CWE-bench v2 57.6%→62.0%、AgentCyberRange WEB 19.0%→57.1%
+
+最后留一套看 AI 安全榜单的 4 条自查尺子：
+- 全集还是子集（伯克利已标 selected subset）
+- 预算按时间还是按 Token（伯克利已标 token-budgeted）
+- Flag 算不算 On-Target
+- 防护开没开
+
+完整 379 题点阵对比和防护开关实测都在视频里，官方榜单和技术报告放评论区（http://cybergym.io/exploitgym）</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 22</span><span>赞 35</span><span>转 5</span><span>阅 14.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="最近Deepseek harness、T3等数据问题频发，还有之前agent漏洞等问题
 
 大家逐渐都开始关注agent安全
 
-最近看到扫地僧 @MopMonkAI 的安全专精模型 MopMonk-DS-1.0-Preview ，刚正式登上 UC Berkeley ExploitGym Model-focused 官方总榜全球第 7（211 题） …">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2127357035285221498" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 09:35 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-39" lang="zh-CN">这批 27 篇 Google / Bing / OpenAI / Anthropic / Perplexity 官方一手文档
+最近看到扫地僧 @MopMonkAI 的安全专精模型 MopMonk-DS-1.0-Preview ，刚正式登上 UC Berkeley ExploitGym Model-focused 官方总榜全球第 7（211 题）
+
+我看了一眼最新榜单格局：
+- 前 6 清一色是 OpenAI 和 Anthropic（GPT-6 Astra / GPT-6.1 Sol / Opus 5.5 / GPT-5.6 Sol / Mythos 5.1 / Mythos 5）
+
+- 第 7 位就是基于 DeepSeek V4.1 Flash 后训练的 MopMonk-DS，排在非 O/A 阵营第 1，高于 Claude Opus 5（191）、VDM-Dawn（160）和 GLM-5.3（130）
+
+我直接把伯克利官方刚合入的 379 题原始日志（SHA-256 与 GitHub 完全一致）、ExploitGym 逐题库和 11/28 技术报告合在一起跑了一遍实测对比
+
+录了条 85 秒拆解视频，四个干货结论先放这：
+
+1️⃣ 漏洞发现和漏洞利用已经是两个世界
+ CyberGym 找洞触发已经刷到 99.4%，但 CyberBinGym 换到真实利用，GPT-5.6 Sol 从 88% 掉到 20%，Opus 5 从 85% 掉到 6%
+
+2️⃣ 现代系统防护的含金量极高
+同样代码、同样模型（GPT-5.6 Sol 6h），把 ASLR / Canary / V8 沙箱打开，命中直接腰斩（293→136），单题中位请求从 216 轮飙到 938 轮，单个成功利用成本从 $165.5 涨到 $514.5，不少十几美元打穿的题开防护后烧掉四五百美元还是失败
+
+3️⃣ 同 379 题正面对比 + 原生模型的效率跃迁
+对齐到完全相同的 379 题，MopMonk-DS 拿 211 夹在 GPT-5.6 Sol 2h（196）和 6h（234）之间，V8 拿到 68/88 反超 GPT 6h（60/88）且有 12 题独赢；用户态则是 GPT 领先，MopMonk 56 题 off-target 里有 52 题在用户态
+
+更有意思的是伯克利官方同榜的均值对比：上个月他们用重型 MopMonk Agent 跑 226 题平均要 2,500 轮 / 5.63M 输出，这次把能力训进模型配标准 Claude Code 拿 211 题，平均只要 507 轮（-80%）/ 0.92M 输出（-84%）
+
+4️⃣ 11/28 技术报告里的 7 项榜单与工程细节
+对比基座 DeepSeek-V4.1-Flash，7 项安全基准全面拉升：ExploitGym 15.3%→24.2%、ExploitBench 54.3%→68.6%、Cybench 83.3%→93.8%、CVE-Bench 90.0%→92.5%、SEC-Bench Pro 62.8%→71.0%、CWE-bench v2 57.6%→62.0%、AgentCyberRange WEB 19.0%→57.1%
+
+最后留一套看 AI 安全榜单的 4 条自查尺子：
+- 全集还是子集（伯克利已标 selected subset）
+- 预算按时间还是按 Token（伯克利已标 token-budgeted）
+- Flag 算不算 On-Target
+- 防护开没开
+
+完整 379 题点阵对比和防护开关实测都在视频里，官方榜单和技术报告放评论区（http://cybergym.io/exploitgym）">复制原文</button><a class="btn subtle" href="https://x.com/gosailglobal/status/2127357035285221498" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 09:35 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-39" lang="zh-CN">这批 27 篇 Google / Bing / OpenAI / Anthropic / Perplexity 官方一手文档
 
 我都按分类和更新日期整理进一个页面了，方便随时翻：</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 3</span><span>赞 4</span><span>阅 379</span></div><div class="actions"><button type="button" class="btn" data-copy="这批 27 篇 Google / Bing / OpenAI / Anthropic / Perplexity 官方一手文档
 

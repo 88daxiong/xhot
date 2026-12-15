@@ -149,6 +149,14 @@ def step_feed(db: Path, recent: int, dry: bool) -> None:
     run(cmd, env=dict(os.environ, XHOT_DB=str(db)))
 
 
+def step_fulltext(db: Path, dry: bool) -> None:
+    """更新 data/post_full.json（站内原文区域的推特全文），只用本地库与本地原始结果，不联网。"""
+    cmd = [sys.executable, "src/write_fulltext.py"]
+    if dry:
+        cmd.append("--dry-run")
+    run(cmd, env=dict(os.environ, XHOT_DB=str(db)))
+
+
 def step_export(db: Path, dry: bool) -> None:
     if dry:
         say("DRY export_data.py（跳过写入）")
@@ -325,6 +333,7 @@ def main() -> None:
             sync_editorial(editorial, "daily", a.dry_run)
             sync_editorial(editorial, "weekly", a.dry_run)
         step_feed(db, recent, a.dry_run)
+        step_fulltext(db, a.dry_run)
         step_export(db, a.dry_run)
         if a.cmd == "morning":
             cmd = [sys.executable, "src/update_entities.py", "--from-daily", "--from-weekly"]

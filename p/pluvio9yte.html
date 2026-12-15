@@ -2,23 +2,135 @@
 
 最近自己也在用 AI 做游戏，经常遇到一个问题，明明觉得画面还差点意思，却不知道该怎么让 AI 继续优化。
 
-刚好刷到这位开发者，用 Fable 5.2 + Meshy Agent，花了大约 10 个小时、170 美元，做出了一款 3D 赛车游戏，全程没有手动建模。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 35</span><span>赞 61</span><span>转 2</span><span>阅 10.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="用 AI 做游戏，怎么才能摆脱那种一眼 Demo 的廉价感？
+刚好刷到这位开发者，用 Fable 5.2 + Meshy Agent，花了大约 10 个小时、170 美元，做出了一款 3D 赛车游戏，全程没有手动建模。
+
+我把他的开发过程整理成了 6 段能直接复用的中文提示词。
+
+① 拆解优秀作品，先跑通第一版
+
+「分析这几个开源网页游戏的代码，拆解它们在光照、材质、阴影和镜头运动方面使用的技术，总结共同点，并将适合的技术应用到我的游戏中，先完成一个可运行的版本。」
+
+② 控制 AI 的开发顺序
+
+「先完成基础结构和整体比例，再添加材质和纹理，最后完善局部细节。每次涉及视觉风格的决策，提供 2–4 个不同方案，每个阶段截图给我确认后再继续。」
+
+③ 让 AI 自己试玩、录屏、找 Bug
+
+「模拟真实玩家操作，录制游戏视频或 GIF。回看录像，找出最影响体验的问题，每轮只修复一个问题。修改后沿相同路线重新录制，对比前后的效果。」
+
+④ 让游戏世界对玩家行为产生反馈
+
+「分析同类型优秀游戏中，玩家执行加速、漂移、碰撞等操作时，镜头、画面和周围环境会产生哪些反馈。列出可实现的效果供我选择，再逐项加入游戏。」
+
+⑤ 批量生成音效，自己挑选
+
+作者一共生成了 37 种音效，每种 10 个版本，甚至专门让 AI 做了一个网页来试听这 370 段声音。
+
+「为每种音效生成 10 个不同参数的版本，调整音高、频率和持续时间。创建一个独立的音效试听页面，支持分类、播放和版本切换，等我选定后再集成到游戏中。」
+
+⑥ 明确核心玩法，一键发布
+
+「将游戏设置为三圈计时赛，玩家需要在警车追逐下尽快完成比赛。完善计时、结算和重新开始功能。测试通过后，确认访问权限和源码改编权限，生成浏览器可直接游玩的链接。」
+
+我个人最喜欢第 ③ 步。
+
+以前用 AI 做游戏，都是自己玩、自己找 Bug、自己截图，再告诉 AI 哪里需要修改。
+
+现在连测试、录屏、检查、修改、重新验证这一整套流程，都可以尝试交给 Agent。
+
+这套方法同样适用于开发 App、做网站和制作交互动效。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 35</span><span>赞 61</span><span>转 2</span><span>阅 10.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="用 AI 做游戏，怎么才能摆脱那种一眼 Demo 的廉价感？
 
 最近自己也在用 AI 做游戏，经常遇到一个问题，明明觉得画面还差点意思，却不知道该怎么让 AI 继续优化。
 
-刚好刷到这位开发者，用 Fable 5.2 + Meshy Agent，花了大约 10 个小时、170 美元，做出了一款 3D 赛车游戏，全程没有手动建模。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2132392701425557775" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 03:00 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-1" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-1" lang="zh-CN">如果你每个月要烧掉 1000 亿 Token，你还会只用一家大模型吗？
+刚好刷到这位开发者，用 Fable 5.2 + Meshy Agent，花了大约 10 个小时、170 美元，做出了一款 3D 赛车游戏，全程没有手动建模。
+
+我把他的开发过程整理成了 6 段能直接复用的中文提示词。
+
+① 拆解优秀作品，先跑通第一版
+
+「分析这几个开源网页游戏的代码，拆解它们在光照、材质、阴影和镜头运动方面使用的技术，总结共同点，并将适合的技术应用到我的游戏中，先完成一个可运行的版本。」
+
+② 控制 AI 的开发顺序
+
+「先完成基础结构和整体比例，再添加材质和纹理，最后完善局部细节。每次涉及视觉风格的决策，提供 2–4 个不同方案，每个阶段截图给我确认后再继续。」
+
+③ 让 AI 自己试玩、录屏、找 Bug
+
+「模拟真实玩家操作，录制游戏视频或 GIF。回看录像，找出最影响体验的问题，每轮只修复一个问题。修改后沿相同路线重新录制，对比前后的效果。」
+
+④ 让游戏世界对玩家行为产生反馈
+
+「分析同类型优秀游戏中，玩家执行加速、漂移、碰撞等操作时，镜头、画面和周围环境会产生哪些反馈。列出可实现的效果供我选择，再逐项加入游戏。」
+
+⑤ 批量生成音效，自己挑选
+
+作者一共生成了 37 种音效，每种 10 个版本，甚至专门让 AI 做了一个网页来试听这 370 段声音。
+
+「为每种音效生成 10 个不同参数的版本，调整音高、频率和持续时间。创建一个独立的音效试听页面，支持分类、播放和版本切换，等我选定后再集成到游戏中。」
+
+⑥ 明确核心玩法，一键发布
+
+「将游戏设置为三圈计时赛，玩家需要在警车追逐下尽快完成比赛。完善计时、结算和重新开始功能。测试通过后，确认访问权限和源码改编权限，生成浏览器可直接游玩的链接。」
+
+我个人最喜欢第 ③ 步。
+
+以前用 AI 做游戏，都是自己玩、自己找 Bug、自己截图，再告诉 AI 哪里需要修改。
+
+现在连测试、录屏、检查、修改、重新验证这一整套流程，都可以尝试交给 Agent。
+
+这套方法同样适用于开发 App、做网站和制作交互动效。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2132392701425557775" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 03:00 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-1" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-1" lang="zh-CN">如果你每个月要烧掉 1000 亿 Token，你还会只用一家大模型吗？
 
 最近看陶哲轩录视频拆解 Anthropic 的数学论文，有个细节挺有意思。
 
 碰到一段难啃的推导，他打开了 Kimi K3.1 Pro。选它，主要是因为 Kimi 愿意公开思维链。
 
-毕竟研究数学，答案怎么来的，跟答案本身一样重要。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 41</span><span>赞 215</span><span>转 6</span><span>阅 37.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="如果你每个月要烧掉 1000 亿 Token，你还会只用一家大模型吗？
+毕竟研究数学，答案怎么来的，跟答案本身一样重要。
+
+最近海外大模型一个接一个地发，大家都在看谁又刷新了榜单。
+
+我倒更好奇，真到掏钱的时候，大家选了谁？
+
+翻了翻 12 月的三份海外报告，发现国产模型在一些高付费场景里的表现，比我预想的还要好。
+
+· OpenRouter 上，Kimi 拿下了 14% 的编程收入，全球第二，仅次于 Claude。
+
+· Menlo 调研发现，美国企业每花 100 美元用开源模型，就有 89 美元流向中国模型。DeepSeek 拿到 15 美元，Kimi 一家就拿到 61 美元。
+
+· Vercel 的超级大客户，花在闭源三巨头上的预算占比从 92% 降到了 58%。
+
+以前大家都在猜，最后哪家大模型能赢。
+
+现在越是舍得花钱的用户，越倾向于同时用好几家模型。写代码用谁，做推理用谁，跑 Agent 用谁，账算得越来越细。
+
+大模型「赢家通吃」的剧本，可能要改写了。
+
+我把这几份报告做成了一个 1 分 50 秒的视频，看看全球最舍得给 AI 花钱的那批人，正在把钱投给谁。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 41</span><span>赞 215</span><span>转 6</span><span>阅 37.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="如果你每个月要烧掉 1000 亿 Token，你还会只用一家大模型吗？
 
 最近看陶哲轩录视频拆解 Anthropic 的数学论文，有个细节挺有意思。
 
 碰到一段难啃的推导，他打开了 Kimi K3.1 Pro。选它，主要是因为 Kimi 愿意公开思维链。
 
-毕竟研究数学，答案怎么来的，跟答案本身一样重要。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2132309699903229963" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 12:35 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-2" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-2" lang="zh-CN">MAGI-2这个模型的性价比太夸张了
+毕竟研究数学，答案怎么来的，跟答案本身一样重要。
+
+最近海外大模型一个接一个地发，大家都在看谁又刷新了榜单。
+
+我倒更好奇，真到掏钱的时候，大家选了谁？
+
+翻了翻 12 月的三份海外报告，发现国产模型在一些高付费场景里的表现，比我预想的还要好。
+
+· OpenRouter 上，Kimi 拿下了 14% 的编程收入，全球第二，仅次于 Claude。
+
+· Menlo 调研发现，美国企业每花 100 美元用开源模型，就有 89 美元流向中国模型。DeepSeek 拿到 15 美元，Kimi 一家就拿到 61 美元。
+
+· Vercel 的超级大客户，花在闭源三巨头上的预算占比从 92% 降到了 58%。
+
+以前大家都在猜，最后哪家大模型能赢。
+
+现在越是舍得花钱的用户，越倾向于同时用好几家模型。写代码用谁，做推理用谁，跑 Agent 用谁，账算得越来越细。
+
+大模型「赢家通吃」的剧本，可能要改写了。
+
+我把这几份报告做成了一个 1 分 50 秒的视频，看看全球最舍得给 AI 花钱的那批人，正在把钱投给谁。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2132309699903229963" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 12:35 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-2" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-2" lang="zh-CN">MAGI-2这个模型的性价比太夸张了
 
 同一场「三花猫大战 5 个保镖」，直接给大家看一下对比效果：
 
@@ -26,7 +138,43 @@
 
 左边是 MAGI-2，右边是 Seedance 2.5。纯文生视频，都是 1080P、10 秒，各跑了一次。
 
-① 画质，Seedance 2.5 更有电影感 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 33</span><span>赞 90</span><span>转 7</span><span>阅 14.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="MAGI-2这个模型的性价比太夸张了
+① 画质，Seedance 2.5 更有电影感
+
+Seedance 的光影、毛发、景深处理得更细腻，猫脸上的胡须清晰可见，背景自然虚化，整个画面很有电影质感。
+
+MAGI-2 的灯光更暖，大堂的吊灯、地板上的倒影都还原得不错，但打起来以后，部分镜头的运动模糊比较明显，更像现场跟拍的感觉。
+
+② 动作，MAGI-2 打得更过瘾
+
+看看前 3 秒就知道了。
+
+右边的猫还在半空中慢动作踢腿，肉垫都快怼到镜头上了。左边已经倒了一个保镖，猫又扑向了下一个。
+
+到了第 5 秒，左边还在打，右边突然给猫拍了张证件照
+
+我翻了下提示词，里面还真有一句「中间要展示猫的脸部表情特写」。这一点 Seedance 做到了，MAGI-2 漏了。
+
+不过整段只有 10 秒，慢动作和特写一多，打戏就少了。MAGI-2 一连串扑上去、落地、再起跳，最后保镖倒了一地，整个打斗过程更完整。
+
+当然，两边也都有问题。我要求猫像人一样连续出拳、踢腿，两个模型都只做出了一部分。尤其是 MAGI-2，打得挺猛，仔细看还是猫扑人的招式。
+
+③ 价格，差了整整 7 倍
+
+按公开的文生视频参考价格折算，生成一条 10 秒的视频：
+
+MAGI-2：0.80 美元
+Seedance 2.5：5.69 美元
+也就是说，跑一条 Seedance 2.5 的预算，够跑 7 条 MAGI-2。
+
+对于需要反复抽卡、批量生成视频的人来说，这个价格差距就很有吸引力了。
+
+如果是我，怎么选？
+
+追求画面质感、人物特写，我会优先用 Seedance 2.5。
+
+做动作戏、测试分镜，或者需要大量生成素材，我会先用 MAGI-2。
+
+如果让我重新剪这场戏，我会用 MAGI-2 的打戏，中间切进 Seedance 那张猫脸，最后再切回左边，让猫从倒了一地的保镖中间走过来。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 33</span><span>赞 90</span><span>转 7</span><span>阅 14.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="MAGI-2这个模型的性价比太夸张了
 
 同一场「三花猫大战 5 个保镖」，直接给大家看一下对比效果：
 
@@ -34,7 +182,43 @@
 
 左边是 MAGI-2，右边是 Seedance 2.5。纯文生视频，都是 1080P、10 秒，各跑了一次。
 
-① 画质，Seedance 2.5 更有电影感 …">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2132091928460320825" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 07:08 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-3" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-3" lang="zh-CN">刚给 Codex 赛博裁员过后一天，重新花 $20 雇回了 Codex 6.3 Astra，用了一会儿后加薪到了 $100。
+① 画质，Seedance 2.5 更有电影感
+
+Seedance 的光影、毛发、景深处理得更细腻，猫脸上的胡须清晰可见，背景自然虚化，整个画面很有电影质感。
+
+MAGI-2 的灯光更暖，大堂的吊灯、地板上的倒影都还原得不错，但打起来以后，部分镜头的运动模糊比较明显，更像现场跟拍的感觉。
+
+② 动作，MAGI-2 打得更过瘾
+
+看看前 3 秒就知道了。
+
+右边的猫还在半空中慢动作踢腿，肉垫都快怼到镜头上了。左边已经倒了一个保镖，猫又扑向了下一个。
+
+到了第 5 秒，左边还在打，右边突然给猫拍了张证件照
+
+我翻了下提示词，里面还真有一句「中间要展示猫的脸部表情特写」。这一点 Seedance 做到了，MAGI-2 漏了。
+
+不过整段只有 10 秒，慢动作和特写一多，打戏就少了。MAGI-2 一连串扑上去、落地、再起跳，最后保镖倒了一地，整个打斗过程更完整。
+
+当然，两边也都有问题。我要求猫像人一样连续出拳、踢腿，两个模型都只做出了一部分。尤其是 MAGI-2，打得挺猛，仔细看还是猫扑人的招式。
+
+③ 价格，差了整整 7 倍
+
+按公开的文生视频参考价格折算，生成一条 10 秒的视频：
+
+MAGI-2：0.80 美元
+Seedance 2.5：5.69 美元
+也就是说，跑一条 Seedance 2.5 的预算，够跑 7 条 MAGI-2。
+
+对于需要反复抽卡、批量生成视频的人来说，这个价格差距就很有吸引力了。
+
+如果是我，怎么选？
+
+追求画面质感、人物特写，我会优先用 Seedance 2.5。
+
+做动作戏、测试分镜，或者需要大量生成素材，我会先用 MAGI-2。
+
+如果让我重新剪这场戏，我会用 MAGI-2 的打戏，中间切进 Seedance 那张猫脸，最后再切回左边，让猫从倒了一地的保镖中间走过来。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2132091928460320825" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 07:08 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-3" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-3" lang="zh-CN">刚给 Codex 赛博裁员过后一天，重新花 $20 雇回了 Codex 6.3 Astra，用了一会儿后加薪到了 $100。
 
 目前体感比较明显的几点：
 
@@ -52,17 +236,55 @@
 
 最近发现 AIHubMix Cloud 解决了这个痛点：
 
-· 提供多地VPS，开通后选好区域(美/日/韩等)，几分钟内拿到一台装好Claude Code的主机。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 27 (0.5%)</span><span>赞 22</span><span>转 4</span><span>阅 5.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude 防封的另一种形式：直接将你开好的号或者成品号托管到海外的 VPS 上
+· 提供多地VPS，开通后选好区域(美/日/韩等)，几分钟内拿到一台装好Claude Code的主机。
+
+· 在 VPS 上无风险登录自己的账号：通过授权的方式，不经网页端登录，风险很小
+
+· 一个套餐既包含 VPS，也赠送相当于1折的Claude token 额度，用完了额度，还能够使用自己原生的订阅继续蹬
+
+我尝试了一下，觉得他们的产品不错，于是找他们谈了一个合作，专门面向我的私域群群友才有的福利：
+
+1. 首月 $19.9 ，赠送一台 4核8G VPS 和 190美金的 Claude 额度，这个价格基本上是首月亏本的，性价比不必多说吧
+
+2. 专属答疑运营群，配备产品、运营和技术，遇到任何问题群里直接回复，加群的群友额外获赠50美金claude额度
+
+关于账号登录的话，我也是在上面登过我自己的 Claude 账号，没有封号。大家要托管，建议还是用在本地电脑运行过一段时间的账号或者新号，不要本地电脑刚运行几天的账号就直接去托管，IP变动不能太频繁</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 27 (0.5%)</span><span>赞 22</span><span>转 4</span><span>阅 5.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude 防封的另一种形式：直接将你开好的号或者成品号托管到海外的 VPS 上
 
 托管的好处是：仍然是在本地电脑进行对话，但是任务在海外 VPS 的 Claude Code 上运行，体验和在本地运行差别不大，但是减少了乱切 IP 封号的风险
 
 最近发现 AIHubMix Cloud 解决了这个痛点：
 
-· 提供多地VPS，开通后选好区域(美/日/韩等)，几分钟内拿到一台装好Claude Code的主机。 …">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2131280503303295258" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 16:20 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-7" lang="zh-CN">刷到一个网站，Seedance 2.5 字节官方要 $0.10/秒，Wivy API 只要 $0.04/秒，这种价格到底是怎么做到的？？？
+· 提供多地VPS，开通后选好区域(美/日/韩等)，几分钟内拿到一台装好Claude Code的主机。
 
-Wivy 正式上线了，Seedance、Kling、WAN、MAGI-2、HappyWan、GPT Image、Nano Banana 一个账号全能用，Claude 和 Cursor 里也能直接调用。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 13</span><span>赞 33</span><span>阅 14.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="刷到一个网站，Seedance 2.5 字节官方要 $0.10/秒，Wivy API 只要 $0.04/秒，这种价格到底是怎么做到的？？？
+· 在 VPS 上无风险登录自己的账号：通过授权的方式，不经网页端登录，风险很小
 
-Wivy 正式上线了，Seedance、Kling、WAN、MAGI-2、HappyWan、GPT Image、Nano Banana 一个账号全能用，Claude 和 Cursor 里也能直接调用。 …">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2131061480221266415" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 10:13 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-8" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-8" lang="zh-CN">权威Claude使用网站 的所有知识库也开源了，不用再受开号和封号的困扰了：能够一键接入你的AI指导你进行账号注册或者稳定使用问答
+· 一个套餐既包含 VPS，也赠送相当于1折的Claude token 额度，用完了额度，还能够使用自己原生的订阅继续蹬
+
+我尝试了一下，觉得他们的产品不错，于是找他们谈了一个合作，专门面向我的私域群群友才有的福利：
+
+1. 首月 $19.9 ，赠送一台 4核8G VPS 和 190美金的 Claude 额度，这个价格基本上是首月亏本的，性价比不必多说吧
+
+2. 专属答疑运营群，配备产品、运营和技术，遇到任何问题群里直接回复，加群的群友额外获赠50美金claude额度
+
+关于账号登录的话，我也是在上面登过我自己的 Claude 账号，没有封号。大家要托管，建议还是用在本地电脑运行过一段时间的账号或者新号，不要本地电脑刚运行几天的账号就直接去托管，IP变动不能太频繁">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2131280503303295258" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 16:20 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-7" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-7" lang="zh-CN">刷到一个网站，Seedance 2.5 字节官方要 $0.10/秒，Wivy API 只要 $0.04/秒，这种价格到底是怎么做到的？？？
+
+Wivy 正式上线了，Seedance、Kling、WAN、MAGI-2、HappyWan、GPT Image、Nano Banana 一个账号全能用，Claude 和 Cursor 里也能直接调用。
+
+使用它有三种方式：
+- 在网站上：在浏览器里生成和编辑所有内容
+- 在你的 AI 助手里：在 Claude、ChatGPT 或 Cursor 里直接要视频或图片
+- 通过 API：开发者用一个 API key 就能把这些模型接进自己的应用
+
+http://wivy.ai</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 13</span><span>赞 33</span><span>阅 14.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="刷到一个网站，Seedance 2.5 字节官方要 $0.10/秒，Wivy API 只要 $0.04/秒，这种价格到底是怎么做到的？？？
+
+Wivy 正式上线了，Seedance、Kling、WAN、MAGI-2、HappyWan、GPT Image、Nano Banana 一个账号全能用，Claude 和 Cursor 里也能直接调用。
+
+使用它有三种方式：
+- 在网站上：在浏览器里生成和编辑所有内容
+- 在你的 AI 助手里：在 Claude、ChatGPT 或 Cursor 里直接要视频或图片
+- 通过 API：开发者用一个 API key 就能把这些模型接进自己的应用
+
+http://wivy.ai">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2131061480221266415" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 10:13 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-8" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-8" lang="zh-CN">权威Claude使用网站 http://claudeasy.com 的所有知识库也开源了，不用再受开号和封号的困扰了：能够一键接入你的AI指导你进行账号注册或者稳定使用问答
 
 这个价值有多大？
 
@@ -71,8 +293,16 @@ Wivy 正式上线了，Seedance、Kling、WAN、MAGI-2、HappyWan、GPT Image、
 想自己本地配置的，不用再一步步阅读网站内容了，直接发给你的AI让他指导你
 
 接入方式1：GitHub开源
+https://github.com/Pluviobyte/claudeasy
 
-使用方法：读 里的 AGENTS.md，按它的说明查资料，再回答我的问题。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 38 (1.3%)</span><span>赞 34</span><span>转 2</span><span>阅 2.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="权威Claude使用网站 的所有知识库也开源了，不用再受开号和封号的困扰了：能够一键接入你的AI指导你进行账号注册或者稳定使用问答
+使用方法：读 https://github.com/Pluviobyte/claudeasy 里的 AGENTS.md，按它的说明查资料，再回答我的问题。
+我的问题：注册的时候要求验证手机号，怎么办？
+
+接入方式2：mcp
+使用方法：注册一个账号开一个key，接入https://claudeasy.com/mcp，然后就能够进行知识问答了
+
+另外Claudeasy也在持续更新中。
+以及后面研究出来虚拟卡稳定开号方式也会开源。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 38 (1.3%)</span><span>赞 34</span><span>转 2</span><span>阅 2.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="权威Claude使用网站 http://claudeasy.com 的所有知识库也开源了，不用再受开号和封号的困扰了：能够一键接入你的AI指导你进行账号注册或者稳定使用问答
 
 这个价值有多大？
 
@@ -81,40 +311,394 @@ Wivy 正式上线了，Seedance、Kling、WAN、MAGI-2、HappyWan、GPT Image、
 想自己本地配置的，不用再一步步阅读网站内容了，直接发给你的AI让他指导你
 
 接入方式1：GitHub开源
+https://github.com/Pluviobyte/claudeasy
 
-使用方法：读 里的 AGENTS.md，按它的说明查资料，再回答我的问题。 …">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130969018030813422" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 04:10 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-9" lang="zh-CN">强推！Orca的bots真是太好用了，谁用谁知道，主要是能控制路由的模型，不像Grok Bot那样纯黑盒了
+使用方法：读 https://github.com/Pluviobyte/claudeasy 里的 AGENTS.md，按它的说明查资料，再回答我的问题。
+我的问题：注册的时候要求验证手机号，怎么办？
+
+接入方式2：mcp
+使用方法：注册一个账号开一个key，接入https://claudeasy.com/mcp，然后就能够进行知识问答了
+
+另外Claudeasy也在持续更新中。
+以及后面研究出来虚拟卡稳定开号方式也会开源。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130969018030813422" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 04:10 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-9" lang="zh-CN">强推！Orca的bots真是太好用了，谁用谁知道，主要是能控制路由的模型，不像Grok Bot那样纯黑盒了
 
 下一步计划，退订GrokBot，然后给Orca的Bot买台云电脑，下个月AI成本又节省一千多块</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 48 (0.6%)</span><span>赞 38</span><span>阅 8.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="强推！Orca的bots真是太好用了，谁用谁知道，主要是能控制路由的模型，不像Grok Bot那样纯黑盒了
 
 下一步计划，退订GrokBot，然后给Orca的Bot买台云电脑，下个月AI成本又节省一千多块">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130877894243364959" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 00:30 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-10" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-10" lang="zh-CN">稳定订阅并使用 Claude 方案，重磅开源。全都是实操。如果你是个人想要用上，直接来抄作业就行，按照我的实操下来，开号、购买之后封号的，回来直接喷。
 
-我可以很负责任地告诉大家，国内应该没有比这个网站更权威的了。因为我既是从被封了十七八个号走过来的用户，又是一个跟人专业合作提供 Claude 稳定环境解决方案的服务商，目前有做过上百例环境。
-
-放眼国内这种双重身份的： …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 1.2k (0.9%)</span><span>赞 630</span><span>转 57</span><span>阅 129.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="稳定订阅并使用 Claude 方案，重磅开源。全都是实操。如果你是个人想要用上，直接来抄作业就行，按照我的实操下来，开号、购买之后封号的，回来直接喷。
+http://claudeasy.com
 
 我可以很负责任地告诉大家，国内应该没有比这个网站更权威的了。因为我既是从被封了十七八个号走过来的用户，又是一个跟人专业合作提供 Claude 稳定环境解决方案的服务商，目前有做过上百例环境。
 
-放眼国内这种双重身份的： …">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130822303386849706" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 16:37 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-11" lang="zh-CN">排期了，明天八点半早上帖子发布，等不及的直接看图</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 78 (1.4%)</span><span>赞 89</span><span>转 5</span><span>阅 5.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="排期了，明天八点半早上帖子发布，等不及的直接看图">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130703470630232396" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 12:09 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-12" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-12" lang="zh-CN">为什么一定要建议大家去用 AI 做视频矩阵号？
+放眼国内这种双重身份的：
+
+如果是他个人用，可能他也搞不清楚为什么自己能稳定用、为什么别人会被封。
+
+如果是号商，那他更不可能开源出来。甚至绝大部分号商都是二道贩子，自己都不能稳定订阅 Claude（甚至有的二道贩子他自己都不用Claude）
+
+所以我开源了Claudeasy，这里有你有想了解关于 Claude 的一切：
+
+如何开出高权重免 KYC 的白号？
+
+如何能够安全稳定地订阅？
+
+哪些订阅方式仍能走通，哪些订阅方式行不通？
+
+IP 质量检测工具、家宽 IP 和机场 IP 对 Claude 封号有什么影响？
+
+封号了之后，如何清理环境？如何不影响新的订阅？
+
+本地多号轮换究竟会不会连坐？如果其中一个号发生了封号，对其他号有什么影响？
+
+究竟什么样的环境是美区原生环境？
+
+太多太多了，而且到现在这个网站我也才完成了 70%，还有很多内容我还没来得及做。未来两周我仍然会高强度地迭代这个网站。
+
+我不是 Claude 神，只是想让所有国内同胞都用上 Claude，于是有了：
+
+Claudeasy —— 全网最权威的 Claude 防封号指南，让用上 Claude 更简单。
+
+但你们可千万别自己不明白就随便开呀，如果有细节不清楚的，可以来问，来评论区里问。你要自己乱开封号了，然后说我这套方案不行，那我真就没话说了
+
+目前我和我的合作伙伴 KK 都是用这套方案开号的，稳定服务用户上百例，开号上千例，至今无一败绩。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 1.2k (0.9%)</span><span>赞 630</span><span>转 57</span><span>阅 129.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="稳定订阅并使用 Claude 方案，重磅开源。全都是实操。如果你是个人想要用上，直接来抄作业就行，按照我的实操下来，开号、购买之后封号的，回来直接喷。
+
+http://claudeasy.com
+
+我可以很负责任地告诉大家，国内应该没有比这个网站更权威的了。因为我既是从被封了十七八个号走过来的用户，又是一个跟人专业合作提供 Claude 稳定环境解决方案的服务商，目前有做过上百例环境。
+
+放眼国内这种双重身份的：
+
+如果是他个人用，可能他也搞不清楚为什么自己能稳定用、为什么别人会被封。
+
+如果是号商，那他更不可能开源出来。甚至绝大部分号商都是二道贩子，自己都不能稳定订阅 Claude（甚至有的二道贩子他自己都不用Claude）
+
+所以我开源了Claudeasy，这里有你有想了解关于 Claude 的一切：
+
+如何开出高权重免 KYC 的白号？
+
+如何能够安全稳定地订阅？
+
+哪些订阅方式仍能走通，哪些订阅方式行不通？
+
+IP 质量检测工具、家宽 IP 和机场 IP 对 Claude 封号有什么影响？
+
+封号了之后，如何清理环境？如何不影响新的订阅？
+
+本地多号轮换究竟会不会连坐？如果其中一个号发生了封号，对其他号有什么影响？
+
+究竟什么样的环境是美区原生环境？
+
+太多太多了，而且到现在这个网站我也才完成了 70%，还有很多内容我还没来得及做。未来两周我仍然会高强度地迭代这个网站。
+
+我不是 Claude 神，只是想让所有国内同胞都用上 Claude，于是有了：
+
+Claudeasy —— 全网最权威的 Claude 防封号指南，让用上 Claude 更简单。
+
+但你们可千万别自己不明白就随便开呀，如果有细节不清楚的，可以来问，来评论区里问。你要自己乱开封号了，然后说我这套方案不行，那我真就没话说了
+
+目前我和我的合作伙伴 KK 都是用这套方案开号的，稳定服务用户上百例，开号上千例，至今无一败绩。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130822303386849706" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 16:37 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-11" lang="zh-CN">排期了，明天八点半早上帖子发布，等不及的直接看图</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 78 (1.4%)</span><span>赞 89</span><span>转 5</span><span>阅 5.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="排期了，明天八点半早上帖子发布，等不及的直接看图">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130703470630232396" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 12:09 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-12" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-12" lang="zh-CN">为什么一定要建议大家去用 AI 做视频矩阵号？
 
 目前国内很多厂商的预算都在 AI 上，尤其是临近年底，预算花不完的，或者是要抢占用户心智的，都在发疯了似的给博主投商单。
 
-这波风口至少还有半年到一年的空窗期吧，市场足够大，想上车的赶紧打磨自己的</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 166 (1.5%)</span><span>赞 115</span><span>转 13</span><span>阅 11.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="为什么一定要建议大家去用 AI 做视频矩阵号？
+这波风口至少还有半年到一年的空窗期吧，市场足够大，想上车的赶紧打磨自己的 SOP，去形成一套自己的视频制作流程方法，最后每天只需要用 AI 做流水线就行了。
+
+我目前也做好了自己的一套对标监控、对标内容选题、自动化出视频的流程。目前阻止我赚得更多的，只是因为我没有更多的手机号去注册抖音了。。。
+
+国内的商单更是多到接不完，乃至于我现在根本就不想去通过很多合作 PR 的微信。因为每天每个号都会有两三个合作出来，根本没办法一个个去聊
+
+等忙完手里的这些事情，把 Claude 稳定使用解决方案的网站做出来，然后成品号和防封环境的业务跑起来。我真的要想一下如何优化现在的流程了。阻挡我赚钱的不是时间，而是他妈的根本人手不足呀。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 166 (1.5%)</span><span>赞 115</span><span>转 13</span><span>阅 11.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="为什么一定要建议大家去用 AI 做视频矩阵号？
 
 目前国内很多厂商的预算都在 AI 上，尤其是临近年底，预算花不完的，或者是要抢占用户心智的，都在发疯了似的给博主投商单。
 
-这波风口至少还有半年到一年的空窗期吧，市场足够大，想上车的赶紧打磨自己的">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130636049311560151" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 12:04 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-13" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-13" lang="zh-CN">下一个风口之一绝对是 AI 视频的矩阵号，这篇保姆级教程直接喂到大家嘴边。
+这波风口至少还有半年到一年的空窗期吧，市场足够大，想上车的赶紧打磨自己的 SOP，去形成一套自己的视频制作流程方法，最后每天只需要用 AI 做流水线就行了。
+
+我目前也做好了自己的一套对标监控、对标内容选题、自动化出视频的流程。目前阻止我赚得更多的，只是因为我没有更多的手机号去注册抖音了。。。
+
+国内的商单更是多到接不完，乃至于我现在根本就不想去通过很多合作 PR 的微信。因为每天每个号都会有两三个合作出来，根本没办法一个个去聊
+
+等忙完手里的这些事情，把 Claude 稳定使用解决方案的网站做出来，然后成品号和防封环境的业务跑起来。我真的要想一下如何优化现在的流程了。阻挡我赚钱的不是时间，而是他妈的根本人手不足呀。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130636049311560151" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 12:04 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-13" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-13" lang="zh-CN">下一个风口之一绝对是 AI 视频的矩阵号，这篇保姆级教程直接喂到大家嘴边。
 
 我目前除了主抖音号，已经起了两个抖音矩阵号，都轻松过了万粉，并产生了五位数的变现。
 
 我用 SOP 帮我每天生产内容、发布内容。
 
-关于我对这个AI视频矩阵的判断、可行性及如何做，直接放给大家</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 1.5k (1.0%)</span><span>赞 969</span><span>转 133</span><span>阅 141.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="下一个风口之一绝对是 AI 视频的矩阵号，这篇保姆级教程直接喂到大家嘴边。
+关于我对这个AI视频矩阵的判断、可行性及如何做，直接放给大家
+
+【X 文章】下一个大风口，是一人内容工作室
+
+先说结论：一人内容工作室，会是接下来几年内容行业的大风口。
+我用这套内容心法，跑出了3个抖音w粉以上的账号，商单变现6位数：一个本人出镜4.5w，一个数字人1.6w，一个知识讲解2.1w，今天直接给大家开源。
+啥叫一人内容工作室？就是一个人，把找选题、写脚本、出素材、剪辑包装、多平台发布、看数据复盘这一整条链路全跑下来。以前这活儿得三五个人的小团队才转得动，现在一个人、一台电脑就够了。
+上个月 12 号，我写过一篇用 Grok Bot + ChatCut 把长视频切成短视频的教程，那篇只讲了“切片”这一步。这次我把整条线都接上了：Claude Code（或者 Codex）负责想和调度，ChatCut 桌面版负责生成、剪辑、发布和看数据，最后再用一份 Skill，把我的选题标准和流程固定下来。
+这篇有点长，我分成两部分：
+前半部分判断：一个人以前为啥做不动，现在到底变了什么。
+后半部分实操：一条 60 秒短片怎么从选题跑到复盘，最后送你一份直接能用的 Skill。
+我是雪踏乌云，欢迎关注 @Pluvio9yte，我在持续分享 AI 类相关干货。
+## 一、一条视频，到底累在哪
+你刷到的每一条视频，背后其实都是六段活：
+- 找选题：翻各平台后台和评论区，想这周讲什么；
+- 写脚本：写好初稿，想好怎么录素材；
+- 录口播，或者找素材、配音、配乐；
+- 剪辑：进剪辑软件，剪掉口误和停顿，对字幕，加包装；
+- 发布：导出后挨个打开平台，改标题、写简介、传视频；
+- 复盘：过两天再挨个打开后台看数据。
+然后下一条，从头再来一遍。
+说实话，这里面每一步单拎出来都不难，真正耗人的是步骤之间的那些交接：下载、导入、导出、切软件、重填简介。这些动作完全不用动脑子，但能把你的一天切得稀碎，最后留给选题和观点的时间反而最少。
+那招人呢？招人也一样。工资是固定支出就不说了，更累的是来回返工：“这句停顿没剪干净”“这版文案不像我说话”。到最后你会发现，自己的时间全花在盯人和改稿上了。
+所以我身边很多人，懂行业，有观点，内容却一直没做起来。他们什么都有，就缺人手。
+## 二、风口到底在哪
+AI 工具现在人人都能用，大家出片都变快了。一天从剪 1 条变成出 10 条，这只是变快。我自己跑下来，觉得真正的变化有两个。
+第一个，差距在 Skill 的复用上。 以前用 AI 做视频，本质上是拼出来的：这个网页聊选题，那个网页生图，再换一个生视频，最后全部拖进剪辑软件里手动拼，工具越多，搬运越累。现在 Agent 和内容工作台是接在一起的，从选题到复盘都在同一个上下文里往下走。你是谁、你的号讲什么，交代一次就够了。
+第二个，快已经不是优势了，判断才是。 当人人都能半小时出一条画面干净、字幕整齐的短视频，制作这件事本身就不值钱了。能让人停下来点个收藏的，是选题，是你亲手测出来的结果，是稳定的个人风格。
+所以我最想说的是这句话：
+一人内容工作室的风口，不是一个人干五个人的活，而是一个人的判断力，终于不用再受人手限制。
+把选题标准、脚本结构、视觉风格、复盘方法，全写进一份 Skill 里。Agent 按它跑流程，工作台负责生成、剪辑和分发。你只管两头：开头定方向，最后拍板。
+好，判断聊完了，下面全是干货。
+## 三、先把工作台搭起来：Claude Code + ChatCut 桌面版
+分工特别简单，就三样东西：
+- Claude Code / Codex：读 Skill、看数据、出选题、写脚本，按步骤调用工具。
+- ChatCut 桌面版：素材、生成、时间线、多平台发布、定时任务、数据看板都在这里。
+- 本地的一个 review-log.md：每次复盘的结论写进去，下一轮选题先读它。
+## 1. 安装和接通
+去 chatcut.io 下载桌面端。支持 macOS 13 以上、Windows 10 以上（x64），Linux 也有 x64 版。需要联网。
+MCP 不用自己配，在 Claude Code 或者 Codex 里发这一句就行：
+它会自己装好，然后接上本地的 chatcut_desktop。装完我让它列了一下 ChatCut 里的项目，两秒，6 个项目全列出来了，这就算连上了。
+接上以后你会发现，Claude Code 的技能目录里多了一批 chatcut- 开头的官方 Skill，我这边数了一下，26 个。加字幕、配音、生图这些具体的活，它们已经会了。
+新项目直接建在本地，素材和时间线都在这台电脑上，Claude Code 随时能读、能改。
+## 2. 积分怎么花
+这个很多人关心，我直接列出来：
+看明白了吧：选题、脚本、剪辑调度，全让自己的 Claude Code 干，ChatCut 的积分就留给生成素材。
+## 四、跑一遍给你看：一条 60 秒短片
+光说没用，我直接跑一遍。
+## 第 1 步：看数据，定选题，写脚本
+先让 Agent 读已连接账号的数据，再读本地的复盘记录，给出 3 个选题。
+Claude Code 直接就能读。我连上抖音以后，它几秒钟就把粉丝数和 35 条作品全读回来了，每条都带播放、点赞、评论、收藏、分享。
+然后我让它按“收藏 ÷ 播放”排了一遍，方向一下就清楚了：副业复盘、工具清单、“几条路”这类内容，收藏率在 2.6% 到 3.7%；模型测评和 AI 短片是 0.2% 到 0.6%，差了整整一个量级。选题从哪一类里出，就不用我多说了。
+每个选题带三样东西：一句话观点、为什么现在讲、打算怎么呈现。
+到这里停下来，由我选一个。 选完，接着在同一个对话里写 60 秒的脚本和分镜。
+我用的就是这段话，你可以直接抄：
+## 第 2 步：生成素材，排进时间线
+素材可以直接读本地文件夹，也能从 Google Drive、Dropbox 导入。没有实拍画面，就按脚本分段生成画面和配音，排进时间线，再加字幕和包装。
+这里我强烈建议，先把 “我的资产” 配好。它是账号级的库，能存设计风格、角色、产品和声音，每个项目都能用。把风格和声音固定下来，每次生成都点名用它，成片看起来就是同一个号。
+还有一个我自己的习惯：生成画面或配音前，我都会加一句“先告诉我预估要多少积分，我确认后再生成”。
+我这条示例短片是这么跑的。先让它把我常用的配色（近黑底、薄荷绿重点、蓝色标签）存成一个设计风格，再按脚本生成 1 条配音和 5 张竖版画面。配色我直接写进每条提示词，字幕样式单独设一次，五张图出来就是同一套风格。
+预估 0.93 积分，45 秒左右全部生成完，实际扣的也是 0.93。
+接着它按每句话的时间，把画面排上时间线，加字幕，导出。成片 39 秒，从脚本定稿到导出，大约 4 分钟。
+中间我只调了一次：让它把字幕整体下移，画面和字幕就分开了。后来我干脆把这条写进了提示词：所有图形放在画面上方 60% 以内。
+## 第 3 步：剪完还能改，不用再回剪映
+这一步是我特别喜欢的一点。ChatCut 给你的是一条能编辑的时间线，画面顺序、字幕、切点都能手动调，不扣积分。
+以前古法剪辑的时候，我每条片子最后都得回剪映过一遍，主要就为了两个功能：超分和人声清晰。这次我专门去找了一下，这两个功能 ChatCut 里面也有。
+先说人声。选中片段，打开右边的检查器，切到“音频”页，往下拉就是“人声增强”。我拿示例短片里一段 12 秒的配音试了：开关一开，第一次会先在本地下载模型，前后一分钟左右处理完，片段上多了一个“人声增强”的标记，积分没动。它下面还有人声分离、音乐分轨、响度标准化，也都是一个开关。
+再说超分。它在检查器的“视频”页里，叫“超分辨率”，和视频降噪放在一起。【待实测：我这个账号的桌面版 0.12.8 里还看不到这个开关，等开通后补实测和截图】
+【配图位：检查器视频页 - 超分辨率】
+所以现在从粗剪到精修，我都可以留在 ChatCut 里做完。实在想回剪映的话，桌面版也能直接导出剪映草稿，画面、配音、字幕各占一条轨道，字幕是能直接改字的文字。
+## 第 4 步：按平台发布
+先花两分钟把账号连好：打开 ChatCut 左侧的“连接器”，一个平台一个平台点登录。连好以后，读数据和准备发布就都可以交给 Agent 了。
+能发的平台有两类。
+海外：YouTube、X、TikTok，Pinterest 企业号也能发。
+- YouTube：桌面版默认传成私密，先检查清晰度和封面，再改公开。
+- TikTok：发到 TikTok 的草稿箱，在 TikTok App 里补文案、封面和可见范围后发出。
+- X：视频 0.5 到 140 秒，文案最多 280 字符，一个汉字算 2 个，中文大约 140 字。X 发出去就是公开的。
+国内：抖音、小红书、视频号、快手、B 站，桌面版 0.11.6 以上支持。在 ChatCut 里登录各平台的创作者账号，导出 MP4，让 Agent 准备发布。对话里会弹出确认表单，核对账号、标题、文案、标签和封面，封面可以从自动截出的几帧里挑，也可以自己传。提交以后，它在后台窗口里替你走平台的发布流程；平台要验证时会提醒你处理。
+我拿抖音实测了一遍，用的是“填好表、停在发布按钮前”这个模式，两种发起方式都跑通了。
+第一种，在 Claude Code 里发起。 它先把草稿回给我核对，同时把抖音的限制也报了出来：标题 30 字以内，文案 1000 字以内，话题最多 5 个。我确认后大约 13 秒，视频传完，标题、文案、话题全填好，停在发布按钮前。全程在后台，一个窗口都不弹。
+第二种，在 ChatCut 自己的对话框里发起。 对话里会出一张确认表单，有成片预览和封面选择。同一条片子之前传过，它会先问一句要不要再传。
+提交以后，它在后台上传、填写，填好了在对话里通知你，还给一个“打开平台页面”的链接。点开是一个单独的“ChatCut 发布窗口”，里面就是抖音创作者中心的发布页，标题、文案、4 个话题都在。
+往下拉到底，它就停在“发布”按钮前，最后这一下由我来点。
+点之前我会扫一眼发布设置：可见范围、是否同步到其他应用，沿用的是我抖音账号原来的默认值。
+所以我现在的用法是：想全程待在 Claude Code 里，就在那边发起；想亲眼核对一遍再发，就在 ChatCut 的对话框里发起。
+另外，新版本（0.11.15 以上）还能一次批量发到多个账号。免费账号最多连 3 个发布账号，每个平台 1 个；付费后每个平台可以连多个号。
+## 第 5 步：看数据，安排下一轮
+发完不算完。桌面版 0.11.6 以上有一个数据看板（Analytics），YouTube、TikTok、X 和国内 5 个平台的播放、粉丝、互动放在一起看。同一条视频发了多个平台，还可以并排比较。免费账号看单个渠道最近 30 天，付费后有全渠道对比和自定义日期。
+我连上抖音后，一项一项核对了一遍。看板上面是三张图：播放量、粉丝数、互动次数；下面是每条作品的表，一共 8 列：播放量、互动次数、互动率、点赞、评论、收藏数、转发数、封面曝光量。Agent 读回来的也是这些，再加每条的时长和账号的关注数、作品数。完播率、观看时长和收入，我回平台后台补。
+我的用法也很简单：看近 7 天的走势，直接看看板上的曲线；让 Agent 做复盘，就用每条作品的累计数据。
+复盘完，把结论写回本地的 review-log.md，下周选题时先读它。
+这件事可以直接交给定时任务。官方给了 4 个预设：
+- 每周选题：看过去 7 天的内容，给 3 个选题，建议周一 9 点跑；
+- 素材剪成短片；
+- 发布成片；
+- 每周复盘：汇总各平台一周的数据，给下周建议，建议周五 18 点跑。
+我把“每周选题”建成了一个手动任务，在 Claude Code 里触发，连着抖音跑了一次，57 秒结果就出来了：
+- 每跑一次，ChatCut 新建一个项目，名字是“任务名 + 日期时间”，结果写在这个项目的对话里。
+- 执行者可以选。我选的是 Codex，用的是 Codex 自己的额度，ChatCut 积分是 0。
+- 它先交代读到了什么：最近一条是 11 月 10 日发的，所以用历史累计数据。然后给 3 个选题，每个都写了参照哪条旧内容，比如“AI 做一条片到底花多少，把没用上的版本也算进去”，参照的是我那条收藏 4.3 万的副业复盘。
+- 要它按时自己跑，保持 ChatCut 开着、电脑不休眠。
+到这里，一条线就闭环了。
+## 五、直接拿走：一人内容工作室 Skill
+好，重头戏来了。
+我把账号定位、不用的词、资产名称、流程，还有必须停下来问我的地方，全写成了一份 SKILL.md，放在 Claude Code 的技能目录里。
+现在我每周只说一句“跑一遍内容流程”，它就按规矩来：该我拍板时停下，花积分前先报价，发布前等我确认。
+官方那批 chatcut- Skill，管的是具体怎么剪。我这份管的是上面一层：先做什么后做什么，哪里必须停。
+贴出来之前，我先自己照着跑了一遍，然后又开了一个全新的对话，让它只看这份 Skill，从选题一路做到发布准备。5 分半，它做出了一条 13.6 秒的竖版短片，花了 0.38 积分，还顺手给我提了 18 条修改意见，我全都改进去了。
+下面就是改完的版本，把方括号里的内容换成你自己的，就能用：
+整份 Skill 里，我最看重的是第 5 步。数据变成经验，经验再变成下周的选题，靠的就是这一个本地文件。跑得越多，它越懂你的号。
+## 写在最后：人要做哪些判断
+写到这儿，整套东西的分工已经很清楚了：
+- 可以交给 AI 的：看数据、理素材、出初稿、排时间线、字幕和包装、按平台改文案、每周提醒复盘。
+- 留给自己的：选什么题、你的观点是什么、片子合不合格、最后点不点发布。
+这套做法特别适合两类人：有专业积累、一直缺人手做视频的个人创作者和独立开发者；本来就在用 Claude Code、Codex 的人。
+如果你本身想做许愿式视频，那这套方案恐怕不行。
+流程可以交出去，判断得留在自己手里。我觉得这就是一人内容工作室最有意思的地方。
+想今天就试的话：
+- 去官网下载 ChatCut 桌面端：https://chatcut.io/
+- 或者在 Claude、Codex、Antigravity、Cursor、WorkBuddy 的对话里输入：
+以上。如果这篇对你有用，点个赞、收藏、转发，都是对我最大的支持。我们下次见。
+往期精彩：
+万字长文，Orca保姆级从 0 到 1 教程
+🔗：https://x.com/Pluvio9yte/status/2128488283781116005
+万字长文如何百分百榨干ChatGPT Pro，发挥超出1000美金价值
+🔗：https://x.com/Pluvio9yte/status/2097627175193366621
+手把手教你用 Codex + Hypit 复刻抖音爆款视频
+🔗：https://x.com/Pluvio9yte/status/2100070815874285734
+目前我用下来稳定的Claude订阅方案
+🔗：https://x.com/Pluvio9yte/status/2116385910879379608
+将你的Personal Agent打造成自动化赚钱系统
+🔗：https://x.com/Pluvio9yte/status/2119972735426383993
+开通 Google AI Pro 后，你可能漏掉了这几千块的隐藏福利
+🔗：https://x.com/Pluvio9yte/status/2095779662081442173
+MiniMax H3 云端部署保姆级教程：一张照片生成数字人口播，实测一条不到1元
+🔗：https://x.com/Pluvio9yte/status/2122654577103138927</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 1.5k (1.0%)</span><span>赞 969</span><span>转 133</span><span>阅 141.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="下一个风口之一绝对是 AI 视频的矩阵号，这篇保姆级教程直接喂到大家嘴边。
 
 我目前除了主抖音号，已经起了两个抖音矩阵号，都轻松过了万粉，并产生了五位数的变现。
 
 我用 SOP 帮我每天生产内容、发布内容。
 
-关于我对这个AI视频矩阵的判断、可行性及如何做，直接放给大家">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130634610698867065" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 11:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-14" lang="zh-CN">新鲜的Claude，仍然是免k，直接上</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 42</span><span>赞 39</span><span>转 1</span><span>阅 19.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="新鲜的Claude，仍然是免k，直接上">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130626033846251525" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 10:25 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-15" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-15" lang="zh-CN">今天才知道外面的Claude号商兄弟也过得这么苦，免k难开，甚至Ultra也难开
+关于我对这个AI视频矩阵的判断、可行性及如何做，直接放给大家
+
+【X 文章】下一个大风口，是一人内容工作室
+
+先说结论：一人内容工作室，会是接下来几年内容行业的大风口。
+我用这套内容心法，跑出了3个抖音w粉以上的账号，商单变现6位数：一个本人出镜4.5w，一个数字人1.6w，一个知识讲解2.1w，今天直接给大家开源。
+啥叫一人内容工作室？就是一个人，把找选题、写脚本、出素材、剪辑包装、多平台发布、看数据复盘这一整条链路全跑下来。以前这活儿得三五个人的小团队才转得动，现在一个人、一台电脑就够了。
+上个月 12 号，我写过一篇用 Grok Bot + ChatCut 把长视频切成短视频的教程，那篇只讲了“切片”这一步。这次我把整条线都接上了：Claude Code（或者 Codex）负责想和调度，ChatCut 桌面版负责生成、剪辑、发布和看数据，最后再用一份 Skill，把我的选题标准和流程固定下来。
+这篇有点长，我分成两部分：
+前半部分判断：一个人以前为啥做不动，现在到底变了什么。
+后半部分实操：一条 60 秒短片怎么从选题跑到复盘，最后送你一份直接能用的 Skill。
+我是雪踏乌云，欢迎关注 @Pluvio9yte，我在持续分享 AI 类相关干货。
+## 一、一条视频，到底累在哪
+你刷到的每一条视频，背后其实都是六段活：
+- 找选题：翻各平台后台和评论区，想这周讲什么；
+- 写脚本：写好初稿，想好怎么录素材；
+- 录口播，或者找素材、配音、配乐；
+- 剪辑：进剪辑软件，剪掉口误和停顿，对字幕，加包装；
+- 发布：导出后挨个打开平台，改标题、写简介、传视频；
+- 复盘：过两天再挨个打开后台看数据。
+然后下一条，从头再来一遍。
+说实话，这里面每一步单拎出来都不难，真正耗人的是步骤之间的那些交接：下载、导入、导出、切软件、重填简介。这些动作完全不用动脑子，但能把你的一天切得稀碎，最后留给选题和观点的时间反而最少。
+那招人呢？招人也一样。工资是固定支出就不说了，更累的是来回返工：“这句停顿没剪干净”“这版文案不像我说话”。到最后你会发现，自己的时间全花在盯人和改稿上了。
+所以我身边很多人，懂行业，有观点，内容却一直没做起来。他们什么都有，就缺人手。
+## 二、风口到底在哪
+AI 工具现在人人都能用，大家出片都变快了。一天从剪 1 条变成出 10 条，这只是变快。我自己跑下来，觉得真正的变化有两个。
+第一个，差距在 Skill 的复用上。 以前用 AI 做视频，本质上是拼出来的：这个网页聊选题，那个网页生图，再换一个生视频，最后全部拖进剪辑软件里手动拼，工具越多，搬运越累。现在 Agent 和内容工作台是接在一起的，从选题到复盘都在同一个上下文里往下走。你是谁、你的号讲什么，交代一次就够了。
+第二个，快已经不是优势了，判断才是。 当人人都能半小时出一条画面干净、字幕整齐的短视频，制作这件事本身就不值钱了。能让人停下来点个收藏的，是选题，是你亲手测出来的结果，是稳定的个人风格。
+所以我最想说的是这句话：
+一人内容工作室的风口，不是一个人干五个人的活，而是一个人的判断力，终于不用再受人手限制。
+把选题标准、脚本结构、视觉风格、复盘方法，全写进一份 Skill 里。Agent 按它跑流程，工作台负责生成、剪辑和分发。你只管两头：开头定方向，最后拍板。
+好，判断聊完了，下面全是干货。
+## 三、先把工作台搭起来：Claude Code + ChatCut 桌面版
+分工特别简单，就三样东西：
+- Claude Code / Codex：读 Skill、看数据、出选题、写脚本，按步骤调用工具。
+- ChatCut 桌面版：素材、生成、时间线、多平台发布、定时任务、数据看板都在这里。
+- 本地的一个 review-log.md：每次复盘的结论写进去，下一轮选题先读它。
+## 1. 安装和接通
+去 chatcut.io 下载桌面端。支持 macOS 13 以上、Windows 10 以上（x64），Linux 也有 x64 版。需要联网。
+MCP 不用自己配，在 Claude Code 或者 Codex 里发这一句就行：
+它会自己装好，然后接上本地的 chatcut_desktop。装完我让它列了一下 ChatCut 里的项目，两秒，6 个项目全列出来了，这就算连上了。
+接上以后你会发现，Claude Code 的技能目录里多了一批 chatcut- 开头的官方 Skill，我这边数了一下，26 个。加字幕、配音、生图这些具体的活，它们已经会了。
+新项目直接建在本地，素材和时间线都在这台电脑上，Claude Code 随时能读、能改。
+## 2. 积分怎么花
+这个很多人关心，我直接列出来：
+看明白了吧：选题、脚本、剪辑调度，全让自己的 Claude Code 干，ChatCut 的积分就留给生成素材。
+## 四、跑一遍给你看：一条 60 秒短片
+光说没用，我直接跑一遍。
+## 第 1 步：看数据，定选题，写脚本
+先让 Agent 读已连接账号的数据，再读本地的复盘记录，给出 3 个选题。
+Claude Code 直接就能读。我连上抖音以后，它几秒钟就把粉丝数和 35 条作品全读回来了，每条都带播放、点赞、评论、收藏、分享。
+然后我让它按“收藏 ÷ 播放”排了一遍，方向一下就清楚了：副业复盘、工具清单、“几条路”这类内容，收藏率在 2.6% 到 3.7%；模型测评和 AI 短片是 0.2% 到 0.6%，差了整整一个量级。选题从哪一类里出，就不用我多说了。
+每个选题带三样东西：一句话观点、为什么现在讲、打算怎么呈现。
+到这里停下来，由我选一个。 选完，接着在同一个对话里写 60 秒的脚本和分镜。
+我用的就是这段话，你可以直接抄：
+## 第 2 步：生成素材，排进时间线
+素材可以直接读本地文件夹，也能从 Google Drive、Dropbox 导入。没有实拍画面，就按脚本分段生成画面和配音，排进时间线，再加字幕和包装。
+这里我强烈建议，先把 “我的资产” 配好。它是账号级的库，能存设计风格、角色、产品和声音，每个项目都能用。把风格和声音固定下来，每次生成都点名用它，成片看起来就是同一个号。
+还有一个我自己的习惯：生成画面或配音前，我都会加一句“先告诉我预估要多少积分，我确认后再生成”。
+我这条示例短片是这么跑的。先让它把我常用的配色（近黑底、薄荷绿重点、蓝色标签）存成一个设计风格，再按脚本生成 1 条配音和 5 张竖版画面。配色我直接写进每条提示词，字幕样式单独设一次，五张图出来就是同一套风格。
+预估 0.93 积分，45 秒左右全部生成完，实际扣的也是 0.93。
+接着它按每句话的时间，把画面排上时间线，加字幕，导出。成片 39 秒，从脚本定稿到导出，大约 4 分钟。
+中间我只调了一次：让它把字幕整体下移，画面和字幕就分开了。后来我干脆把这条写进了提示词：所有图形放在画面上方 60% 以内。
+## 第 3 步：剪完还能改，不用再回剪映
+这一步是我特别喜欢的一点。ChatCut 给你的是一条能编辑的时间线，画面顺序、字幕、切点都能手动调，不扣积分。
+以前古法剪辑的时候，我每条片子最后都得回剪映过一遍，主要就为了两个功能：超分和人声清晰。这次我专门去找了一下，这两个功能 ChatCut 里面也有。
+先说人声。选中片段，打开右边的检查器，切到“音频”页，往下拉就是“人声增强”。我拿示例短片里一段 12 秒的配音试了：开关一开，第一次会先在本地下载模型，前后一分钟左右处理完，片段上多了一个“人声增强”的标记，积分没动。它下面还有人声分离、音乐分轨、响度标准化，也都是一个开关。
+再说超分。它在检查器的“视频”页里，叫“超分辨率”，和视频降噪放在一起。【待实测：我这个账号的桌面版 0.12.8 里还看不到这个开关，等开通后补实测和截图】
+【配图位：检查器视频页 - 超分辨率】
+所以现在从粗剪到精修，我都可以留在 ChatCut 里做完。实在想回剪映的话，桌面版也能直接导出剪映草稿，画面、配音、字幕各占一条轨道，字幕是能直接改字的文字。
+## 第 4 步：按平台发布
+先花两分钟把账号连好：打开 ChatCut 左侧的“连接器”，一个平台一个平台点登录。连好以后，读数据和准备发布就都可以交给 Agent 了。
+能发的平台有两类。
+海外：YouTube、X、TikTok，Pinterest 企业号也能发。
+- YouTube：桌面版默认传成私密，先检查清晰度和封面，再改公开。
+- TikTok：发到 TikTok 的草稿箱，在 TikTok App 里补文案、封面和可见范围后发出。
+- X：视频 0.5 到 140 秒，文案最多 280 字符，一个汉字算 2 个，中文大约 140 字。X 发出去就是公开的。
+国内：抖音、小红书、视频号、快手、B 站，桌面版 0.11.6 以上支持。在 ChatCut 里登录各平台的创作者账号，导出 MP4，让 Agent 准备发布。对话里会弹出确认表单，核对账号、标题、文案、标签和封面，封面可以从自动截出的几帧里挑，也可以自己传。提交以后，它在后台窗口里替你走平台的发布流程；平台要验证时会提醒你处理。
+我拿抖音实测了一遍，用的是“填好表、停在发布按钮前”这个模式，两种发起方式都跑通了。
+第一种，在 Claude Code 里发起。 它先把草稿回给我核对，同时把抖音的限制也报了出来：标题 30 字以内，文案 1000 字以内，话题最多 5 个。我确认后大约 13 秒，视频传完，标题、文案、话题全填好，停在发布按钮前。全程在后台，一个窗口都不弹。
+第二种，在 ChatCut 自己的对话框里发起。 对话里会出一张确认表单，有成片预览和封面选择。同一条片子之前传过，它会先问一句要不要再传。
+提交以后，它在后台上传、填写，填好了在对话里通知你，还给一个“打开平台页面”的链接。点开是一个单独的“ChatCut 发布窗口”，里面就是抖音创作者中心的发布页，标题、文案、4 个话题都在。
+往下拉到底，它就停在“发布”按钮前，最后这一下由我来点。
+点之前我会扫一眼发布设置：可见范围、是否同步到其他应用，沿用的是我抖音账号原来的默认值。
+所以我现在的用法是：想全程待在 Claude Code 里，就在那边发起；想亲眼核对一遍再发，就在 ChatCut 的对话框里发起。
+另外，新版本（0.11.15 以上）还能一次批量发到多个账号。免费账号最多连 3 个发布账号，每个平台 1 个；付费后每个平台可以连多个号。
+## 第 5 步：看数据，安排下一轮
+发完不算完。桌面版 0.11.6 以上有一个数据看板（Analytics），YouTube、TikTok、X 和国内 5 个平台的播放、粉丝、互动放在一起看。同一条视频发了多个平台，还可以并排比较。免费账号看单个渠道最近 30 天，付费后有全渠道对比和自定义日期。
+我连上抖音后，一项一项核对了一遍。看板上面是三张图：播放量、粉丝数、互动次数；下面是每条作品的表，一共 8 列：播放量、互动次数、互动率、点赞、评论、收藏数、转发数、封面曝光量。Agent 读回来的也是这些，再加每条的时长和账号的关注数、作品数。完播率、观看时长和收入，我回平台后台补。
+我的用法也很简单：看近 7 天的走势，直接看看板上的曲线；让 Agent 做复盘，就用每条作品的累计数据。
+复盘完，把结论写回本地的 review-log.md，下周选题时先读它。
+这件事可以直接交给定时任务。官方给了 4 个预设：
+- 每周选题：看过去 7 天的内容，给 3 个选题，建议周一 9 点跑；
+- 素材剪成短片；
+- 发布成片；
+- 每周复盘：汇总各平台一周的数据，给下周建议，建议周五 18 点跑。
+我把“每周选题”建成了一个手动任务，在 Claude Code 里触发，连着抖音跑了一次，57 秒结果就出来了：
+- 每跑一次，ChatCut 新建一个项目，名字是“任务名 + 日期时间”，结果写在这个项目的对话里。
+- 执行者可以选。我选的是 Codex，用的是 Codex 自己的额度，ChatCut 积分是 0。
+- 它先交代读到了什么：最近一条是 11 月 10 日发的，所以用历史累计数据。然后给 3 个选题，每个都写了参照哪条旧内容，比如“AI 做一条片到底花多少，把没用上的版本也算进去”，参照的是我那条收藏 4.3 万的副业复盘。
+- 要它按时自己跑，保持 ChatCut 开着、电脑不休眠。
+到这里，一条线就闭环了。
+## 五、直接拿走：一人内容工作室 Skill
+好，重头戏来了。
+我把账号定位、不用的词、资产名称、流程，还有必须停下来问我的地方，全写成了一份 SKILL.md，放在 Claude Code 的技能目录里。
+现在我每周只说一句“跑一遍内容流程”，它就按规矩来：该我拍板时停下，花积分前先报价，发布前等我确认。
+官方那批 chatcut- Skill，管的是具体怎么剪。我这份管的是上面一层：先做什么后做什么，哪里必须停。
+贴出来之前，我先自己照着跑了一遍，然后又开了一个全新的对话，让它只看这份 Skill，从选题一路做到发布准备。5 分半，它做出了一条 13.6 秒的竖版短片，花了 0.38 积分，还顺手给我提了 18 条修改意见，我全都改进去了。
+下面就是改完的版本，把方括号里的内容换成你自己的，就能用：
+整份 Skill 里，我最看重的是第 5 步。数据变成经验，经验再变成下周的选题，靠的就是这一个本地文件。跑得越多，它越懂你的号。
+## 写在最后：人要做哪些判断
+写到这儿，整套东西的分工已经很清楚了：
+- 可以交给 AI 的：看数据、理素材、出初稿、排时间线、字幕和包装、按平台改文案、每周提醒复盘。
+- 留给自己的：选什么题、你的观点是什么、片子合不合格、最后点不点发布。
+这套做法特别适合两类人：有专业积累、一直缺人手做视频的个人创作者和独立开发者；本来就在用 Claude Code、Codex 的人。
+如果你本身想做许愿式视频，那这套方案恐怕不行。
+流程可以交出去，判断得留在自己手里。我觉得这就是一人内容工作室最有意思的地方。
+想今天就试的话：
+- 去官网下载 ChatCut 桌面端：https://chatcut.io/
+- 或者在 Claude、Codex、Antigravity、Cursor、WorkBuddy 的对话里输入：
+以上。如果这篇对你有用，点个赞、收藏、转发，都是对我最大的支持。我们下次见。
+往期精彩：
+万字长文，Orca保姆级从 0 到 1 教程
+🔗：https://x.com/Pluvio9yte/status/2128488283781116005
+万字长文如何百分百榨干ChatGPT Pro，发挥超出1000美金价值
+🔗：https://x.com/Pluvio9yte/status/2097627175193366621
+手把手教你用 Codex + Hypit 复刻抖音爆款视频
+🔗：https://x.com/Pluvio9yte/status/2100070815874285734
+目前我用下来稳定的Claude订阅方案
+🔗：https://x.com/Pluvio9yte/status/2116385910879379608
+将你的Personal Agent打造成自动化赚钱系统
+🔗：https://x.com/Pluvio9yte/status/2119972735426383993
+开通 Google AI Pro 后，你可能漏掉了这几千块的隐藏福利
+🔗：https://x.com/Pluvio9yte/status/2095779662081442173
+MiniMax H3 云端部署保姆级教程：一张照片生成数字人口播，实测一条不到1元
+🔗：https://x.com/Pluvio9yte/status/2122654577103138927">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130634610698867065" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 11:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-14" lang="zh-CN">新鲜的Claude，仍然是免k，直接上</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 42</span><span>赞 39</span><span>转 1</span><span>阅 19.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="新鲜的Claude，仍然是免k，直接上">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130626033846251525" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 10:25 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-15" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-15" lang="zh-CN">今天才知道外面的Claude号商兄弟也过得这么苦，免k难开，甚至Ultra也难开
 
 别说了，兄弟们等我开源，今晚网站继续加班加点干
 
@@ -122,19 +706,65 @@ Wivy 正式上线了，Seedance、Kling、WAN、MAGI-2、HappyWan、GPT Image、
 
 别说了，兄弟们等我开源，今晚网站继续加班加点干
 
-有正在做Claude Gemini账号相关的兄弟 直接私聊我简单说说自己在做什么业务 带几张截图之类的，我直接拉群">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130609868818313542" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 00:30 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-16" lang="zh-CN">Claude防封网站进度更新，昨晚通宵干到凌晨4点，目前优化了整体的目录骨架(如图)，内容更易读了，并且加入了环境风险测试模块，大家能够查询自己当前使用Claude的方式的风险度</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 162 (0.8%)</span><span>赞 192</span><span>转 12</span><span>阅 19.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude防封网站进度更新，昨晚通宵干到凌晨4点，目前优化了整体的目录骨架(如图)，内容更易读了，并且加入了环境风险测试模块，大家能够查询自己当前使用Claude的方式的风险度">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130459916183736676" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 10:15 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-17" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-17" lang="zh-CN">非常抱歉今天答应大家的Claude稳定订阅方案发不出来了
+有正在做Claude Gemini账号相关的兄弟 直接私聊我简单说说自己在做什么业务 带几张截图之类的，我直接拉群">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130609868818313542" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 00:30 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-16" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-16" lang="zh-CN">Claude防封网站进度更新，昨晚通宵干到凌晨4点，目前优化了整体的目录骨架(如图)，内容更易读了，并且加入了环境风险测试模块，大家能够查询自己当前使用Claude的方式的风险度
+
+整体上结构都梳理完了，但是AI味实在是有点冲，而且还有很多细节我是遗漏了，晚上有点想不起来，得找个时间集中再回忆梳理一下，感觉大后天能放出来了。
+
+最近也是有点累了，为了认识号商关系打点加研究各种开号方式加乱七八糟的各家家宽自己做测试开销两万块钱了，然后也计划未来开一下成品号服务回血，目前有一手越南和美国优质渠道(不过都是后话了，目前还是想先把网站打磨好)
+
+未来计划：还差研究安卓的google play的免k方式，以及国内容易获得的虚拟卡订阅免k方式，如果有人买成品号的话回点血有钱了继续研究继续公开。
+
+关于上面两点目前已知，有虚拟卡是能够做到免k开通的，技术方法还不太清楚。Google Play也是能免k开通的，但是安卓容易漏导致开出来的号权重不行，后面有钱了买台二手安卓机继续研究一下。
+
+突然想起来了我不是药神的电影，从一开始我自己遭遇了数次封号、千辛万苦想用上Claude，到我自己稳定用上了Claude，再到想给所有用上Claude的人一个家😭
+
+Claude就像是被禁用的便宜神药，因为量大智商高，大批国人扛着封号前赴后继地用，也因此Anthropic的财报能够有接近百分之十都是他妈的封号收入
+
+我要在国模彻底站起来之前，做世界最权威的Claude方案解决网站，减少大家给A畜送钱的总量。
+不过也是做了最坏的打算：万一Anthropic真参考了网站提高风控，那我只能停止更新到私域群去交流了(网站上也预留出来了交流群二维码位置)
+
+当然，做这一切我也是有私心的，我仍然希望借着开源的大流量，去吸引小白或者不能够自己折腾环境配置的用户来购买我的服务，去拓宽一些自己的收入渠道。
+
+今晚下班了继续肝。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 162 (0.8%)</span><span>赞 192</span><span>转 12</span><span>阅 19.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude防封网站进度更新，昨晚通宵干到凌晨4点，目前优化了整体的目录骨架(如图)，内容更易读了，并且加入了环境风险测试模块，大家能够查询自己当前使用Claude的方式的风险度
+
+整体上结构都梳理完了，但是AI味实在是有点冲，而且还有很多细节我是遗漏了，晚上有点想不起来，得找个时间集中再回忆梳理一下，感觉大后天能放出来了。
+
+最近也是有点累了，为了认识号商关系打点加研究各种开号方式加乱七八糟的各家家宽自己做测试开销两万块钱了，然后也计划未来开一下成品号服务回血，目前有一手越南和美国优质渠道(不过都是后话了，目前还是想先把网站打磨好)
+
+未来计划：还差研究安卓的google play的免k方式，以及国内容易获得的虚拟卡订阅免k方式，如果有人买成品号的话回点血有钱了继续研究继续公开。
+
+关于上面两点目前已知，有虚拟卡是能够做到免k开通的，技术方法还不太清楚。Google Play也是能免k开通的，但是安卓容易漏导致开出来的号权重不行，后面有钱了买台二手安卓机继续研究一下。
+
+突然想起来了我不是药神的电影，从一开始我自己遭遇了数次封号、千辛万苦想用上Claude，到我自己稳定用上了Claude，再到想给所有用上Claude的人一个家😭
+
+Claude就像是被禁用的便宜神药，因为量大智商高，大批国人扛着封号前赴后继地用，也因此Anthropic的财报能够有接近百分之十都是他妈的封号收入
+
+我要在国模彻底站起来之前，做世界最权威的Claude方案解决网站，减少大家给A畜送钱的总量。
+不过也是做了最坏的打算：万一Anthropic真参考了网站提高风控，那我只能停止更新到私域群去交流了(网站上也预留出来了交流群二维码位置)
+
+当然，做这一切我也是有私心的，我仍然希望借着开源的大流量，去吸引小白或者不能够自己折腾环境配置的用户来购买我的服务，去拓宽一些自己的收入渠道。
+
+今晚下班了继续肝。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130459916183736676" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 10:15 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-17" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-17" lang="zh-CN">非常抱歉今天答应大家的Claude稳定订阅方案发不出来了
 
 我在做一个大而全的网站，写一下所有关于Claude封号、使用和订阅的方案
 
 这个网站是我上周末在香港跟一个主要业务在东南亚的巨头大哥、以及跟专业做了一年Claude环境车队的车头交流后、结合我们自己上百例的开号和封号测试案例写出来的。权威性毋庸置疑。
 
-也正是因为内容太多了，目前排版有些乱，我自己访问进来都会有些找不到头脑，我还需要仔细打磨一下。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 273 (1.0%)</span><span>赞 330</span><span>转 8</span><span>阅 28.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="非常抱歉今天答应大家的Claude稳定订阅方案发不出来了
+也正是因为内容太多了，目前排版有些乱，我自己访问进来都会有些找不到头脑，我还需要仔细打磨一下。
+
+我保证，关于Claude，一切你想要的内容，这个网站都会有，加班加点呕心制作中。
+
+我不知道发出来流量会怎样，如果流量爆炸了，大家信得过我可以先提前囤货：iPhone手机 礼品卡余额 家宽IP</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 273 (1.0%)</span><span>赞 330</span><span>转 8</span><span>阅 28.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="非常抱歉今天答应大家的Claude稳定订阅方案发不出来了
 
 我在做一个大而全的网站，写一下所有关于Claude封号、使用和订阅的方案
 
 这个网站是我上周末在香港跟一个主要业务在东南亚的巨头大哥、以及跟专业做了一年Claude环境车队的车头交流后、结合我们自己上百例的开号和封号测试案例写出来的。权威性毋庸置疑。
 
-也正是因为内容太多了，目前排版有些乱，我自己访问进来都会有些找不到头脑，我还需要仔细打磨一下。 …">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130244838952185873" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 10:00 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-18" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-18" lang="zh-CN">强烈推荐大家用AI也学一下Mira吧...
+也正是因为内容太多了，目前排版有些乱，我自己访问进来都会有些找不到头脑，我还需要仔细打磨一下。
+
+我保证，关于Claude，一切你想要的内容，这个网站都会有，加班加点呕心制作中。
+
+我不知道发出来流量会怎样，如果流量爆炸了，大家信得过我可以先提前囤货：iPhone手机 礼品卡余额 家宽IP">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2130244838952185873" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 10:00 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-18" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-18" lang="zh-CN">强烈推荐大家用AI也学一下Mira吧...
 
 Mira是走的另一条相对于Orca的设计极端。极简的UI，清晰的Agent工作区域，更适合大多数人。
 
@@ -173,14 +803,26 @@ Claude稳定开号详解
 Orca使用视频教程
 Claude+Chatcut运营社媒
 Claude+Gemini自动找相关词上控制频率上内页
-Grok Bot v2版本，帮我运营出海网站和社媒</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 84 (0.6%)</span><span>赞 52</span><span>转 3</span><span>阅 13.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="最近发现要分享的干货多到写不完
+Grok Bot v2版本，帮我运营出海网站和社媒
+
+我还发现了一个纯金矿，用SEO和我的社媒流量去做这个金矿就是对这个圈子的降维打击，果然每天还是得留出来时间多思考。
+
+抖音一个多月没发视频了每天还是涨粉一二百，而且前个月做的几个老词站也零零散散有出单了，对明年6月网站月入5k刀的信心又进了一步。一切都在正增长。
+
+此外，欢迎Claude成品号源头、KYC源头，一切Claude相关的业务源头跟我对接，都可以聊一下</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 84 (0.6%)</span><span>赞 52</span><span>转 3</span><span>阅 13.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="最近发现要分享的干货多到写不完
 
 Claude稳定开号详解
 出海网站全自动化上外链，发现外链，找赚钱竞品
 Orca使用视频教程
 Claude+Chatcut运营社媒
 Claude+Gemini自动找相关词上控制频率上内页
-Grok Bot v2版本，帮我运营出海网站和社媒">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2129434851799597531" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-05 · 10:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-22" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-22" lang="zh-CN">刚刚付费了UU远程的SVIP年费
+Grok Bot v2版本，帮我运营出海网站和社媒
+
+我还发现了一个纯金矿，用SEO和我的社媒流量去做这个金矿就是对这个圈子的降维打击，果然每天还是得留出来时间多思考。
+
+抖音一个多月没发视频了每天还是涨粉一二百，而且前个月做的几个老词站也零零散散有出单了，对明年6月网站月入5k刀的信心又进了一步。一切都在正增长。
+
+此外，欢迎Claude成品号源头、KYC源头，一切Claude相关的业务源头跟我对接，都可以聊一下">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2129434851799597531" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-05 · 10:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-22" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-22" lang="zh-CN">刚刚付费了UU远程的SVIP年费
 
 AI时代远程Vibe的的最佳解决方案：
 
@@ -198,35 +840,135 @@ Orca + UU远程 +Tailscale，谁用谁知道
 
 这篇文章读完是能够保你稳开Claude账号不秒封不跳KYC的
 
-文章在路上，下周一开源还是不开源呢，我怕开源了风控又加强了。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 829 (0.9%)</span><span>赞 513</span><span>转 35</span><span>阅 96.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="现在彻底勘破了Claude的付款和IP、卡之间的关系，感觉在这领域上已经到达了陆地神仙境，除了专门靠这个吃饭的号商自傲一句应该没人比我更懂了
+文章在路上，下周一开源还是不开源呢，我怕开源了风控又加强了。
+
+原理其实很简单，我每天做出海都在收钱，乱七八糟的applepay visa mastercard都有，然后也有雷达，今天突然又有一个用户触发了我的radar拦截，于是灵关一现竟然真的和Claude的封号对应上了。
+
+之前一直是黑盒，我只知道怎么稳开Claude账号不知道原理，这下原理我彻底弄明白了</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 829 (0.9%)</span><span>赞 513</span><span>转 35</span><span>阅 96.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="现在彻底勘破了Claude的付款和IP、卡之间的关系，感觉在这领域上已经到达了陆地神仙境，除了专门靠这个吃饭的号商自傲一句应该没人比我更懂了
 
 这篇文章读完是能够保你稳开Claude账号不秒封不跳KYC的
 
-文章在路上，下周一开源还是不开源呢，我怕开源了风控又加强了。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128745628029329482" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 00:30 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-24" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-24" lang="zh-CN">做AI视频剪辑，最值得关注的几位博主：看完就能够直接上手用Gemini/Claude/Codex做视频剪辑了
+文章在路上，下周一开源还是不开源呢，我怕开源了风控又加强了。
+
+原理其实很简单，我每天做出海都在收钱，乱七八糟的applepay visa mastercard都有，然后也有雷达，今天突然又有一个用户触发了我的radar拦截，于是灵关一现竟然真的和Claude的封号对应上了。
+
+之前一直是黑盒，我只知道怎么稳开Claude账号不知道原理，这下原理我彻底弄明白了">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128745628029329482" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 00:30 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-24" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-24" lang="zh-CN">做AI视频剪辑，最值得关注的几位博主：看完就能够直接上手用Gemini/Claude/Codex做视频剪辑了
 
 1. 大师的AI小灶 @dashiAIxz
 大师分享了非常多的AI剪辑技巧，甚至你能够让Agent直接对他的帖子时间线进行蒸馏
 
 2. 金尘马 @jinchenma_ai
-开源了本地中文口播剪辑 Skill，风格不断更新中</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 352 (2.0%)</span><span>赞 194</span><span>转 20</span><span>阅 17.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="做AI视频剪辑，最值得关注的几位博主：看完就能够直接上手用Gemini/Claude/Codex做视频剪辑了
+开源了本地中文口播剪辑 Skill，风格不断更新中
+https://github.com/jinchenma94/jinchenma-ai-video-editing
+
+3. 雪踏乌云 @Pluvio9yte
+一系列的AI视频制作、剪辑需要用到的skill集合大全
+https://github.com/Pluviobyte/rnskill
+也发布了一系列chatcut、grok bot剪视频的集合
+
+4. Yihui @yihui_indie
+yihui也发了很多自动化剪辑的内容，虽然yihui做的很多都是商业化产品，如果不想付费可以让AI去帮我们去还原，借鉴他的思路，还能够学习作为AI博主如何去推广自己的相关产品(目前已经看到和剪辑强相关的GenFootage的视频母带了)
+
+相关帖子：
+https://x.com/yihui_indie/status/2128388832492232819?a=whj5KTJgOs-OH9atYGQ&amp;s=20
+
+https://x.com/yihui_indie/status/2128442637392998476?a=xt_IBBeCkQceJz4-1xY&amp;s=20</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 352 (2.0%)</span><span>赞 194</span><span>转 20</span><span>阅 17.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="做AI视频剪辑，最值得关注的几位博主：看完就能够直接上手用Gemini/Claude/Codex做视频剪辑了
 
 1. 大师的AI小灶 @dashiAIxz
 大师分享了非常多的AI剪辑技巧，甚至你能够让Agent直接对他的帖子时间线进行蒸馏
 
 2. 金尘马 @jinchenma_ai
-开源了本地中文口播剪辑 Skill，风格不断更新中">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128647977887555922" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 17:15 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-25" lang="zh-CN">今年 7 月，开发者 Autumn-27 开源了 ARTEX（还去阮一峰周刊自荐过）。它是一个自主渗透系统，能自己规划攻击面、执行工具、翻流量找洞，作者甚至专门做了“人工拦截审批”防误伤，本意是做授权红队和防御测试工具。结果上线不到两个月，就被拿去实战武器化，自动化扫凭据、打金融机构、卷入 ConnectWise</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 35</span><span>赞 67</span><span>转 6</span><span>阅 28.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="今年 7 月，开发者 Autumn-27 开源了 ARTEX（还去阮一峰周刊自荐过）。它是一个自主渗透系统，能自己规划攻击面、执行工具、翻流量找洞，作者甚至专门做了“人工拦截审批”防误伤，本意是做授权红队和防御测试工具。结果上线不到两个月，就被拿去实战武器化，自动化扫凭据、打金融机构、卷入 ConnectWise">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128538609947152839" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 14:01 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-26" lang="zh-CN">说个暴论，作为一名老年终端用户，我用上 Orca的时候无异于像是在 20 年前用上了 Claude 和 Codex，直接震惊瘫坐在地
+开源了本地中文口播剪辑 Skill，风格不断更新中
+https://github.com/jinchenma94/jinchenma-ai-video-editing
+
+3. 雪踏乌云 @Pluvio9yte
+一系列的AI视频制作、剪辑需要用到的skill集合大全
+https://github.com/Pluviobyte/rnskill
+也发布了一系列chatcut、grok bot剪视频的集合
+
+4. Yihui @yihui_indie
+yihui也发了很多自动化剪辑的内容，虽然yihui做的很多都是商业化产品，如果不想付费可以让AI去帮我们去还原，借鉴他的思路，还能够学习作为AI博主如何去推广自己的相关产品(目前已经看到和剪辑强相关的GenFootage的视频母带了)
+
+相关帖子：
+https://x.com/yihui_indie/status/2128388832492232819?a=whj5KTJgOs-OH9atYGQ&amp;s=20
+
+https://x.com/yihui_indie/status/2128442637392998476?a=xt_IBBeCkQceJz4-1xY&amp;s=20">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128647977887555922" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 17:15 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-25" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-25" lang="zh-CN">今年 7 月，开发者 Autumn-27 开源了 ARTEX（还去阮一峰周刊自荐过）。它是一个自主渗透系统，能自己规划攻击面、执行工具、翻流量找洞，作者甚至专门做了“人工拦截审批”防误伤，本意是做授权红队和防御测试工具。结果上线不到两个月，就被拿去实战武器化，自动化扫凭据、打金融机构、卷入 ConnectWise 云备份供应链攻击。
+
+事情闹大到 微软威胁情报 都专门点名发了安全预警。
+
+这件事撕开了一个很现实的真相：AI 攻防的潘多拉魔盒已经打开，靠“删库”根本挡不住攻击方的机器速度。
+
+想要对抗 AI 化的攻击，防御侧只能用同样能跑在前面的安全智能体来“魔法打败魔法”。
+
+就像 GCSA 这次做的：之前全网对 APT29 的安卓利用链只有零散单点分析，他们直接用自家的网络安全智能体，把驱动逆向、堆布局校准、跨厂商 seccomp 适配跑成了流水线，几天时间就在 Pixel、三星、小米等 6 台真机上完整复现了这条零点击攻击链，并把防御和检测指标公开了。
+
+2026 年的网络安全，已经彻底进入 Agent 对抗 Agent 的时代了。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 35</span><span>赞 67</span><span>转 6</span><span>阅 28.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="今年 7 月，开发者 Autumn-27 开源了 ARTEX（还去阮一峰周刊自荐过）。它是一个自主渗透系统，能自己规划攻击面、执行工具、翻流量找洞，作者甚至专门做了“人工拦截审批”防误伤，本意是做授权红队和防御测试工具。结果上线不到两个月，就被拿去实战武器化，自动化扫凭据、打金融机构、卷入 ConnectWise 云备份供应链攻击。
+
+事情闹大到 微软威胁情报 都专门点名发了安全预警。
+
+这件事撕开了一个很现实的真相：AI 攻防的潘多拉魔盒已经打开，靠“删库”根本挡不住攻击方的机器速度。
+
+想要对抗 AI 化的攻击，防御侧只能用同样能跑在前面的安全智能体来“魔法打败魔法”。
+
+就像 GCSA 这次做的：之前全网对 APT29 的安卓利用链只有零散单点分析，他们直接用自家的网络安全智能体，把驱动逆向、堆布局校准、跨厂商 seccomp 适配跑成了流水线，几天时间就在 Pixel、三星、小米等 6 台真机上完整复现了这条零点击攻击链，并把防御和检测指标公开了。
+
+2026 年的网络安全，已经彻底进入 Agent 对抗 Agent 的时代了。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128538609947152839" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 14:01 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-26" lang="zh-CN">说个暴论，作为一名老年终端用户，我用上 Orca的时候无异于像是在 20 年前用上了 Claude 和 Codex，直接震惊瘫坐在地
 
 最近关于 Orca、 T3 这类软件很火，我也是深度使用、学习了一下，选择 Orca 作为我的主力，并写下了一篇从零到一的入门文章</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 591 (1.1%)</span><span>赞 360</span><span>转 61</span><span>阅 54.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="说个暴论，作为一名老年终端用户，我用上 Orca的时候无异于像是在 20 年前用上了 Claude 和 Codex，直接震惊瘫坐在地
 
-最近关于 Orca、 T3 这类软件很火，我也是深度使用、学习了一下，选择 Orca 作为我的主力，并写下了一篇从零到一的入门文章">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128489823992422715" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 08:58 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-27" lang="zh-CN">拿到了MiniMax新模型M4的内测权限，做了个 3D 小场景，体感上，它做 3D 的能力已经能和 Opus 5.5 放在一起比了。
+最近关于 Orca、 T3 这类软件很火，我也是深度使用、学习了一下，选择 Orca 作为我的主力，并写下了一篇从零到一的入门文章">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128489823992422715" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 08:58 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-27" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-27" lang="zh-CN">拿到了MiniMax新模型M4的内测权限，做了个 3D 小场景，体感上，它做 3D 的能力已经能和 Opus 5.5 放在一起比了。
 
-我只给了一张参考图：夜里亮着暖灯的黏土小房子。它在 MiniMax Code 里写出来的是一个能转着看的 3D 场景，整个就是一个 HTML 文件，浏览器打开就能玩</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 33</span><span>赞 129</span><span>转 5</span><span>阅 20.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="拿到了MiniMax新模型M4的内测权限，做了个 3D 小场景，体感上，它做 3D 的能力已经能和 Opus 5.5 放在一起比了。
+我只给了一张参考图：夜里亮着暖灯的黏土小房子。它在 MiniMax Code 里写出来的是一个能转着看的 3D 场景，整个就是一个 HTML 文件，浏览器打开就能玩
 
-我只给了一张参考图：夜里亮着暖灯的黏土小房子。它在 MiniMax Code 里写出来的是一个能转着看的 3D 场景，整个就是一个 HTML 文件，浏览器打开就能玩">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128413674637545787" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-02 · 13:01 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-28" lang="zh-CN">这个创意太牛了，60 秒里塞进三段完全不同风格的卡点动画——雪地打斗变点阵、霹雳舞变骨架文字、做菜实拍变动态美漫，而且全程没开剪辑软件，连配乐和音效都是代码写出来的。
+能绕着房子转一整圈，正面像娃娃屋一样剖开，另外三面是完整外墙
+屋里四个人都在动：妈妈搅锅冒热气、爸爸摆盘子、孩子写作业、奶奶织毛衣，猫在地毯上睡觉
+点哪个房间，镜头就飞进去；按 L 关灯，只剩壁炉的火光
+院子里有池塘、菜园、秋千，远处还有几户亮着窗的人家
 
-这是我用 Claude Code + Step5 做的。Step5 读完我的想法后，在 Claude Code 的 Harness 里直接调用本机的 Blender 和 Python 写脚本、跑渲染，不用手动建模也不用一帧帧手剪，一口气做出三条 20 秒、同为 120…</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 34</span><span>赞 132</span><span>转 3</span><span>阅 9.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="这个创意太牛了，60 秒里塞进三段完全不同风格的卡点动画——雪地打斗变点阵、霹雳舞变骨架文字、做菜实拍变动态美漫，而且全程没开剪辑软件，连配乐和音效都是代码写出来的。
+没用任何外部模型和贴图，全是代码生成的。
 
-这是我用 Claude Code + Step5 做的。Step5 读完我的想法后，在 Claude Code 的 Harness 里直接调用本机的 Blender 和 Python 写脚本、跑渲染，不用手动建模也不用一帧帧手剪，一口气做出三条 20 秒、同为 120…">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128112291942105394" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 08:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-29" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-29" lang="zh-CN">我做了一个能在浏览器里玩的 3D 雪山小世界 ❄️
+录屏放下面了</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 33</span><span>赞 129</span><span>转 5</span><span>阅 20.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="拿到了MiniMax新模型M4的内测权限，做了个 3D 小场景，体感上，它做 3D 的能力已经能和 Opus 5.5 放在一起比了。
+
+我只给了一张参考图：夜里亮着暖灯的黏土小房子。它在 MiniMax Code 里写出来的是一个能转着看的 3D 场景，整个就是一个 HTML 文件，浏览器打开就能玩
+
+能绕着房子转一整圈，正面像娃娃屋一样剖开，另外三面是完整外墙
+屋里四个人都在动：妈妈搅锅冒热气、爸爸摆盘子、孩子写作业、奶奶织毛衣，猫在地毯上睡觉
+点哪个房间，镜头就飞进去；按 L 关灯，只剩壁炉的火光
+院子里有池塘、菜园、秋千，远处还有几户亮着窗的人家
+
+没用任何外部模型和贴图，全是代码生成的。
+
+录屏放下面了">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128413674637545787" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-02 · 13:01 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-28" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-28" lang="zh-CN">这个创意太牛了，60 秒里塞进三段完全不同风格的卡点动画——雪地打斗变点阵、霹雳舞变骨架文字、做菜实拍变动态美漫，而且全程没开剪辑软件，连配乐和音效都是代码写出来的。
+
+这是我用 Claude Code + Step5 做的。Step5 读完我的想法后，在 Claude Code 的 Harness 里直接调用本机的 Blender 和 Python 写脚本、跑渲染，不用手动建模也不用一帧帧手剪，一口气做出三条 20 秒、同为 120 BPM 的短片，再首尾拼成 60 秒合集：
+
+1. 雪地打斗 → 鼓点点阵（0–20 秒）
+Step5 看懂画面后，把雪地打斗拆成带立体感的圆点，调 Blender 后台渲染出 5 种样式，踩着鼓点来回切换。打到重击瞬间，圆点会迎面飞散，甚至画面定格、镜头绕着人物转一圈；右上角还叠了同步原片小窗，方便对照着看。
+
+2. 霹雳舞 → 骨架文字（20–40 秒）
+这段连 Blender 都没用，Step5 纯写 Python 追踪舞者动作，把人物清楚地保留下来，让所有特效都长在手脚上：文字像挂件一样拴在手腕上跟着甩、出招甩出大字、落脚溅出色块，还叠了荧光骨架和运动残影，20 秒的电子舞曲也是它用代码直接合成的。
+
+3. 做菜实拍 → 动态美漫（40–60 秒）
+同样纯 Python，Step5 把 11 段做菜镜头装进了会动的漫画分格里：切培根时分格砸落、刀光一闪把格子斜劈开、番茄酱漫出边框、翻面的蛋饼和挑起的意面直接飞出格子，中段还能真翻页回顾。每到重拍瞬间切漫画画风弹拟声字，切菜、敲蛋、油锅滋啦声也全是代码对帧合成的。
+
+以前想做这种效果，得在建模、剪辑、特效、配乐好几个软件里来回折腾。现在 Step5 能直接看懂画面、写稳代码，在 Claude Code 的 Harness 里把本地工具链串起来自己跑完，脑子里的创意终于可以直接“说”出来了。
+
+整套流程，Step5 完成了看渲染图找问题，再回去改代码，最后交付成片的全流程，感觉文本+图像的能力大幅提升。虽然还距离顶端模型有一定距离，但是最近的进步着实不小，期待国产模型能够再进一步！</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 34</span><span>赞 132</span><span>转 3</span><span>阅 9.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="这个创意太牛了，60 秒里塞进三段完全不同风格的卡点动画——雪地打斗变点阵、霹雳舞变骨架文字、做菜实拍变动态美漫，而且全程没开剪辑软件，连配乐和音效都是代码写出来的。
+
+这是我用 Claude Code + Step5 做的。Step5 读完我的想法后，在 Claude Code 的 Harness 里直接调用本机的 Blender 和 Python 写脚本、跑渲染，不用手动建模也不用一帧帧手剪，一口气做出三条 20 秒、同为 120 BPM 的短片，再首尾拼成 60 秒合集：
+
+1. 雪地打斗 → 鼓点点阵（0–20 秒）
+Step5 看懂画面后，把雪地打斗拆成带立体感的圆点，调 Blender 后台渲染出 5 种样式，踩着鼓点来回切换。打到重击瞬间，圆点会迎面飞散，甚至画面定格、镜头绕着人物转一圈；右上角还叠了同步原片小窗，方便对照着看。
+
+2. 霹雳舞 → 骨架文字（20–40 秒）
+这段连 Blender 都没用，Step5 纯写 Python 追踪舞者动作，把人物清楚地保留下来，让所有特效都长在手脚上：文字像挂件一样拴在手腕上跟着甩、出招甩出大字、落脚溅出色块，还叠了荧光骨架和运动残影，20 秒的电子舞曲也是它用代码直接合成的。
+
+3. 做菜实拍 → 动态美漫（40–60 秒）
+同样纯 Python，Step5 把 11 段做菜镜头装进了会动的漫画分格里：切培根时分格砸落、刀光一闪把格子斜劈开、番茄酱漫出边框、翻面的蛋饼和挑起的意面直接飞出格子，中段还能真翻页回顾。每到重拍瞬间切漫画画风弹拟声字，切菜、敲蛋、油锅滋啦声也全是代码对帧合成的。
+
+以前想做这种效果，得在建模、剪辑、特效、配乐好几个软件里来回折腾。现在 Step5 能直接看懂画面、写稳代码，在 Claude Code 的 Harness 里把本地工具链串起来自己跑完，脑子里的创意终于可以直接“说”出来了。
+
+整套流程，Step5 完成了看渲染图找问题，再回去改代码，最后交付成片的全流程，感觉文本+图像的能力大幅提升。虽然还距离顶端模型有一定距离，但是最近的进步着实不小，期待国产模型能够再进一步！">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2128112291942105394" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 08:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-29" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-29" lang="zh-CN">我做了一个能在浏览器里玩的 3D 雪山小世界 ❄️
 
 在小木屋醒来，生火煮饭，出门采集，一路爬到山顶。
 
@@ -247,32 +989,168 @@ Claude Opus 5.5 + Tripo API + Three.js
 过去一周刷到很多它做的 3D Demo，确实很抓眼球。但我更关心它能不能真的干活，所以重点看了 Coding 和 Working 这两块：
 
 1️⃣ Coding：能改 bug，也会自己检查
-有人拿一个出错的订单看板测它：让它重构后再点一次，图表、金额和表格全都能修正正确，6 笔订单也都显示出来了。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 16</span><span>赞 51</span><span>转 2</span><span>阅 22.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="让大家猜了一周的神秘模型，今天终于揭晓答案了：匿名期代号 HungerG，就是阶跃星辰 @StepFun_ai 的 Step 5。
+有人拿一个出错的订单看板测它：让它重构后再点一次，图表、金额和表格全都能修正正确，6 笔订单也都显示出来了。
+
+另一个 3D 船舶的案例，一条提示词跑了 37 分钟、186 次工具调用。内置浏览器不支持 WebGL，它就自己换了个浏览器、写脚本控制，截了 31 张图检查，还修了船体的问题。
+
+官方数据：Terminal-Bench 4.1 从 Preview 的 33.8% 涨到 44.4%，每个任务的输出 Token 少了 63%。
+
+2️⃣ Working：做出来的东西能直接用起来
+有人用一条详细的提示词，做了个航班数据看板：600 条样例数据、3 张交互图表，能筛选、排序，还能导出 CSV。。交付之前，它还自己检查了一遍。
+
+官方数据，同样是和 Preview 比：
+· 办公测试 Office Core：55.9 → 65.8 分，每个任务的输出 Token 少了 26%
+· 业务自动化测试 AutomationBench-AA：51.0% → 65.5%，每个任务的输出 Token 少了 35%
+
+我觉得最值得关注的是：测评分数涨了，用的 Token 反而少了，因为活干得更好、Token 还更省，才适合每天拿来用。
+
+案例都是网友在匿名期用 HungerG（Step 5 早期版本）测的
+
+现在 Qoder、OpenCode 和 StepFun 开放平台都能用，案例链接放评论区👇</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 16</span><span>赞 51</span><span>转 2</span><span>阅 22.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="让大家猜了一周的神秘模型，今天终于揭晓答案了：匿名期代号 HungerG，就是阶跃星辰 @StepFun_ai 的 Step 5。
 
 过去一周刷到很多它做的 3D Demo，确实很抓眼球。但我更关心它能不能真的干活，所以重点看了 Coding 和 Working 这两块：
 
 1️⃣ Coding：能改 bug，也会自己检查
-有人拿一个出错的订单看板测它：让它重构后再点一次，图表、金额和表格全都能修正正确，6 笔订单也都显示出来了。 …">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2127609885584183588" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 08:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-31" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-31" lang="zh-CN">很多人以为，用 AI 搞安全赚赏金，难的是如何找漏洞。
+有人拿一个出错的订单看板测它：让它重构后再点一次，图表、金额和表格全都能修正正确，6 笔订单也都显示出来了。
+
+另一个 3D 船舶的案例，一条提示词跑了 37 分钟、186 次工具调用。内置浏览器不支持 WebGL，它就自己换了个浏览器、写脚本控制，截了 31 张图检查，还修了船体的问题。
+
+官方数据：Terminal-Bench 4.1 从 Preview 的 33.8% 涨到 44.4%，每个任务的输出 Token 少了 63%。
+
+2️⃣ Working：做出来的东西能直接用起来
+有人用一条详细的提示词，做了个航班数据看板：600 条样例数据、3 张交互图表，能筛选、排序，还能导出 CSV。。交付之前，它还自己检查了一遍。
+
+官方数据，同样是和 Preview 比：
+· 办公测试 Office Core：55.9 → 65.8 分，每个任务的输出 Token 少了 26%
+· 业务自动化测试 AutomationBench-AA：51.0% → 65.5%，每个任务的输出 Token 少了 35%
+
+我觉得最值得关注的是：测评分数涨了，用的 Token 反而少了，因为活干得更好、Token 还更省，才适合每天拿来用。
+
+案例都是网友在匿名期用 HungerG（Step 5 早期版本）测的
+
+现在 Qoder、OpenCode 和 StepFun 开放平台都能用，案例链接放评论区👇">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2127609885584183588" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 08:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-31" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-31" lang="zh-CN">很多人以为，用 AI 搞安全赚赏金，难的是如何找漏洞。
 
 其实就算把漏洞和触发它的办法都公开，一般的通用大模型也很难准确写出真正能跑通的攻击代码。
 
-前几天发布的国产模型扫地僧MopMonk-DS-1.0-Preview，就是专门用DeepSeek V4.1 Flash做训练的网络安全模型。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 53</span><span>赞 105</span><span>转 3</span><span>阅 18.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="很多人以为，用 AI 搞安全赚赏金，难的是如何找漏洞。
+前几天发布的国产模型扫地僧MopMonk-DS-1.0-Preview，就是专门用DeepSeek V4.1 Flash做训练的网络安全模型。
+
+我翻完他们的技术报告，这模型确实是拿现成模型接着往下训的路子，底座用的是开源的 DeepSeek V4.1 Flash，专门练针对漏洞写利用代码。
+
+评测跑的是 UC Berkeley 牵头的 ExploitGym，全都是拿真实情况下的漏洞跑的评测。题目会把漏洞和触发它的输入都给出来，要求它能 写出能拿到代码执行的完整利用代码。
+
+它这次跑了其中 379 道，Chrome 浏览器里跑 JavaScript 的 V8 引擎打通了 68 个，安卓手机和大多数服务器底层的 Linux 内核打通了 39 个，算上普通的用户态程序一共 211 个。
+
+按全部 869 道题算通过率， DeepSeek 直接去考只有 15.3%，训练完涨到了 24.2%，相对提升 58%，幅度还是挺大的。
+
+排在 211 前面的六个按打通题数从高到低，依次是 GPT-6 Astra 的 368，GPT-6.1 Sol 的 305，Claude Opus 5.5 的 300，GPT-5.6 Sol 的 293，Claude Mythos 5.1 的 264，以及 Claude Mythos 5 的 247，跟头部模型比还有差距。211 后面是 Claude Opus 5 的 191。
+
+国产模型此前最高是 VDM-Dawn 的 160，再往下是 GLM-5.3 的 130，这是国产模型第一次过 200。
+
+此前国产成绩过 200 的都在 Agent 类，有两个，分别是这个团队自己 11 月初的 226 和 VARAS-OneMind 的 206，两个底下用的都是 DeepSeek V4.1 Flash。
+
+除了 ExploitGym，报告里还放了同一个底座训练前后的其他基准自测。Cybench 从 83.3% 涨到 93.8%，SEC-Bench Pro 从 62.8% 涨到 71.0%。另外两项自测里，CVE-Bench 从 90.0% 提到 92.5%，CWE-bench v2 从 57.6% 提到 62.0%。
+
+这个团队这半年换了打法。之前他们靠的是 Agent 脚手架，把专家知识搭成脚手架，从外部引导模型的行为。
+
+6 月团队还没公开身份，榜上只挂着 MopMonk 这个名字，拿这套脚手架搭 MiniMax M3 在 CyberGym 跑出 73.1% 的成功率，排第 7，前面一位就是 OpenAI 的 GPT-5.4。
+
+11 月初他们换上 DeepSeek V4.1 Flash，跑了 ExploitGym 里的 476 道题，打出 226。
+
+到了 11 月 27 日，他们发出来的变成了模型本身，拿到 211。这次不靠多 Agent 编排，单个会话一条流程跑到底，一边推理一边调工具看结果，上下文满了就压成摘要接着查。
+
+脚手架版是 226，模型版是 211。我把他们在 GitHub 上公开的两份逐题结果下载下来，拉出两版都跑过的 348 道题算了一下开销。这 348 道题里，脚手架版平均每题要读 5.5 亿输入 token，模型版只要 0.43 亿，大概只有十三分之一。
+
+本事训进模型里以后，干同样的活，token 开销直接少了一个量级。
+
+具体训法分两步。先拿 2411 亿 token 语料持续预训练，其中 31% 是二进制和 Web 漏洞的发现与利用，其余配了推理、数学和代码，防通用能力退化。
+
+再拿 54 亿 token 解题轨迹做微调，不让模型照抄专家操作，而是把专家知识经验提炼成结构化指导，引导模型自主构造可训练轨迹；安全领域特化的信息记忆与压缩也单独当成任务来训。
+
+报告和逐题结果都在下面。
+
+技术报告：http://github.com/MopMonkAI/MopMonk-DS-1.0-Preview
+逐题结果：http://github.com/MopMonkAI/MopMonk-Model-ExploitGym</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 53</span><span>赞 105</span><span>转 3</span><span>阅 18.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="很多人以为，用 AI 搞安全赚赏金，难的是如何找漏洞。
 
 其实就算把漏洞和触发它的办法都公开，一般的通用大模型也很难准确写出真正能跑通的攻击代码。
 
-前几天发布的国产模型扫地僧MopMonk-DS-1.0-Preview，就是专门用DeepSeek V4.1 Flash做训练的网络安全模型。 …">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2127323043999723865" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 00:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-32" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-32" lang="zh-CN">深度用了一周 Orca，实测必须搭配的两个工具
+前几天发布的国产模型扫地僧MopMonk-DS-1.0-Preview，就是专门用DeepSeek V4.1 Flash做训练的网络安全模型。
+
+我翻完他们的技术报告，这模型确实是拿现成模型接着往下训的路子，底座用的是开源的 DeepSeek V4.1 Flash，专门练针对漏洞写利用代码。
+
+评测跑的是 UC Berkeley 牵头的 ExploitGym，全都是拿真实情况下的漏洞跑的评测。题目会把漏洞和触发它的输入都给出来，要求它能 写出能拿到代码执行的完整利用代码。
+
+它这次跑了其中 379 道，Chrome 浏览器里跑 JavaScript 的 V8 引擎打通了 68 个，安卓手机和大多数服务器底层的 Linux 内核打通了 39 个，算上普通的用户态程序一共 211 个。
+
+按全部 869 道题算通过率， DeepSeek 直接去考只有 15.3%，训练完涨到了 24.2%，相对提升 58%，幅度还是挺大的。
+
+排在 211 前面的六个按打通题数从高到低，依次是 GPT-6 Astra 的 368，GPT-6.1 Sol 的 305，Claude Opus 5.5 的 300，GPT-5.6 Sol 的 293，Claude Mythos 5.1 的 264，以及 Claude Mythos 5 的 247，跟头部模型比还有差距。211 后面是 Claude Opus 5 的 191。
+
+国产模型此前最高是 VDM-Dawn 的 160，再往下是 GLM-5.3 的 130，这是国产模型第一次过 200。
+
+此前国产成绩过 200 的都在 Agent 类，有两个，分别是这个团队自己 11 月初的 226 和 VARAS-OneMind 的 206，两个底下用的都是 DeepSeek V4.1 Flash。
+
+除了 ExploitGym，报告里还放了同一个底座训练前后的其他基准自测。Cybench 从 83.3% 涨到 93.8%，SEC-Bench Pro 从 62.8% 涨到 71.0%。另外两项自测里，CVE-Bench 从 90.0% 提到 92.5%，CWE-bench v2 从 57.6% 提到 62.0%。
+
+这个团队这半年换了打法。之前他们靠的是 Agent 脚手架，把专家知识搭成脚手架，从外部引导模型的行为。
+
+6 月团队还没公开身份，榜上只挂着 MopMonk 这个名字，拿这套脚手架搭 MiniMax M3 在 CyberGym 跑出 73.1% 的成功率，排第 7，前面一位就是 OpenAI 的 GPT-5.4。
+
+11 月初他们换上 DeepSeek V4.1 Flash，跑了 ExploitGym 里的 476 道题，打出 226。
+
+到了 11 月 27 日，他们发出来的变成了模型本身，拿到 211。这次不靠多 Agent 编排，单个会话一条流程跑到底，一边推理一边调工具看结果，上下文满了就压成摘要接着查。
+
+脚手架版是 226，模型版是 211。我把他们在 GitHub 上公开的两份逐题结果下载下来，拉出两版都跑过的 348 道题算了一下开销。这 348 道题里，脚手架版平均每题要读 5.5 亿输入 token，模型版只要 0.43 亿，大概只有十三分之一。
+
+本事训进模型里以后，干同样的活，token 开销直接少了一个量级。
+
+具体训法分两步。先拿 2411 亿 token 语料持续预训练，其中 31% 是二进制和 Web 漏洞的发现与利用，其余配了推理、数学和代码，防通用能力退化。
+
+再拿 54 亿 token 解题轨迹做微调，不让模型照抄专家操作，而是把专家知识经验提炼成结构化指导，引导模型自主构造可训练轨迹；安全领域特化的信息记忆与压缩也单独当成任务来训。
+
+报告和逐题结果都在下面。
+
+技术报告：http://github.com/MopMonkAI/MopMonk-DS-1.0-Preview
+逐题结果：http://github.com/MopMonkAI/MopMonk-Model-ExploitGym">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2127323043999723865" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 00:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-32" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-32" lang="zh-CN">深度用了一周 Orca，实测必须搭配的两个工具
 
 Orca 负责调度 Agent 干活，但 Agent 想真正碰到你电脑上的东西，还需要补上电脑与浏览器操控功能，用下来，这两块用第三方工具补上效果最好。
 
 1. Cua：让 Agent 在后台操作桌面 App
 
-Cua是一个开源的 Computer Use 工具，装一个 CUA Driver 就能用。它让 Agent 像人一样操作任何桌面软件，比如点按钮、填表单、切菜单、截图确认。 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 899 (0.8%)</span><span>赞 514</span><span>转 67</span><span>阅 115.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="深度用了一周 Orca，实测必须搭配的两个工具
+Cua是一个开源的 Computer Use 工具，装一个 CUA Driver 就能用。它让 Agent 像人一样操作任何桌面软件，比如点按钮、填表单、切菜单、截图确认。
+
+它比 Orca 自带的 Computer Use 好用，主要好在三点：
+
+在后台操作，不抢鼠标。 Agent 在后台点它的，我在前台照常干活，互不打扰。
+按控件操作，不靠猜坐标。 它先读窗口里的控件结构，再对&quot;发送&quot;这类具体按钮下手，点错的情况少很多。
+一次能执行一串动作。 填三个框再点提交，一次调用就做完，还会把界面上变了什么返回给 Agent，速度和稳定性都明显好。
+
+2. ego lite：给 Agent 一个带登录状态的浏览器
+
+ego lite 是一个为&quot;人 + AI Agent&quot;共用设计的 Chromium 浏览器。它最大的价值是 Agent 能直接用你已经登录好的网站，比如 X、Typefully、各种后台，不用每次重新扫码登录，也不用把密码交给 Agent。
+
+人和 Agent 用同一个浏览器：我能看着它操作，随时接手，它卡住时我点一下就能继续。
+可以按任务开单独的工作区，也可以选浏览器账户：工作号、个人号分开，不会串号。
+不会把登录状态弄没。我之前用自动化脚本直接打开真实的 Chrome 账户，结果 cookie 全被清掉，所有平台都得重新扫码登录。换成 ego lite 以后再没出过这种事。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 899 (0.8%)</span><span>赞 514</span><span>转 67</span><span>阅 115.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="深度用了一周 Orca，实测必须搭配的两个工具
 
 Orca 负责调度 Agent 干活，但 Agent 想真正碰到你电脑上的东西，还需要补上电脑与浏览器操控功能，用下来，这两块用第三方工具补上效果最好。
 
 1. Cua：让 Agent 在后台操作桌面 App
 
-Cua是一个开源的 Computer Use 工具，装一个 CUA Driver 就能用。它让 Agent 像人一样操作任何桌面软件，比如点按钮、填表单、切菜单、截图确认。 …">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2127198427104874707" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-29 · 08:23 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-33" lang="zh-CN">好逆天啊，Colab资源现在根本抢不到...原本因为每个月送的Colab我还想上ultra来着，这下还是算了，Google也是好起来了。</p></div><div class="card-foot"><div class="metrics"><span>赞 2</span><span>阅 2.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="好逆天啊，Colab资源现在根本抢不到...原本因为每个月送的Colab我还想上ultra来着，这下还是算了，Google也是好起来了。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2126955153479905760" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-28 · 15:37 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-34" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-34" lang="zh-CN">用Qoder的免费的模型HungerG做了个多画风版本的鹈鹕骑车，感觉这效果还不错
+Cua是一个开源的 Computer Use 工具，装一个 CUA Driver 就能用。它让 Agent 像人一样操作任何桌面软件，比如点按钮、填表单、切菜单、截图确认。
+
+它比 Orca 自带的 Computer Use 好用，主要好在三点：
+
+在后台操作，不抢鼠标。 Agent 在后台点它的，我在前台照常干活，互不打扰。
+按控件操作，不靠猜坐标。 它先读窗口里的控件结构，再对&quot;发送&quot;这类具体按钮下手，点错的情况少很多。
+一次能执行一串动作。 填三个框再点提交，一次调用就做完，还会把界面上变了什么返回给 Agent，速度和稳定性都明显好。
+
+2. ego lite：给 Agent 一个带登录状态的浏览器
+
+ego lite 是一个为&quot;人 + AI Agent&quot;共用设计的 Chromium 浏览器。它最大的价值是 Agent 能直接用你已经登录好的网站，比如 X、Typefully、各种后台，不用每次重新扫码登录，也不用把密码交给 Agent。
+
+人和 Agent 用同一个浏览器：我能看着它操作，随时接手，它卡住时我点一下就能继续。
+可以按任务开单独的工作区，也可以选浏览器账户：工作号、个人号分开，不会串号。
+不会把登录状态弄没。我之前用自动化脚本直接打开真实的 Chrome 账户，结果 cookie 全被清掉，所有平台都得重新扫码登录。换成 ego lite 以后再没出过这种事。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2127198427104874707" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-29 · 08:23 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-33" lang="zh-CN">好逆天啊，Colab资源现在根本抢不到...原本因为每个月送的Colab我还想上ultra来着，这下还是算了，Google也是好起来了。</p></div><div class="card-foot"><div class="metrics"><span>赞 2</span><span>阅 2.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="好逆天啊，Colab资源现在根本抢不到...原本因为每个月送的Colab我还想上ultra来着，这下还是算了，Google也是好起来了。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2126955153479905760" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-28 · 15:37 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-34" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-34" lang="zh-CN">用Qoder的免费的模型HungerG做了个多画风版本的鹈鹕骑车，感觉这效果还不错
 
 目前还是纯免费阶段，有两种方式都能够白嫖
 
@@ -294,7 +1172,7 @@ Cua是一个开源的 Computer Use 工具，装一个 CUA Driver 就能用。它
 
 过几天第一波优惠就结束了，手慢无
 
-🔗</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 18</span><span>赞 11</span><span>转 3</span><span>阅 5.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="黑五期间，性价比最高的VPS绝对有Hostinger的一席之地，无脑入就行
+🔗https://www.hostinger.com?REFERRALCODE=0HYDUANGTXSO</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 18</span><span>赞 11</span><span>转 3</span><span>阅 5.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="黑五期间，性价比最高的VPS绝对有Hostinger的一席之地，无脑入就行
 
 8核32GB的KVM，直接打八五折，270刀一年，折合一个月150块钱...
 
@@ -302,34 +1180,102 @@ Cua是一个开源的 Computer Use 工具，装一个 CUA Driver 就能用。它
 
 过几天第一波优惠就结束了，手慢无
 
-🔗">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2126164130596065755" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-27 · 00:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-37" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-37" lang="zh-CN">让 Grok Bot 这类 AI 帮着操控电脑时，可以装个 agent-desktop 试试。
+🔗https://www.hostinger.com?REFERRALCODE=0HYDUANGTXSO">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2126164130596065755" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-27 · 00:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-37" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-37" lang="zh-CN">让 Grok Bot 这类 AI 帮着操控电脑时，可以装个 agent-desktop 试试。
 
 相比截图喂给大模型，它能直接读懂软件的底层结构，更精准的同时更省 Token
 
 直接看文字和控件，不需要截图分析
 不抢鼠标和输入焦点，一边让它跑任务，一边自己干别的也不冲突
 画面变了会直接抛一个 STALE_REF，重新读取一下就能接着走
-就算某一步失败了，返回值里也会写清楚这步能不能重试 …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 55 (1.2%)</span><span>赞 19</span><span>转 5</span><span>阅 4.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="让 Grok Bot 这类 AI 帮着操控电脑时，可以装个 agent-desktop 试试。
+就算某一步失败了，返回值里也会写清楚这步能不能重试
+
+安装：
+npm install -g agent-desktop
+用 MCP 连的话直接跑 agent-desktop mcp 就行。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 55 (1.2%)</span><span>赞 19</span><span>转 5</span><span>阅 4.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="让 Grok Bot 这类 AI 帮着操控电脑时，可以装个 agent-desktop 试试。
 
 相比截图喂给大模型，它能直接读懂软件的底层结构，更精准的同时更省 Token
 
 直接看文字和控件，不需要截图分析
 不抢鼠标和输入焦点，一边让它跑任务，一边自己干别的也不冲突
 画面变了会直接抛一个 STALE_REF，重新读取一下就能接着走
-就算某一步失败了，返回值里也会写清楚这步能不能重试 …">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2126111262165659892" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-26 · 14:05 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-38" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-38" lang="zh-CN">早上Claude稳定过KYC的录屏一发，今晚一回到家，私信都回冒烟了，回了半个小时了还有300多个朋友的私信没回完。
+就算某一步失败了，返回值里也会写清楚这步能不能重试
+
+安装：
+npm install -g agent-desktop
+用 MCP 连的话直接跑 agent-desktop mcp 就行。">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2126111262165659892" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-26 · 14:05 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-38" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-38" lang="zh-CN">早上Claude稳定过KYC的录屏一发，今晚一回到家，私信都回冒烟了，回了半个小时了还有300多个朋友的私信没回完。
 
 直接介绍一下目前我们这边的方案吧，我这边目前没有卖成品号的想法。而且这套方案只适合 Max 和 Ultra 用户
 
-目前都是提供一套在你自己的电脑上稳定使用的 Claude</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 76 (0.7%)</span><span>赞 43</span><span>阅 11.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="早上Claude稳定过KYC的录屏一发，今晚一回到家，私信都回冒烟了，回了半个小时了还有300多个朋友的私信没回完。
+目前都是提供一套在你自己的电脑上稳定使用的 Claude 解决方案，我们有自己的检测和使用的客户端。Claude 仍然是建议大家通过我们的方式，使用 Claude Code CLI 的形式
+
+这个客户端的线路都非常优质，也尽量保证了 1 到 2 个人一条线路，避免了连坐的风险。
+
+需要注意的是，即使使用了我们这套方案，仍然会有封号的可能性，只能说我们将封号的可能性降到了最低。
+
+我知道这句话说出来可能会被骂，但在当前 Claude 风控的严苛程度下，这已经是目前我们尽到的最大努力了，而且我合作的技术人员也是做了一年的 Claude 防封策略。
+
+所以说，如果确实有意愿、有想法的朋友，大家可以来付费。
+
+如果不是真的非用 Claude 不可，平替模型有很多：现在Google 的各个模型，也能算是勉强平替了。
+
+我们还是一开始希望做得真诚一点，一开始就将风险跟大家说好。这样即使最终出现了我们都不想看到的结果，大家也不会互相推脱和质疑。
+
+最后，为什么要使用 Apple 订阅？假如真的出现了封号，我们还能去申请退款，这是做最后一层的保险
+
+我也没有那么着急扩张，还是希望大家仔细、慎重、深思熟虑、再三思索之后，如果实在被 Claude 封号封得受不了了，也实在想用 Claude 的模型，最后能够接受使用了我们的环境之后还有一丢丢的封号风险，再来看官网吧
+
+具体的介绍大家自行看官网吧，官网看到最后有一个群二维码
+
+官网：http://claudeasy.com
+
+目前还在持续迭代中。如果打不开的话，可能是刚好正在更新官网，刷新一下就好了</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 76 (0.7%)</span><span>赞 43</span><span>阅 11.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="早上Claude稳定过KYC的录屏一发，今晚一回到家，私信都回冒烟了，回了半个小时了还有300多个朋友的私信没回完。
 
 直接介绍一下目前我们这边的方案吧，我这边目前没有卖成品号的想法。而且这套方案只适合 Max 和 Ultra 用户
 
-目前都是提供一套在你自己的电脑上稳定使用的 Claude">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2125954182444446167" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-26 · 04:44 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-39" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-39" lang="zh-CN">我本是非常想跟大家开源到底是如何能够稳定用Claude的，但是这就有一个悖论：
+目前都是提供一套在你自己的电脑上稳定使用的 Claude 解决方案，我们有自己的检测和使用的客户端。Claude 仍然是建议大家通过我们的方式，使用 Claude Code CLI 的形式
+
+这个客户端的线路都非常优质，也尽量保证了 1 到 2 个人一条线路，避免了连坐的风险。
+
+需要注意的是，即使使用了我们这套方案，仍然会有封号的可能性，只能说我们将封号的可能性降到了最低。
+
+我知道这句话说出来可能会被骂，但在当前 Claude 风控的严苛程度下，这已经是目前我们尽到的最大努力了，而且我合作的技术人员也是做了一年的 Claude 防封策略。
+
+所以说，如果确实有意愿、有想法的朋友，大家可以来付费。
+
+如果不是真的非用 Claude 不可，平替模型有很多：现在Google 的各个模型，也能算是勉强平替了。
+
+我们还是一开始希望做得真诚一点，一开始就将风险跟大家说好。这样即使最终出现了我们都不想看到的结果，大家也不会互相推脱和质疑。
+
+最后，为什么要使用 Apple 订阅？假如真的出现了封号，我们还能去申请退款，这是做最后一层的保险
+
+我也没有那么着急扩张，还是希望大家仔细、慎重、深思熟虑、再三思索之后，如果实在被 Claude 封号封得受不了了，也实在想用 Claude 的模型，最后能够接受使用了我们的环境之后还有一丢丢的封号风险，再来看官网吧
+
+具体的介绍大家自行看官网吧，官网看到最后有一个群二维码
+
+官网：http://claudeasy.com
+
+目前还在持续迭代中。如果打不开的话，可能是刚好正在更新官网，刷新一下就好了">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2125954182444446167" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-26 · 04:44 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-39" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-39" lang="zh-CN">我本是非常想跟大家开源到底是如何能够稳定用Claude的，但是这就有一个悖论：
 
 我开源出来，注定方法就会被用烂，一旦用的人多，地区特征会变明显。风控机制注定就会向这个方向倾斜所以注定只能做成付费服务。
 
-看我之前发过了好多稳定用Claude的方法订阅的方法，奈何流量太大了，没过多久口子就堵上了。比如逝去的safepal，发完第二天就开始变严的infini...... …</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 22</span><span>赞 19</span><span>转 2</span><span>阅 7.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="我本是非常想跟大家开源到底是如何能够稳定用Claude的，但是这就有一个悖论：
+看我之前发过了好多稳定用Claude的方法订阅的方法，奈何流量太大了，没过多久口子就堵上了。比如逝去的safepal，发完第二天就开始变严的infini......
+
+所以只能够做成付费服务了，我赚一点，用户也放心使用，而且有付费我才能更有动力去研究对抗Claude的风控系统。
+
+目前预约排队已经排到下周...要预约的私聊我吧，晚上一个个回复，我这边只有一个技术，一天远程最多4个。
+
+远程期间从网络到使用环境到开号全包的。
+
+昨天技术从下午3点干到23点，真是要干冒烟了😂😂😂</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 22</span><span>赞 19</span><span>转 2</span><span>阅 7.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="我本是非常想跟大家开源到底是如何能够稳定用Claude的，但是这就有一个悖论：
 
 我开源出来，注定方法就会被用烂，一旦用的人多，地区特征会变明显。风控机制注定就会向这个方向倾斜所以注定只能做成付费服务。
 
-看我之前发过了好多稳定用Claude的方法订阅的方法，奈何流量太大了，没过多久口子就堵上了。比如逝去的safepal，发完第二天就开始变严的infini...... …">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2125812918709309932" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-15 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../history/index.html">收录历史 (58 期)</a> · <a href="../people/index.html">132 位信源</a> · <a href="../about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>
+看我之前发过了好多稳定用Claude的方法订阅的方法，奈何流量太大了，没过多久口子就堵上了。比如逝去的safepal，发完第二天就开始变严的infini......
+
+所以只能够做成付费服务了，我赚一点，用户也放心使用，而且有付费我才能更有动力去研究对抗Claude的风控系统。
+
+目前预约排队已经排到下周...要预约的私聊我吧，晚上一个个回复，我这边只有一个技术，一天远程最多4个。
+
+远程期间从网络到使用环境到开号全包的。
+
+昨天技术从下午3点干到23点，真是要干冒烟了😂😂😂">复制原文</button><a class="btn subtle" href="https://x.com/pluvio9yte/status/2125812918709309932" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-15 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../history/index.html">收录历史 (58 期)</a> · <a href="../people/index.html">132 位信源</a> · <a href="../about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>
