@@ -2,6 +2,118 @@
   "handle": "openrouter",
   "tweets": [
     {
+      "created_at": "2026-12-15T20:51:00.000Z",
+      "id": "2132941516616388991",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 1679,
+        "like": 3,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/OpenRouter/status/2132941516616388991"
+    },
+    {
+      "created_at": "2026-12-15T20:50:54.000Z",
+      "id": "2132941493677756440",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 2036,
+        "like": 5,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/OpenRouter/status/2132941493677756440"
+    },
+    {
+      "created_at": "2026-12-15T20:50:49.000Z",
+      "id": "2132941470579728589",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 15,
+        "impression": 4846,
+        "like": 44,
+        "quote": 3,
+        "reply": 1,
+        "retweet": 4
+      },
+      "url": "https://x.com/OpenRouter/status/2132941470579728589"
+    },
+    {
+      "created_at": "2026-12-15T16:09:05.000Z",
+      "id": "2132870570576658905",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 2797,
+        "like": 3,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1
+      },
+      "url": "https://x.com/OpenRouter/status/2132870570576658905"
+    },
+    {
+      "created_at": "2026-12-15T16:09:02.000Z",
+      "id": "2132870558669005023",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 142,
+        "impression": 25531,
+        "like": 385,
+        "quote": 13,
+        "reply": 34,
+        "retweet": 20
+      },
+      "url": "https://x.com/OpenRouter/status/2132870558669005023"
+    },
+    {
+      "created_at": "2026-12-15T15:01:18.000Z",
+      "id": "2132853510706213022",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 11,
+        "impression": 26652,
+        "like": 101,
+        "quote": 4,
+        "reply": 10,
+        "retweet": 16
+      },
+      "url": "https://x.com/OpenRouter/status/2132853510706213022"
+    },
+    {
+      "created_at": "2026-12-15T02:18:50.000Z",
+      "id": "2132661630815133852",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 5513,
+        "like": 12,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/OpenRouter/status/2132661630815133852"
+    },
+    {
+      "created_at": "2026-12-15T00:55:32.000Z",
+      "id": "2132640669696966908",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 112,
+        "impression": 100707,
+        "like": 1254,
+        "quote": 49,
+        "reply": 52,
+        "retweet": 119
+      },
+      "url": "https://x.com/OpenRouter/status/2132640669696966908"
+    },
+    {
       "created_at": "2026-12-14T23:21:07.000Z",
       "id": "2132616906880565530",
       "lang": "",
@@ -2688,118 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/OpenRouter/status/2111377433396179421"
-    },
-    {
-      "created_at": "2026-10-17T08:42:59.000Z",
-      "id": "2111377421404651714",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 88,
-        "impression": 59077,
-        "like": 1063,
-        "quote": 16,
-        "reply": 40,
-        "retweet": 64
-      },
-      "url": "https://x.com/OpenRouter/status/2111377421404651714"
-    },
-    {
-      "created_at": "2026-10-16T20:58:00.000Z",
-      "id": "2111200007437402243",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 6,
-        "impression": 12422,
-        "like": 40,
-        "quote": 3,
-        "reply": 7,
-        "retweet": 4
-      },
-      "url": "https://x.com/OpenRouter/status/2111200007437402243"
-    },
-    {
-      "created_at": "2026-10-16T19:57:28.000Z",
-      "id": "2111184771842023544",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1394,
-        "like": 5,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/OpenRouter/status/2111184771842023544"
-    },
-    {
-      "created_at": "2026-10-16T19:57:25.000Z",
-      "id": "2111184760089505949",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1547,
-        "like": 8,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 0
-      },
-      "url": "https://x.com/OpenRouter/status/2111184760089505949"
-    },
-    {
-      "created_at": "2026-10-16T19:57:22.000Z",
-      "id": "2111184747871514917",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 6,
-        "impression": 2988,
-        "like": 38,
-        "quote": 1,
-        "reply": 11,
-        "retweet": 6
-      },
-      "url": "https://x.com/OpenRouter/status/2111184747871514917"
-    },
-    {
-      "created_at": "2026-10-16T18:25:23.000Z",
-      "id": "2111161597951385931",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1590,
-        "like": 3,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 1
-      },
-      "url": "https://x.com/OpenRouter/status/2111161597951385931"
-    },
-    {
-      "created_at": "2026-10-16T18:25:19.000Z",
-      "id": "2111161582860267971",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 6,
-        "impression": 4593,
-        "like": 49,
-        "quote": 2,
-        "reply": 6,
-        "retweet": 4
-      },
-      "url": "https://x.com/OpenRouter/status/2111161582860267971"
-    },
-    {
-      "created_at": "2026-10-16T12:00:43.000Z",
-      "id": "2111064795751587844",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 2090,
-        "like": 1,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/OpenRouter/status/2111064795751587844"
     }
   ],
   "user_id": "1681349314797240320"

@@ -1,0 +1,100 @@
+{
+  "changelog": [],
+  "date": "2026-12-16",
+  "followers_zh": "涨粉：OpenAI +24736、Claude +13477、Tibo +13274、DeepSeek +9544、Google Gemini +7607；跌粉：Dr Jordan B Peterson -217、Ryan Holiday -27、Tim Ferriss -18、Brian Tracy -17。",
+  "gists": {
+    "2132616627472732374": "NVIDIA 纠正品牌读音：应读 en-VID-ee-uh，而不是 nuh-VID-ee-uh。",
+    "2132636472658596060": "ChatGPT：Skydive 已在 macOS 桌面版向 EEA、英国、瑞士以外的所有 Pro 用户和全球 Business Premium 用户开放；默认档响应比 ChatGPT computer use 快 17 倍，最快档快 26 倍。",
+    "2132640669696966908": "OpenRouter：DeepSeek 最新 V4.1 Flash 上线 9 小时就打破纪录，12 小时处理 2 万亿 token，比以往所有付费模型上线快 5 倍。",
+    "2132643502832169199": "swyx：6 个月前 computer use 还被认为「太慢」，以至于需要新的训练范式。",
+    "2132661830183247877": "Aravind Srinivas 自嘲：收购 Chrome 没成，于是转行做 B2B 销售。",
+    "2132667128998174833": "Demis Hassabis 称赞一项关于模型回应的实验，并认为模型个性将对安全产生重大影响，尤其是在可能到来的多谱系、多智能体世界中。",
+    "2132670615970824583": "Greg Brockman：「让自己从键盘和鼠标中解放出来。」",
+    "2132762498046779520": "levelsio：现在他把钱都投进 Google、SpaceX、Anthropic、微软（作为 OpenAI 的替代）和亚马逊股票，认为这些公司会吃掉几乎一切，也许再加上机器人供应商。",
+    "2132817758643531840": "levelsio：经济上一切正简化为一个基本等式——token 成本 + 你的指挥 < 收入；花大量 token 让智能体集群做事，只要你来指挥并能赚回更多钱即可。",
+    "2132859833208434885": "Clement Delangue 回应 Dario：Dario 说的「AI 危险」其实是「Anthropic 的 AI 危险」；大多数 AI 是 Hugging Face 上 2000 万开发者每天公开构建的实用、低风险工具，例如新接入 Transformers 的天气预报模型 WeatherNext 2。",
+    "2132860811878207493": "Paul Graham：Max 认为是他所知历史上最令人惊讶的事情之一的内容值得关注，因为很少有人比他更了解历史数据。",
+    "2132861659307745507": "Amjad Masad：令人印象深刻的是，名单上最小的模型 DeepSeek flash 是唯一解出来的。",
+    "2132865247400616144": "Amjad Masad 发问：如果宇宙终将充满天文数字般的数字心智，为什么我们偏偏生活在即将创造出第一个数字心智的时刻？",
+    "2132869189526512018": "NVIDIA 推出 Nemotron 3.5 Decision，一个面向智能体内部决策的开放 8B 模型，可一次给出所提供选项的概率，用于请求路由、动作检查和工单优先级排序。",
+    "2132870558669005023": "OpenRouter 上线实时音频 alpha：通过一个 WebSocket 端点与来自 7 家实验室的 12 个实时模型进行低延迟语音对话。",
+    "2132871227039416589": "马斯克感谢欧盟成员国以压倒性票数批准特斯拉监督版 FSD 在欧洲上路（当地称为辅助驾驶），并称赞特斯拉团队多年投入完成所需分析。",
+    "2132882020770480219": "Dan Koe：别再糟糕地吃、睡、工作、呼吸、思考和对待自己，你就不会再感觉糟糕。",
+    "2132888540396810515": "Ethan Mollick：非常希望 Google Books 至少向学者开放 LLM 访问，那里有大量无人读过的资料却被锁着。",
+    "2132893665949581673": "Matthew Berman 玩梗：xQc 是 AI 领域发生过的最棒的事，没有之一。",
+    "2132898781733761348": "Google DeepMind 介绍面向创作者和音乐人的 Lyria 4：可根据你自己的录音拆解歌曲，无需从头开始就能重做段落、曲风或分轨。",
+    "2132899564579393575": "Google 推出最新音乐模型 Lyria 4，像录音室合作者一样支持具体的局部修改，无需重新生成整首曲子。",
+    "2132899753675628698": "Logan Kilpatrick：Lyria 4 今天开始推送，原生支持音乐理解、5–20 秒音频参考、段落编辑、分轨编辑、曲风切换和音乐翻译，可通过 API 使用。",
+    "2132904877571658166": "Huberman：THC 会严重破坏睡眠，主要影响快速眼动（REM）睡眠。",
+    "2132907661876142081": "Anthropic Institute 新研究：自 2025 年底以来 Anthropic 内部 AI 智能体工作时长增长约 500 倍，中位数研究员同时与多达 10 个智能体协作。",
+    "2132915468659052919": "Claude：Claude Science 将并入 Claude，核心功能不变，包括在自有集群上运行任务、迭代分析和可复现结果；独立应用对 Pro、Max、Ultra 和 Team 明天停止访问，Enterprise 为 1 月 8 日。",
+    "2132920291143946733": "MrBeast：他把最大型的电子游戏搬到现实中，让 Beast Games 选手来玩，明天的视频很精彩。",
+    "2132933588140392879": "Anthropic、OpenAI 和 Meta 联手披露并打击了一起以欺骗手段招募外国人支持俄罗斯对乌战争的活动，并说明该行动如何利用各自的服务。",
+    "2132933995763511721": "Claude：Max 用户现在可以在支持的地区申领 Claude 用户名和个人主页，分享自己做的作品并查看他人在做什么。",
+    "2132935810953728406": "OpenAI 开发者：社区和合作伙伴已为 ChatGPT 和 Codex 构建超过 25,000 个插件，两个月前约 5,000 个；今天推出插件分析，并更新插件扩展、发布和审核。",
+    "2132955232338424057": "ChatGPT：Plus 用户也可以给自己的 dot 申领专属邮箱；Plus、Pro 和 Business 用户现在可以让 dot 代发邮件，dot 也能接收他人邮件。",
+    "2132955991616741488": "Logan Kilpatrick 介绍 Gemini Decision 2：新的 SOTA 决策模型，原生支持图像、音频、视频、PDF 和文本，每百万输入 token 0.10 美元、输出免费，有免费额度，端到端延迟 120–170 毫秒，上下文 256K。",
+    "2132956217354133912": "Google 发布决策模型 Gemini Decision 2：决策指数领先（+13 分），原生支持文本、图像、音频、视频和 PDF，比上一代更快，价格不变。",
+    "2132973758302548014": "马斯克：希望本周开始向美国的孩子们分发 SpaceX 股份，请尽快为孩子报名。"
+  },
+  "hide": [
+    "2132788260560891909",
+    "2132893665949581673",
+    "2132616627472732374",
+    "2132653645053198478"
+  ],
+  "highlights": [
+    {
+      "excerpt": "We're releasing Gemini Decision 2, our latest decision model.\n\nIt’s frontier on the @ArtificialAnlys Decision Index (+13 points) with native text, image, audio, video, and PDF support. Faster than Gemini Decision 1, at the same $0.10/1M input tokens and $0 output.",
+      "excerpt_zh": "我们发布最新决策模型 Gemini Decision 2。\n\n它在 @ArtificialAnlys 决策指数上处于领先（+13 分），原生支持文本、图像、音频、视频和 PDF。比 Gemini Decision 1 更快，价格相同：每百万输入 token 0.10 美元，输出 0 美元。",
+      "handle": "Google",
+      "likes": 1742,
+      "name": "Google",
+      "post_id": "2132956217354133912",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "模型：Google 发布最新决策模型 Gemini Decision 2，在 Artificial Analysis 决策指数上处于领先（+13 分），原生支持文本、图像、音频、视频和 PDF；比 Gemini Decision 1 更快，价格不变：每百万输入 token 0.10 美元，输出免费。",
+      "url": "https://x.com/Google/status/2132956217354133912"
+    },
+    {
+      "excerpt": "Meet Lyria 4, our newest music model 🎶\n\nBuilt to work alongside you like a collaborator in the studio, Lyria 4 uses deep musical understanding so you can make specific edits without regenerating the whole track. Think Nano Banana, but for music.",
+      "excerpt_zh": "认识一下 Lyria 4，我们最新的音乐模型 🎶\n\nLyria 4 像录音室里的合作者一样与你并肩工作，凭借对音乐的深入理解，让你无需重新生成整首曲子就能做具体的修改。可以把它看作音乐版的 Nano Banana。",
+      "handle": "Google",
+      "likes": 4440,
+      "name": "Google",
+      "post_id": "2132899564579393575",
+      "tags": [
+        "model",
+        "creator"
+      ],
+      "text_zh": "模型/创作：Google 推出最新音乐模型 Lyria 4，定位像录音室里的合作者，凭借对音乐的深入理解，可以做具体的局部修改，而不必重新生成整首曲子；官方称它就像音乐版的 Nano Banana。",
+      "url": "https://x.com/Google/status/2132899564579393575"
+    },
+    {
+      "excerpt": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents",
+      "excerpt_zh": "Anthropic Institute 新研究：智能体团队如何改变 Anthropic 的研究本质。\n\n自 2025 年底以来，Anthropic 内部 AI 智能体的工作时长增长了约 500 倍。我们的中位数研究员同时与多达 10 个智能体协作；38% 的智能体……（原文在此截断）",
+      "handle": "AnthropicAI",
+      "likes": 3361,
+      "name": "Anthropic",
+      "post_id": "2132907661876142081",
+      "tags": [
+        "agent",
+        "research"
+      ],
+      "text_zh": "研究/智能体：Anthropic Institute 发布新研究，介绍智能体团队如何改变 Anthropic 的研究方式：自 2025 年底以来，Anthropic 内部 AI 智能体的工作时长增长约 500 倍；中位数研究员同时与多达 10 个智能体协作。",
+      "url": "https://x.com/AnthropicAI/status/2132907661876142081"
+    }
+  ],
+  "pin": [
+    "2132956217354133912",
+    "2132899564579393575",
+    "2132907661876142081"
+  ],
+  "summary_zh": [
+    "Google 发布最新决策模型 Gemini Decision 2：原生支持文本、图像、音频、视频和 PDF，在 Artificial Analysis 决策指数上领先（+13 分），比上一代更快，价格仍为每百万输入 token 0.10 美元、输出免费；NVIDIA 同日推出面向智能体内部决策的开放 8B 模型 Nemotron 3.5 Decision。",
+    "Google 推出新音乐模型 Lyria 4，像录音室里的合作者一样支持局部修改而无需整首重生成；Anthropic Institute 发文介绍智能体团队如何改变 Anthropic 内部的研究方式，称自 2025 年底以来智能体工作时长增长约 500 倍。",
+    "马斯克感谢欧盟成员国以压倒性票数批准特斯拉监督版 FSD 在欧洲上路；话题热度：GLM 智谱 +216.0%，Qwen 千问 +101.4%，DeepSeek +84.2%。"
+  ],
+  "topics_zh": "话题：GLM 智谱 +216.0%，Qwen 千问 +101.4%，DeepSeek +84.2%，solopreneur +21.4%，vibe coding +18.9%，Codex +17.4%；Kimi -23.9%，Gemini -19.0%，Opus 5.5 -15.5%。"
+}

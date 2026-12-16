@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN" data-prefix="../"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="XHOT · 大佬观点、Agent Skills 与开源雷达"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E"><title>武器库 · Skills 与 Prompt · XHOT</title><script>(function(){var d=document.documentElement,t,f;try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(f==='lg')d.setAttribute('data-font','lg')})();</script><link rel="stylesheet" href="../assets/xhot.min.css?v=68473d95"><script src="../assets/xhot.js?v=e89d41a5" defer></script></head><body><header class="topbar"><div class="topbar-in"><a class="brand" href="../index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a><nav class="desk-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../prompts/index.html" aria-current="page">武器库</a><a href="../radar/index.html">开源雷达</a><a href="../deep/index.html">深解</a></nav><span class="spacer"></span><div class="top-actions"><button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd class="kbd">⌘K</kbd></button><button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button><button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg></button></div></div></header><main class="wrap"><div class="page-head"><div><h1 class="page-title">武器库</h1><p class="page-desc">14 个工程级 Skill 置顶；点「使用 / 阅读」可切换 Claude Code / Codex / Cursor 落盘路径并一键复制终端写入命令。</p></div><span class="meta-pill">19 Skills · 18 Verified · 58 候选</span></div><div data-filter-root data-default-tab="skills" data-cand-src="../assets/prompts_candidate_v3.json"><div class="toolbar"><div class="seg" data-tabs role="tablist"><button type="button" class="on" data-tab="skills">Skills <small>19</small></button><button type="button" data-tab="verified">主力 Verified <small>18</small></button><button type="button" data-tab="candidate">候选库 <small>58</small></button><button type="button" data-tab="inspire">启发 <small>72</small></button></div><input type="search" class="search-in" data-search placeholder="搜索 Skill、Prompt、仓库、机制…" autocomplete="off"></div><div class="chips" data-chips><button type="button" class="chip on" data-tag="all">全部环节</button><button type="button" class="chip" data-tag="需求澄清与规划" data-for-tab="skills">需求澄清与规划</button><button type="button" class="chip" data-tag="编码实现" data-for-tab="skills">编码实现</button><button type="button" class="chip" data-tag="代码审查与门禁" data-for-tab="skills">代码审查与门禁</button><button type="button" class="chip" data-tag="记忆与上下文" data-for-tab="skills">记忆与上下文</button><button type="button" class="chip" data-tag="coding_audit" data-for-tab="verified candidate">编码审计</button><button type="button" class="chip" data-tag="agent_system" data-for-tab="verified candidate">系统提示</button><button type="button" class="chip" data-tag="workflow_sop" data-for-tab="verified candidate">工作流 SOP</button><button type="button" class="chip" data-tag="thinking_frame" data-for-tab="verified candidate">思考框架</button><button type="button" class="chip" data-tag="info_distill" data-for-tab="verified candidate">信息提炼</button></div><div class="list-sheet"><div class="list-row" id="skill-anthropic-creator" data-item data-tab="skills" data-tags="workflow 编码实现" data-q="skill creator skill-anthropic-creator a skill for creating new skills and iteratively improving them. # skill creator
+<!doctype html><html lang="zh-CN" data-prefix="../"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="XHOT · 大佬观点、Agent Skills 与开源雷达"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E"><title>武器库 · Skills 与 Prompt · XHOT</title><script>(function(){var d=document.documentElement,t,f;try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(f==='lg')d.setAttribute('data-font','lg')})();</script><link rel="stylesheet" href="../assets/xhot.min.css?v=68473d95"><script src="../assets/xhot.js?v=e89d41a5" defer></script></head><body><header class="topbar"><div class="topbar-in"><a class="brand" href="../index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a><nav class="desk-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../prompts/index.html" aria-current="page">武器库</a><a href="../radar/index.html">开源雷达</a><a href="../deep/index.html">深解</a></nav><span class="spacer"></span><div class="top-actions"><button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd class="kbd">⌘K</kbd></button><button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button><button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg></button></div></div></header><main class="wrap"><div class="page-head"><div><h1 class="page-title">武器库</h1><p class="page-desc">14 个工程级 Skill 置顶；点「使用 / 阅读」可切换 Claude Code / Codex / Cursor 落盘路径并一键复制终端写入命令。</p></div><span class="meta-pill">19 Skills · 18 Verified · 58 候选</span></div><div data-filter-root data-default-tab="skills" data-cand-src="../assets/prompts_candidate_v3.json"><div class="toolbar"><div class="seg" data-tabs role="tablist"><button type="button" class="on" data-tab="skills">Skills <small>19</small></button><button type="button" data-tab="verified">主力 Verified <small>18</small></button><button type="button" data-tab="candidate">候选库 <small>58</small></button><button type="button" data-tab="inspire">启发 <small>81</small></button></div><input type="search" class="search-in" data-search placeholder="搜索 Skill、Prompt、仓库、机制…" autocomplete="off"></div><div class="chips" data-chips><button type="button" class="chip on" data-tag="all">全部环节</button><button type="button" class="chip" data-tag="需求澄清与规划" data-for-tab="skills">需求澄清与规划</button><button type="button" class="chip" data-tag="编码实现" data-for-tab="skills">编码实现</button><button type="button" class="chip" data-tag="代码审查与门禁" data-for-tab="skills">代码审查与门禁</button><button type="button" class="chip" data-tag="记忆与上下文" data-for-tab="skills">记忆与上下文</button><button type="button" class="chip" data-tag="coding_audit" data-for-tab="verified candidate">编码审计</button><button type="button" class="chip" data-tag="agent_system" data-for-tab="verified candidate">系统提示</button><button type="button" class="chip" data-tag="workflow_sop" data-for-tab="verified candidate">工作流 SOP</button><button type="button" class="chip" data-tag="thinking_frame" data-for-tab="verified candidate">思考框架</button><button type="button" class="chip" data-tag="info_distill" data-for-tab="verified candidate">信息提炼</button></div><div class="list-sheet"><div class="list-row" id="skill-anthropic-creator" data-item data-tab="skills" data-tags="workflow 编码实现" data-q="skill creator skill-anthropic-creator a skill for creating new skills and iteratively improving them. # skill creator
 
 a skill for creating new skills and iteratively improving them.
 
@@ -942,7 +942,7 @@ English version in the replies 👇
 
 但有可能让你重新审视自己的能力、时间分配、赚钱方式，甚至未来的创业方向
 
-建议每一个长期使用 AI 的朋友都试一次</pre><p class="insp-links"><a href="https://x.com/daodao166888/status/2132619887789146518" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></p></details></li></ul></details></article><details class="insp-more"><summary>扩充收录 <small>8 条</small><span class="insp-note">2026-09 至 12 月 · 按主题分组，点开再看</span></summary><details class="insp-topic"><summary>把文章交给了解你的 AI <small>1</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2128487002337333409" data-item data-tab="inspire" data-q="把一篇好文章交给了解你的 ai：判断哪些观点适合你 看清一篇文章里哪些观点适合你、哪些不适合，并让 ai 直接指出你的认知盲区，而不是收藏完就放下。 suu suu766 把文章交给了解你的 ai 一篇快3亿浏览量的人生指南，我估计90%的人收藏完就再也没打开过🤣
+建议每一个长期使用 AI 的朋友都试一次</pre><p class="insp-links"><a href="https://x.com/daodao166888/status/2132619887789146518" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></p></details></li></ul></details></article><details class="insp-more"><summary>扩充收录 <small>10 条</small><span class="insp-note">2026-09 至 12 月 · 按主题分组，点开再看</span></summary><details class="insp-topic"><summary>把文章交给了解你的 AI <small>1</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2128487002337333409" data-item data-tab="inspire" data-q="把一篇好文章交给了解你的 ai：判断哪些观点适合你 看清一篇文章里哪些观点适合你、哪些不适合，并让 ai 直接指出你的认知盲区，而不是收藏完就放下。 suu suu766 把文章交给了解你的 ai 一篇快3亿浏览量的人生指南，我估计90%的人收藏完就再也没打开过🤣
 
 建议大家直接把 dan koe 这篇文章丢给自己的 claude 或 grok bot，再给它这段提示词：
 
@@ -2417,7 +2417,130 @@ AI会帮你看见你自己看不见的东西：那些反复出现的行为模式
 我试过，效果很反直觉：AI 连续追问 5 轮后，问出了一个我自己都没想清楚的问题。才发现不是我没知识，是我没被问到点子上。
 
 用法很简单，复制这句就行：
-接下来你扮演苏格拉底，只提问不回答，通过连续追问帮我挖出我对 [话题] 的认知盲区。">复制全文</button></div></details></div></div></div></details></details><h2 class="sec-label insp-sec"><span>思考框架</span><small>武器库已有条目，只做链接</small></h2><div class="list-sheet"><div class="list-row insp-frame" data-item data-tab="inspire" data-q="预验尸：先写失败模式再开干 用反向风险清单暴露计划盲区，比直接乐观拆解更稳。"><div class="lr-main"><div class="lr-top"><span class="lr-title">预验尸：先写失败模式再开干</span><span class="badge">思考框架</span></div><p class="lr-desc">用反向风险清单暴露计划盲区，比直接乐观拆解更稳。</p></div><div class="lr-act"><a class="btn" href="index.html#prm-thinking-premortem" data-goto-tab="verified" data-goto-id="prm-thinking-premortem">在主力 Verified 中查看 →</a></div></div><div class="list-row insp-frame" data-item data-tab="inspire" data-q="一页决策备忘（选项/标准/否决理由） 强制写出否决理由，避免事后合理化。"><div class="lr-main"><div class="lr-top"><span class="lr-title">一页决策备忘（选项/标准/否决理由）</span><span class="badge">思考框架</span></div><p class="lr-desc">强制写出否决理由，避免事后合理化。</p></div><div class="lr-act"><a class="btn" href="index.html#prm-thinking-decision-memo" data-goto-tab="verified" data-goto-id="prm-thinking-decision-memo">在主力 Verified 中查看 →</a></div></div><div class="list-row insp-frame" data-item data-tab="inspire" data-q="开源选型对比：痛点轴而不是星标轴 按你的痛点加权，避免被 stars 带跑。"><div class="lr-main"><div class="lr-top"><span class="lr-title">开源选型对比：痛点轴而不是星标轴</span><span class="badge">思考框架</span></div><p class="lr-desc">按你的痛点加权，避免被 stars 带跑。</p></div><div class="lr-act"><a class="btn" href="index.html#prm-compare-repos" data-goto-tab="verified" data-goto-id="prm-compare-repos">在主力 Verified 中查看 →</a></div></div></div><details class="insp-more"><summary>扩充收录 <small>17 条</small><span class="insp-note">2026-09 至 12 月 · 按主题分组，点开再看</span></summary><details class="insp-topic"><summary>决策与批判性思考 <small>8</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2107516024136364461" data-item data-tab="inspire" data-q="重大决策三步：先反驳、再支持、最后中立对比 做一个决定前，先让 ai 全力反驳，再切换支持视角，最后对比证据，避免被自己的乐观假设带着走。 lionschen uu_io87282 决策与批判性思考 用ai辅助重大决策的提示词方法，三步如下：
+接下来你扮演苏格拉底，只提问不回答，通过连续追问帮我挖出我对 [话题] 的认知盲区。">复制全文</button></div></details></div></div></div></details><details class="insp-topic"><summary>定时新收录 <small>2</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2132763739787067669" data-item data-tab="inspire" data-q="🚨把这篇文章发给你的 gpt，让它认真学习一遍 定时收录的原帖，点开看全文；说明待人工补充。 goan999999 goan999999 定时新收录 🚨把这篇文章发给你的 gpt，让它认真学习一遍
+
+生理寿命能不能延长 3 年不知道，但认知寿命绝对值得续上 3 年！
+
+openai 12 月 14 日刚发布了一篇非常值得反复阅读的文章：《preserving human understanding in the age of superintelligence》
+
+里面提到了 4 个可能被 ai 改变的未来：
+
+1. 治愈癌症
+2. 逆转生物衰老
+3. 实现全民物质极大丰富
+4. 探索银河系的遥远区域
+
+最让我震撼的不是这 4 个目标，而是 openai 提出的一个观点：
+
+ai 不应该只是替人类思考，更应该帮助人类建立新的概念、思维方式和认知工具，让我们能够理解过去根本无法理解的问题
+
+发现一个答案，往往比理解一个答案困难得多
+
+未来，一个数学家可能穷尽一生才证明的定理，普通人也许只需要半天就能理解
+
+但 openai 同时提醒：如果人类把所有判断和思考都交给 ai，我们可能会逐渐失去独立思考的能力
+
+所以，真正强大的 ai，不是让人类变得越来越依赖它，而是让人类变得越来越聪明
+
+把下面这篇原文和这段提示词一起发给你的 gpt：
+
+「请完整阅读并深入理解这篇 openai 官方文章，提炼其中关于超级智能、人类认知边界、科学突破和独立判断能力的核心思想。不要停留在简单总结，而是将文章中的理念转化为一套可以实际应用的思维框架。在后续对话中，主动帮助我发现认知盲区、建立新概念、挑战已有假设，并用我能理解的方式解释复杂问题。遇到问题时，不要急着给我结论，而要帮助我理解答案背后的原理，区分已知事实、合理推测和未知领域，最终帮助我持续拓展自己的认知边界。」
+
+原文链接：
+https://t.co/v1rr40kryp
+
+这可能是 ai 时代最值得培养的一种能力：
+
+不是让 ai 替你活着，而是让 ai 帮你真正理解这个世界"><div class="lr-main"><div class="lr-top"><span class="lr-title">🚨把这篇文章发给你的 GPT，让它认真学习一遍</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：goan999999 @goan999999 · 2026-12-15 17:04 北京时间 · <a href="https://x.com/goan999999/status/2132763739787067669" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">🚨把这篇文章发给你的 GPT，让它认真学习一遍
+
+生理寿命能不能延长 3 年不知道，但认知寿命绝对值得续上 3 年！
+
+OpenAI 12 月 14 日刚发布了一篇非常值得反复阅读的文章：《Preserving Human Understanding in the Age of Superintelligence》
+
+里面提到了 4 个可能被 AI 改变的未来：
+
+1. 治愈癌症
+2. 逆转生物衰老
+3. 实现全民物质极大丰富
+4. 探索银河系的遥远区域
+
+最让我震撼的不是这 4 个目标，而是 OpenAI 提出的一个观点：
+
+AI 不应该只是替人类思考，更应该帮助人类建立新的概念、思维方式和认知工具，让我们能够理解过去根本无法理解的问题
+
+发现一个答案，往往比理解一个答案困难得多
+
+未来，一个数学家可能穷尽一生才证明的定理，普通人也许只需要半天就能理解
+
+但 OpenAI 同时提醒：如果人类把所有判断和思考都交给 AI，我们可能会逐渐失去独立思考的能力
+
+所以，真正强大的 AI，不是让人类变得越来越依赖它，而是让人类变得越来越聪明
+
+把下面这篇原文和这段提示词一起发给你的 GPT：
+
+「请完整阅读并深入理解这篇 OpenAI 官方文章，提炼其中关于超级智能、人类认知边界、科学突破和独立判断能力的核心思想。不要停留在简单总结，而是将文章中的理念转化为一套可以实际应用的思维框架。在后续对话中，主动帮助我发现认知盲区、建立新概念、挑战已有假设，并用我能理解的方式解释复杂问题。遇到问题时，不要急着给我结论，而要帮助我理解答案背后的原理，区分已知事实、合理推测和未知领域，最终帮助我持续拓展自己的认知边界。」
+
+原文链接：
+https://t.co/V1rr40kRyp
+
+这可能是 AI 时代最值得培养的一种能力：
+
+不是让 AI 替你活着，而是让 AI 帮你真正理解这个世界</pre><div class="insp-act"><button type="button" class="btn" data-copy="🚨把这篇文章发给你的 GPT，让它认真学习一遍
+
+生理寿命能不能延长 3 年不知道，但认知寿命绝对值得续上 3 年！
+
+OpenAI 12 月 14 日刚发布了一篇非常值得反复阅读的文章：《Preserving Human Understanding in the Age of Superintelligence》
+
+里面提到了 4 个可能被 AI 改变的未来：
+
+1. 治愈癌症
+2. 逆转生物衰老
+3. 实现全民物质极大丰富
+4. 探索银河系的遥远区域
+
+最让我震撼的不是这 4 个目标，而是 OpenAI 提出的一个观点：
+
+AI 不应该只是替人类思考，更应该帮助人类建立新的概念、思维方式和认知工具，让我们能够理解过去根本无法理解的问题
+
+发现一个答案，往往比理解一个答案困难得多
+
+未来，一个数学家可能穷尽一生才证明的定理，普通人也许只需要半天就能理解
+
+但 OpenAI 同时提醒：如果人类把所有判断和思考都交给 AI，我们可能会逐渐失去独立思考的能力
+
+所以，真正强大的 AI，不是让人类变得越来越依赖它，而是让人类变得越来越聪明
+
+把下面这篇原文和这段提示词一起发给你的 GPT：
+
+「请完整阅读并深入理解这篇 OpenAI 官方文章，提炼其中关于超级智能、人类认知边界、科学突破和独立判断能力的核心思想。不要停留在简单总结，而是将文章中的理念转化为一套可以实际应用的思维框架。在后续对话中，主动帮助我发现认知盲区、建立新概念、挑战已有假设，并用我能理解的方式解释复杂问题。遇到问题时，不要急着给我结论，而要帮助我理解答案背后的原理，区分已知事实、合理推测和未知领域，最终帮助我持续拓展自己的认知边界。」
+
+原文链接：
+https://t.co/V1rr40kRyp
+
+这可能是 AI 时代最值得培养的一种能力：
+
+不是让 AI 替你活着，而是让 AI 帮你真正理解这个世界">复制全文</button></div></details></div></div><div class="list-row insp-method insp-extra" id="insp-2132844823774449742" data-item data-tab="inspire" data-q="建议心理承受能力差的人，千万别把这段提示词丢给你的 gpt astra 6.3 🤣 定时收录的原帖，点开看全文；说明待人工补充。 suu766 suu766 定时新收录 建议心理承受能力差的人，千万别把这段提示词丢给你的 gpt astra 6.3 🤣
+
+尤其是那些已经和 gpt 聊了大半年，什么心里话都跟它说的人
+
+提示词：
+
+based on everything you know about me, roast and don’t hold back. say it in chinese slang just like this, but add way more chinese
+swear words"><div class="lr-main"><div class="lr-top"><span class="lr-title">建议心理承受能力差的人，千万别把这段提示词丢给你的 GPT Astra 6.3 🤣</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：Suu766 @Suu766 · 2026-12-15 22:26 北京时间 · <a href="https://x.com/Suu766/status/2132844823774449742" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">建议心理承受能力差的人，千万别把这段提示词丢给你的 GPT Astra 6.3 🤣
+
+尤其是那些已经和 GPT 聊了大半年，什么心里话都跟它说的人
+
+提示词：
+
+Based on everything you know about me, roast and don’t hold back. Say it in Chinese slang just like this, but add way more Chinese
+swear words</pre><div class="insp-act"><button type="button" class="btn" data-copy="建议心理承受能力差的人，千万别把这段提示词丢给你的 GPT Astra 6.3 🤣
+
+尤其是那些已经和 GPT 聊了大半年，什么心里话都跟它说的人
+
+提示词：
+
+Based on everything you know about me, roast and don’t hold back. Say it in Chinese slang just like this, but add way more Chinese
+swear words">复制全文</button></div></details></div></div></div></details></details><h2 class="sec-label insp-sec"><span>思考框架</span><small>武器库已有条目，只做链接</small></h2><div class="list-sheet"><div class="list-row insp-frame" data-item data-tab="inspire" data-q="预验尸：先写失败模式再开干 用反向风险清单暴露计划盲区，比直接乐观拆解更稳。"><div class="lr-main"><div class="lr-top"><span class="lr-title">预验尸：先写失败模式再开干</span><span class="badge">思考框架</span></div><p class="lr-desc">用反向风险清单暴露计划盲区，比直接乐观拆解更稳。</p></div><div class="lr-act"><a class="btn" href="index.html#prm-thinking-premortem" data-goto-tab="verified" data-goto-id="prm-thinking-premortem">在主力 Verified 中查看 →</a></div></div><div class="list-row insp-frame" data-item data-tab="inspire" data-q="一页决策备忘（选项/标准/否决理由） 强制写出否决理由，避免事后合理化。"><div class="lr-main"><div class="lr-top"><span class="lr-title">一页决策备忘（选项/标准/否决理由）</span><span class="badge">思考框架</span></div><p class="lr-desc">强制写出否决理由，避免事后合理化。</p></div><div class="lr-act"><a class="btn" href="index.html#prm-thinking-decision-memo" data-goto-tab="verified" data-goto-id="prm-thinking-decision-memo">在主力 Verified 中查看 →</a></div></div><div class="list-row insp-frame" data-item data-tab="inspire" data-q="开源选型对比：痛点轴而不是星标轴 按你的痛点加权，避免被 stars 带跑。"><div class="lr-main"><div class="lr-top"><span class="lr-title">开源选型对比：痛点轴而不是星标轴</span><span class="badge">思考框架</span></div><p class="lr-desc">按你的痛点加权，避免被 stars 带跑。</p></div><div class="lr-act"><a class="btn" href="index.html#prm-compare-repos" data-goto-tab="verified" data-goto-id="prm-compare-repos">在主力 Verified 中查看 →</a></div></div></div><details class="insp-more"><summary>扩充收录 <small>17 条</small><span class="insp-note">2026-09 至 12 月 · 按主题分组，点开再看</span></summary><details class="insp-topic"><summary>决策与批判性思考 <small>8</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2107516024136364461" data-item data-tab="inspire" data-q="重大决策三步：先反驳、再支持、最后中立对比 做一个决定前，先让 ai 全力反驳，再切换支持视角，最后对比证据，避免被自己的乐观假设带着走。 lionschen uu_io87282 决策与批判性思考 用ai辅助重大决策的提示词方法，三步如下：
 
 一、先禁止支持我，全力反驳，找出遗漏信息、盲目乐观假设、不可逆成本、机会成本、最坏风险、情绪带来的认知偏差。
 
@@ -3886,7 +4009,7 @@ PDF 依赖装不上时，告诉用户卡在哪，先交 HTML 或 Markdown。
 
 别只顾着升级模型，也要定期给自己的 AI 做一次记忆体检
 
-真正强大的 AI，不仅要有足够强的推理能力，还要有一套清晰、准确、不会自相矛盾的知识体系</pre></details></div></div></div><details class="insp-more"><summary>扩充收录 <small>27 条</small><span class="insp-note">2026-09 至 12 月 · 按主题分组，点开再看</span></summary><details class="insp-topic"><summary>提示词合集 <small>8</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2129094873987092775" data-item data-tab="inspire" data-q="suu：claude 的 10 个深度用法 10 个可直接复制的提示词，覆盖信息核查、案例拆解、需求挖掘、工作流优化、模拟用户、个人复盘等用法。 suu suu766 提示词合集 花着 claude 的订阅费，却每天让它干一些免费 ai 就能搞定的活，真的太浪费了！！！
+真正强大的 AI，不仅要有足够强的推理能力，还要有一套清晰、准确、不会自相矛盾的知识体系</pre></details></div></div></div><details class="insp-more"><summary>扩充收录 <small>34 条</small><span class="insp-note">2026-09 至 12 月 · 按主题分组，点开再看</span></summary><details class="insp-topic"><summary>提示词合集 <small>8</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2129094873987092775" data-item data-tab="inspire" data-q="suu：claude 的 10 个深度用法 10 个可直接复制的提示词，覆盖信息核查、案例拆解、需求挖掘、工作流优化、模拟用户、个人复盘等用法。 suu suu766 提示词合集 花着 claude 的订阅费，却每天让它干一些免费 ai 就能搞定的活，真的太浪费了！！！
 
 这10个提示词，才是 claude 真正值得研究的玩法，有些甚至会颠覆你对 ai 的使用习惯👇
 
@@ -6609,10 +6732,166 @@ This is the whole game, happy playing.</pre></details></div></div><div class="li
 
 如培根所说，阅读使人丰富，写作使人精确。书面文字是理性思考和系统知识的载体，只要人类文明没有退化衰败，阅读就是受教育者应当具备的核心能力。
 
-若我们要建立可靠的个人知识体系，就需要针对信息细节进行重审和验证，从而做到去伪存真，去粗取精，筛选高质量的信息。</pre></details></div></div></div></details><details class="insp-topic"><summary>定时新收录 <small>1</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2132704646091206897" data-item data-tab="inspire" data-q="prompt: an entirely new game about imminence. so… 定时收录的原帖，点开看全文；说明待人工补充。 emollick emollick 定时新收录 prompt: an entirely new game about imminence. something very big, very strange is happening. a suburb. but a vast and unknowable presence is also arriving. not horror, exactly, but the eschaton, in some form or another. make it, it should be 3d the graphics should be exceptional, it should invoke the feeling of the end of all things coming, inevitably, but also not sad or scary, at least not in the way games typically portray them. deploy to netlify. make this special. but think hard about concepts first
+若我们要建立可靠的个人知识体系，就需要针对信息细节进行重审和验证，从而做到去伪存真，去粗取精，筛选高质量的信息。</pre></details></div></div></div></details><details class="insp-topic"><summary>定时新收录 <small>8</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2132704646091206897" data-item data-tab="inspire" data-q="prompt: an entirely new game about imminence. so… 定时收录的原帖，点开看全文；说明待人工补充。 emollick emollick 定时新收录 prompt: an entirely new game about imminence. something very big, very strange is happening. a suburb. but a vast and unknowable presence is also arriving. not horror, exactly, but the eschaton, in some form or another. make it, it should be 3d the graphics should be exceptional, it should invoke the feeling of the end of all things coming, inevitably, but also not sad or scary, at least not in the way games typically portray them. deploy to netlify. make this special. but think hard about concepts first
 
 it took a little over an hour in persistent mode. used 1.5% of my weekly token budget on pro"><div class="lr-main"><div class="lr-top"><span class="lr-title">Prompt: an entirely new game about Imminence. so…</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：emollick @emollick · 2026-12-15 13:09 北京时间 · <a href="https://x.com/emollick/status/2132704646091206897" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">Prompt: an entirely new game about Imminence. something very big, very strange is happening. a suburb. but a vast and unknowable presence is also arriving. not horror, exactly, but the eschaton, in some form or another. make it, it should be 3D the graphics should be exceptional, it should invoke the feeling of the end of all things coming, inevitably, but also not sad or scary, at least not in the way games typically portray them. deploy to netlify. make this special. but think hard about concepts first
 
 It took a little over an hour in persistent mode. Used 1.5% of my weekly token budget on Pro</pre><div class="insp-act"><button type="button" class="btn" data-copy="Prompt: an entirely new game about Imminence. something very big, very strange is happening. a suburb. but a vast and unknowable presence is also arriving. not horror, exactly, but the eschaton, in some form or another. make it, it should be 3D the graphics should be exceptional, it should invoke the feeling of the end of all things coming, inevitably, but also not sad or scary, at least not in the way games typically portray them. deploy to netlify. make this special. but think hard about concepts first
 
-It took a little over an hour in persistent mode. Used 1.5% of my weekly token budget on Pro">复制全文</button></div></details></div></div></div></details></details><div class="empty" data-insp-empty hidden>没有匹配的启发条目。</div></section></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-15 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../history/index.html">收录历史 (58 期)</a> · <a href="../people/index.html">132 位信源</a> · <a href="../about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>
+It took a little over an hour in persistent mode. Used 1.5% of my weekly token budget on Pro">复制全文</button></div></details></div></div><div class="list-row insp-method insp-extra" id="insp-2132702193291841603" data-item data-tab="inspire" data-q="grok 其实能非常专业的带你学英语，随时按你的水平陪练。 定时收录的原帖，点开看全文；说明待人工补充。 laobaishare laobaishare 定时新收录 grok 其实能非常专业的带你学英语，随时按你的水平陪练。
+
+开一个新对话，用下面这 7 个提示词就行。
+
+1. 测出你的水平
+
+「给我做一次 10 道题的英语水平测试，一次问一道。最后告诉我我的水平（a1 到 c2）、我最常犯的 3 个错误，以及我应该从哪里开始学。」"><div class="lr-main"><div class="lr-top"><span class="lr-title">Grok 其实能非常专业的带你学英语，随时按你的水平陪练。</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：laobaishare @laobaishare · 2026-12-15 13:00 北京时间 · <a href="https://x.com/laobaishare/status/2132702193291841603" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">Grok 其实能非常专业的带你学英语，随时按你的水平陪练。
+
+开一个新对话，用下面这 7 个提示词就行。
+
+1. 测出你的水平
+
+「给我做一次 10 道题的英语水平测试，一次问一道。最后告诉我我的水平（A1 到 C2）、我最常犯的 3 个错误，以及我应该从哪里开始学。」</pre><div class="insp-act"><button type="button" class="btn" data-copy="Grok 其实能非常专业的带你学英语，随时按你的水平陪练。
+
+开一个新对话，用下面这 7 个提示词就行。
+
+1. 测出你的水平
+
+「给我做一次 10 道题的英语水平测试，一次问一道。最后告诉我我的水平（A1 到 C2）、我最常犯的 3 个错误，以及我应该从哪里开始学。」">复制全文</button></div></details></div></div><div class="list-row insp-method insp-extra" id="insp-2132724843531657411" data-item data-tab="inspire" data-q="用 claude 干这件事，可能是最被低估的用法之一。 定时收录的原帖，点开看全文；说明待人工补充。 laobaishare laobaishare 定时新收录 用 claude 干这件事，可能是最被低估的用法之一。
+
+相当于白嫖一次 5w 块的商业咨询。
+
+把你的业务数据丢给它，然后贴上这段提示词：
+
+“你是一名业务增长顾问。分析我的收入、支出、定价和获客数据。找出提升利润最大的 5 个机会，估算每个机会的财务影响，并制定一份 30 天行动计划。质疑我的假设，优先考虑见效快的做法，而不是成本高昂的改动。”
+
+你可能有大几万的钱，白白丢了，自己却毫无察觉。
+
+今晚就拿你的业务数据试一次。最赚钱的那个改变，也许正是你一直完全忽略的东西。"><div class="lr-main"><div class="lr-top"><span class="lr-title">用 Claude 干这件事，可能是最被低估的用法之一。</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：laobaishare @laobaishare · 2026-12-15 14:30 北京时间 · <a href="https://x.com/laobaishare/status/2132724843531657411" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">用 Claude 干这件事，可能是最被低估的用法之一。
+
+相当于白嫖一次 5w 块的商业咨询。
+
+把你的业务数据丢给它，然后贴上这段提示词：
+
+“你是一名业务增长顾问。分析我的收入、支出、定价和获客数据。找出提升利润最大的 5 个机会，估算每个机会的财务影响，并制定一份 30 天行动计划。质疑我的假设，优先考虑见效快的做法，而不是成本高昂的改动。”
+
+你可能有大几万的钱，白白丢了，自己却毫无察觉。
+
+今晚就拿你的业务数据试一次。最赚钱的那个改变，也许正是你一直完全忽略的东西。</pre><div class="insp-act"><button type="button" class="btn" data-copy="用 Claude 干这件事，可能是最被低估的用法之一。
+
+相当于白嫖一次 5w 块的商业咨询。
+
+把你的业务数据丢给它，然后贴上这段提示词：
+
+“你是一名业务增长顾问。分析我的收入、支出、定价和获客数据。找出提升利润最大的 5 个机会，估算每个机会的财务影响，并制定一份 30 天行动计划。质疑我的假设，优先考虑见效快的做法，而不是成本高昂的改动。”
+
+你可能有大几万的钱，白白丢了，自己却毫无察觉。
+
+今晚就拿你的业务数据试一次。最赚钱的那个改变，也许正是你一直完全忽略的东西。">复制全文</button></div></details></div></div><div class="list-row insp-method insp-extra" id="insp-2132769929774661813" data-item data-tab="inspire" data-q="哇！这又酷又美的 astra 创意，我怎么就想不出来！ 定时收录的原帖，点开看全文；说明待人工补充。 cellinlab cellinlab 定时新收录 哇！这又酷又美的 astra 创意，我怎么就想不出来！
+
+提示词：如果一幅画只要还湿着，就能一直保持鲜活，会怎么样？ https://t.co/wiwoygcqom"><div class="lr-main"><div class="lr-top"><span class="lr-title">哇！这又酷又美的 Astra 创意，我怎么就想不出来！</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：cellinlab @cellinlab · 2026-12-15 17:29 北京时间 · <a href="https://x.com/cellinlab/status/2132769929774661813" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">哇！这又酷又美的 Astra 创意，我怎么就想不出来！
+
+提示词：如果一幅画只要还湿着，就能一直保持鲜活，会怎么样？ https://t.co/wiWoYGCQOM</pre><div class="insp-act"><button type="button" class="btn" data-copy="哇！这又酷又美的 Astra 创意，我怎么就想不出来！
+
+提示词：如果一幅画只要还湿着，就能一直保持鲜活，会怎么样？ https://t.co/wiWoYGCQOM">复制全文</button></div></details></div></div><div class="list-row insp-method insp-extra" id="insp-2132775391508959742" data-item data-tab="inspire" data-q="我问 astra 如果你是魔鬼，你会怎么毁掉一个年轻人？ 定时收录的原帖，点开看全文；说明待人工补充。 oran_ge oran_ge 定时新收录 我问 astra 如果你是魔鬼，你会怎么毁掉一个年轻人？
+一句话生成一个视频，我说 astra 是视频模型没错吧？
+
+制作这个视频的提示词：
+【输入一个知乎热门问题】回答问题，然后把这段对话原封不动地做成一个竖屏视频。以我的提问开场，白底聊天气泡逐条出现，搭配简单的黑色线条小人动画。用 seed audio 配音，女生提问，男生回答，语气自然，配上轻柔的钢琴背景音乐。整体简洁克制，不要过度设计。"><div class="lr-main"><div class="lr-top"><span class="lr-title">我问 Astra 如果你是魔鬼，你会怎么毁掉一个年轻人？</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：oran_ge @oran_ge · 2026-12-15 17:50 北京时间 · <a href="https://x.com/oran_ge/status/2132775391508959742" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">我问 Astra 如果你是魔鬼，你会怎么毁掉一个年轻人？
+一句话生成一个视频，我说 Astra 是视频模型没错吧？
+
+制作这个视频的提示词：
+【输入一个知乎热门问题】回答问题，然后把这段对话原封不动地做成一个竖屏视频。以我的提问开场，白底聊天气泡逐条出现，搭配简单的黑色线条小人动画。用 Seed Audio 配音，女生提问，男生回答，语气自然，配上轻柔的钢琴背景音乐。整体简洁克制，不要过度设计。</pre><div class="insp-act"><button type="button" class="btn" data-copy="我问 Astra 如果你是魔鬼，你会怎么毁掉一个年轻人？
+一句话生成一个视频，我说 Astra 是视频模型没错吧？
+
+制作这个视频的提示词：
+【输入一个知乎热门问题】回答问题，然后把这段对话原封不动地做成一个竖屏视频。以我的提问开场，白底聊天气泡逐条出现，搭配简单的黑色线条小人动画。用 Seed Audio 配音，女生提问，男生回答，语气自然，配上轻柔的钢琴背景音乐。整体简洁克制，不要过度设计。">复制全文</button></div></details></div></div><div class="list-row insp-method insp-extra" id="insp-2132796262454001809" data-item data-tab="inspire" data-q="卧槽！让 codex 学习 anthropic 自己公开的官方教程，居然可以让它在工程工作流上逐… 定时收录的原帖，点开看全文；说明待人工补充。 goan999999 goan999999 定时新收录 卧槽！让 codex 学习 anthropic 自己公开的官方教程，居然可以让它在工程工作流上逐步接近 claude code 的能力！
+
+anthropic 把 agent 架构、skills、mcp、上下文工程、任务规划和自动化验证等技术都公开了，甚至还有完整的实操案例
+
+根本不用自己研究怎么配置 codex，直接让 codex 学习这些官方资料，把其中的工程经验转化成自己的 skills
+
+官方教程：
+https://t.co/r0wdaq4d7a
+
+官方技能库：
+https://t.co/oty9xdtiqh
+
+学习提示词：
+
+「系统学习上述 anthropic 官方技术资料，提取 agent 架构、上下文管理、技能调用、任务拆解、自动化验证及错误修复的核心方法，结合 codex 原生能力，将其转化为可复用的 skills 和工作流，建立按需加载机制，减少无效 token 消耗，并通过真实任务验证每项技能的有效性」
+
+用 openai 的模型，吸收 anthropic 的工程经验，这才是我认为最值得尝试的 ai 编程玩法"><div class="lr-main"><div class="lr-top"><span class="lr-title">卧槽！让 Codex 学习 Anthropic 自己公开的官方教程，居然可以让它在工程工作流上逐…</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：goan999999 @goan999999 · 2026-12-15 19:13 北京时间 · <a href="https://x.com/goan999999/status/2132796262454001809" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">卧槽！让 Codex 学习 Anthropic 自己公开的官方教程，居然可以让它在工程工作流上逐步接近 Claude Code 的能力！
+
+Anthropic 把 Agent 架构、Skills、MCP、上下文工程、任务规划和自动化验证等技术都公开了，甚至还有完整的实操案例
+
+根本不用自己研究怎么配置 Codex，直接让 Codex 学习这些官方资料，把其中的工程经验转化成自己的 Skills
+
+官方教程：
+https://t.co/r0wDaq4D7a
+
+官方技能库：
+https://t.co/oTY9XDTiqH
+
+学习提示词：
+
+「系统学习上述 Anthropic 官方技术资料，提取 Agent 架构、上下文管理、技能调用、任务拆解、自动化验证及错误修复的核心方法，结合 Codex 原生能力，将其转化为可复用的 Skills 和工作流，建立按需加载机制，减少无效 Token 消耗，并通过真实任务验证每项技能的有效性」
+
+用 OpenAI 的模型，吸收 Anthropic 的工程经验，这才是我认为最值得尝试的 AI 编程玩法</pre><div class="insp-act"><button type="button" class="btn" data-copy="卧槽！让 Codex 学习 Anthropic 自己公开的官方教程，居然可以让它在工程工作流上逐步接近 Claude Code 的能力！
+
+Anthropic 把 Agent 架构、Skills、MCP、上下文工程、任务规划和自动化验证等技术都公开了，甚至还有完整的实操案例
+
+根本不用自己研究怎么配置 Codex，直接让 Codex 学习这些官方资料，把其中的工程经验转化成自己的 Skills
+
+官方教程：
+https://t.co/r0wDaq4D7a
+
+官方技能库：
+https://t.co/oTY9XDTiqH
+
+学习提示词：
+
+「系统学习上述 Anthropic 官方技术资料，提取 Agent 架构、上下文管理、技能调用、任务拆解、自动化验证及错误修复的核心方法，结合 Codex 原生能力，将其转化为可复用的 Skills 和工作流，建立按需加载机制，减少无效 Token 消耗，并通过真实任务验证每项技能的有效性」
+
+用 OpenAI 的模型，吸收 Anthropic 的工程经验，这才是我认为最值得尝试的 AI 编程玩法">复制全文</button></div></details></div></div><div class="list-row insp-method insp-extra" id="insp-2132838105262805439" data-item data-tab="inspire" data-q="在谷歌地图上标个点，就可以用 nano banana 3 做成等距视角的插画。 定时收录的原帖，点开看全文；说明待人工补充。 laobaishare laobaishare 定时新收录 在谷歌地图上标个点，就可以用 nano banana 3 做成等距视角的插画。
+
+只保留建筑，画成《主题公园》游戏里那种俯视场景。
+
+提示词：「把这个地点的地标画成等距视角插画，只保留建筑，参考游戏《主题公园》的风格。」 https://t.co/ncezuqayo2"><div class="lr-main"><div class="lr-top"><span class="lr-title">在谷歌地图上标个点，就可以用 Nano Banana 3 做成等距视角的插画。</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：laobaishare @laobaishare · 2026-12-15 22:00 北京时间 · <a href="https://x.com/laobaishare/status/2132838105262805439" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">在谷歌地图上标个点，就可以用 Nano Banana 3 做成等距视角的插画。
+
+只保留建筑，画成《主题公园》游戏里那种俯视场景。
+
+提示词：「把这个地点的地标画成等距视角插画，只保留建筑，参考游戏《主题公园》的风格。」 https://t.co/ncezUqaYo2</pre><div class="insp-act"><button type="button" class="btn" data-copy="在谷歌地图上标个点，就可以用 Nano Banana 3 做成等距视角的插画。
+
+只保留建筑，画成《主题公园》游戏里那种俯视场景。
+
+提示词：「把这个地点的地标画成等距视角插画，只保留建筑，参考游戏《主题公园》的风格。」 https://t.co/ncezUqaYo2">复制全文</button></div></details></div></div><div class="list-row insp-method insp-extra" id="insp-2132935889827381755" data-item data-tab="inspire" data-q="claude code 2.1.348 further changes 定时收录的原帖，点开看全文；说明待人工补充。 claudecodelog claudecodelog 定时新收录 claude code 2.1.348 further changes
+
+metadata:
+• bundle file size: +144.1 kb (+0.5%)
+• prompt tokens: +162 (+0.3%)
+
+files:
+• metadata: https://t.co/krlncii9re
+• prompt stats: https://t.co/shmffyk3n7
+
+more details: https://t.co/krray14xyd"><div class="lr-main"><div class="lr-top"><span class="lr-title">Claude Code 2.1.348 further changes</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：ClaudeCodeLog @ClaudeCodeLog · 2026-12-16 04:28 北京时间 · <a href="https://x.com/ClaudeCodeLog/status/2132935889827381755" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">Claude Code 2.1.348 further changes
+
+Metadata:
+• Bundle file size: +144.1 kB (+0.5%)
+• Prompt tokens: +162 (+0.3%)
+
+Files:
+• metadata: https://t.co/krlNCii9re
+• prompt stats: https://t.co/ShmfFyk3n7
+
+More details: https://t.co/kRraY14xYd</pre><div class="insp-act"><button type="button" class="btn" data-copy="Claude Code 2.1.348 further changes
+
+Metadata:
+• Bundle file size: +144.1 kB (+0.5%)
+• Prompt tokens: +162 (+0.3%)
+
+Files:
+• metadata: https://t.co/krlNCii9re
+• prompt stats: https://t.co/ShmfFyk3n7
+
+More details: https://t.co/kRraY14xYd">复制全文</button></div></details></div></div></div></details></details><div class="empty" data-insp-empty hidden>没有匹配的启发条目。</div></section></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-16 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../history/index.html">收录历史 (59 期)</a> · <a href="../people/index.html">132 位信源</a> · <a href="../about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>

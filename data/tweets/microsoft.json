@@ -2,6 +2,34 @@
   "handle": "microsoft",
   "tweets": [
     {
+      "created_at": "2026-12-15T23:45:07.000Z",
+      "id": "2132985335055573152",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 7752,
+        "like": 16,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 2
+      },
+      "url": "https://x.com/Microsoft/status/2132985335055573152"
+    },
+    {
+      "created_at": "2026-12-15T17:30:00.000Z",
+      "id": "2132890934358733296",
+      "lang": "",
+      "metrics": {
+        "bookmark": 12,
+        "impression": 24015,
+        "like": 60,
+        "quote": 2,
+        "reply": 8,
+        "retweet": 13
+      },
+      "url": "https://x.com/Microsoft/status/2132890934358733296"
+    },
+    {
       "created_at": "2026-12-10T19:55:55.000Z",
       "id": "2131115713901600855",
       "lang": "en",

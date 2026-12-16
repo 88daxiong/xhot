@@ -2,6 +2,48 @@
   "handle": "yanhua1010",
   "tweets": [
     {
+      "created_at": "2026-12-15T14:29:29.000Z",
+      "id": "2132845506925912242",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1400,
+        "like": 1,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/yanhua1010/status/2132845506925912242"
+    },
+    {
+      "created_at": "2026-12-15T13:52:24.000Z",
+      "id": "2132836171164344493",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 877,
+        "like": 3,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/yanhua1010/status/2132836171164344493"
+    },
+    {
+      "created_at": "2026-12-15T12:32:53.000Z",
+      "id": "2132816160798494932",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 10,
+        "impression": 1374,
+        "like": 9,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/yanhua1010/status/2132816160798494932"
+    },
+    {
       "created_at": "2026-12-14T14:34:49.000Z",
       "id": "2132484459614417119",
       "lang": "",
@@ -2758,48 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/yanhua1010/status/2115617614458134698"
-    },
-    {
-      "created_at": "2026-10-29T00:08:57.000Z",
-      "id": "2115596714375884905",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 107,
-        "like": 1,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/yanhua1010/status/2115596714375884905"
-    },
-    {
-      "created_at": "2026-10-28T04:17:58.000Z",
-      "id": "2115296994289987695",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 437,
-        "impression": 18221,
-        "like": 227,
-        "quote": 9,
-        "reply": 26,
-        "retweet": 35
-      },
-      "url": "https://x.com/yanhua1010/status/2115296994289987695"
-    },
-    {
-      "created_at": "2026-10-28T01:37:33.000Z",
-      "id": "2115256622553702870",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 5614,
-        "like": 7,
-        "quote": 0,
-        "reply": 13,
-        "retweet": 0
-      },
-      "url": "https://x.com/yanhua1010/status/2115256622553702870"
     }
   ],
   "user_id": "1932935705711513600"
