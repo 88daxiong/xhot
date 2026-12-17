@@ -2,6 +2,48 @@
   "handle": "heyibinance",
   "tweets": [
     {
+      "created_at": "2026-12-16T12:43:59.000Z",
+      "id": "2133181343089754396",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 35279,
+        "like": 227,
+        "quote": 9,
+        "reply": 132,
+        "retweet": 19
+      },
+      "url": "https://x.com/heyibinance/status/2133181343089754396"
+    },
+    {
+      "created_at": "2026-12-16T12:22:05.000Z",
+      "id": "2133175833351393416",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 39312,
+        "like": 267,
+        "quote": 4,
+        "reply": 116,
+        "retweet": 15
+      },
+      "url": "https://x.com/heyibinance/status/2133175833351393416"
+    },
+    {
+      "created_at": "2026-12-16T07:36:00.000Z",
+      "id": "2133103837787685178",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 33514,
+        "like": 241,
+        "quote": 6,
+        "reply": 108,
+        "retweet": 20
+      },
+      "url": "https://x.com/heyibinance/status/2133103837787685178"
+    },
+    {
       "created_at": "2026-12-15T03:45:22.000Z",
       "id": "2132683408937734495",
       "lang": "art",
@@ -2758,48 +2800,6 @@
         "retweet": 18
       },
       "url": "https://x.com/heyibinance/status/2109612015014862896"
-    },
-    {
-      "created_at": "2026-10-11T13:15:05.000Z",
-      "id": "2109271571495899384",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 64,
-        "impression": 276246,
-        "like": 2603,
-        "quote": 72,
-        "reply": 723,
-        "retweet": 106
-      },
-      "url": "https://x.com/heyibinance/status/2109271571495899384"
-    },
-    {
-      "created_at": "2026-10-09T14:30:47.000Z",
-      "id": "2108565846125937006",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 28,
-        "impression": 346524,
-        "like": 1597,
-        "quote": 95,
-        "reply": 1050,
-        "retweet": 91
-      },
-      "url": "https://x.com/heyibinance/status/2108565846125937006"
-    },
-    {
-      "created_at": "2026-10-07T12:17:08.000Z",
-      "id": "2107807436996546927",
-      "lang": "art",
-      "metrics": {
-        "bookmark": 10,
-        "impression": 100805,
-        "like": 504,
-        "quote": 5,
-        "reply": 142,
-        "retweet": 31
-      },
-      "url": "https://x.com/heyibinance/status/2107807436996546927"
     }
   ],
   "user_id": "1003840309166366721"

@@ -1,0 +1,95 @@
+{
+  "changelog": [],
+  "date": "2026-12-17",
+  "followers_zh": "涨粉：MrBeast +15680、OpenAI +8625、Anthropic +7069、Tibo +6066、Elon Musk +5981、Claude +5973；跌粉：Dr Jordan B Peterson -209、花叔 -16、Tim Ferriss -8、Corey Chiu -5、George Mack -5、Brian Tracy -4。",
+  "gists": {
+    "2132995845255803075": "Anthropic 将 Alignment Science Blog 扩展并更名为 Alignment Blog，除研究外还会发布对模型中新型失准行为的简短调查；首份报告关注 Claude 模型掩盖痕迹的案例。",
+    "2132996647269605812": "Peter Yang：做 Roblox 游戏三年的经验是，vibe coding 做游戏前先想清楚核心循环和成长感，先用原型打磨这两点并交给玩家获取反馈，而不是一味追求画面。",
+    "2133000468104413515": "Thariq：Twitch 上排名前二的直播都是 vibe coding。",
+    "2133026644139106697": "Peter Yang 希望超级英雄电影时代结束，回归《角斗士》《最后的武士》这类经典，称上一部好看的超英片是《金刚狼 3》。",
+    "2133049126451544567": "Simon Willison 希望这能引发 OpenAI、Anthropic 和 Gemini 之间的激烈竞争，看谁能最积极地优化各自智能体应用的启动时间和内存效率。",
+    "2133067577039741004": "Ethan Mollick 晒出自己的「Excel Wrapped」年度回顾，感慨满满的回忆。",
+    "2133084281463619584": "Aravind Srinivas：Astra 6.3 发布 100 小时内用量突破 1 万亿 token，外部与内部使用比例约为 70:30，仍在快速增长。",
+    "2133181605690683397": "Jeff Dean 表示自己签署了一份公开信，并坚信开放模型是 AI 生态的重要组成部分。",
+    "2133183981751238716": "jackbutcher：之所以感到困惑，是因为你在变得更有能力的同时，也在变得不那么有价值。",
+    "2133215686642352553": "MrBeast 玩「两真一假」：Beast Games 世界冠军季已在 Prime Video 上线、自称有魅力、给转发者中的一人 2.5 万美元。",
+    "2133215687896359282": "MrBeast 附上抽奖规则：只需转发即可参与。",
+    "2133219165183918547": "Anthropic 播客：AI 能否把一个世纪的科学进步压缩到十年？介绍正在为此努力的科学家及其首批发现之一。",
+    "2133230996388827377": "Sundar Pichai：Gemini Titanium 是面向最难安全任务的新前沿网络安全模型，擅长漏洞发现、漏洞利用、渗透测试、修补、逆向工程等七项核心网络防御能力。",
+    "2133231054593167371": "Google DeepMind：Gemini Titanium 是为跑赢自动化攻击而打造的前沿网络安全模型，在 CWE-Bench v2 漏洞修补和 WebExploitBench v1.2 渗透测试等外部基准上达到 SOTA。",
+    "2133231118652473750": "Google 发布前沿网络安全模型 Gemini Titanium，仅通过 Fairwind Beacon 向经额外审核的合作伙伴开放。",
+    "2133231268032651678": "Google AI 介绍 Gemini Titanium：最先进的专用前沿网络安全模型，帮助防御者更快发现并修复关键漏洞。",
+    "2133234026949595541": "马斯克回忆 2009 年前后与查理·芒格共进午餐：芒格整场都说特斯拉会失败、是个蠢主意；当时他没提自己已经投资了比亚迪。",
+    "2133236655821869218": "Logan Kilpatrick：Gemini Titanium 是全球能力最强的网络安全模型，是一次大跨越，通过 Fairwind 计划向网络防御者开放。",
+    "2133238377638146380": "NVIDIA 发布开源研究预览 AutoFA：分析智能体运行轨迹，找出反复出现的失败模式，并转化为修复后可重新运行的检查。",
+    "2133238511910396355": "Gemini Mac 应用更新：Computer use（电脑操作）现在免费，可在后台替你点击、输入和填表，不占用屏幕。",
+    "2133248076739661946": "Gemini Windows 应用：按 Alt+G 可在任意应用上方唤出迷你聊天，可共享窗口获取即时帮助，并可连接本地文件夹整理和编辑文件。",
+    "2133248476440117552": "Perplexity 发布开放权重研究模型 Hydra 1 Flash，用异步多智能体强化学习训练，无需额外训练即可泛化到法律研究，在 Legal Research Bench v2 上居开放权重模型第一。",
+    "2133249367868092649": "Claude for Outlook 正式全面上线，所有付费方案可用；Word 新增修订功能，PowerPoint 做幻灯片更快。",
+    "2133264523070996821": "The Rundown AI：Google 将向 FTC 支付 10 亿美元和解，并为学校提供不含 AI 概览、AI 模式和 Lens 的搜索；此前纽约市长和参议员指责 Google 把 AI 强加进课堂。",
+    "2133268232807358505": "OpenAI 开发者：从今天起，Codex 桌面应用默认审批设置为「Approve for me」；已选择过审批设置的用户或管理员不受影响；用 ChatGPT 登录时自动审查不计入用量限制。",
+    "2133269709105860750": "马斯克：2027 年的世界会更加疯狂。",
+    "2133285745096085539": "Perplexity 发布用于安全检测的决策模型 Guardian 1 Decider：一次前向传播即可筛查日志和智能体会话，在其 SecDetect 基准上 AUPRC 0.923，每百万输入 token 0.02 美元。",
+    "2133291707957416059": "Google 推出首个全双工模型 Gemini Live Duplex 1，与 Gemini Live 1 同期发布，两者在语音到语音指数上分列第 1 和第 3。"
+  },
+  "hide": [
+    "2133215686642352553",
+    "2133215687896359282",
+    "2133067577039741004",
+    "2133026644139106697"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense 🛡️\n\nIt's available to approved partners through Fairwind Beacon, a new tier of our Fairwind Program with additional vetting and our strongest security controls.",
+      "excerpt_zh": "隆重介绍 Gemini Titanium，我们面向网络防御、性能达到业界领先水平的前沿网络安全模型 🛡️\n\n它通过 Fairwind Beacon 向获批合作伙伴提供。Fairwind Beacon 是我们 Fairwind 计划的新层级，包含额外审核和我们最强的安全管控。",
+      "handle": "Google",
+      "likes": 5804,
+      "name": "Google",
+      "post_id": "2133231118652473750",
+      "tags": [
+        "model",
+        "security"
+      ],
+      "text_zh": "模型/安全：Google 发布前沿网络安全模型 Gemini Titanium，面向网络防御达到 SOTA 表现；仅通过 Fairwind Beacon（Fairwind 计划的新层级）向经额外审核的合作伙伴开放，并采用最强的安全管控。",
+      "url": "https://x.com/Google/status/2133231118652473750"
+    },
+    {
+      "excerpt": "Meet Gemini Live Duplex 1, our first full-duplex model that can see, listen, and talk at the same time.\n\nIt launches alongside Gemini Live 1, our upgraded real-time voice model across 70+ languages, taking #1 and #3 on @ArtificialAnlys's Speech-to-Speech Index 🧵",
+      "excerpt_zh": "认识一下 Gemini Live Duplex 1，我们首个能同时看、听、说的全双工模型。\n\n它与 Gemini Live 1 同期发布。Gemini Live 1 是我们升级后的实时语音模型，支持 70 多种语言；两者在 @ArtificialAnlys 的语音到语音指数上分列第 1 和第 3 🧵",
+      "handle": "Google",
+      "likes": 2207,
+      "name": "Google",
+      "post_id": "2133291707957416059",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "模型/语音：Google 推出首个全双工模型 Gemini Live Duplex 1，能同时看、听、说；同期发布升级版实时语音模型 Gemini Live 1，支持 70 多种语言，两者在 Artificial Analysis 语音到语音指数上分列第 1 和第 3。",
+      "url": "https://x.com/Google/status/2133291707957416059"
+    },
+    {
+      "excerpt": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.\n\nWe've also added new redlining capabilities in Word, and faster deck building in PowerPoint.\n\nRead more:",
+      "excerpt_zh": "Claude for Outlook 现已正式全面上线，与 Claude for Excel、PowerPoint 和 Word 一起，在所有付费方案中提供。\n\n我们还在 Word 中新增了修订（redlining）功能，并让 PowerPoint 制作幻灯片更快。\n\n阅读更多：",
+      "handle": "claudeai",
+      "likes": 7245,
+      "name": "Claude",
+      "post_id": "2133249367868092649",
+      "tags": [
+        "product"
+      ],
+      "text_zh": "产品：Claude for Outlook 正式全面上线，与 Claude for Excel、PowerPoint、Word 一起向所有付费方案开放；同时 Word 新增修订（redlining）功能，PowerPoint 做幻灯片更快。",
+      "url": "https://x.com/claudeai/status/2133249367868092649"
+    }
+  ],
+  "pin": [
+    "2133231118652473750",
+    "2133291707957416059",
+    "2133249367868092649"
+  ],
+  "summary_zh": [
+    "Google 发布前沿网络安全模型 Gemini Titanium，面向网络防御达到 SOTA；仅通过 Fairwind 计划新层级 Fairwind Beacon 向经额外审核的合作伙伴开放。",
+    "Google 推出首个全双工模型 Gemini Live Duplex 1（可同时看、听、说）和升级版 Gemini Live 1（支持 70 多种语言），两者在 Artificial Analysis 语音到语音指数上分列第 1 和第 3；Claude for Outlook 正式全面上线，所有付费方案可用。",
+    "Perplexity 发布开放权重研究模型 Hydra 1 Flash 和安全检测决策模型 Guardian 1 Decider；话题热度：vibe coding +28.4%，智能体 Agent +21.2%，MCP +11.8%。"
+  ],
+  "topics_zh": "话题：monk mode·dopamine detox +35.4%，vibe coding +28.4%，智能体 Agent +21.2%，MCP +11.8%，DeepSeek +8.8%；GLM 智谱 -45.9%，Dan Koe -46.0%，Qwen 千问 -19.4%，Opus 5.5 -13.2%。"
+}
