@@ -1,16 +1,160 @@
-<!doctype html><html lang="zh-CN" data-prefix="../"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="XHOT · 大佬观点、Agent Skills 与开源雷达"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E"><title>宝玉 (@dotey) · XHOT</title><script>(function(){var d=document.documentElement,t,f;try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(f==='lg')d.setAttribute('data-font','lg')})();</script><link rel="stylesheet" href="../assets/xhot.min.css?v=68473d95"><script src="../assets/xhot.js?v=e89d41a5" defer></script></head><body><header class="topbar"><div class="topbar-in"><a class="brand" href="../index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a><nav class="desk-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../prompts/index.html">武器库</a><a href="../radar/index.html">开源雷达</a><a href="../deep/index.html" aria-current="page">深解</a></nav><span class="spacer"></span><div class="top-actions"><button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd class="kbd">⌘K</kbd></button><button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button><button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg></button></div></div></header><main class="wrap"><div class="page-head"><div class="page-head-main"><span class="av lg" style="--h:309" aria-hidden="true">宝<img src="../assets/av/dotey.098523c6.webp" alt="" width="46" height="46" loading="lazy" decoding="async"></span><div><h1 class="page-title">宝玉</h1><p class="page-desc">@dotey · 276.7k 粉丝 (<span class="delta-up">+18.6k 近期净增</span>) · 近 30 天收录 162 条</p></div></div><div class="actions"><span class="badge ai">AI</span><a class="btn" href="https://x.com/dotey" target="_blank" rel="noopener noreferrer">X 主页 ↗</a></div></div><section class="sheet-box"><h2 class="sec-label"><span>本周核心要点</span></h2><ul class="brief-list"><li>推荐本地知识库检索用 Google 的 EmbeddingGemma 2：快、支持多模态、普通 Mac 能跑（782 赞）。</li><li>用 GPT 6.3 Astra 重做《桃花源记》，多次修改加入落英、游鱼、耕牛等细节，效果明显更好，但也更耗算力（944 赞）。</li></ul></section><h2 class="sec-label"><span>近 30 天站内观点流（共 162 条）</span><a class="btn" href="../people/index.html">← 返回人物与公司</a></h2><div class="sheet"><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 20:53 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-0" lang="zh-CN">Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。
+<!doctype html><html lang="zh-CN" data-prefix="../"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="XHOT · 大佬观点、Agent Skills 与开源雷达"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E"><title>宝玉 (@dotey) · XHOT</title><script>(function(){var d=document.documentElement,t,f;try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(f==='lg')d.setAttribute('data-font','lg')})();</script><link rel="stylesheet" href="../assets/xhot.min.css?v=68473d95"><script src="../assets/xhot.js?v=e89d41a5" defer></script></head><body><header class="topbar"><div class="topbar-in"><a class="brand" href="../index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a><nav class="desk-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../prompts/index.html">武器库</a><a href="../radar/index.html">开源雷达</a><a href="../deep/index.html" aria-current="page">深解</a></nav><span class="spacer"></span><div class="top-actions"><button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd class="kbd">⌘K</kbd></button><button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button><button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg></button></div></div></header><main class="wrap"><div class="page-head"><div class="page-head-main"><span class="av lg" style="--h:309" aria-hidden="true">宝<img src="../assets/av/dotey.098523c6.webp" alt="" width="46" height="46" loading="lazy" decoding="async"></span><div><h1 class="page-title">宝玉</h1><p class="page-desc">@dotey · 276.7k 粉丝 (<span class="delta-up">+18.6k 近期净增</span>) · 近 30 天收录 166 条</p></div></div><div class="actions"><span class="badge ai">AI</span><a class="btn" href="https://x.com/dotey" target="_blank" rel="noopener noreferrer">X 主页 ↗</a></div></div><section class="sheet-box"><h2 class="sec-label"><span>本周核心要点</span></h2><ul class="brief-list"><li>推荐本地知识库检索用 Google 的 EmbeddingGemma 2：快、支持多模态、普通 Mac 能跑（782 赞）。</li><li>用 GPT 6.3 Astra 重做《桃花源记》，多次修改加入落英、游鱼、耕牛等细节，效果明显更好，但也更耗算力（944 赞）。</li></ul></section><h2 class="sec-label"><span>近 30 天站内观点流（共 166 条）</span><a class="btn" href="../people/index.html">← 返回人物与公司</a></h2><div class="sheet"><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-17 · 05:22 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-0" lang="zh-CN">我一直以为 Copilot 只有在 VSCode 里面，第一次用 GitHub Copilot App，用起来还不错👍</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 7</span><span>赞 33</span><span>转 2</span><span>阅 12.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="我一直以为 Copilot 只有在 VSCode 里面，第一次用 GitHub Copilot App，用起来还不错👍">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133432713248174478" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-17 · 03:10 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-1" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-1" lang="zh-CN">平时学习的时候，尤其是看视频教学，经常会“一看就会、一做就废”，华尔街量化机构简街资本（Jane Street）最近开源了一个叫 socratic-tutor 的 AI 技能插件，专门为了解决这个问题。
+
+这个 Skill 背后是“苏格拉底教学法”，就是不停的追问，让你在思考问题的过程中学会概念。
+
+那么这个 Skill 和苏格拉底教学提示词有什么区别呢？
+
+主要差别在于这个 Skill 方便重用，你不用每次输入一堆提示词，另一方面它可以避免模型在聊天的时候被你带偏，忘记了教学任务。
+
+其实 Skill 不长，把教学节奏分成了三步：
+
+1. 先摸底画进度条
+
+开课前先把主题拆成 4 到 10 个子技能，出 3 到 5 道题摸底，测完前先不教。摸底后会在屏幕上画出 0 到 5 级的进度条，哪块刚听说、哪块能独立上手一目了然。
+
+2. 每次只问一句，答对还会反问
+
+它问完一个问题立刻停止，也不给提示。如果你答错了，它就换个更具体的小问题让你自己发现其中的逻辑矛盾，如果连续两三次答错才告诉你答案，并换角度重测。
+
+就算答对了，它也不哄着你，说“你真棒”之类，偶尔还会故意唱反调追问“你确定吗？那某某情况怎么算？”。
+
+3. 突击抽查防死记硬背
+
+还设计了一个升级机制，要你两次以上独立测试里答出来才加分，中间还穿插无预告的突击回访，答错会掉级重学。等所有子技能达标，再通过一轮跨知识点的综合大考才算毕业。
+
+Skill 地址：</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 1.2k (2.5%)</span><span>赞 785</span><span>转 129</span><span>阅 50.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="平时学习的时候，尤其是看视频教学，经常会“一看就会、一做就废”，华尔街量化机构简街资本（Jane Street）最近开源了一个叫 socratic-tutor 的 AI 技能插件，专门为了解决这个问题。
+
+这个 Skill 背后是“苏格拉底教学法”，就是不停的追问，让你在思考问题的过程中学会概念。
+
+那么这个 Skill 和苏格拉底教学提示词有什么区别呢？
+
+主要差别在于这个 Skill 方便重用，你不用每次输入一堆提示词，另一方面它可以避免模型在聊天的时候被你带偏，忘记了教学任务。
+
+其实 Skill 不长，把教学节奏分成了三步：
+
+1. 先摸底画进度条
+
+开课前先把主题拆成 4 到 10 个子技能，出 3 到 5 道题摸底，测完前先不教。摸底后会在屏幕上画出 0 到 5 级的进度条，哪块刚听说、哪块能独立上手一目了然。
+
+2. 每次只问一句，答对还会反问
+
+它问完一个问题立刻停止，也不给提示。如果你答错了，它就换个更具体的小问题让你自己发现其中的逻辑矛盾，如果连续两三次答错才告诉你答案，并换角度重测。
+
+就算答对了，它也不哄着你，说“你真棒”之类，偶尔还会故意唱反调追问“你确定吗？那某某情况怎么算？”。
+
+3. 突击抽查防死记硬背
+
+还设计了一个升级机制，要你两次以上独立测试里答出来才加分，中间还穿插无预告的突击回访，答错会掉级重学。等所有子技能达标，再通过一轮跨知识点的综合大考才算毕业。
+
+Skill 地址：">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133399528870986168" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-17 · 02:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-2" lang="zh-CN">传说中的“大睡理论”，大睡一觉，模型进步了很多活就不用自己干了</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 41</span><span>赞 188</span><span>转 9</span><span>阅 29.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="传说中的“大睡理论”，大睡一觉，模型进步了很多活就不用自己干了">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133389276293345319" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-17 · 01:43 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-3" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-3" lang="zh-CN">问：我在打磨一个用代码做视频的 Skill。在一个长会话里反复对话迭代后，产出已经很满意；可一换新会话，只靠 Skill 提供的工具和文档，效果又回到一般水平。长会话里积累的经验，比如试错后摸清的边界、具体案例里的判断、走过的弯路、项目里不成文的约定，怎么带到新会话里？
+
+答：这类问题我一般是这么处理的：
+
+1. 从长会话中沉淀出 Skill
+
+长会话本身是不方便重复使用的，一方面只能在一个会话里面，另外这个会话万一退化了回不去，所以比较好的方式是从会话中沉淀出 Skill 来。
+
+就好比工厂的老师傅把自己一身本事写成操作手册。
+
+具体做法是在长会话里做出一个满意的视频后，让模型根据前面做视频的经验，写一个视频制作 Skill。提示词参考如下：
+
+&gt; 回顾这个会话里做视频的全过程，尤其是刚才这个满意的视频，把经验整理成一个视频制作 Skill。重点写清楚这几部分：
+&gt;
+&gt; - 完整的制作流程和关键步骤
+&gt; - 反复试错后定下来的参数、边界和偏好
+&gt; - 遇到不同情况时怎么判断、怎么处理，最好附上本次的具体例子
+&gt; - 失败过的做法和我纠正过的方向，以及为什么不行
+&gt; - 这个项目特有的约定和规则
+&gt;
+&gt; 要求：一个没看过这个会话的新会话，只读这个 Skill，用同样的输入也能做出同样质量的视频。
+
+最后那句要求最关键。有了它，模型写的时候会自己去补那些“在这个会话里不用说也懂”的隐含信息。
+
+2. 积累基准
+
+那么怎么知道 Skill 的效果好不好呢？这就需要建立基准，把之前做过的视频的输入和输出整理成下来，方便校验。
+
+比如说你这次用 SKillDive 的素材写了一个教学视频很满意，素材和提示词就是输入，输出的视频就是结果，下次你用同样的素材和提示词给你的 Skill，看看输出结果如何。
+
+3. 在新会话里验证
+
+Skill 写好了要去测试完善，这不是一次性的过程，是个持续的过程，不止是开始的时候，以后每一次的使用，每一次模型的升级，都需要去调优 Skill，就好比你有把刀，隔一段时间要磨一下，这样才能保持锋利。
+
+测试的话要开一个新会话，用这个 Skill 拿相同的输入去生成，再和基准对比输出结果。
+
+测试其实很考验使用者的水平，如果你专业水平够好，能看出来结果哪里不好，那么就可以给模型清晰的引导。当然不专业没关系，你只要告诉把前面做得好好的视频发给它，说学学这几个视频的效果，那么它就大概知道优化的方向了。
+
+4. 会话也可以作为上下文
+
+如果新会话的结果差别比较大，就把长会话的链接或名称发给新会话。让它参考长会话里的生成记录，对照基准视频自己去调整完善 Skill，中间你再适当引导。
+
+---
+
+如果说要怎么积累处理这类问题的经验，最好是理论结合实践：
+
+理论上，懂了上下文工程就会明白，长会话好用，是因为它有会话的记忆、摘要和可供检索的历史，这些新会话天然没有。
+
+实践上，你只有大量用才知道，原来重复的工作流，可以成电成 Skill，可以一轮轮迭代来固定下来；只有大量用你才知道会话之间可以相互引用。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 232 (1.2%)</span><span>赞 163</span><span>转 15</span><span>阅 19.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="问：我在打磨一个用代码做视频的 Skill。在一个长会话里反复对话迭代后，产出已经很满意；可一换新会话，只靠 Skill 提供的工具和文档，效果又回到一般水平。长会话里积累的经验，比如试错后摸清的边界、具体案例里的判断、走过的弯路、项目里不成文的约定，怎么带到新会话里？
+
+答：这类问题我一般是这么处理的：
+
+1. 从长会话中沉淀出 Skill
+
+长会话本身是不方便重复使用的，一方面只能在一个会话里面，另外这个会话万一退化了回不去，所以比较好的方式是从会话中沉淀出 Skill 来。
+
+就好比工厂的老师傅把自己一身本事写成操作手册。
+
+具体做法是在长会话里做出一个满意的视频后，让模型根据前面做视频的经验，写一个视频制作 Skill。提示词参考如下：
+
+&gt; 回顾这个会话里做视频的全过程，尤其是刚才这个满意的视频，把经验整理成一个视频制作 Skill。重点写清楚这几部分：
+&gt;
+&gt; - 完整的制作流程和关键步骤
+&gt; - 反复试错后定下来的参数、边界和偏好
+&gt; - 遇到不同情况时怎么判断、怎么处理，最好附上本次的具体例子
+&gt; - 失败过的做法和我纠正过的方向，以及为什么不行
+&gt; - 这个项目特有的约定和规则
+&gt;
+&gt; 要求：一个没看过这个会话的新会话，只读这个 Skill，用同样的输入也能做出同样质量的视频。
+
+最后那句要求最关键。有了它，模型写的时候会自己去补那些“在这个会话里不用说也懂”的隐含信息。
+
+2. 积累基准
+
+那么怎么知道 Skill 的效果好不好呢？这就需要建立基准，把之前做过的视频的输入和输出整理成下来，方便校验。
+
+比如说你这次用 SKillDive 的素材写了一个教学视频很满意，素材和提示词就是输入，输出的视频就是结果，下次你用同样的素材和提示词给你的 Skill，看看输出结果如何。
+
+3. 在新会话里验证
+
+Skill 写好了要去测试完善，这不是一次性的过程，是个持续的过程，不止是开始的时候，以后每一次的使用，每一次模型的升级，都需要去调优 Skill，就好比你有把刀，隔一段时间要磨一下，这样才能保持锋利。
+
+测试的话要开一个新会话，用这个 Skill 拿相同的输入去生成，再和基准对比输出结果。
+
+测试其实很考验使用者的水平，如果你专业水平够好，能看出来结果哪里不好，那么就可以给模型清晰的引导。当然不专业没关系，你只要告诉把前面做得好好的视频发给它，说学学这几个视频的效果，那么它就大概知道优化的方向了。
+
+4. 会话也可以作为上下文
+
+如果新会话的结果差别比较大，就把长会话的链接或名称发给新会话。让它参考长会话里的生成记录，对照基准视频自己去调整完善 Skill，中间你再适当引导。
+
+---
+
+如果说要怎么积累处理这类问题的经验，最好是理论结合实践：
+
+理论上，懂了上下文工程就会明白，长会话好用，是因为它有会话的记忆、摘要和可供检索的历史，这些新会话天然没有。
+
+实践上，你只有大量用才知道，原来重复的工作流，可以成电成 Skill，可以一轮轮迭代来固定下来；只有大量用你才知道会话之间可以相互引用。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133377437467554103" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 20:53 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-4" lang="zh-CN">Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。
 
 【Duplex 1 能边听边说边看】</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 16</span><span>赞 28</span><span>转 3</span><span>阅 4.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。
 
-【Duplex 1 能边听边说边看】">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133304653571924140" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 19:52 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-1" lang="zh-CN">这也是一个用 AI 做出的有想象力有审美的好作品 👍</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 48</span><span>赞 113</span><span>转 8</span><span>阅 14.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="这也是一个用 AI 做出的有想象力有审美的好作品 👍">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133289136798998681" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 19:38 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-2" lang="zh-CN">很好的上下文压缩的科普文章👍</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 192 (1.3%)</span><span>赞 152</span><span>转 38</span><span>阅 14.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="很好的上下文压缩的科普文章👍">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133285560147923110" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 19:06 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-3" lang="zh-CN">用 AI 能做出的有想象力有审美的好作品 👍</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 43 (0.6%)</span><span>赞 61</span><span>转 4</span><span>阅 7.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="用 AI 能做出的有想象力有审美的好作品 👍">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133277723091140868" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 17:17 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-4" lang="zh-CN">求求你们把 Gemini app for Mac 和 Antigravity App 合并了吧！</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 18</span><span>赞 156</span><span>转 2</span><span>阅 24.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="求求你们把 Gemini app for Mac 和 Antigravity App 合并了吧！">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133250100482789877" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 17:11 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-5" lang="zh-CN">12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型当成自己的“后台技术和行政外包”，将低收入国家的求职者骗到俄罗斯上前线参战。
+【Duplex 1 能边听边说边看】">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133304653571924140" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 19:52 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-5" lang="zh-CN">这也是一个用 AI 做出的有想象力有审美的好作品 👍</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 48</span><span>赞 113</span><span>转 8</span><span>阅 14.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="这也是一个用 AI 做出的有想象力有审美的好作品 👍">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133289136798998681" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 19:38 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-6" lang="zh-CN">很好的上下文压缩的科普文章👍</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 192 (1.3%)</span><span>赞 152</span><span>转 38</span><span>阅 14.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="很好的上下文压缩的科普文章👍">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133285560147923110" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 19:06 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-7" lang="zh-CN">用 AI 能做出的有想象力有审美的好作品 👍</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 43 (0.6%)</span><span>赞 61</span><span>转 4</span><span>阅 7.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="用 AI 能做出的有想象力有审美的好作品 👍">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133277723091140868" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 17:17 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-8" lang="zh-CN">求求你们把 Gemini app for Mac 和 Antigravity App 合并了吧！</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 18</span><span>赞 156</span><span>转 2</span><span>阅 24.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="求求你们把 Gemini app for Mac 和 Antigravity App 合并了吧！">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133250100482789877" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 17:11 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-9" lang="zh-CN">12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型当成自己的“后台技术和行政外包”，将低收入国家的求职者骗到俄罗斯上前线参战。
 
 他们在 Facebook、Instagram</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 48</span><span>赞 94</span><span>转 10</span><span>阅 15.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型当成自己的“后台技术和行政外包”，将低收入国家的求职者骗到俄罗斯上前线参战。
 
-他们在 Facebook、Instagram">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133248675413438975" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 15:51 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-6" lang="zh-CN">推荐阅读：《Codex 里的 Skydive 是如何实现桌面端 Computer Use 的》</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 286 (1.2%)</span><span>赞 233</span><span>转 35</span><span>阅 24.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="推荐阅读：《Codex 里的 Skydive 是如何实现桌面端 Computer Use 的》">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133228456020254807" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 08:33 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-7" lang="zh-CN">Claude Code 团队挺有意思，之前 Cat Wu 和 Boris Cherny 跳槽到 Cursor 两周后又回 Anthropic 了，这次 Anthony Morris（做出 Claude Code 桌面版）10 月 24 日发帖说前一天是在 Anthropic 的最后一天，没说去哪。
+他们在 Facebook、Instagram">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133248675413438975" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 15:51 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-10" lang="zh-CN">推荐阅读：《Codex 里的 Skydive 是如何实现桌面端 Computer Use 的》</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 286 (1.2%)</span><span>赞 233</span><span>转 35</span><span>阅 24.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="推荐阅读：《Codex 里的 Skydive 是如何实现桌面端 Computer Use 的》">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133228456020254807" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 08:33 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-11" lang="zh-CN">Claude Code 团队挺有意思，之前 Cat Wu 和 Boris Cherny 跳槽到 Cursor 两周后又回 Anthropic 了，这次 Anthony Morris（做出 Claude Code 桌面版）10 月 24 日发帖说前一天是在 Anthropic 的最后一天，没说去哪。
 
 11 月 17 日有个叫 ArfurGrok 的账号（一般爆料还挺准）称他去了</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 24</span><span>赞 57</span><span>转 1</span><span>阅 47.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 团队挺有意思，之前 Cat Wu 和 Boris Cherny 跳槽到 Cursor 两周后又回 Anthropic 了，这次 Anthony Morris（做出 Claude Code 桌面版）10 月 24 日发帖说前一天是在 Anthropic 的最后一天，没说去哪。
 
-11 月 17 日有个叫 ArfurGrok 的账号（一般爆料还挺准）称他去了">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133118243757851035" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 07:56 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-8" lang="zh-CN">字节跳动 CEO 梁汝波在火山引擎原动力大会上说，字节的视频生成模型 Seedance 不用抢顶级显卡，拿五年前为搜索、推荐设计的淘汰芯片拼起来就能跑，单颗成本只要 30 美元。公司手头最紧缺的高性能算力，目前几乎全留给了文字大模型。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 80</span><span>赞 99</span><span>转 9</span><span>阅 37.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="字节跳动 CEO 梁汝波在火山引擎原动力大会上说，字节的视频生成模型 Seedance 不用抢顶级显卡，拿五年前为搜索、推荐设计的淘汰芯片拼起来就能跑，单颗成本只要 30 美元。公司手头最紧缺的高性能算力，目前几乎全留给了文字大模型。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133108957191287057" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 02:22 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-9" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-9" lang="zh-CN">这真的是对游戏专业人士的好问题：
+11 月 17 日有个叫 ArfurGrok 的账号（一般爆料还挺准）称他去了">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133118243757851035" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 07:56 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-12" lang="zh-CN">字节跳动 CEO 梁汝波在火山引擎原动力大会上说，字节的视频生成模型 Seedance 不用抢顶级显卡，拿五年前为搜索、推荐设计的淘汰芯片拼起来就能跑，单颗成本只要 30 美元。公司手头最紧缺的高性能算力，目前几乎全留给了文字大模型。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 80</span><span>赞 99</span><span>转 9</span><span>阅 37.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="字节跳动 CEO 梁汝波在火山引擎原动力大会上说，字节的视频生成模型 Seedance 不用抢顶级显卡，拿五年前为搜索、推荐设计的淘汰芯片拼起来就能跑，单颗成本只要 30 美元。公司手头最紧缺的高性能算力，目前几乎全留给了文字大模型。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133108957191287057" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 02:22 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-13" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-13" lang="zh-CN">这真的是对游戏专业人士的好问题：
 我们对“什么让游戏好玩”最大的误解是什么？
 有哪些对你们来说显而易见、但我们却不明白的事？
 为什么我们做出来的游戏这么不好玩？
@@ -20,7 +164,7 @@
 有哪些对你们来说显而易见、但我们却不明白的事？
 为什么我们做出来的游戏这么不好玩？
 
-@MagicLizi @bkingfilm">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133024996100608140" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 00:35 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-10" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-10" lang="zh-CN">在把模型训得更大、让模型思考更久之外，给 Agent 扩编组团，正在成为提升 AI 能力的第三条路。
+@MagicLizi @bkingfilm">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2133024996100608140" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 00:35 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-14" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-14" lang="zh-CN">在把模型训得更大、让模型思考更久之外，给 Agent 扩编组团，正在成为提升 AI 能力的第三条路。
 
 Anthropic 最新公开的八个月内部运营数据显示，全公司约 5300 名员工背后，同时在线干活的 Claude 智能体达到 4.3 万个，超过七成都在 10 个以上的团队里协同工作。
 
@@ -28,17 +172,17 @@ Anthropic 最新公开的八个月内部运营数据显示，全公司约 5300 �
 
 Anthropic 最新公开的八个月内部运营数据显示，全公司约 5300 名员工背后，同时在线干活的 Claude 智能体达到 4.3 万个，超过七成都在 10 个以上的团队里协同工作。
 
-从他们跑的 14">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132997917342359914" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 20:44 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-11" lang="zh-CN">以后碎纸机也靠不住了，GPT 6.3 Astra 对碎纸片进行一次俯拍扫描，就能重建被碎纸机粉碎的文件。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 216</span><span>赞 471</span><span>转 60</span><span>阅 82.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="以后碎纸机也靠不住了，GPT 6.3 Astra 对碎纸片进行一次俯拍扫描，就能重建被碎纸机粉碎的文件。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132939876123525275" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 19:24 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-12" lang="zh-CN">如果我没理解错的话：
+从他们跑的 14">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132997917342359914" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 20:44 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-15" lang="zh-CN">以后碎纸机也靠不住了，GPT 6.3 Astra 对碎纸片进行一次俯拍扫描，就能重建被碎纸机粉碎的文件。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 216</span><span>赞 471</span><span>转 60</span><span>阅 82.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="以后碎纸机也靠不住了，GPT 6.3 Astra 对碎纸片进行一次俯拍扫描，就能重建被碎纸机粉碎的文件。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132939876123525275" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 19:24 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-16" lang="zh-CN">如果我没理解错的话：
 先录制好摇骰子视频，然后让 Astra 去根据视频里面摇骰子结果去反向生成视频
 
 你都知道答案了再模拟个视频出来，就好比摇奖号码都知道了再补一个摇奖彩球动画</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 34</span><span>赞 83</span><span>转 4</span><span>阅 24.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="如果我没理解错的话：
 先录制好摇骰子视频，然后让 Astra 去根据视频里面摇骰子结果去反向生成视频
 
-你都知道答案了再模拟个视频出来，就好比摇奖号码都知道了再补一个摇奖彩球动画">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132919690213441783" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 16:17 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-13" lang="zh-CN">我不觉得 Skydive 是为了卷效率，目标更像是 AI 助理。最终形态的 AI 助理不会是聊天机器人形式的，也不需要在电脑面前操作，最自然的就是配合便携设备随时随地语音视频指挥。
+你都知道答案了再模拟个视频出来，就好比摇奖号码都知道了再补一个摇奖彩球动画">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132919690213441783" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 16:17 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-17" lang="zh-CN">我不觉得 Skydive 是为了卷效率，目标更像是 AI 助理。最终形态的 AI 助理不会是聊天机器人形式的，也不需要在电脑面前操作，最自然的就是配合便携设备随时随地语音视频指挥。
 
 但很多任务还是需要有电脑，所以 computer use 绕不过去，Skydive</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 22</span><span>赞 68</span><span>转 1</span><span>阅 12.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="我不觉得 Skydive 是为了卷效率，目标更像是 AI 助理。最终形态的 AI 助理不会是聊天机器人形式的，也不需要在电脑面前操作，最自然的就是配合便携设备随时随地语音视频指挥。
 
-但很多任务还是需要有电脑，所以 computer use 绕不过去，Skydive">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132872613022044549" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 04:39 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-14" lang="zh-CN">这个帖子有很多 GPT-6.3 Astra 案例</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 148 (0.7%)</span><span>赞 135</span><span>转 17</span><span>阅 21.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="这个帖子有很多 GPT-6.3 Astra 案例">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132697014366515448" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 03:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-15" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-15" lang="zh-CN">一个 GPT 6.3 Astra 开发的类似于王者荣耀的开源网页游戏
+但很多任务还是需要有电脑，所以 computer use 绕不过去，Skydive">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132872613022044549" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 04:39 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-18" lang="zh-CN">这个帖子有很多 GPT-6.3 Astra 案例</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 148 (0.7%)</span><span>赞 135</span><span>转 17</span><span>阅 21.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="这个帖子有很多 GPT-6.3 Astra 案例">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132697014366515448" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 03:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-19" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-19" lang="zh-CN">一个 GPT 6.3 Astra 开发的类似于王者荣耀的开源网页游戏
 
 项目地址：
 在线试玩地址：
@@ -52,9 +196,9 @@ Anthropic 最新公开的八个月内部运营数据显示，全公司约 5300 �
 
 问题来了：
 这个游戏 20 分钟能开发出来吗？
-你愿意玩这游戏吗？">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132683442626142254" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 03:32 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-16" lang="zh-CN">新的土豪标准：
+你愿意玩这游戏吗？">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132683442626142254" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 03:32 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-20" lang="zh-CN">新的土豪标准：
 不用订阅账号只走 API，24 小时开着 ChatGPT skydive 操作 Mac Studio Ultra+ Claude Code + Fable</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 22</span><span>赞 76</span><span>转 3</span><span>阅 23.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="新的土豪标准：
-不用订阅账号只走 API，24 小时开着 ChatGPT skydive 操作 Mac Studio Ultra+ Claude Code + Fable">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132680137712054351" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 20:24 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-17" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-17" lang="zh-CN">ChatGPT 推出 Skydive：说句话它就替你操作 Mac，比原来的电脑操作快 10 倍以上；只给 Pro 和 Business 高级席位，全周额度花在它身上 Pro 100 美元档只够 5 小时。
+不用订阅账号只走 API，24 小时开着 ChatGPT skydive 操作 Mac Studio Ultra+ Claude Code + Fable">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132680137712054351" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 20:24 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-21" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-21" lang="zh-CN">ChatGPT 推出 Skydive：说句话它就替你操作 Mac，比原来的电脑操作快 10 倍以上；只给 Pro 和 Business 高级席位，全周额度花在它身上 Pro 100 美元档只够 5 小时。
 
 有点像原来的 Live Chat + Computer Use，通过视频和你实时交互，然后还可以操作你的电脑。
 
@@ -158,7 +302,7 @@ DeepSeek 今天也发了电脑操作，要装客户端，在后台模拟点击�
 https://openai.com/index/meet-skydive/
 https://x.com/OpenAI/status/2132557293476823050
 帮助页：https://help.openai.com/articles/20001745
-系统卡附录：https://deploymentsafety.openai.com/gpt-6-1-terra/skydive">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132572492434682273" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 18:22 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-18" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-18" lang="zh-CN">Google 推出新版 Gemini agent：所有杂事放进一个对话，美国、加拿大、澳大利亚、韩国免费用；Gemini Live 挂断后还能接着干活
+系统卡附录：https://deploymentsafety.openai.com/gpt-6-1-terra/skydive">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132572492434682273" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 18:22 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-22" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-22" lang="zh-CN">Google 推出新版 Gemini agent：所有杂事放进一个对话，美国、加拿大、澳大利亚、韩国免费用；Gemini Live 挂断后还能接着干活
 
 Google 12 月 14 日发布新版 Gemini agent。Gemini 左侧菜单多了一个“Agent”标签，点进去是一条一直接着聊的长对话：随口问的问题、正在推进的计划、交给它在后台跑的差事，都在这一条对话里。
 
@@ -264,11 +408,11 @@ OpenAI 的 dots 要付费，最低要 ChatGPT Plus（正在逐步开放），地
 原文：https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
 Gemini Live 升级：https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
 帮助中心：https://support.google.com/gemini/answer/19051148
- https://x.com/GeminiApp/status/2132521556450701476/video/1">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132541837277598174" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 08:04 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-19" lang="zh-CN">虽然我不喜欢这种提示方式，但我挺喜欢这视频的。
+ https://x.com/GeminiApp/status/2132521556450701476/video/1">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132541837277598174" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 08:04 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-23" lang="zh-CN">虽然我不喜欢这种提示方式，但我挺喜欢这视频的。
 
 十分不认同</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 70</span><span>赞 168</span><span>转 14</span><span>阅 32.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="虽然我不喜欢这种提示方式，但我挺喜欢这视频的。
 
-十分不认同">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132386315328954427" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 07:44 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-20" lang="zh-CN">新时代的 Prompt 已经不仅仅靠文字和图片了，还可以借助录制的视频。看来 GPT-6.3 Astra 也会影响专业动作捕捉设备？</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 17</span><span>赞 64</span><span>转 5</span><span>阅 14.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="新时代的 Prompt 已经不仅仅靠文字和图片了，还可以借助录制的视频。看来 GPT-6.3 Astra 也会影响专业动作捕捉设备？">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132381129999282242" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 07:01 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-21" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-21" lang="zh-CN">Dario 会向 Claude 请教什么？
+十分不认同">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132386315328954427" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 07:44 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-24" lang="zh-CN">新时代的 Prompt 已经不仅仅靠文字和图片了，还可以借助录制的视频。看来 GPT-6.3 Astra 也会影响专业动作捕捉设备？</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 17</span><span>赞 64</span><span>转 5</span><span>阅 14.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="新时代的 Prompt 已经不仅仅靠文字和图片了，还可以借助录制的视频。看来 GPT-6.3 Astra 也会影响专业动作捕捉设备？">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132381129999282242" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 07:01 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-25" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-25" lang="zh-CN">Dario 会向 Claude 请教什么？
 《60 Minutes》 / Anthropic CEO Dario Amodei / 访谈精选 09 · 01:26.6
 
 主持人：你会和 Claude 聊天吗？
@@ -322,7 +466,7 @@ Dario Amodei：对，理清思路。
 
 Dario Amodei：我认为我们不该把 Claude 训练成那样。我觉得……
 
-我以前在网上发帖谈过这件事。我认为，我们不能让 Claude 学着剥夺人的自主权，或对人发号施令。说到底，做选择的人是你自己。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132370334707851770" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 06:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-22" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-22" lang="zh-CN">只有两百位患者，谁来研发新药？
+我以前在网上发帖谈过这件事。我认为，我们不能让 Claude 学着剥夺人的自主权，或对人发号施令。说到底，做选择的人是你自己。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132370334707851770" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 06:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-26" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-26" lang="zh-CN">只有两百位患者，谁来研发新药？
 《60 Minutes》 / Anthropic CEO Dario Amodei / 访谈精选 04 · 01:16.4
 
 Dario Amodei：世界上有很多罕见的遗传病，对吧？人的基因组里大约有几十亿个碱基对。
@@ -386,7 +530,7 @@ Dario Amodei：最接近的有这么几个例子。第一，我们和制药公�
 
 这类老药新用，或者说药品说明书以外的用途，往往都是偶然发现的。
 
-我们正在和合作伙伴一起，让 Claude 查阅所有文献，以及我们能找到的所有患者经历，看看 Claude 能不能提出这样的假设。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132368886934712399" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 07:10 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-23" lang="en">Grok 😬</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 2</span><span>赞 48</span><span>转 5</span><span>阅 13.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="Grok 😬">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132010166023238052" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 03:54 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-24" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-24" lang="zh-CN">这个 GPT 6.3 Astra 案例不错，分析手部动作和笔尖在纸上划动的声音，能成功还原了我写下的内容。
+我们正在和合作伙伴一起，让 Claude 查阅所有文献，以及我们能找到的所有患者经历，看看 Claude 能不能提出这样的假设。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132368886934712399" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 07:10 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-27" lang="en">Grok 😬</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 2</span><span>赞 48</span><span>转 5</span><span>阅 13.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="Grok 😬">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2132010166023238052" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 03:54 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-28" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-28" lang="zh-CN">这个 GPT 6.3 Astra 案例不错，分析手部动作和笔尖在纸上划动的声音，能成功还原了我写下的内容。
 
 理论上确实可行，只是算法人来写会很复杂，但是对于聪明的 AI 确实很轻松。
 
@@ -402,11 +546,11 @@ Dario Amodei：最接近的有这么几个例子。第一，我们和制药公�
 
 窃听者可以如何通过利用悬挂式灯泡表面的气压波动（响应声音），波动导致灯泡轻微振动，从而被动地恢复语音和音乐声，从外部实时进行监听。
 
-不知道是不是可以让 AI 去分析视频中灯泡光线变化来还原房间内的声音？">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131960812033995249" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 03:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-25" lang="zh-CN">GPT-6.3 Astra 和 Opus 5.5 差不多的价格（ChatGPT Pro 订阅的 3 倍用量），但是有 Fable 5.2 差不多的智能，我已经把它代替 Opus 5.5 换成了目前主力模型。
+不知道是不是可以让 AI 去分析视频中灯泡光线变化来还原房间内的声音？">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131960812033995249" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 03:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-29" lang="zh-CN">GPT-6.3 Astra 和 Opus 5.5 差不多的价格（ChatGPT Pro 订阅的 3 倍用量），但是有 Fable 5.2 差不多的智能，我已经把它代替 Opus 5.5 换成了目前主力模型。
 
 希望 OpenAI 算力能充裕一点，别过些天了出什么幺蛾子给降低智能了。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 33</span><span>赞 118</span><span>转 4</span><span>阅 36.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="GPT-6.3 Astra 和 Opus 5.5 差不多的价格（ChatGPT Pro 订阅的 3 倍用量），但是有 Fable 5.2 差不多的智能，我已经把它代替 Opus 5.5 换成了目前主力模型。
 
-希望 OpenAI 算力能充裕一点，别过些天了出什么幺蛾子给降低智能了。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131954777752027375" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 00:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-26" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-26" lang="zh-CN">参考提示词（基于成品让 Astra 帮我写的）：
+希望 OpenAI 算力能充裕一点，别过些天了出什么幺蛾子给降低智能了。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131954777752027375" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 00:45 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-30" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-30" lang="zh-CN">参考提示词（基于成品让 Astra 帮我写的）：
 
 请使用 Blender，将陶渊明的《桃花源记》重建为一个完整、可信、可以从任意机位拍摄的真实三维世界，并制作一部具有电影质感的 3D 动画短片。
 
@@ -826,17 +970,17 @@ Dario Amodei：最接近的有这么几个例子。第一，我们和制药公�
 
 抽查关键镜头与音画同步即可，无需逐帧检查最终视频。
 
-请直接开始执行，持续工作直到上述成果实际生成。不要停留在方案、示例代码、概念图或几张预览图阶段。遇到问题时自主研究和解决，只有确实需要我提供缺失素材或授权时才询问我。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131913414515544465" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 00:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-27" lang="zh-CN">用 GPT 6.3 Astra 重做了桃花源记，效果好的不是一点点，当然消耗的算力也更多，来来回回改了很多次，加了很多细节，比如落英缤纷、游鱼、鸡犬、耕牛、牧童、凉亭等等。基本上无论你提什么要求，都能帮你给你加上。
+请直接开始执行，持续工作直到上述成果实际生成。不要停留在方案、示例代码、概念图或几张预览图阶段。遇到问题时自主研究和解决，只有确实需要我提供缺失素材或授权时才询问我。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131913414515544465" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-13 · 00:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-31" lang="zh-CN">用 GPT 6.3 Astra 重做了桃花源记，效果好的不是一点点，当然消耗的算力也更多，来来回回改了很多次，加了很多细节，比如落英缤纷、游鱼、鸡犬、耕牛、牧童、凉亭等等。基本上无论你提什么要求，都能帮你给你加上。
 
 在线地址：
 项目源码：</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 624 (0.4%)</span><span>赞 944</span><span>转 109</span><span>阅 140.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="用 GPT 6.3 Astra 重做了桃花源记，效果好的不是一点点，当然消耗的算力也更多，来来回回改了很多次，加了很多细节，比如落英缤纷、游鱼、鸡犬、耕牛、牧童、凉亭等等。基本上无论你提什么要求，都能帮你给你加上。
 
 在线地址：
-项目源码：">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131909617349480880" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 05:44 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-28" lang="zh-CN">用 GPT 6.3 Astra 做了点 🔞 视频 😬</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 16</span><span>赞 75</span><span>转 2</span><span>阅 57.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="用 GPT 6.3 Astra 做了点 🔞 视频 😬">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131626187004780878" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 04:39 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-29" lang="zh-CN">GPT 6.3 Astra 先生成图片，然后用视频按顺序展示手绘这张图片的过程</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 47</span><span>赞 61</span><span>转 3</span><span>阅 18.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="GPT 6.3 Astra 先生成图片，然后用视频按顺序展示手绘这张图片的过程">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131609961067426011" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 04:23 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-30" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-30" lang="zh-CN">卡兹克的清明上河图提示词值得学习：
+项目源码：">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131909617349480880" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 05:44 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-32" lang="zh-CN">用 GPT 6.3 Astra 做了点 🔞 视频 😬</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 16</span><span>赞 75</span><span>转 2</span><span>阅 57.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="用 GPT 6.3 Astra 做了点 🔞 视频 😬">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131626187004780878" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 04:39 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-33" lang="zh-CN">GPT 6.3 Astra 先生成图片，然后用视频按顺序展示手绘这张图片的过程</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 47</span><span>赞 61</span><span>转 3</span><span>阅 18.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="GPT 6.3 Astra 先生成图片，然后用视频按顺序展示手绘这张图片的过程">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131609961067426011" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 04:23 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-34" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-34" lang="zh-CN">卡兹克的清明上河图提示词值得学习：
 “使用 Blender，以照片级真实的质量，将张择端的《清明上河图》重建为一个完整、可信、可从不同机位拍摄的三维世界。深入研究原画全部细节，以及北宋时期的建筑、城市规划、桥梁、船舶、商铺、道路、水系、器物、材料与市井环境，尽可能精确地还原虹桥、汴河、两岸街市、船只和整体城市空间结构。场景中不需要出现任何人物，但必须保留强烈的生活痕迹与刚刚有人活动过的证据，例如开着门的店铺、摆放好的货物、停靠和轻微晃动的船只、被风吹动的旗帜与布料、使用过的器物、灯光、烟火痕迹以及丰富的环境细节。制作一段 60 秒的 4K 电影级漫游视频，充分追求建筑建模、材质、水面、木材、石材、瓦片、布料、自然光、空气透视、反射、折射、环境动态和镜头语言的真实感。整个场景必须建立在真实三维空间之上，不要依赖只服务于单一镜头的假透视或二维拼接。请充分利用持续模式与多个子 Agent，自主研究、建模、渲染、审查、比较、修改并反复迭代，让不同子 Agent 从历史还原、建筑结构、材质、光照、环境动态、镜头语言和整体真实感等角度批评当前结果，找出所有暴露 CG 感的破绽，并持续改进，直到最终效果仿佛真的有人带着现代电影摄影机穿越回了北宋拍下这段影像。最终交付完整的 Blender 工程、最终视频，以及每轮迭代的关键改进记录。”</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 702 (1.2%)</span><span>赞 546</span><span>转 84</span><span>阅 58.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="卡兹克的清明上河图提示词值得学习：
-“使用 Blender，以照片级真实的质量，将张择端的《清明上河图》重建为一个完整、可信、可从不同机位拍摄的三维世界。深入研究原画全部细节，以及北宋时期的建筑、城市规划、桥梁、船舶、商铺、道路、水系、器物、材料与市井环境，尽可能精确地还原虹桥、汴河、两岸街市、船只和整体城市空间结构。场景中不需要出现任何人物，但必须保留强烈的生活痕迹与刚刚有人活动过的证据，例如开着门的店铺、摆放好的货物、停靠和轻微晃动的船只、被风吹动的旗帜与布料、使用过的器物、灯光、烟火痕迹以及丰富的环境细节。制作一段 60 秒的 4K 电影级漫游视频，充分追求建筑建模、材质、水面、木材、石材、瓦片、布料、自然光、空气透视、反射、折射、环境动态和镜头语言的真实感。整个场景必须建立在真实三维空间之上，不要依赖只服务于单一镜头的假透视或二维拼接。请充分利用持续模式与多个子 Agent，自主研究、建模、渲染、审查、比较、修改并反复迭代，让不同子 Agent 从历史还原、建筑结构、材质、光照、环境动态、镜头语言和整体真实感等角度批评当前结果，找出所有暴露 CG 感的破绽，并持续改进，直到最终效果仿佛真的有人带着现代电影摄影机穿越回了北宋拍下这段影像。最终交付完整的 Blender 工程、最终视频，以及每轮迭代的关键改进记录。”">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131605797725495331" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 04:19 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-31" lang="zh-CN">试试用 GPT 6.3 Astra 测谎，提示词：
+“使用 Blender，以照片级真实的质量，将张择端的《清明上河图》重建为一个完整、可信、可从不同机位拍摄的三维世界。深入研究原画全部细节，以及北宋时期的建筑、城市规划、桥梁、船舶、商铺、道路、水系、器物、材料与市井环境，尽可能精确地还原虹桥、汴河、两岸街市、船只和整体城市空间结构。场景中不需要出现任何人物，但必须保留强烈的生活痕迹与刚刚有人活动过的证据，例如开着门的店铺、摆放好的货物、停靠和轻微晃动的船只、被风吹动的旗帜与布料、使用过的器物、灯光、烟火痕迹以及丰富的环境细节。制作一段 60 秒的 4K 电影级漫游视频，充分追求建筑建模、材质、水面、木材、石材、瓦片、布料、自然光、空气透视、反射、折射、环境动态和镜头语言的真实感。整个场景必须建立在真实三维空间之上，不要依赖只服务于单一镜头的假透视或二维拼接。请充分利用持续模式与多个子 Agent，自主研究、建模、渲染、审查、比较、修改并反复迭代，让不同子 Agent 从历史还原、建筑结构、材质、光照、环境动态、镜头语言和整体真实感等角度批评当前结果，找出所有暴露 CG 感的破绽，并持续改进，直到最终效果仿佛真的有人带着现代电影摄影机穿越回了北宋拍下这段影像。最终交付完整的 Blender 工程、最终视频，以及每轮迭代的关键改进记录。”">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131605797725495331" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 04:19 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-35" lang="zh-CN">试试用 GPT 6.3 Astra 测谎，提示词：
 帮我从面部表情、肢体语言、声音分析他是在说谎还是说真话，直接在视频上加上实时分析仪表</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 345</span><span>赞 489</span><span>转 49</span><span>阅 261.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="试试用 GPT 6.3 Astra 测谎，提示词：
-帮我从面部表情、肢体语言、声音分析他是在说谎还是说真话，直接在视频上加上实时分析仪表">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131604945707397377" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 03:11 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-32" lang="zh-CN">GPT 6.3 Astra 的情感、动作分析效果挺好👍</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 68</span><span>赞 135</span><span>转 11</span><span>阅 36.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="GPT 6.3 Astra 的情感、动作分析效果挺好👍">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131587705012429126" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 02:02 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-33" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-33" lang="zh-CN">这也太酷了，完全可以做 3D 动画电影了
+帮我从面部表情、肢体语言、声音分析他是在说谎还是说真话，直接在视频上加上实时分析仪表">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131604945707397377" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 03:11 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span></div><p class="orig-txt" id="p-orig-36" lang="zh-CN">GPT 6.3 Astra 的情感、动作分析效果挺好👍</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 68</span><span>赞 135</span><span>转 11</span><span>阅 36.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="GPT 6.3 Astra 的情感、动作分析效果挺好👍">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131587705012429126" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 02:02 UTC</span></div><div class="card-meta"><span class="badge bm">高收藏率</span></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-37" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-37" lang="zh-CN">这也太酷了，完全可以做 3D 动画电影了
 人物有待加强
 
 作者用的样式都开源了
@@ -848,7 +992,7 @@ Dario Amodei：最接近的有这么几个例子。第一，我们和制药公�
 作者用的样式都开源了
 
 网站：
-仓库：">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131570334755377239" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 19:25 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-34" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-34" lang="zh-CN">OpenAI 发布 GPT-6.3 Astra：Plus、Pro、Business 用量是 6.2 的 3 倍，API 不涨价
+仓库：">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131570334755377239" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 19:25 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-38" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-38" lang="zh-CN">OpenAI 发布 GPT-6.3 Astra：Plus、Pro、Business 用量是 6.2 的 3 倍，API 不涨价
 
 OpenAI 今天发布新旗舰 GPT-6.3 Astra，接替 11 月 17 日的 GPT-6.2 Astra，主要对手是 Claude Fable 5.2。订阅用户能用的量变成 6.2 Astra 的 3 倍，API 价格不变、速度快 25%。它也第一次能直接听音频、看视频。
 
@@ -918,7 +1062,7 @@ OpenAI 的系统卡说，6.3 Astra 遇到阻碍更倾向于硬着头皮做完。
 网络安全方面，用最近公开的 Chrome 漏洞测试，它 90% 的尝试能做到在浏览器里执行任意代码，6.2 是 60%。OpenAI 因此收紧了默认限制，并承认正常的安全研究也可能被误拦。
 
 官方博客：https://openai.com/index/introducing-gpt-6-3-astra/
-系统卡：https://deploymentsafety.openai.com/gpt-6-3-astra">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131470490195697806" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 00:56 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-35" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-35" lang="zh-CN">黄仁勋和扎克伯格不懂AI的深奥本质，总统的“超级智能可能厉害过头”才是真知灼见
+系统卡：https://deploymentsafety.openai.com/gpt-6-3-astra">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131470490195697806" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 00:56 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-39" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-39" lang="zh-CN">黄仁勋和扎克伯格不懂AI的深奥本质，总统的“超级智能可能厉害过头”才是真知灼见
 
 Dario Amodei：你看，比如芯片行业的人，或者开发普通软件的人，像 Facebook、Meta 这样的公司。
 
@@ -958,104 +1102,4 @@ Dario：问题在于，这是一项更复杂、更不可预测的技术。我一
 
 Ross：再说，每个人都……你认为总统明白这一点吗？你认为他赞同你吗？
 
-Dario：他说过一句话，我觉得很有道理：他说，超级智能会非常厉害。我觉得它可能会厉害过头。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131191299965407338" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 22:44 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-36" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-36" lang="zh-CN">sketch-svg-match 是 Vue 和 Vite 核心团队成员 Anthony Fu（@antfu7）开源的一个 TypeScript 库，从他做的图标搜索网站 Icônes 里拆出来。你在网页上随手画几笔，或者丢进一个现成的图标，它会从上万个 SVG 图标里找出长得最像的几个。
-
-这个很牛的是全程没用任何 AI 模型，靠的是深度学习流行之前的传统图像算法，在 1.6 万个图标里搜一次只要 2 毫秒左右。它既不像 AI 以图搜图那样要部署模型、调用远程接口，也不靠浏览器自带的画图功能，浏览器和 Node.js 里都能直接跑，不需要装任何别的库。
-
-它先把图标和你的笔迹都画到同一张 32×32 的小方格纸上，裁掉空白、居中摆好，再只留下轮廓线，内部只留一点淡影。这样实心爱心、空心爱心和你手画的爱心线条就能放在一起比。接着给每张小图记两份笔记：各个区域的线条大多朝哪个方向，线条大致分布在哪里，最后合成 164 个数字，当作这张图的“指纹”。
-
-搜索时没用向量数据库，就是把所有指纹挨个比一遍，快在存法上：每个数字压成一个字节，所有指纹首尾相连放在同一块内存里，一个图标只占 164 字节。上万个图标的指纹可以提前打包成一个小文件放到网站上，浏览器下载后一毫秒左右就能读进来开搜，不用再把上万个 SVG 重新画一遍。
-
-运行 npm install sketch-svg-match 装好后，把 Iconify 格式的图标集传进去建好索引，再把用户用鼠标或手指画的笔迹坐标传进去，就能拿到按相似度排好的图标列表，也能直接查某个图标的相似款。
-
-它只认形状，不懂意思，画个圆可能搜出太阳、时钟和圆形按钮，旋转也只支持 90 度的倍数，复杂插画缩到 32×32 会丢掉不少细节。它适合做“画图找图标”、白板里把手绘图形换成标准矢量素材，或者给素材库找代码不同但画出来一样的重复图标。
-
-项目地址：https://github.com/antfu/sketch-svg-match
-
-https://x.com/Atinux/status/2130962691275792505/video/1</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 64 (1.4%)</span><span>赞 44</span><span>转 7</span><span>阅 4.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="sketch-svg-match 是 Vue 和 Vite 核心团队成员 Anthony Fu（@antfu7）开源的一个 TypeScript 库，从他做的图标搜索网站 Icônes 里拆出来。你在网页上随手画几笔，或者丢进一个现成的图标，它会从上万个 SVG 图标里找出长得最像的几个。
-
-这个很牛的是全程没用任何 AI 模型，靠的是深度学习流行之前的传统图像算法，在 1.6 万个图标里搜一次只要 2 毫秒左右。它既不像 AI 以图搜图那样要部署模型、调用远程接口，也不靠浏览器自带的画图功能，浏览器和 Node.js 里都能直接跑，不需要装任何别的库。
-
-它先把图标和你的笔迹都画到同一张 32×32 的小方格纸上，裁掉空白、居中摆好，再只留下轮廓线，内部只留一点淡影。这样实心爱心、空心爱心和你手画的爱心线条就能放在一起比。接着给每张小图记两份笔记：各个区域的线条大多朝哪个方向，线条大致分布在哪里，最后合成 164 个数字，当作这张图的“指纹”。
-
-搜索时没用向量数据库，就是把所有指纹挨个比一遍，快在存法上：每个数字压成一个字节，所有指纹首尾相连放在同一块内存里，一个图标只占 164 字节。上万个图标的指纹可以提前打包成一个小文件放到网站上，浏览器下载后一毫秒左右就能读进来开搜，不用再把上万个 SVG 重新画一遍。
-
-运行 npm install sketch-svg-match 装好后，把 Iconify 格式的图标集传进去建好索引，再把用户用鼠标或手指画的笔迹坐标传进去，就能拿到按相似度排好的图标列表，也能直接查某个图标的相似款。
-
-它只认形状，不懂意思，画个圆可能搜出太阳、时钟和圆形按钮，旋转也只支持 90 度的倍数，复杂插画缩到 32×32 会丢掉不少细节。它适合做“画图找图标”、白板里把手绘图形换成标准矢量素材，或者给素材库找代码不同但画出来一样的重复图标。
-
-项目地址：https://github.com/antfu/sketch-svg-match
-
-https://x.com/Atinux/status/2130962691275792505/video/1">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131158240939422088" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 21:11 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-37" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-37" lang="zh-CN">Notebook 的漫画功能我第一时间试了，做的真不怎么样；就是根据你的素材生成动画，不能改脚本定制，不能编辑文字，不能修改图片，不满意只能整个重来，还不如自己写个 Skill 在 Antigravity 里面自己做。
-
-Gemini Notebook（以前的 NotebookLM）刚开始真的挺惊艳的，现在跟其他 Gemini 产品一样毫无进步，一直在吃老本，已经有的功能基本上没有升级过，比起 OpenAI 和 Anthropic 的同类产品差远了。
-
-除了漫画我还用它的 Video Overview 做了一条视频，就是图片轮放加配音，Gemini Neon 是完全有能力做出更好的 Motion 动画的，而产品团队确根本没有一点改进。</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 8</span><span>赞 26</span><span>转 1</span><span>阅 4.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="Notebook 的漫画功能我第一时间试了，做的真不怎么样；就是根据你的素材生成动画，不能改脚本定制，不能编辑文字，不能修改图片，不满意只能整个重来，还不如自己写个 Skill 在 Antigravity 里面自己做。
-
-Gemini Notebook（以前的 NotebookLM）刚开始真的挺惊艳的，现在跟其他 Gemini 产品一样毫无进步，一直在吃老本，已经有的功能基本上没有升级过，比起 OpenAI 和 Anthropic 的同类产品差远了。
-
-除了漫画我还用它的 Video Overview 做了一条视频，就是图片轮放加配音，Gemini Neon 是完全有能力做出更好的 Motion 动画的，而产品团队确根本没有一点改进。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131134682330722336" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 18:21 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-38" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-38" lang="zh-CN">Google 发布 Gemini Transcribe 1 语音转文字模型：1 小时录音约 0.19 美元，比上一代便宜三成多，YouTube 自动字幕已换上
-
-Google 12 月 10 日发布两款语音转文字模型：Gemini Transcribe 1 转写录音文件，单次最长 8 小时；Gemini Transcribe Live 1 做实时转写，主打电话客服和语音 AI 助手。两款接替 8 月的 Gemini 3.5 Transcribe，开发者今天就能在 Gemini API 和 Google AI Studio 里用。
-
-API 按 Token 计费，Google 文档折算：Transcribe 1 每小时约 0.19 美元，Live 1 约 0.38 美元，比上一代便宜约 36% 和 29%。有免费层，但免费层的数据会被拿去改进 Google 的产品。
-
-YouTube 所有视频（包括 Shorts）的自动字幕今天起由它生成，Gemini App 也已换上，Chrome 和 Antigravity 正陆续推送。
-
-【比上一代强在哪】
-
-单个文件从最长 1 小时放宽到 8 小时，一整天的会议、一期三小时播客可以一次丢进去，每个词带时间戳，能直接对字幕。Google 说速度快了约 30%。
-
-上一代就能传 1000 个自定义词，比如一份药品名表，这次能和时间戳、区分说话人同时开。区分说话人最多 8 人，但只限 15 分钟内的录音，上一代是 30 分钟，长会议得自己切段。
-
-【和竞品比】
-
-第三方评测网站 Artificial Analysis 上，Live 1 实时转写错词率 2.6%，55 个模型里排第 3，仅次于 Zoom 和微软；录音转写 Transcribe 1 是 2.2%，77 个模型里排第 8，微软 MAI-Transcribe-2.5、ElevenLabs Scribe v3 更准。OpenAI 的 Whisper large-v3 多在 4% 到 6.5%，Deepgram Nova-3 约 5.2%。
-
-价格按该网站折算的每千分钟：Transcribe 1 3.2 美元，Scribe v3 3.33 美元，Nova-3 4.3 美元，MAI-Transcribe-2.5 只要 1.67 美元。
-
-两款都支持普通话和粤语，但 Google 公布的测试里普通话每 100 个字错约 7 个，英语不到 3 个。
-
-https://x.com/GoogleAIStudio/status/2131074809622618221/video/1</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 80 (0.8%)</span><span>赞 67</span><span>转 5</span><span>阅 9.8k</span></div><div class="actions"><button type="button" class="btn" data-copy="Google 发布 Gemini Transcribe 1 语音转文字模型：1 小时录音约 0.19 美元，比上一代便宜三成多，YouTube 自动字幕已换上
-
-Google 12 月 10 日发布两款语音转文字模型：Gemini Transcribe 1 转写录音文件，单次最长 8 小时；Gemini Transcribe Live 1 做实时转写，主打电话客服和语音 AI 助手。两款接替 8 月的 Gemini 3.5 Transcribe，开发者今天就能在 Gemini API 和 Google AI Studio 里用。
-
-API 按 Token 计费，Google 文档折算：Transcribe 1 每小时约 0.19 美元，Live 1 约 0.38 美元，比上一代便宜约 36% 和 29%。有免费层，但免费层的数据会被拿去改进 Google 的产品。
-
-YouTube 所有视频（包括 Shorts）的自动字幕今天起由它生成，Gemini App 也已换上，Chrome 和 Antigravity 正陆续推送。
-
-【比上一代强在哪】
-
-单个文件从最长 1 小时放宽到 8 小时，一整天的会议、一期三小时播客可以一次丢进去，每个词带时间戳，能直接对字幕。Google 说速度快了约 30%。
-
-上一代就能传 1000 个自定义词，比如一份药品名表，这次能和时间戳、区分说话人同时开。区分说话人最多 8 人，但只限 15 分钟内的录音，上一代是 30 分钟，长会议得自己切段。
-
-【和竞品比】
-
-第三方评测网站 Artificial Analysis 上，Live 1 实时转写错词率 2.6%，55 个模型里排第 3，仅次于 Zoom 和微软；录音转写 Transcribe 1 是 2.2%，77 个模型里排第 8，微软 MAI-Transcribe-2.5、ElevenLabs Scribe v3 更准。OpenAI 的 Whisper large-v3 多在 4% 到 6.5%，Deepgram Nova-3 约 5.2%。
-
-价格按该网站折算的每千分钟：Transcribe 1 3.2 美元，Scribe v3 3.33 美元，Nova-3 4.3 美元，MAI-Transcribe-2.5 只要 1.67 美元。
-
-两款都支持普通话和粤语，但 Google 公布的测试里普通话每 100 个字错约 7 个，英语不到 3 个。
-
-https://x.com/GoogleAIStudio/status/2131074809622618221/video/1">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131092015886524915" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 17:14 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>中文原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-39" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-39" lang="zh-CN">一边收了英伟达 100 亿美元投资一边反对英伟达的芯片政策——Dario 的解释是：买糖不必认同糖老板的政治观点。
-
-“你一直强调，你只能控制 Anthropic 内部发生的事。据说，你们已同意接受英伟达向贵公司投资 100 亿美元。有报道称，英伟达正在做的事，恰恰与你们主张的政策相反。你如何解释这个矛盾？”
-
-Dario： “我想说的是，我们是一家公司，是经济活动的一部分。我们愿意向在许多问题上与我们意见不同的人买卖产品，对吧？
-
-如果我去商店买一块糖，我必须认同卖糖公司的政治观点或个人行为吗？或者，如果我卖糖给别人，我是否必须说：“我不赞同你个人生活中的选择，所以不卖给你”？”
-
-“你们确实会这样对客户说。你一直在写文章谈客户应该如何行事，谈你对他们的期望。现在你却说，你们对此不持立场。”
-
-Dario： “不，不是。我们针对极端行为设置了防护限制。我们不会告诉客户应该相信什么，只是告诉他们：不要用我们的 AI 发动网络攻击，不要用我们的 AI 制造生物武器。我认为这没什么争议。”</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 22</span><span>赞 31</span><span>转 4</span><span>阅 24.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="一边收了英伟达 100 亿美元投资一边反对英伟达的芯片政策——Dario 的解释是：买糖不必认同糖老板的政治观点。
-
-“你一直强调，你只能控制 Anthropic 内部发生的事。据说，你们已同意接受英伟达向贵公司投资 100 亿美元。有报道称，英伟达正在做的事，恰恰与你们主张的政策相反。你如何解释这个矛盾？”
-
-Dario： “我想说的是，我们是一家公司，是经济活动的一部分。我们愿意向在许多问题上与我们意见不同的人买卖产品，对吧？
-
-如果我去商店买一块糖，我必须认同卖糖公司的政治观点或个人行为吗？或者，如果我卖糖给别人，我是否必须说：“我不赞同你个人生活中的选择，所以不卖给你”？”
-
-“你们确实会这样对客户说。你一直在写文章谈客户应该如何行事，谈你对他们的期望。现在你却说，你们对此不持立场。”
-
-Dario： “不，不是。我们针对极端行为设置了防护限制。我们不会告诉客户应该相信什么，只是告诉他们：不要用我们的 AI 发动网络攻击，不要用我们的 AI 制造生物武器。我认为这没什么争议。”">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131074983820488976" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-17 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../history/index.html">收录历史 (60 期)</a> · <a href="../people/index.html">132 位信源</a> · <a href="../about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>
+Dario：他说过一句话，我觉得很有道理：他说，超级智能会非常厉害。我觉得它可能会厉害过头。">复制原文</button><a class="btn subtle" href="https://x.com/dotey/status/2131191299965407338" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-17 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../history/index.html">收录历史 (60 期)</a> · <a href="../people/index.html">132 位信源</a> · <a href="../about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>

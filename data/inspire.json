@@ -432,6 +432,24 @@
       "excerpt": "we finally have the interface for *actually* showing an agent our problem like a coworker.\n\nthen it just uses astra’s megabrain to fix it by writing a prompt wa",
       "origin": "auto",
       "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2133377437467554103",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2133377437467554103",
+      "created_bj": "2026-12-17 09:43",
+      "excerpt": "问：我在打磨一个用代码做视频的 Skill。在一个长会话里反复对话迭代后，产出已经很满意；可一换新会话，只靠 Skill 提供的工具和文档，效果又回到一般水平。长会话里积累的经验，比如试错后摸清的边界、具体案例里的判断、走过的弯路、项目里不成文的约定，怎么带到新会话里？\n\n答：这类问题我一般是这么处理的：\n\n1. 从长",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2133399528870986168",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2133399528870986168",
+      "created_bj": "2026-12-17 11:10",
+      "excerpt": "平时学习的时候，尤其是看视频教学，经常会“一看就会、一做就废”，华尔街量化机构简街资本（Jane Street）最近开源了一个叫 socratic-tutor 的 AI 技能插件，专门为了解决这个问题。\n\n这个 Skill 背后是“苏格拉底教学法”，就是不停的追问，让你在思考问题的过程中学会概念。\n\n那么这个 Skil",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
     }
   ],
   "auto_excluded": [],
@@ -16373,7 +16391,9 @@
     "2133332472737787904",
     "2133338112294302061",
     "2133343898365792610",
-    "2133353345142399013"
+    "2133353345142399013",
+    "2133377437467554103",
+    "2133399528870986168"
   ],
   "collections": [
     {

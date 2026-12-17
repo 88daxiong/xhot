@@ -2,6 +2,48 @@
   "handle": "paulg",
   "tweets": [
     {
+      "created_at": "2026-12-17T10:45:56.000Z",
+      "id": "2133514024424026575",
+      "lang": "",
+      "metrics": {
+        "bookmark": 42,
+        "impression": 37448,
+        "like": 305,
+        "quote": 4,
+        "reply": 81,
+        "retweet": 4
+      },
+      "url": "https://x.com/paulg/status/2133514024424026575"
+    },
+    {
+      "created_at": "2026-12-17T09:44:06.000Z",
+      "id": "2133498463107371162",
+      "lang": "",
+      "metrics": {
+        "bookmark": 32,
+        "impression": 51061,
+        "like": 1037,
+        "quote": 3,
+        "reply": 47,
+        "retweet": 40
+      },
+      "url": "https://x.com/paulg/status/2133498463107371162"
+    },
+    {
+      "created_at": "2026-12-17T09:29:51.000Z",
+      "id": "2133494877996339204",
+      "lang": "",
+      "metrics": {
+        "bookmark": 69,
+        "impression": 39872,
+        "like": 730,
+        "quote": 7,
+        "reply": 99,
+        "retweet": 18
+      },
+      "url": "https://x.com/paulg/status/2133494877996339204"
+    },
+    {
       "created_at": "2026-12-16T22:54:17.000Z",
       "id": "2133334929983570353",
       "lang": "en",
@@ -2758,48 +2800,6 @@
         "retweet": 4
       },
       "url": "https://x.com/paulg/status/2107208835580690602"
-    },
-    {
-      "created_at": "2026-10-05T20:38:01.000Z",
-      "id": "2107208710309441821",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 790,
-        "impression": 178720,
-        "like": 2939,
-        "quote": 31,
-        "reply": 154,
-        "retweet": 151
-      },
-      "url": "https://x.com/paulg/status/2107208710309441821"
-    },
-    {
-      "created_at": "2026-10-05T15:38:51.000Z",
-      "id": "2107133424112718181",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 182,
-        "impression": 166336,
-        "like": 1524,
-        "quote": 7,
-        "reply": 97,
-        "retweet": 35
-      },
-      "url": "https://x.com/paulg/status/2107133424112718181"
-    },
-    {
-      "created_at": "2026-10-05T13:53:33.000Z",
-      "id": "2107106924844171355",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 94,
-        "impression": 174645,
-        "like": 723,
-        "quote": 7,
-        "reply": 83,
-        "retweet": 26
-      },
-      "url": "https://x.com/paulg/status/2107106924844171355"
     }
   ],
   "user_id": "183749519"

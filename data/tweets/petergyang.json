@@ -2,6 +2,34 @@
   "handle": "petergyang",
   "tweets": [
     {
+      "created_at": "2026-12-17T10:00:17.000Z",
+      "id": "2133502533742284848",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 1836,
+        "like": 8,
+        "quote": 1,
+        "reply": 7,
+        "retweet": 0
+      },
+      "url": "https://x.com/petergyang/status/2133502533742284848"
+    },
+    {
+      "created_at": "2026-12-17T02:03:29.000Z",
+      "id": "2133382542690857284",
+      "lang": "",
+      "metrics": {
+        "bookmark": 11,
+        "impression": 15624,
+        "like": 107,
+        "quote": 2,
+        "reply": 47,
+        "retweet": 2
+      },
+      "url": "https://x.com/petergyang/status/2133382542690857284"
+    },
+    {
       "created_at": "2026-12-16T04:10:04.000Z",
       "id": "2133052013672091845",
       "lang": "in",
@@ -2772,34 +2800,6 @@
         "retweet": 1
       },
       "url": "https://x.com/petergyang/status/2121430819667579031"
-    },
-    {
-      "created_at": "2026-11-14T02:29:53.000Z",
-      "id": "2121430386685395022",
-      "lang": "",
-      "metrics": {
-        "bookmark": 1964,
-        "impression": 81960,
-        "like": 1389,
-        "quote": 5,
-        "reply": 35,
-        "retweet": 131
-      },
-      "url": "https://x.com/petergyang/status/2121430386685395022"
-    },
-    {
-      "created_at": "2026-11-14T02:23:18.000Z",
-      "id": "2121428732821082226",
-      "lang": "",
-      "metrics": {
-        "bookmark": 32,
-        "impression": 32205,
-        "like": 497,
-        "quote": 3,
-        "reply": 40,
-        "retweet": 26
-      },
-      "url": "https://x.com/petergyang/status/2121428732821082226"
     }
   ],
   "user_id": "84490044"

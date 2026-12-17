@@ -2,6 +2,104 @@
   "handle": "levelsio",
   "tweets": [
     {
+      "created_at": "2026-12-17T11:42:36.000Z",
+      "id": "2133528284772323797",
+      "lang": "",
+      "metrics": {
+        "bookmark": 66,
+        "impression": 12091,
+        "like": 128,
+        "quote": 0,
+        "reply": 44,
+        "retweet": 1
+      },
+      "url": "https://x.com/levelsio/status/2133528284772323797"
+    },
+    {
+      "created_at": "2026-12-17T11:17:06.000Z",
+      "id": "2133521866237378944",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 11999,
+        "like": 74,
+        "quote": 0,
+        "reply": 28,
+        "retweet": 4
+      },
+      "url": "https://x.com/levelsio/status/2133521866237378944"
+    },
+    {
+      "created_at": "2026-12-17T09:33:34.000Z",
+      "id": "2133495812042920008",
+      "lang": "",
+      "metrics": {
+        "bookmark": 17,
+        "impression": 21960,
+        "like": 119,
+        "quote": 2,
+        "reply": 34,
+        "retweet": 5
+      },
+      "url": "https://x.com/levelsio/status/2133495812042920008"
+    },
+    {
+      "created_at": "2026-12-17T05:25:39.000Z",
+      "id": "2133433422681112745",
+      "lang": "",
+      "metrics": {
+        "bookmark": 14,
+        "impression": 10898,
+        "like": 133,
+        "quote": 1,
+        "reply": 8,
+        "retweet": 1
+      },
+      "url": "https://x.com/levelsio/status/2133433422681112745"
+    },
+    {
+      "created_at": "2026-12-17T04:38:58.000Z",
+      "id": "2133421672632078693",
+      "lang": "",
+      "metrics": {
+        "bookmark": 23,
+        "impression": 15938,
+        "like": 62,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 2
+      },
+      "url": "https://x.com/levelsio/status/2133421672632078693"
+    },
+    {
+      "created_at": "2026-12-17T04:29:24.000Z",
+      "id": "2133419266506715501",
+      "lang": "",
+      "metrics": {
+        "bookmark": 185,
+        "impression": 80502,
+        "like": 589,
+        "quote": 15,
+        "reply": 92,
+        "retweet": 17
+      },
+      "url": "https://x.com/levelsio/status/2133419266506715501"
+    },
+    {
+      "created_at": "2026-12-17T04:19:11.000Z",
+      "id": "2133416694223954310",
+      "lang": "",
+      "metrics": {
+        "bookmark": 450,
+        "impression": 195845,
+        "like": 1793,
+        "quote": 29,
+        "reply": 220,
+        "retweet": 76
+      },
+      "url": "https://x.com/levelsio/status/2133416694223954310"
+    },
+    {
       "created_at": "2026-12-16T12:14:51.000Z",
       "id": "2133174012415234448",
       "lang": "en",
@@ -2702,104 +2800,6 @@
         "retweet": 6
       },
       "url": "https://x.com/levelsio/status/2125280594544431203"
-    },
-    {
-      "created_at": "2026-11-24T17:05:12.000Z",
-      "id": "2125274547742277864",
-      "lang": "",
-      "metrics": {
-        "bookmark": 29,
-        "impression": 25132,
-        "like": 219,
-        "quote": 3,
-        "reply": 28,
-        "retweet": 8
-      },
-      "url": "https://x.com/levelsio/status/2125274547742277864"
-    },
-    {
-      "created_at": "2026-11-24T16:50:08.000Z",
-      "id": "2125270756192092394",
-      "lang": "",
-      "metrics": {
-        "bookmark": 13,
-        "impression": 29308,
-        "like": 263,
-        "quote": 0,
-        "reply": 32,
-        "retweet": 0
-      },
-      "url": "https://x.com/levelsio/status/2125270756192092394"
-    },
-    {
-      "created_at": "2026-11-24T12:40:02.000Z",
-      "id": "2125207815132434577",
-      "lang": "",
-      "metrics": {
-        "bookmark": 44,
-        "impression": 57240,
-        "like": 464,
-        "quote": 7,
-        "reply": 95,
-        "retweet": 9
-      },
-      "url": "https://x.com/levelsio/status/2125207815132434577"
-    },
-    {
-      "created_at": "2026-11-24T11:55:07.000Z",
-      "id": "2125196511126737341",
-      "lang": "",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 8757,
-        "like": 68,
-        "quote": 3,
-        "reply": 32,
-        "retweet": 0
-      },
-      "url": "https://x.com/levelsio/status/2125196511126737341"
-    },
-    {
-      "created_at": "2026-11-24T09:12:02.000Z",
-      "id": "2125155472647106915",
-      "lang": "",
-      "metrics": {
-        "bookmark": 28,
-        "impression": 18363,
-        "like": 251,
-        "quote": 1,
-        "reply": 31,
-        "retweet": 10
-      },
-      "url": "https://x.com/levelsio/status/2125155472647106915"
-    },
-    {
-      "created_at": "2026-11-24T08:27:26.000Z",
-      "id": "2125144248962162798",
-      "lang": "",
-      "metrics": {
-        "bookmark": 186,
-        "impression": 42921,
-        "like": 533,
-        "quote": 11,
-        "reply": 109,
-        "retweet": 28
-      },
-      "url": "https://x.com/levelsio/status/2125144248962162798"
-    },
-    {
-      "created_at": "2026-11-23T20:47:42.000Z",
-      "id": "2124968153512112447",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 17,
-        "impression": 29123,
-        "like": 262,
-        "quote": 3,
-        "reply": 54,
-        "retweet": 3
-      },
-      "url": "https://x.com/levelsio/status/2124968153512112447"
     }
   ],
   "user_id": "1577241403"
