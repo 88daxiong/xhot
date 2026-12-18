@@ -2,6 +2,34 @@
   "handle": "cz_binance",
   "tweets": [
     {
+      "created_at": "2026-12-18T00:54:48.000Z",
+      "id": "2133727648056840367",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 371,
+        "impression": 777261,
+        "like": 13584,
+        "quote": 522,
+        "reply": 753,
+        "retweet": 1415
+      },
+      "url": "https://x.com/cz_binance/status/2133727648056840367"
+    },
+    {
+      "created_at": "2026-12-18T00:53:55.000Z",
+      "id": "2133727424198394032",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 13,
+        "impression": 178001,
+        "like": 355,
+        "quote": 37,
+        "reply": 97,
+        "retweet": 26
+      },
+      "url": "https://x.com/cz_binance/status/2133727424198394032"
+    },
+    {
       "created_at": "2026-12-17T12:45:29.000Z",
       "id": "2133544109201903781",
       "lang": "",
@@ -2772,34 +2800,6 @@
         "retweet": 149
       },
       "url": "https://x.com/cz_binance/status/2110298755429962096"
-    },
-    {
-      "created_at": "2026-10-13T17:15:18.000Z",
-      "id": "2110056799365960067",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 7,
-        "impression": 78003,
-        "like": 144,
-        "quote": 2,
-        "reply": 114,
-        "retweet": 10
-      },
-      "url": "https://x.com/cz_binance/status/2110056799365960067"
-    },
-    {
-      "created_at": "2026-10-13T11:33:37.000Z",
-      "id": "2109970811323039818",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 39,
-        "impression": 334136,
-        "like": 2108,
-        "quote": 52,
-        "reply": 595,
-        "retweet": 141
-      },
-      "url": "https://x.com/cz_binance/status/2109970811323039818"
     }
   ],
   "user_id": "902926941413453824"
