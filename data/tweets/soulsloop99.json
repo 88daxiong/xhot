@@ -2,6 +2,48 @@
   "handle": "soulsloop99",
   "tweets": [
     {
+      "created_at": "2026-12-17T14:51:07.000Z",
+      "id": "2133575727291527475",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 1180,
+        "like": 2,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/SoulSloop99/status/2133575727291527475"
+    },
+    {
+      "created_at": "2026-12-17T14:02:14.000Z",
+      "id": "2133563424336732393",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 12,
+        "impression": 1000,
+        "like": 8,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/SoulSloop99/status/2133563424336732393"
+    },
+    {
+      "created_at": "2026-12-17T13:55:39.000Z",
+      "id": "2133561767985098951",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1087,
+        "like": 1,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/SoulSloop99/status/2133561767985098951"
+    },
+    {
       "created_at": "2026-12-17T10:36:19.000Z",
       "id": "2133511602351776173",
       "lang": "zh",
@@ -2758,48 +2800,6 @@
         "retweet": 3
       },
       "url": "https://x.com/SoulSloop99/status/2128365362655658320"
-    },
-    {
-      "created_at": "2026-12-03T05:29:56.000Z",
-      "id": "2128361070859608306",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1637,
-        "like": 0,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/SoulSloop99/status/2128361070859608306"
-    },
-    {
-      "created_at": "2026-12-03T05:09:00.000Z",
-      "id": "2128355800481735036",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 278,
-        "like": 1,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/SoulSloop99/status/2128355800481735036"
-    },
-    {
-      "created_at": "2026-12-03T05:09:00.000Z",
-      "id": "2128355800003600414",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 7,
-        "impression": 844,
-        "like": 3,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/SoulSloop99/status/2128355800003600414"
     }
   ],
   "user_id": "1891330878393167872"

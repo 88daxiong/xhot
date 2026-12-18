@@ -1,0 +1,94 @@
+{
+  "changelog": [],
+  "date": "2026-12-18",
+  "followers_zh": "涨粉：Anthropic +7488、MrBeast +7328、Claude +5919、OpenAI +5418、Sam Altman +5370、Elon Musk +4871；跌粉：Dr Jordan B Peterson -38、Robin Sharma -9、Ryan Holiday -7、月落知秋 -6、Brian Tracy -6、Peter Yang -5。",
+  "gists": {
+    "2133367730829152601": "Thariq：智能体的目标不应是自动化创造力，而是让全新的创作过程成为可能，例如音乐、2D 艺术、动画等。",
+    "2133371382042120486": "马斯克：官僚主义本质上就是熵。",
+    "2133372891727077869": "GitHub 的 PR artifacts 进入公开预览：新增 Artifacts 标签页，可分享与提交关联的 Markdown 或交互式 HTML，包括可视化 diff、性能报告和代码导览。",
+    "2133381635244687798": "Ethan Mollick：前 LLM 时代「数据是新石油」的观念给组织造成了思维定式，很多公司仍高估自有数据的竞争优势。",
+    "2133385146942529738": "Boris Cherny 观察到团队会把工作推迟到更强的新模型出现后再做，他称之为「Tech Credit」（技术信贷，与技术债相反）；既是进步加速的副作用，也可能是工程师变得更依赖模型。",
+    "2133388226903843134": "Greg Brockman 感慨：曾经我们是用手指一个字符一个字符地手写代码。",
+    "2133416694223954310": "levelsio 让 Fable 5.2 和 Astra 6.3 在最高推理强度下预测欧洲何时会好转。",
+    "2133420759271997677": "马斯克：美国财政部很可能在周二发放这些股份。",
+    "2133549014155170144": "Aravind Srinivas 预告几小时后发布一些很酷的东西。",
+    "2133572675008393292": "Dickie Bush 免费发布《年度回顾》2026 反思指南，帮助回顾过去一年、找出有效与无效之处，并把收获变成内容。",
+    "2133584867233268201": "Mistral 发布一条 NemoChonk Nano 模型文件的磁力链接（预告帖）。",
+    "2133592758338326652": "Shaan Puri：你被允许成为你从未成为过的人。",
+    "2133594268275216750": "OpenRouter 年度回顾：今年用户通过它向 956 个模型、128 家提供商发送了 3.2 千万亿 token，是去年的 27 倍，并为此做了一个年度回顾页面。",
+    "2133598724538744852": "Grok Build 推出 Android 版：可随时启动常驻云端智能体，或在手机上接手并继续进行中的任务。",
+    "2133601461502419140": "swyx：谢尔盖在 Google DeepMind 进入了疯狂的创始人模式。",
+    "2133613460378243115": "Anthropic 与 Claude 合作产出数万个分子生物学候选发现，公开首批数百条 Claude Conjectures，并提供最高 1 亿美元资助供科学家验证。",
+    "2133618005741645871": "Perplexity 推出 Perplexity for Engineering：成为覆盖本地开发环境、远程机器和云端的编码智能体，在一个工作区里调度前沿模型和常驻 Teammates。",
+    "2133623342573949182": "Gemini 应用展示团队使用新 Gemini 智能体的几个真实场景。",
+    "2133624240683589660": "Claude 桌面应用推出 quick write 测试版：按住快捷键说话即可在几乎任何应用里输入，或让 Claude 起草回复，Free 到 Ultra 各方案可用。",
+    "2133629913743663493": "Mistral 发布开放权重模型 Mistral 5 Nano 和 Flash（NemoChonks），称按单位权重衡量是迄今最好的开放模型。",
+    "2133634176046014569": "NVIDIA：Mistral 两个新 NemoChonk 模型基于 Nemotron 4 基座训练，是同权重级别中最好的开放模型之一，其中一个甚至能直接在本地设备上运行。",
+    "2133634350210339159": "MrBeast：在 Beast Games 中背叛整个团队可拿 50 万美元现金，你会按下按钮还是保持忠诚？",
+    "2133635804648128539": "NVIDIA AI：NemoChonks 基于 NVIDIA Nemotron 4 基座模型训练，已开放供开发者构建应用。",
+    "2133636050513789311": "Matt Shumer 分享一条个人智能体指令：与任何人或智能体沟通时，先站在对方角度想——对方已知什么、需要知道什么、不该知道什么。",
+    "2133653227795370091": "Matt Shumer：今年见过很多用 AI 做出的疯狂东西，但这个是最厉害的。",
+    "2133656852638634030": "Dario Amodei 回顾过去的生物学职业生涯：如果能更好地从海量生物数据中发现规律，进步会大得多，而 AI 让这种规律发现容易了许多。"
+  },
+  "hide": [
+    "2133584867233268201",
+    "2133634350210339159",
+    "2133386193345921166",
+    "2133592758338326652"
+  ],
+  "highlights": [
+    {
+      "excerpt": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\n\nWe’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.",
+      "excerpt_zh": "我们与 Claude 合作，产出了数万个分子生物学领域的候选发现。\n\n现在我们公开其中首批数百条 Claude Conjectures（Claude 猜想），并提供最高 1 亿美元的资助，供科学家验证它们。",
+      "handle": "AnthropicAI",
+      "likes": 17367,
+      "name": "Anthropic",
+      "post_id": "2133613460378243115",
+      "tags": [
+        "research",
+        "bio",
+        "funding"
+      ],
+      "text_zh": "科研/生物：Anthropic 表示已与 Claude 合作产出数万个分子生物学候选发现；现在公开首批数百条「Claude Conjectures」，并提供最高 1 亿美元资助，供科学家验证这些猜想。",
+      "url": "https://x.com/AnthropicAI/status/2133613460378243115"
+    },
+    {
+      "excerpt": "As the world debates\nthe fate of open weights,\nwe’re running back the 7B…\nand setting the NemoChonks free.\n\nHello from Mistral 5 Nano and Flash, aka the NemoChonks.\n\nPound for pound (weight-for-weight?), they are the best open models ever released. They might even be the best",
+      "excerpt_zh": "当全世界都在争论开放权重的命运时，我们重走 7B 的老路……放出 NemoChonks。\n\nMistral 5 Nano 和 Flash，又称 NemoChonks，向大家问好。\n\n按单位重量（权重？）衡量，它们是迄今发布过的最好的开放模型。",
+      "handle": "MistralAI",
+      "likes": 10284,
+      "name": "Mistral",
+      "post_id": "2133629913743663493",
+      "tags": [
+        "model",
+        "oss"
+      ],
+      "text_zh": "模型/开源：Mistral 发布 Mistral 5 Nano 和 Flash（又称 NemoChonks）两个开放权重模型，称它们按单位权重衡量是迄今最好的开放模型；基于 NVIDIA Nemotron 4 基座训练，NVIDIA 也转发推荐。",
+      "url": "https://x.com/MistralAI/status/2133629913743663493"
+    },
+    {
+      "excerpt": "You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a reply for you.\n\nTurn it on in the Claude desktop app. In beta on Free, Pro, Max, and Ultra.",
+      "excerpt_zh": "有了 quick write，你现在可以在电脑上几乎任何应用里用说代替打字。\n\n按住快捷键说话，或让 Claude 帮你起草回复。\n\n在 Claude 桌面应用中开启。Free、Pro、Max 和 Ultra 方案均可使用测试版。",
+      "handle": "claudeai",
+      "likes": 16371,
+      "name": "Claude",
+      "post_id": "2133624240683589660",
+      "tags": [
+        "product"
+      ],
+      "text_zh": "产品：Claude 桌面应用新增 quick write，可在电脑上几乎任何应用里用说代替打字；按住快捷键说话，或让 Claude 帮你起草回复。目前在 Free、Pro、Max、Ultra 方案中以测试版提供。",
+      "url": "https://x.com/claudeai/status/2133624240683589660"
+    }
+  ],
+  "pin": [
+    "2133613460378243115",
+    "2133629913743663493",
+    "2133624240683589660"
+  ],
+  "summary_zh": [
+    "Anthropic 公开首批数百条由 Claude 参与产出的分子生物学猜想「Claude Conjectures」，并提供最高 1 亿美元资助供科学家验证。",
+    "Mistral 发布开放权重模型 Mistral 5 Nano 和 Flash（NemoChonks）；Claude 桌面应用推出语音输入功能 quick write 测试版；Perplexity 推出面向工程的编码智能体 Perplexity for Engineering。",
+    "话题热度：REA +50.8%，vibe coding +11.4%，Kimi +10.9%，智能体 Agent +8.7%；GLM 智谱 -30.5%，Qwen 千问 -22.6%，DeepSeek -14.8%。"
+  ],
+  "topics_zh": "话题：REA +50.8%，vibe coding +11.4%，Kimi +10.9%，智能体 Agent +8.7%，MCP +8.5%，Claude Code +7.4%；Dan Koe -77.7%，GLM 智谱 -30.5%，Qwen 千问 -22.6%，DeepSeek -14.8%。"
+}

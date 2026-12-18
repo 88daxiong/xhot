@@ -2,6 +2,20 @@
   "handle": "openaidevs",
   "tweets": [
     {
+      "created_at": "2026-12-17T22:28:29.000Z",
+      "id": "2133690825628688765",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 89,
+        "impression": 26073,
+        "like": 288,
+        "quote": 13,
+        "reply": 43,
+        "retweet": 22
+      },
+      "url": "https://x.com/OpenAIDevs/status/2133690825628688765"
+    },
+    {
       "created_at": "2026-12-16T18:29:18.000Z",
       "id": "2133268244849184933",
       "lang": "",
@@ -2786,20 +2800,6 @@
         "retweet": 8
       },
       "url": "https://x.com/OpenAIDevs/status/2108624150344646752"
-    },
-    {
-      "created_at": "2026-10-09T18:22:25.000Z",
-      "id": "2108624138369929725",
-      "lang": "",
-      "metrics": {
-        "bookmark": 1422,
-        "impression": 1751441,
-        "like": 6914,
-        "quote": 561,
-        "reply": 543,
-        "retweet": 377
-      },
-      "url": "https://x.com/OpenAIDevs/status/2108624138369929725"
     }
   ],
   "user_id": "1633874951508721686"

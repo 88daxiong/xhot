@@ -2,6 +2,104 @@
   "handle": "perplexity_ai",
   "tweets": [
     {
+      "created_at": "2026-12-17T17:40:00.000Z",
+      "id": "2133618227905446308",
+      "lang": "",
+      "metrics": {
+        "bookmark": 24,
+        "impression": 7502,
+        "like": 50,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1
+      },
+      "url": "https://x.com/perplexity_ai/status/2133618227905446308"
+    },
+    {
+      "created_at": "2026-12-17T17:39:58.000Z",
+      "id": "2133618216115306551",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 7326,
+        "like": 27,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/perplexity_ai/status/2133618216115306551"
+    },
+    {
+      "created_at": "2026-12-17T17:39:55.000Z",
+      "id": "2133618204060914080",
+      "lang": "",
+      "metrics": {
+        "bookmark": 6,
+        "impression": 5683,
+        "like": 64,
+        "quote": 1,
+        "reply": 2,
+        "retweet": 1
+      },
+      "url": "https://x.com/perplexity_ai/status/2133618204060914080"
+    },
+    {
+      "created_at": "2026-12-17T17:39:51.000Z",
+      "id": "2133618187120120292",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5479,
+        "like": 37,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/perplexity_ai/status/2133618187120120292"
+    },
+    {
+      "created_at": "2026-12-17T17:39:36.000Z",
+      "id": "2133618126218784855",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 6554,
+        "like": 53,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/perplexity_ai/status/2133618126218784855"
+    },
+    {
+      "created_at": "2026-12-17T17:39:22.000Z",
+      "id": "2133618067162960125",
+      "lang": "",
+      "metrics": {
+        "bookmark": 11,
+        "impression": 9285,
+        "like": 68,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/perplexity_ai/status/2133618067162960125"
+    },
+    {
+      "created_at": "2026-12-17T17:39:07.000Z",
+      "id": "2133618005741645871",
+      "lang": "",
+      "metrics": {
+        "bookmark": 436,
+        "impression": 185618,
+        "like": 1275,
+        "quote": 139,
+        "reply": 123,
+        "retweet": 105
+      },
+      "url": "https://x.com/perplexity_ai/status/2133618005741645871"
+    },
+    {
       "created_at": "2026-12-16T19:39:17.000Z",
       "id": "2133285858837246181",
       "lang": "en",
