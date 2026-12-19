@@ -201,6 +201,59 @@ def inspire_is_today(item: dict) -> bool:
     added = next((INSPIRE_ADDED[k] for k in keys if k and k in INSPIRE_ADDED), "")
     return bool(created and created == TODAY_BJ) or bool(added and added == TODAY_BJ)
 
+
+RECENT_FROM_BJ = (_dt.fromisoformat(TODAY_BJ).date() - _td(days=6)).isoformat()
+
+
+def in_recent(day: str) -> bool:
+    """近 7 天（含构建日，北京时间）。"""
+    day = str(day or "")[:10]
+    return bool(day) and RECENT_FROM_BJ <= day <= TODAY_BJ
+
+
+def inspire_added_day(item: dict) -> str:
+    keys = [str(item.get("id") or "").lower()]
+    if item.get("post_id"):
+        keys.append(("insp-" + str(item["post_id"])).lower())
+    return next((INSPIRE_ADDED[k] for k in keys if k and k in INSPIRE_ADDED), "")
+
+
+def inspire_new_day(item: dict) -> str:
+    """启发条目的「新增日」：优先收录日期，没有收录记录时用发布日期（北京时间）。"""
+    return inspire_added_day(item) or str(item.get("created_bj") or "")[:10]
+
+
+def report_day(slug: str) -> str:
+    """深解报告的日期：周报取该 ISO 周的周一；专题取 slug 里的日期（只有月份时取月初）。"""
+    m = re.fullmatch(r"(\d{4})-W(\d{2})", slug)
+    if m:
+        try:
+            return _dt.fromisocalendar(int(m.group(1)), int(m.group(2)), 1).date().isoformat()
+        except ValueError:
+            return ""
+    m = re.search(r"(20\d{2})-(\d{2})-(\d{2})", slug)
+    if m:
+        return m.group(0)
+    rf = ROOT / "deep/reports" / slug / "index.html"
+    if rf.exists():
+        txt = rf.read_text(encoding="utf-8", errors="ignore")
+        mp = re.search(r'<article class="prose"[^>]*>(.*?)</article>', txt, re.S)
+        scope = mp.group(1) if mp else txt
+        days = sorted(d for d in re.findall(r"20\d{2}-\d{2}-\d{2}", scope) if d <= TODAY_BJ)
+        if days:
+            return days[0]
+    m = re.search(r"(20\d{2})-(\d{2})", slug)
+    if m:
+        return f"{m.group(1)}-{m.group(2)}-01"
+    return ""
+
+
+def quarter_label(day: str) -> str:
+    day = str(day or "")
+    if len(day) < 7:
+        return "日期未知"
+    return f"{day[:4]} Q{(int(day[5:7]) - 1) // 3 + 1}"
+
 GISTS = {}
 LOCAL_FULL = {}
 LOCAL_META = {}
@@ -582,6 +635,66 @@ ICONS = {
     "deep": '<svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>',
 }
 
+def _insp_auto_items() -> list:
+    """定时自动收录的启发条目（collections 中 origin=auto），按新增日、发布时间倒序。"""
+    out = []
+    for c in INSPIRE.get("collections") or []:
+        for it in c.get("items") or []:
+            if it.get("origin") == "auto":
+                out.append(it)
+    out.sort(key=lambda it: (inspire_new_day(it), str(it.get("created_bj") or "")), reverse=True)
+    return out
+
+
+def _insp_recent_items() -> list:
+    return [it for it in _insp_auto_items() if in_recent(inspire_new_day(it))]
+
+
+def _insp_today_count() -> int:
+    """今天新增或发布的启发条目数（与「今天」标记同一口径，按条目去重）。"""
+    seen = set()
+    n = 0
+    def chk(it):
+        nonlocal n
+        k = str(it.get("id") or it.get("post_id") or id(it))
+        if k in seen:
+            return
+        seen.add(k)
+        if inspire_is_today(it):
+            n += 1
+    if INSPIRE.get("pinned"):
+        pin = INSPIRE["pinned"]
+        if inspire_is_today(pin) or inspire_is_today(pin.get("source") or {}):
+            seen.add(str(pin.get("id")))
+            n += 1
+    for v in INSPIRE.get("variants") or []:
+        chk(v)
+    for m in INSPIRE.get("methods") or []:
+        chk(m)
+    for c in INSPIRE.get("collections") or []:
+        for it in c.get("items") or []:
+            chk(it)
+            for v in it.get("variants") or []:
+                chk(v)
+    return n
+
+
+INSP_TODAY_N = _insp_today_count() if INSPIRE else 0
+RADAR_TODAY_N = sum(1 for r in (ENT.get("repos") or []) if repo_added_day(r) == TODAY_BJ)
+REPORT_DAYS = {r["slug"]: report_day(r["slug"]) for r in REPORTS}
+DEEP_RECENT = any(in_recent(d) for d in REPORT_DAYS.values())
+
+
+def nav_badge(k: str) -> str:
+    if k == "weapons" and INSP_TODAY_N:
+        return f'<span class="nav-delta" title="启发今天新增 {INSP_TODAY_N} 条">+{INSP_TODAY_N}</span>'
+    if k == "radar" and RADAR_TODAY_N:
+        return f'<span class="nav-delta" title="开源雷达今天新增 {RADAR_TODAY_N} 个项目">+{RADAR_TODAY_N}</span>'
+    if k == "deep" and DEEP_RECENT:
+        return '<span class="nav-delta nav-new" title="近 7 天有新的深解报告">新</span>'
+    return ""
+
+
 NAVS = [
     ("home", "首页", "index.html"),
     ("weapons", "武器库", "prompts/index.html"),
@@ -602,11 +715,11 @@ def avatar_html(u: str, name: str, pref: str, size: str = "") -> str:
 
 def page_shell(title: str, body: str, active: str, pref: str = "", desc: str = "") -> str:
     d_nav = "".join(
-        f'<a href="{pref}{href}"' + (' aria-current="page"' if k == active else "") + f">{label}</a>"
+        f'<a href="{pref}{href}"' + (' aria-current="page"' if k == active else "") + f">{label}{nav_badge(k)}</a>"
         for k, label, href in NAVS
     )
     m_nav = "".join(
-        f'<a href="{pref}{href}"' + (' aria-current="page"' if k == active else "") + f">{ICONS[k]}<span>{label}</span></a>"
+        f'<a href="{pref}{href}"' + (' aria-current="page"' if k == active else "") + f">{ICONS[k]}<span>{label}{nav_badge(k)}</span></a>"
         for k, label, href in NAVS
     )
     return (
@@ -633,7 +746,7 @@ def page_shell(title: str, body: str, active: str, pref: str = "", desc: str = "
         f'<main class="wrap">{body}</main>'
         f'<footer class="site-foot">'
         f'<span>XHOT · 开源静态情报站 · 更新于 {esc(SITE_DATE)} · 英文原帖保留原文，译文与要点仅供参考</span>'
-        f'<span><a href="{pref}history/index.html">收录历史 ({len(DAILIES)} 期)</a> · <a href="{pref}people/index.html">{len(ACCS)} 位信源</a> · <a href="{pref}about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>'
+        f'<span><a href="{pref}history/index.html">时间归档 ({len(DAILIES)} 期)</a> · <a href="{pref}people/index.html">{len(ACCS)} 位信源</a> · <a href="{pref}about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>'
         f"</footer>"
         f'<nav class="tabbar" aria-label="底部导航">{m_nav}</nav>'
         f'<div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索">'
@@ -923,7 +1036,7 @@ def build_home() -> str:
     body = (
         f'<div class="page-head"><div><h1 class="page-title">今日情报</h1>'
         f'<p class="page-desc">大佬与顶级公司精选观点、高收藏率信号、开源雷达与工程级 Skill。</p></div>'
-        f'<span class="meta-pill">更新于 {esc(SITE_DATE)} · <a href="history/index.html" style="color:var(--accent-ink);font-weight:600">收录历史 ({len(DAILIES)} 期) →</a></span></div>'
+        f'<span class="meta-pill">更新于 {esc(SITE_DATE)} · <a href="history/index.html" class="arch-link">时间归档 ({len(DAILIES)} 期) →</a></span></div>'
 
         f'<div class="home-grid">'
         f'<div id="homeMain">'
@@ -1005,9 +1118,38 @@ def _insp_variants(variants: list, label: str = "同类变体") -> str:
     )
 
 
-def _insp_collection(group: str) -> str:
-    """扩充收录：按主题分组，主题与条目都默认折叠。"""
-    cols = [c for c in (INSPIRE.get("collections") or []) if c.get("group") == group and c.get("items")]
+def _insp_row(it: dict, show_added: bool = False) -> str:
+    """扩充收录里的单条启发（与原渲染一致）。show_added 时附上收录日期。"""
+    text = str(it.get("text") or "")
+    q = " ".join(str(it.get(k, "")) for k in ("title", "insight", "author_name", "handle", "topic")) + " " + text
+    copy = (
+        f'<div class="insp-act"><button type="button" class="btn" data-copy="{_eh(text)}">复制全文</button></div>'
+        if str(it.get("type", "")).startswith("提示词") else ""
+    )
+    added = inspire_added_day(it) if show_added else ""
+    added_html = f' · 收录 {_eh(added)}' if added else ""
+    topic_html = f' · {_eh(it.get("topic", ""))}' if show_added and it.get("topic") else ""
+    return (
+        f'<div class="list-row insp-method insp-extra" id="{_eh(it.get("id",""))}" data-item data-tab="inspire" data-q="{_eh(q.lower())}">'
+        f'<div class="lr-main"><div class="lr-top"><span class="lr-title">{_eh(it.get("title",""))}</span>{today_tag(inspire_is_today(it))}<span class="badge">{_eh(it.get("type",""))}</span></div>'
+        f'<p class="lr-desc">{_eh(it.get("insight",""))}</p>'
+        f'<p class="lr-sub insp-src">来源：{_eh(it.get("author_name",""))} @{_eh(it.get("handle",""))} · {_eh(it.get("created_bj",""))} 北京时间{added_html}{topic_html} · '
+        f'<a href="{safe_url(it.get("url"))}" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>'
+        f'<details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">{_eh(text)}</pre>{copy}</details>'
+        f'{_insp_variants(it.get("variants") or [])}'
+        "</div></div>"
+    )
+
+
+def _insp_collection(group: str, skip_auto: bool = False) -> str:
+    """扩充收录：按主题分组，主题与条目都默认折叠。skip_auto 时略过定时自动收录（它们改放到最近新增 / 往期存档）。"""
+    cols = []
+    for c in INSPIRE.get("collections") or []:
+        if c.get("group") != group:
+            continue
+        its = [it for it in (c.get("items") or []) if not (skip_auto and it.get("origin") == "auto")]
+        if its:
+            cols.append({**c, "items": its})
     if not cols:
         return ""
     blocks = []
@@ -1015,22 +1157,7 @@ def _insp_collection(group: str) -> str:
     for c in cols:
         rows = []
         for it in c["items"]:
-            text = str(it.get("text") or "")
-            q = " ".join(str(it.get(k, "")) for k in ("title", "insight", "author_name", "handle", "topic")) + " " + text
-            copy = (
-                f'<div class="insp-act"><button type="button" class="btn" data-copy="{_eh(text)}">复制全文</button></div>'
-                if str(it.get("type", "")).startswith("提示词") else ""
-            )
-            rows.append(
-                f'<div class="list-row insp-method insp-extra" id="{_eh(it.get("id",""))}" data-item data-tab="inspire" data-q="{_eh(q.lower())}">'
-                f'<div class="lr-main"><div class="lr-top"><span class="lr-title">{_eh(it.get("title",""))}</span>{today_tag(inspire_is_today(it))}<span class="badge">{_eh(it.get("type",""))}</span></div>'
-                f'<p class="lr-desc">{_eh(it.get("insight",""))}</p>'
-                f'<p class="lr-sub insp-src">来源：{_eh(it.get("author_name",""))} @{_eh(it.get("handle",""))} · {_eh(it.get("created_bj",""))} 北京时间 · '
-                f'<a href="{safe_url(it.get("url"))}" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>'
-                f'<details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">{_eh(text)}</pre>{copy}</details>'
-                f'{_insp_variants(it.get("variants") or [])}'
-                "</div></div>"
-            )
+            rows.append(_insp_row(it))
         blocks.append(
             f'<details class="insp-topic"><summary>{_eh(c.get("topic",""))} <small>{len(c["items"])}</small></summary>'
             f'<div class="list-sheet">{ "".join(rows) }</div></details>'
@@ -1132,17 +1259,53 @@ def build_inspire_pane() -> str:
         )
 
     n = _inspire_count()
+    auto_items = _insp_auto_items()
+    recent = [it for it in auto_items if in_recent(inspire_new_day(it))]
+    older = [it for it in auto_items if not in_recent(inspire_new_day(it))]
+    today_n = INSP_TODAY_N
+    if recent:
+        recent_html = f'<div class="list-sheet insp-recent-list">{"".join(_insp_row(it, show_added=True) for it in recent)}</div>'
+    else:
+        recent_html = '<p class="insp-none">近 7 天没有新收录的启发，直接看下面的精华区。</p>'
+    arch_html = ""
+    if older:
+        by_month = {}
+        for it in older:
+            by_month.setdefault(inspire_new_day(it)[:7] or "日期未知", []).append(it)
+        months = []
+        for ym in sorted(by_month, reverse=True):
+            rows = "".join(_insp_row(it, show_added=True) for it in by_month[ym])
+            months.append(
+                f'<details class="insp-topic insp-arch-month"><summary>{_eh(ym)} <small>{len(by_month[ym])} 条</small></summary>'
+                f'<div class="list-sheet">{rows}</div></details>'
+            )
+        arch_html = (
+            f'<details class="insp-more insp-archive"><summary>往期存档 <small>{len(older)} 条</small>'
+            f'<span class="insp-note">收录超过 7 天的定时收录，按月份分组，点开再看</span></summary>'
+            f'{"".join(months)}</details>'
+        )
+    else:
+        arch_html = (
+            '<details class="insp-more insp-archive"><summary>往期存档 <small>0 条</small>'
+            '<span class="insp-note">定时收录超过 7 天后会按月份归档到这里</span></summary></details>'
+        )
+    today_hint = f" · 今天 +{today_n}" if today_n else ""
     return (
         f'<section class="insp-pane" data-tab-pane="inspire" hidden>'
-        f'<p class="insp-criteria">收录标准：有明确来源、能直接拿来用，并且和「让 AI 帮你看清自己或一件事」有关。只收原作者自己发出的原帖；同一玩法的改写收进「同类变体」，不单独占卡。</p>'
-        f'<h2 class="sec-label insp-sec"><span>自我审视</span></h2>{pinned_html}'
-        f'{_insp_collection("self")}'
-        f'<h2 class="sec-label insp-sec"><span>思考框架</span><small>武器库已有条目，只做链接</small></h2>'
+        f'<p class="insp-criteria">「启发」每天早上随刷新自动收录（只收原作者原帖）。收录标准：有明确来源、能直接拿来用。同一玩法的改写收进「同类变体」，不单独占卡。</p>'
+        f'<h2 class="sec-label insp-sec insp-layer" id="inspire-recent"><span>最近新增</span><small>近 7 天（{_eh(RECENT_FROM_BJ)} 起）· {len(recent)} 条{today_hint} · 按收录时间倒序</small></h2>'
+        f'{recent_html}'
+        f'<h2 class="sec-label insp-sec insp-layer" id="inspire-picks"><span>精华区</span><small>长期复用 · 人工整理</small></h2>'
+        f'<h3 class="insp-sub"><span>自我审视</span></h3>{pinned_html}'
+        f'{_insp_collection("self", skip_auto=True)}'
+        f'<h3 class="insp-sub"><span>思考框架</span><small>武器库已有条目，只做链接</small></h3>'
         f'<div class="list-sheet">{"".join(frame_rows)}</div>'
-        f'{_insp_collection("frames")}'
-        f'<h2 class="sec-label insp-sec"><span>长文与方法</span><small>{len(methods)} 条 · 全文点开再看</small></h2>'
+        f'{_insp_collection("frames", skip_auto=True)}'
+        f'<h3 class="insp-sub"><span>长文与方法</span><small>{len(methods)} 条 · 全文点开再看</small></h3>'
         f'<div class="list-sheet">{"".join(m_rows)}</div>'
-        f'{_insp_collection("methods")}'
+        f'{_insp_collection("methods", skip_auto=True)}'
+        f'<h2 class="sec-label insp-sec insp-layer" id="inspire-archive"><span>往期存档</span><small>超过 7 天的定时收录 · {len(older)} 条</small></h2>'
+        f'{arch_html}'
         f'<div class="empty" data-insp-empty hidden>没有匹配的启发条目。</div>'
         f"</section>"
     )
@@ -1230,14 +1393,14 @@ def build_weapons() -> str:
     body = (
         f'<div class="page-head"><div><h1 class="page-title">武器库</h1>'
         f'<p class="page-desc">{full_cnt} 个工程级 Skill 置顶；点「使用 / 阅读」可切换 Claude Code / Codex / Cursor 落盘路径并一键复制终端写入命令。</p></div>'
-        f'<span class="meta-pill">{len(SKILLS)} Skills · {len(PROMPTS_V)} Verified · {len(CANDIDATES_V3)} 候选</span></div>'
+        f'<span class="meta-pill">{len(SKILLS)} Skills · {len(PROMPTS_V)} Verified · {len(CANDIDATES_V3)} 候选 · <a href="../history/index.html" class="arch-link">时间归档 ({len(DAILIES)} 期) →</a></span></div>'
         f'<div data-filter-root data-default-tab="skills" data-cand-src="../assets/prompts_candidate_v3.json">'
         f'<div class="toolbar">'
         f'<div class="seg" data-tabs role="tablist">'
         f'<button type="button" class="on" data-tab="skills">Skills <small>{len(SKILLS)}</small></button>'
         f'<button type="button" data-tab="verified">主力 Verified <small>{len(PROMPTS_V)}</small></button>'
         f'<button type="button" data-tab="candidate">候选库 <small>{len(CANDIDATES_V3)}</small></button>'
-        + (f'<button type="button" data-tab="inspire">启发 <small>{_inspire_count()}</small></button>' if INSPIRE else "")
+        + (f'<button type="button" data-tab="inspire" title="每日更新区：每天早上自动收录">启发 <small>{_inspire_count()}</small>{("<em class=\"tab-delta\">今日 +" + str(INSP_TODAY_N) + "</em>") if INSP_TODAY_N else "<em class=\"tab-delta tab-daily\">每日更新</em>"}</button>' if INSPIRE else "")
         + f"</div>"
         f'<input type="search" class="search-in" data-search placeholder="搜索 Skill、Prompt、仓库、机制…" autocomplete="off">'
         f"</div>"
@@ -1257,10 +1420,12 @@ def build_radar() -> str:
         key=lambda r: (1 if r.get("has_anatomy") else 0, 1 if (r.get("prompt_ids") or []) else 0),
         reverse=True,
     )
-    # 当天（北京时间）新增的项目排在最前面，最近加入的在前；其余保持原顺序
-    _today_first = [r for r in reversed(repos) if repo_added_day(r) == TODAY_BJ]
-    _today_ids = {id(r) for r in _today_first}
-    repos_sorted = _today_first + [r for r in _prev_order if id(r) not in _today_ids]
+    # 按收录日期（北京时间）倒序：当天新增在最前，最近加入的在前；没有收录日期的早期项目保持原顺序排在最后
+    _dated = [(i, r) for i, r in enumerate(repos) if repo_added_day(r)]
+    _dated.sort(key=lambda ir: ir[0], reverse=True)  # 同一天内，后加入的在前
+    _dated.sort(key=lambda ir: repo_added_day(ir[1]), reverse=True)
+    _dated_ids = {id(r) for _, r in _dated}
+    repos_sorted = [r for _, r in _dated] + [r for r in _prev_order if id(r) not in _dated_ids]
     tag_counts = {}
     ana_cnt = 0
     rows = []
@@ -1317,7 +1482,7 @@ def build_radar() -> str:
     body = (
         f'<div class="page-head"><div><h1 class="page-title">开源雷达</h1>'
         f'<p class="page-desc">右栏对齐的极简清单，直连站内源码剖析与关联 Agent 规格，无需跳出站外即可深读。</p></div>'
-        f'<span class="meta-pill">{len(repos)} 个项目 · {ana_cnt} 篇源码剖析</span></div>'
+        f'<span class="meta-pill">{len(repos)} 个项目 · {ana_cnt} 篇源码剖析 · <a href="../history/index.html" class="arch-link">时间归档 ({len(DAILIES)} 期) →</a></span></div>'
         f'<div data-filter-root data-default-tab="all" data-page-size="30">'
         f'<div class="toolbar"><input type="search" class="search-in" data-search placeholder="搜索仓库名、用途、标签…" autocomplete="off"></div>'
         f'<div class="chips" data-chips>{"".join(chips)}</div>'
@@ -1357,23 +1522,68 @@ def people_cards_html(pref: str) -> str:
     return "".join(cards)
 
 
-def build_deep() -> str:
-    rep_rows = []
-    for r in REPORTS:
-        rep_rows.append(
-            f'<div class="list-row">'
-            f'<div class="lr-main"><div class="lr-top">'
-            f'<a class="lr-title" href="../{esc(r["href"])}">{esc(r["title"])}</a>'
-            f'<span class="badge pick">{esc(r["kind"])}</span>'
-            f'<span class="lr-owner">{esc(r["slug"])}</span></div>'
-            + (f'<p class="lr-desc">{esc(r["desc"])}</p>' if r["desc"] else "")
-            + f'</div><div class="lr-act">'
-            f'<a class="btn accent" href="../{esc(r["href"])}">站内阅读全文 →</a></div></div>'
-        )
+def _report_row(r: dict, extra_badge: str = "") -> str:
+    day = REPORT_DAYS.get(r["slug"], "")
+    return (
+        f'<div class="list-row">'
+        f'<div class="lr-main"><div class="lr-top">'
+        f'<a class="lr-title" href="../{esc(r["href"])}">{esc(r["title"])}</a>'
+        f'<span class="badge pick">{esc(r["kind"])}</span>{extra_badge}'
+        f'<span class="lr-owner">{esc(r["slug"])}{" · " + esc(day) if day and not re.fullmatch(r"\d{4}-W\d{2}", r["slug"]) else ""}</span></div>'
+        + (f'<p class="lr-desc">{esc(r["desc"])}</p>' if r["desc"] else "")
+        + f'</div><div class="lr-act">'
+        f'<a class="btn accent" href="../{esc(r["href"])}">站内阅读全文 →</a></div></div>'
+    )
 
+
+def _reports_by_date() -> list:
+    return sorted(REPORTS, key=lambda r: (REPORT_DAYS.get(r["slug"], ""), r["slug"]), reverse=True)
+
+
+def build_deep() -> str:
+    ordered = _reports_by_date()
+    latest = ordered[0] if ordered else None
+    past = ordered[1:]
+    latest_html = ""
+    if latest:
+        lday = REPORT_DAYS.get(latest["slug"], "")
+        fresh = '<span class="badge today-tag deep-fresh">本周新</span>' if in_recent(lday) else ""
+        latest_html = (
+            f'<div class="deep-latest"><div class="deep-latest-label"><span>最新一期</span>'
+            f'<small>{esc(latest["slug"])}{" · " + esc(lday) if lday else ""}</small></div>'
+            f'<div class="list-sheet">{_report_row(latest, fresh)}</div></div>'
+        )
+    quarters = {}
+    for r in past:
+        quarters.setdefault(quarter_label(REPORT_DAYS.get(r["slug"], "")), []).append(r)
+    q_blocks = []
+    for q in sorted(quarters, reverse=True):
+        rows = "".join(_report_row(r) for r in quarters[q])
+        q_blocks.append(
+            f'<details class="deep-quarter"><summary>往期报告存档 · {_eh(q)} <small>{len(quarters[q])} 篇</small></summary>'
+            f'<div class="list-sheet">{rows}</div></details>'
+        )
+    rep_html = latest_html + "".join(q_blocks)
+
+    topic_infos = []
+    for t in ENT.get("topics", []):
+        handles = []
+        for d in t.get("debates") or []:
+            u = str(d.get("handle", "")).lower()
+            if u and u not in handles:
+                handles.append(u)
+        recent_posts = [
+            p for p in FEED_POSTS
+            if p["u"] in handles and in_recent(bj_day(p["ts"])) and not str(p["excerpt"]).startswith("RT @")
+        ]
+        latest_day = max((bj_day(p["ts"]) for p in FEED_POSTS if p["u"] in handles), default="")
+        topic_infos.append({"t": t, "recent": len(recent_posts), "latest": latest_day})
+    TOPICS_ACTIVE_N = sum(1 for x in topic_infos if x["recent"])
+    topic_infos.sort(key=lambda x: (x["recent"], x["latest"]), reverse=True)
     topic_sheets = []
     ev_seq = 0
-    for t in ENT.get("topics", []):
+    for info in topic_infos:
+        t = info["t"]
         deb_rows = []
         for d in t.get("debates") or []:
             ev_seq += 1
@@ -1422,8 +1632,11 @@ def build_deep() -> str:
             )
 
         topic_sheets.append(
-            f'<article class="sheet">'
-            f'<div class="topic-head"><h2 class="topic-title">{esc(t.get("topic_title",""))}</h2>'
+            f'<article class="sheet{" topic-active" if info["recent"] else ""}">'
+            f'<div class="topic-head"><h2 class="topic-title">{esc(t.get("topic_title",""))}'
+            + (f'<span class="badge topic-recent" title="该议题涉及的人物在近 7 天（北京时间）发布的原帖数">近 7 天有 {info["recent"]} 条新发言</span>' if info["recent"] else '<span class="badge topic-quiet">近 7 天无新发言</span>')
+            + (f'<span class="topic-latest">最新发言 {esc(info["latest"])}</span>' if info["latest"] else "")
+            + f'</h2>'
             f'<p class="topic-judge">{esc(t.get("judgment",""))}</p>'
             f'<p class="topic-cons"><strong>主流共识：</strong>{esc(t.get("consensus",""))}</p></div>'
             f'{"".join(deb_rows)}</article>'
@@ -1432,14 +1645,14 @@ def build_deep() -> str:
     body = (
         f'<div class="page-head"><div><h1 class="page-title">深解</h1>'
         f'<p class="page-desc">深度周报、一线实战与核心议题交锋——全部支持站内直接阅读依据与原文，非必要不跳出站外。</p></div>'
-        f'<span class="meta-pill">{len(REPORTS)} 篇报告 · {len(ENT.get("topics",[]))} 个议题 · <a href="../history/index.html" style="color:var(--accent-ink);font-weight:600">收录历史 ({len(DAILIES)} 期) →</a></span></div>'
+        f'<span class="meta-pill">{len(REPORTS)} 篇报告 · {len(ENT.get("topics",[]))} 个议题 · <a href="../history/index.html" class="arch-link">时间归档 ({len(DAILIES)} 期) →</a></span></div>'
         f'<div data-filter-root data-default-tab="reports">'
         f'<div class="toolbar"><div class="seg" data-tabs role="tablist">'
-        f'<button type="button" class="on" data-tab="reports">深度报告 <small>{len(REPORTS)}</small></button>'
-        f'<button type="button" data-tab="topics">议题交锋 <small>{len(ENT.get("topics",[]))}</small></button>'
+        f'<button type="button" class="on" data-tab="reports">深度报告 <small>{len(REPORTS)}</small>{("<em class=\"tab-delta\">最新 " + esc(latest["slug"]) + "</em>") if latest else ""}{("<em class=\"tab-delta\">本周新</em>") if latest and in_recent(REPORT_DAYS.get(latest["slug"], "")) else ""}</button>'
+        f'<button type="button" data-tab="topics">议题交锋 <small>{len(ENT.get("topics",[]))}</small>{("<em class=\"tab-delta\">近 7 天 " + str(TOPICS_ACTIVE_N) + " 个有新发言</em>") if TOPICS_ACTIVE_N else ""}</button>'
         f'<button type="button" data-tab="people">人物与公司 <small>{len(ACCS)}</small></button>'
         f"</div></div>"
-        f'<section data-tab-pane="reports"><div class="list-sheet">{"".join(rep_rows)}</div></section>'
+        f'<section data-tab-pane="reports">{rep_html}</section>'
         f'<section data-tab-pane="topics" hidden><div class="topic-stack">{"".join(topic_sheets)}</div></section>'
         f'<section data-tab-pane="people" hidden>'
         f'<div class="toolbar"><input type="search" class="search-in" data-search placeholder="搜索大佬、公司、@handle 或本周观点…" autocomplete="off"></div>'
@@ -1722,14 +1935,19 @@ def build_search_index():
 
 
 def build_history_assets_and_page() -> tuple[str, int, int]:
-    """Generate scalable monthly JSON shards under assets/history/ and lightweight history/index.html."""
+    """统一时间归档：按月分片，每一天聚合 每日必看 / 新增开源项目 / 新增启发 / 当周深解报告。"""
     months: dict[str, list[dict]] = {}
     total_hl = 0
-    for d in sorted(DAILIES, key=lambda x: str(x.get("date") or ""), reverse=True):
+    days_map: dict[str, dict] = {}
+
+    def day_rec(dt: str) -> dict:
+        return days_map.setdefault(dt, {"date": dt, "summary": "", "highlights": [], "repos": [], "inspire": [], "reports": []})
+
+    for d in DAILIES:
         dt = str(d.get("date") or "").strip()
         if not dt or len(dt) < 7:
             continue
-        ym = dt[:7]
+        rec = day_rec(dt)
         hls = []
         for h in (d.get("highlights") or []):
             hls.append({
@@ -1741,11 +1959,57 @@ def build_history_assets_and_page() -> tuple[str, int, int]:
                 "url": str(h.get("url") or ""),
             })
         total_hl += len(hls)
-        months.setdefault(ym, []).append({
-            "date": dt,
-            "summary": str(d.get("summary_zh") or "").strip(),
-            "highlights": hls,
+        rec["summary"] = str(d.get("summary_zh") or "").strip()
+        rec["highlights"] = hls
+
+    # 当天新增开源项目（data/added_dates.json 的收录日期）
+    for r in ENT.get("repos", []) or []:
+        day = repo_added_day(r)
+        if not day:
+            continue
+        name = str(r.get("name") or "")
+        href = str(r.get("anatomy_url") or "").lstrip("/") if r.get("has_anatomy") and r.get("anatomy_url") else "radar/index.html"
+        day_rec(day)["repos"].append({
+            "name": name,
+            "desc": str(r.get("diff_one_liner") or "")[:120],
+            "href": href,
+            "ana": bool(r.get("has_anatomy") and r.get("anatomy_url")),
         })
+
+    # 当天新增启发（按收录日期；含置顶、同类变体、长文与方法、扩充收录）
+    def add_insp(it: dict, title: str, insight: str, iid: str) -> None:
+        day = inspire_added_day(it) or str(it.get("created_bj") or "")[:10]
+        if not day:
+            return
+        day_rec(day)["inspire"].append({"id": iid if iid.startswith("insp-") else "", "title": title[:90], "insight": insight[:120]})
+
+    if INSPIRE:
+        pin = INSPIRE.get("pinned") or {}
+        if pin:
+            add_insp(pin, str(pin.get("title") or ""), "置顶 · 自我审视", str(pin.get("id") or ""))
+        for v in INSPIRE.get("variants") or []:
+            add_insp(v, f'{v.get("author_name") or v.get("handle")}：置顶提示词的同类变体', str(v.get("changed") or ""), "")
+        for m in INSPIRE.get("methods") or []:
+            add_insp(m, str(m.get("title") or ""), str(m.get("insight") or ""), str(m.get("id") or ""))
+        for c in INSPIRE.get("collections") or []:
+            for it in c.get("items") or []:
+                add_insp(it, str(it.get("title") or ""), str(it.get("insight") or ""), str(it.get("id") or ""))
+                for v in it.get("variants") or []:
+                    add_insp(v, f'{v.get("author_name") or v.get("handle")}：同类变体', str(v.get("changed") or ""), "")
+
+    # 当周深解报告：放在报告日期当天（周报为该 ISO 周周一）
+    for r in REPORTS:
+        day = REPORT_DAYS.get(r["slug"], "")
+        if day:
+            day_rec(day)["reports"].append({
+                "slug": r["slug"], "title": r["title"], "kind": r["kind"], "href": r["href"],
+            })
+
+    for dt in sorted(days_map, reverse=True):
+        rec = days_map[dt]
+        if not (rec["highlights"] or rec["summary"] or rec["repos"] or rec["inspire"] or rec["reports"]):
+            continue
+        months.setdefault(dt[:7], []).append(rec)
 
     manifest = []
     for ym in sorted(months.keys(), reverse=True):
@@ -1754,7 +2018,12 @@ def build_history_assets_and_page() -> tuple[str, int, int]:
             f"assets/history/{ym}.json",
             json.dumps({"month": ym, "days": days}, ensure_ascii=False, separators=(",", ":")),
         )
-        manifest.append({"month": ym, "days": len(days), "highlights": sum(len(x["highlights"]) for x in days)})
+        manifest.append({
+            "month": ym, "days": len(days), "highlights": sum(len(x["highlights"]) for x in days),
+            "repos": sum(len(x.get("repos") or []) for x in days),
+            "inspire": sum(len(x.get("inspire") or []) for x in days),
+            "reports": sum(len(x.get("reports") or []) for x in days),
+        })
     write_file("assets/history/index.json", json.dumps({"months": manifest}, ensure_ascii=False, separators=(",", ":")))
 
     default_ym = manifest[0]["month"] if manifest else ""
@@ -1765,9 +2034,9 @@ def build_history_assets_and_page() -> tuple[str, int, int]:
     body = (
         '<div class="prose-back"><a class="btn" href="../deep/index.html">← 返回深解</a>'
         ' <a class="btn subtle" href="../index.html">首页</a></div>'
-        '<div class="page-head"><div><h1 class="page-title">收录历史</h1>'
-        f'<p class="page-desc">按月分片按需加载，共归档 {len(DAILIES)} 期每日情报与 {total_hl} 条精选观点，支持按月浏览与关键词速查。</p></div>'
-        f'<span class="meta-pill">{len(DAILIES)} 期 · {total_hl} 条精选</span></div>'
+        '<div class="page-head"><div><h1 class="page-title">时间归档</h1>'
+        f'<p class="page-desc">按天回溯：每一天把当天的每日必看、新增开源项目、新增启发和当周深解报告放在一起。按月分片按需加载，共 {len(days_map)} 天、{len(DAILIES)} 期每日情报、{total_hl} 条精选观点、{sum(len(x["repos"]) for x in days_map.values())} 个新增开源项目、{sum(len(x["inspire"]) for x in days_map.values())} 条新增启发、{sum(len(x["reports"]) for x in days_map.values())} 篇深解报告。</p></div>'
+        f'<span class="meta-pill">{len(days_map)} 天 · {len(manifest)} 个月</span></div>'
         f'<div data-history-root data-default-month="{esc(default_ym)}">'
         '<div class="toolbar">'
         f'<div class="seg" data-hist-months role="group" aria-label="归档月份">{m_btns}</div>'
@@ -1777,7 +2046,7 @@ def build_history_assets_and_page() -> tuple[str, int, int]:
         '<div class="empty" data-hist-empty hidden>当前月份没有匹配的归档记录。</div>'
         '</div>'
     )
-    return page_shell("收录历史 · 每日归档 · XHOT", body, "deep", pref="../"), len(manifest), total_hl
+    return page_shell("时间归档 · 按天回溯各板块新增 · XHOT", body, "deep", pref="../"), len(manifest), total_hl
 
 
 def verify_build(pub_files: list[str]) -> None:

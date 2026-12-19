@@ -677,7 +677,7 @@
       pane.querySelectorAll('.list-sheet').forEach(function(sh){
         sh.hidden = !Array.from(sh.querySelectorAll('[data-item]')).some(function(el){ return !el.hidden; });
       });
-      pane.querySelectorAll('details.insp-more, details.insp-topic').forEach(function(dt){
+      pane.querySelectorAll('details.insp-more, details.insp-topic, details.insp-variants').forEach(function(dt){
         if(st.q){
           var hit = Array.from(dt.querySelectorAll('[data-item]')).some(function(el){ return !el.hidden; });
           if(hit && !dt.open){ dt.open = true; dt.setAttribute('data-auto-open', '1'); }
@@ -899,6 +899,7 @@
     var hCache = {};
     var hCurMonth = histRoot.getAttribute('data-default-month') || '';
     var hQ = '';
+    var pref0 = document.documentElement.getAttribute('data-prefix') || '';
     function renderHistDays(days){
       if(!hList) return;
       var q = hQ.trim().toLowerCase();
@@ -910,7 +911,11 @@
           return blob.indexOf(q) >= 0;
         });
         var dayMatch = !q || ((d.date||'') + ' ' + (d.summary||'')).toLowerCase().indexOf(q) >= 0;
-        if(!dayMatch && !hls.length) return;
+        var hit = function(blob){ return !q || String(blob || '').toLowerCase().indexOf(q) >= 0; };
+        var repos = q ? (d.repos || []).filter(function(r){ return dayMatch || hit((r.name||'') + ' ' + (r.desc||'')); }) : (d.repos || []);
+        var insps = q ? (d.inspire || []).filter(function(x){ return dayMatch || hit((x.title||'') + ' ' + (x.insight||'')); }) : (d.inspire || []);
+        var reps = q ? (d.reports || []).filter(function(x){ return dayMatch || hit((x.title||'') + ' ' + (x.slug||'') + ' ' + (x.kind||'')); }) : (d.reports || []);
+        if(!dayMatch && !hls.length && !repos.length && !insps.length && !reps.length) return;
         var hlHtml = (hls.length ? hls : (d.highlights || [])).map(function(h){
           var url = h.url ? '<a class="btn subtle sm" href="' + esc(h.url) + '" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a>' : '';
           var pLink = h.handle ? '<a class="hist-hl-who" href="../p/' + esc(String(h.handle).toLowerCase()) + '.html">' + esc(h.name || h.handle) + '</a>' : '<span class="hist-hl-who">' + esc(h.name || '') + '</span>';
@@ -919,9 +924,31 @@
         }).join('');
         out.push('<section class="hist-day" id="d-' + esc(d.date) + '">'
           + '<div class="hist-head"><span class="hist-date">' + esc(d.date) + '</span>'
-          + '<span class="badge">' + esc((d.highlights||[]).length) + ' 条精选</span></div>'
+          + ((d.highlights||[]).length ? '<span class="badge">' + esc((d.highlights||[]).length) + ' 条精选</span>' : '')
+          + (reps.length ? '<span class="badge hist-b-rep">深解 ' + reps.length + '</span>' : '')
+          + (repos.length ? '<span class="badge hist-b-repo">开源 +' + repos.length + '</span>' : '')
+          + (insps.length ? '<span class="badge hist-b-insp">启发 +' + insps.length + '</span>' : '')
+          + '</div>'
+          + (reps.length ? '<div class="hist-sec hist-reps"><div class="hist-sec-h">深解报告</div>' + reps.map(function(x){
+              return '<a class="hist-rep" href="' + pref0 + esc(x.href || '') + '"><span class="badge pick">' + esc(x.kind || '') + '</span><span>' + esc(x.title || x.slug || '') + '</span><small>' + esc(x.slug || '') + ' · 站内阅读 →</small></a>';
+            }).join('') + '</div>' : '')
+          + ((d.highlights||[]).length || d.summary ? '<div class="hist-sec"><div class="hist-sec-h">每日必看 · 情报要点</div>' : '')
           + (d.summary ? '<p class="hist-summary">' + esc(d.summary) + '</p>' : '')
           + (hlHtml ? '<ul class="hist-hl-list">' + hlHtml + '</ul>' : '')
+          + ((d.highlights||[]).length || d.summary ? '</div>' : '')
+          + (repos.length ? '<details class="hist-sec hist-fold"' + (q ? ' open' : '') + '><summary class="hist-sec-h">新增开源项目 <small>' + repos.length + '</small></summary><ul class="hist-mini-list">' + repos.map(function(r){
+              var nm = String(r.name || '');
+              var short = nm.indexOf('/') >= 0 ? nm.split('/')[1] : nm;
+              return '<li><a class="hist-mini-t" href="' + pref0 + esc(r.href || 'radar/index.html') + '">' + esc(short) + '</a>'
+                + (nm.indexOf('/') >= 0 ? '<span class="hist-mini-o">' + esc(nm.split('/')[0]) + '</span>' : '')
+                + (r.ana ? '<span class="badge">源码剖析</span>' : '')
+                + (r.desc ? '<span class="hist-mini-d">' + esc(r.desc) + '</span>' : '') + '</li>';
+            }).join('') + '</ul></details>' : '')
+          + (insps.length ? '<details class="hist-sec hist-fold"' + (q ? ' open' : '') + '><summary class="hist-sec-h">新增启发 <small>' + insps.length + '</small></summary><ul class="hist-mini-list">' + insps.map(function(x){
+              var href = pref0 + 'prompts/index.html#' + (x.id ? encodeURIComponent(x.id) : 'inspire');
+              return '<li><a class="hist-mini-t" href="' + href + '">' + esc(x.title || '') + '</a>'
+                + (x.insight ? '<span class="hist-mini-d">' + esc(x.insight) + '</span>' : '') + '</li>';
+            }).join('') + '</ul></details>' : '')
           + '</section>');
       });
       hList.innerHTML = out.join('');
