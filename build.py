@@ -155,6 +155,52 @@ DAILIES = [load_json(os.path.relpath(f, ROOT), {}) for f in daily_files]
 LATEST_DAILY = DAILIES[-1] if DAILIES else {}
 SITE_DATE = ENT.get("date") or LATEST_DAILY.get("date") or "2026-12-14"
 
+# 「今天」标记：按北京时间判断。TODAY_BJ 默认取构建时的北京日期，可用环境变量 XHOT_TODAY=YYYY-MM-DD 覆盖（测试用）。
+from datetime import datetime as _dt, timezone as _tz, timedelta as _td
+BJ_TZ = _tz(_td(hours=8))
+TODAY_BJ = os.environ.get("XHOT_TODAY") or _dt.now(BJ_TZ).date().isoformat()
+ADDED_DATES = load_json("data/added_dates.json", {}) or {}
+REPO_ADDED = {str(k).lower(): str(v) for k, v in (ADDED_DATES.get("repos") or {}).items()}
+INSPIRE_ADDED = {str(k).lower(): str(v) for k, v in (ADDED_DATES.get("inspire") or {}).items()}
+TODAY_TAG = '<span class="badge today-tag" title="今天（北京时间）新增或发布">今天</span>'
+
+
+def bj_dt(ts):
+    """把帖子时间转成北京时间 datetime；只有日期或无法解析时返回 None。"""
+    s_ = str(ts or "").strip()
+    if len(s_) <= 10:
+        return None
+    try:
+        d = _dt.fromisoformat(s_.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=_tz.utc)
+    return d.astimezone(BJ_TZ)
+
+
+def bj_day(ts) -> str:
+    d = bj_dt(ts)
+    return d.date().isoformat() if d else str(ts or "")[:10]
+
+
+def today_tag(is_today: bool) -> str:
+    return TODAY_TAG if is_today else ""
+
+
+def repo_added_day(r: dict) -> str:
+    return str(r.get("added_bj") or REPO_ADDED.get(str(r.get("id") or r.get("name") or "").lower()) or "")
+
+
+def inspire_is_today(item: dict) -> bool:
+    """启发条目：北京时间当天发布（created_bj）或当天收录（data/added_dates.json）即算今天。没有日期的不标。"""
+    created = str(item.get("created_bj") or "")[:10]
+    keys = [str(item.get("id") or "").lower()]
+    if item.get("post_id"):
+        keys.append(("insp-" + str(item["post_id"])).lower())
+    added = next((INSPIRE_ADDED[k] for k in keys if k and k in INSPIRE_ADDED), "")
+    return bool(created and created == TODAY_BJ) or bool(added and added == TODAY_BJ)
+
 GISTS = {}
 LOCAL_FULL = {}
 LOCAL_META = {}
@@ -746,7 +792,7 @@ def build_home() -> str:
             f'<article class="feed-row" data-ord="{ord_seq}" data-ts="{esc(SITE_DATE)}" data-bm="{bms}" data-bmr="{bmr}" '
             f'data-dom="{" ".join(doms)}" data-person="{esc(u)}" data-core="1" data-co="{"1" if is_co else "0"}" data-q="{esc(q_blob)}">'
             f'<div class="card-head">{avatar_html(u, acc.get("name", u), "")}'
-            f'<div class="who"><a class="who-name" href="p/{esc(u)}.html">{esc(acc.get("name", u))} <span class="badge pick">今日必看</span>{bm_badge}</a>'
+            f'<div class="who"><a class="who-name" href="p/{esc(u)}.html">{esc(acc.get("name", u))} <span class="badge pick">今日必看</span>{today_tag(SITE_DATE == TODAY_BJ)}{bm_badge}</a>'
             f'<span class="who-sub">@{esc(acc.get("handle", u))} · {esc(SITE_DATE)}</span></div>'
             f'<div class="card-meta">{dom_badges(doms, is_co)}</div></div>'
             f'<p class="card-takeaway">{esc(h.get("text_zh", ""))}</p>'
@@ -804,7 +850,8 @@ def build_home() -> str:
         doms = acc.get("domains") or ["ai"]
         url = f"https://x.com/{acc.get('handle', u)}/status/{p['id']}"
         headline = p["gist"] if p["gist"] else ""
-        date_short = p["ts"][5:10]
+        date_short = bj_day(p["ts"])[5:10]
+        is_today = bj_day(p["ts"]) == TODAY_BJ
         bm_badge = '<span class="badge bm">高收藏率</span>' if (p["bm"] >= 100 and p["bmr"] >= 0.8) else ""
         copy_txt = f"{acc.get('name', u)} (@{acc.get('handle', u)}): {headline or p['excerpt']}\n{url}"
         q_blob = f"{acc.get('name','')} {acc.get('handle','')} {headline} {p['excerpt']}".lower()
@@ -815,7 +862,7 @@ def build_home() -> str:
             f'<article class="feed-row" data-ord="{ord_seq}" data-ts="{esc(p["ts"])}" data-bm="{p["bm"]}" data-bmr="{p["bmr"]}" '
             f'data-dom="{" ".join(doms)}" data-person="{esc(u)}" data-core="{"1" if is_core else "0"}" data-co="{"1" if is_co else "0"}" data-q="{esc(q_blob)}">'
             f'<div class="card-head">{avatar_html(u, acc.get("name", u), "")}'
-            f'<div class="who"><a class="who-name" href="p/{esc(u)}.html">{esc(acc.get("name", u))}{bm_badge}</a>'
+            f'<div class="who"><a class="who-name" href="p/{esc(u)}.html">{esc(acc.get("name", u))}{today_tag(is_today)}{bm_badge}</a>'
             f'<span class="who-sub">@{esc(acc.get("handle", u))} · {esc(date_short)}</span></div>'
             f'<div class="card-meta">{dom_badges(doms, is_co)}</div></div>'
             + (f'<p class="card-takeaway">{esc(headline)}</p>' if headline else "")
@@ -844,7 +891,10 @@ def build_home() -> str:
     people_strip = f'<div class="people-strip" id="peopleStrip" aria-label="按人物或公司快筛">{"".join(pchips)}</div>'
 
     repos = ENT.get("repos", [])
-    top_repos = sorted(repos, key=lambda r: (1 if r.get("has_anatomy") else 0), reverse=True)[:6]
+    _by_prev = sorted(repos, key=lambda r: (1 if r.get("has_anatomy") else 0), reverse=True)
+    _today_repos = [r for r in reversed(repos) if repo_added_day(r) == TODAY_BJ]
+    _today_ids = {id(r) for r in _today_repos}
+    top_repos = (_today_repos + [r for r in _by_prev if id(r) not in _today_ids])[:6]
     oss_items = []
     for r in top_repos:
         name = r.get("name", "")
@@ -852,7 +902,7 @@ def build_home() -> str:
         ana_link = f'<a class="btn accent sm" href="{esc(r["anatomy_url"].lstrip("/"))}">源码剖析</a>' if (r.get("has_anatomy") and r.get("anatomy_url")) else ""
         oss_items.append(
             f'<div class="rail-row">'
-            f'<div class="rail-title"><span>{esc(name.split("/")[-1])}</span>'
+            f'<div class="rail-title"><span>{esc(name.split("/")[-1])}{today_tag(repo_added_day(r) == TODAY_BJ)}</span>'
             f'<span class="lr-owner">{esc(name.split("/")[0])}</span></div>'
             f'<p class="rail-desc">{esc(r.get("diff_one_liner", ""))}</p>'
             f'<div class="rail-act">{ana_link}'
@@ -941,7 +991,7 @@ def _insp_variants(variants: list, label: str = "同类变体") -> str:
         who = f'{_eh(v.get("author_name") or v.get("handle"))} @{_eh(v.get("handle"))}'
         lis.append(
             f'<li class="insp-var" data-item data-tab="inspire" data-q="{_eh((str(v.get("author_name","")) + " " + str(v.get("handle","")) + " " + str(v.get("changed","")) + " " + str(v.get("text",""))).lower())}">'
-            f'<div class="insp-var-top"><b>{who}</b><span class="insp-date">{_eh(v.get("created_bj",""))}</span></div>'
+            f'<div class="insp-var-top"><b>{who}</b>{today_tag(inspire_is_today(v))}<span class="insp-date">{_eh(v.get("created_bj",""))}</span></div>'
             f'<p class="insp-changed">{_eh(v.get("changed",""))}</p>'
             f'<details class="insp-full"><summary>看该作者原帖全文</summary>'
             f'<pre class="excerpt insp-text">{_eh(v.get("text",""))}</pre>'
@@ -973,7 +1023,7 @@ def _insp_collection(group: str) -> str:
             )
             rows.append(
                 f'<div class="list-row insp-method insp-extra" id="{_eh(it.get("id",""))}" data-item data-tab="inspire" data-q="{_eh(q.lower())}">'
-                f'<div class="lr-main"><div class="lr-top"><span class="lr-title">{_eh(it.get("title",""))}</span><span class="badge">{_eh(it.get("type",""))}</span></div>'
+                f'<div class="lr-main"><div class="lr-top"><span class="lr-title">{_eh(it.get("title",""))}</span>{today_tag(inspire_is_today(it))}<span class="badge">{_eh(it.get("type",""))}</span></div>'
                 f'<p class="lr-desc">{_eh(it.get("insight",""))}</p>'
                 f'<p class="lr-sub insp-src">来源：{_eh(it.get("author_name",""))} @{_eh(it.get("handle",""))} · {_eh(it.get("created_bj",""))} 北京时间 · '
                 f'<a href="{safe_url(it.get("url"))}" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>'
@@ -1014,7 +1064,7 @@ def build_inspire_pane() -> str:
             )
             lis.append(
                 f'<li class="insp-var" data-item data-tab="inspire" data-q="{_eh((str(v.get("author_name","")) + " " + str(v.get("handle","")) + " " + str(v.get("changed","")) + " " + str(v.get("text",""))).lower())}">'
-                f'<div class="insp-var-top"><b>{who}</b><span class="insp-date">{_eh(v.get("created_bj",""))}</span></div>'
+                f'<div class="insp-var-top"><b>{who}</b>{today_tag(inspire_is_today(v))}<span class="insp-date">{_eh(v.get("created_bj",""))}</span></div>'
                 f'<p class="insp-changed">{_eh(v.get("changed",""))}</p>'
                 f'<details class="insp-full"><summary>看该作者原帖全文</summary>'
                 f'<pre class="excerpt insp-text">{_eh(v.get("text",""))}</pre>'
@@ -1030,7 +1080,7 @@ def build_inspire_pane() -> str:
     pin_q = " ".join([str(pin.get("title","")), prompt, str(src.get("handle","")), str(art.get("title",""))]).lower()
     pinned_html = (
         f'<article class="insp-card insp-pinned" data-item data-tab="inspire" data-q="{_eh(pin_q)}">'
-        f'<div class="lr-top"><span class="badge insp-pin">置顶</span><span class="lr-title">{_eh(pin.get("title",""))}</span>'
+        f'<div class="lr-top"><span class="badge insp-pin">置顶</span><span class="lr-title">{_eh(pin.get("title",""))}</span>{today_tag(inspire_is_today(pin) or inspire_is_today(src))}'
         f'<span class="badge">{_eh(pin.get("kind","提示词"))}</span></div>'
         f'<pre class="excerpt code insp-prompt">{_eh(prompt)}</pre>'
         f'<div class="insp-meta">'
@@ -1074,7 +1124,7 @@ def build_inspire_pane() -> str:
         date = f' · {_eh(m["created_bj"])}' if m.get("created_bj") else ""
         m_rows.append(
             f'<div class="list-row insp-method" data-item data-tab="inspire" data-q="{_eh((str(m.get("title","")) + " " + str(m.get("insight","")) + " " + str(m.get("source_label",""))).lower())}">'
-            f'<div class="lr-main"><div class="lr-top"><span class="lr-title">{_eh(m.get("title",""))}</span><span class="badge">{_eh(m.get("type",""))}</span></div>'
+            f'<div class="lr-main"><div class="lr-top"><span class="lr-title">{_eh(m.get("title",""))}</span>{today_tag(inspire_is_today(m))}<span class="badge">{_eh(m.get("type",""))}</span></div>'
             f'<p class="lr-desc">{_eh(m.get("insight",""))}</p>'
             f'<p class="lr-sub insp-src">来源：{_eh(m.get("source_label",""))}{date} · <a href="{safe_url(m.get("url"))}" target="_blank" rel="noopener noreferrer">原文 ↗</a>{rel_html}{skill_html}</p>'
             + (f'<details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">{_eh(text)}</pre></details>' if text else "")
@@ -1202,11 +1252,15 @@ def build_weapons() -> str:
 
 def build_radar() -> str:
     repos = ENT.get("repos", [])
-    repos_sorted = sorted(
+    _prev_order = sorted(
         repos,
         key=lambda r: (1 if r.get("has_anatomy") else 0, 1 if (r.get("prompt_ids") or []) else 0),
         reverse=True,
     )
+    # 当天（北京时间）新增的项目排在最前面，最近加入的在前；其余保持原顺序
+    _today_first = [r for r in reversed(repos) if repo_added_day(r) == TODAY_BJ]
+    _today_ids = {id(r) for r in _today_first}
+    repos_sorted = _today_first + [r for r in _prev_order if id(r) not in _today_ids]
     tag_counts = {}
     ana_cnt = 0
     rows = []
@@ -1245,7 +1299,7 @@ def build_radar() -> str:
         rows.append(
             f'<div class="list-row" data-item data-tab="all" data-tags="{" ".join(tags)}" data-q="{esc(q)}">'
             f'<div class="lr-main"><div class="lr-top">'
-            f'<span class="lr-title">{esc(repo_name or name)}</span>'
+            f'<span class="lr-title">{esc(repo_name or name)}</span>{today_tag(repo_added_day(r) == TODAY_BJ)}'
             f'<span class="lr-owner">{esc(owner)}</span>{tbadges}</div>'
             f'<p class="lr-desc">{esc(r.get("diff_one_liner") or "暂无一句话摘要")}</p></div>'
             f'<div class="lr-act">{ana_btn}{spec_btn}'
@@ -1440,7 +1494,7 @@ def build_person_page(u: str) -> str:
         bm_badge = '<span class="badge bm">高收藏率</span>' if (p["bm"] >= 100 and p["bmr"] >= 0.8) else ""
         p_rows.append(
             f'<article class="feed-row">'
-            f'<div class="card-head"><div class="who"><span class="who-sub">{esc(p["ts"][:10])} · {esc(p["ts"][11:16])} UTC</span></div>'
+            f'<div class="card-head"><div class="who"><span class="who-sub">{(lambda d: f"{d:%Y-%m-%d} · {d:%H:%M} 北京时间" if d else esc(p["ts"][:10]))(bj_dt(p["ts"])) }</span></div>'
             f'<div class="card-meta">{bm_badge}</div></div>'
             + (f'<p class="card-takeaway">{esc(headline)}</p>' if headline else "")
             + orig_block

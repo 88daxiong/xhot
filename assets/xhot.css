@@ -241,6 +241,8 @@ img{display:block;max-width:100%}
 .badge.co{color:var(--tag-co);background:color-mix(in srgb,var(--tag-co) 12%,transparent)}
 .badge.pick{color:var(--accent-ink);background:var(--accent-soft)}
 .badge.bm{color:var(--tag-money);background:color-mix(in srgb,var(--tag-money) 10%,transparent)}
+.badge.today-tag{padding:0 5px;margin-left:4px;font-size:10px;line-height:1.5;font-weight:700;border-radius:3px;color:#fff;background:var(--accent,#d9480f);vertical-align:middle}
+.rail-title .today-tag{margin-left:5px}
 
 /* Unified Feed Stream inside .sheet (Zero box-in-box!) */
 .feed-row{

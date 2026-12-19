@@ -21,6 +21,9 @@ import json
 import re
 import sys
 from pathlib import Path
+from datetime import datetime, timezone, timedelta
+
+BJ = timezone(timedelta(hours=8))
 
 ROOT = Path(__file__).resolve().parents[1]
 ENT_PATH = ROOT / "assets" / "entities.json"
@@ -182,6 +185,19 @@ def apply_topics_patch(ent: dict, patch_path: Path, force_text: bool) -> int:
 
 
 
+def _record_added(rid: str, day: str) -> None:
+    """把新加入开源雷达的仓库收录日期（北京时间）记到 data/added_dates.json，供「今天」标记使用。只新增，不改已有记录。"""
+    path = ROOT / "data" / "added_dates.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    except Exception:
+        data = {}
+    repos = data.setdefault("repos", {})
+    if str(rid).lower() not in {k.lower() for k in repos}:
+        repos[str(rid)] = day
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def merge_repos(ent: dict, repos_path: Path, force_text: bool) -> tuple[int, int]:
     """开源雷达：按 id（owner/repo，忽略大小写）合并。只新增或补字段，绝不删除已有 repos。
     已有的 diff_one_liner / tags / anatomy_url 默认保留；解剖链接只在 anatomy/<stem>.html 真实存在时才写入。"""
@@ -221,9 +237,11 @@ def merge_repos(ent: dict, repos_path: Path, force_text: bool) -> tuple[int, int
             if not new["diff_one_liner"]:
                 print("skip new repo without diff_one_liner:", rid)
                 continue
+            new["added_bj"] = str(item.get("added_bj") or datetime.now(BJ).date().isoformat())
             repos.append(new)
             by_id[key] = new
             added += 1
+            _record_added(rid, new["added_bj"])
             continue
         changed = False
         for k in ("diff_one_liner", "tags", "prompt_ids"):

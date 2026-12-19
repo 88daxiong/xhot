@@ -63,6 +63,31 @@ NOISE_RX = re.compile(r"changelog|system prompt updates|破甲|jailbreak", re.I)
 GROUP_LABEL = {"self": "自我审视", "frames": "思考框架", "methods": "长文与方法"}
 
 
+
+_NEW_INSPIRE_IDS: list[str] = []
+
+
+def _record_inspire_added(ids: list[str]) -> None:
+    """把本次新收录的启发条目收录日期（北京时间）记到 data/added_dates.json，供「今天」标记使用。只新增，不改已有记录。"""
+    if not ids:
+        return
+    path = ROOT / "data" / "added_dates.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    except Exception:
+        return
+    insp = data.setdefault("inspire", {})
+    have = {k.lower() for k in insp}
+    day = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date().isoformat()
+    changed = False
+    for k in ids:
+        if k.lower() not in have:
+            insp[k] = day
+            have.add(k.lower())
+            changed = True
+    if changed:
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
 def classify(t: str) -> str | None:
     """返回 family / article_play / retell / inspire / None。"""
     if FAMILY_RX.search(t) and QUOTE_RX.search(t):
@@ -248,6 +273,7 @@ def main() -> None:
                 "post_id": pid, "author_name": h, "handle": h, "url": link,
                 "created_bj": bj(ca), "changed": angle(t), "text": t, "post_kind": "original", "origin": "auto",
             })
+            _NEW_INSPIRE_IDS.append("insp-" + str(pid))
             added_var += 1
             continue
         if kind in ("article_play", "inspire"):
@@ -259,6 +285,7 @@ def main() -> None:
                     "post_id": pid, "author_name": h, "handle": h, "url": link, "created_bj": bj(ca),
                     "changed": "同一玩法的改写（定时收录）", "text": t, "post_kind": "original", "origin": "auto",
                 })
+                _NEW_INSPIRE_IDS.append("insp-" + str(pid))
                 added_var += 1
                 continue
         if kind in ("retell", "weak"):
@@ -278,6 +305,7 @@ def main() -> None:
             "author_name": h, "handle": h, "post_id": pid, "url": link, "created_bj": bj(ca),
             "post_kind": "original", "text": t, "origin": "auto",
         })
+        _NEW_INSPIRE_IDS.append("insp-" + str(pid))
         added_auto += 1
     d["auto_checked"] = checked
 
@@ -287,6 +315,7 @@ def main() -> None:
     print(f"inspire: 新增同类变体 {added_var}，定时新收录 {added_auto}，待人工判断候选 {added_cand}，排除 {excluded}，同类变体共 {len(d.get('variants', []))}")
     if (added_var or added_auto or added_cand or excluded or checked) and not a.dry_run:
         DATA.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        _record_inspire_added(_NEW_INSPIRE_IDS)
 
 
 if __name__ == "__main__":
