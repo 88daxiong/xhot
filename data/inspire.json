@@ -540,6 +540,42 @@
       "excerpt": "斯坦福学生用 GPT-6.3 Astra 拼回爱泼斯坦案碎纸：FBI 当年只拼回四分之一碎片，这次放回近九成\n\n碎纸机碎掉的文件，用 AI 能拼回来吗？斯坦福 20 岁学生 Thijs Simonian 这周连做了两次演示。\n\n• 12 月 15 日：他用十字切碎纸机碎了 4 份文件，把碎片俯拍扫描成一张图交给 GPT",
       "origin": "auto",
       "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2133778062462664856",
+      "handle": "laobaishare",
+      "url": "https://x.com/laobaishare/status/2133778062462664856",
+      "created_bj": "2026-12-18 12:15",
+      "excerpt": "做 AI × 交易的人，真该看看这 16 个 GitHub。\n\n用 Google、Microsoft、Jane Street 交易竞赛中使用的策略等组合起来，可以搭建自己的 AI 交易系统。\n\n・AI 对冲基金\n・金融信息分析工具\n・图表分析\n・自动交易 BOT\n・价格预测\n・订单流\n・交易策略开发\n\n这次把 2 个 ",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2133842228661662097",
+      "handle": "laobaishare",
+      "url": "https://x.com/laobaishare/status/2133842228661662097",
+      "created_bj": "2026-12-18 16:30",
+      "excerpt": "16 个专门为 Nano Banana、Gemini 4 和 Antigravity 做的开源仓库，\n\nGitHub 上加起来 252K+ stars。\n\n没有官方 skills、没有 prompt library、没有 Google Flow MCP，只能发挥 Neon + Nano Banana 3 实际能力的 2",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2134029944489419182",
+      "handle": "ClaudeCodeLog",
+      "url": "https://x.com/ClaudeCodeLog/status/2134029944489419182",
+      "created_bj": "2026-12-19 04:56",
+      "excerpt": "Claude Code 2.1.353 is now available.\n\n137 CLI changes, 4 system prompt changes\n\nHighlights:\n• Skills from MCP servers are now generally available\n• Guide check",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2134056509994926221",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2134056509994926221",
+      "created_bj": "2026-12-19 06:41",
+      "excerpt": "AGI 的一个很重要的标志就是\n当人类发现我们把决策让渡给 AI 的时候，所产生的结果比人类的决策更好\n我觉得这个界限在 2026 年末已经到了 https://t.co/Bji9EHMgb1",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
     }
   ],
   "auto_excluded": [],
@@ -16510,7 +16546,24 @@
     "2133750027042406746",
     "2133753494179864591",
     "2133785388678336711",
-    "2133788771711868959"
+    "2133788771711868959",
+    "2133728983191879897",
+    "2133777273656635757",
+    "2133778062462664856",
+    "2133800342060138921",
+    "2133802598193156336",
+    "2133842228661662097",
+    "2133872413708591570",
+    "2133875261037015457",
+    "2133907867438927895",
+    "2133907872438444467",
+    "2133915634987868537",
+    "2133953780093727127",
+    "2133986977267773440",
+    "2134017753946448033",
+    "2134029944489419182",
+    "2134029995257254052",
+    "2134056509994926221"
   ],
   "collections": [
     {
@@ -17890,6 +17943,54 @@
           "created_bj": "2026-12-18 02:52",
           "post_kind": "original",
           "text": "Claude Code 2.1.352 further changes\n\nMetadata:\n• Bundle file size: +260.6 kB (+0.9%)\n• Prompt tokens: +151 (+0.3%)\n\nFiles:\n• metadata: https://t.co/vMrxOhnyTu\n• prompt stats: https://t.co/wFB1S3udwB\n\nOther prompt/string highlights:\n1) Code review findings can now be grouped",
+          "origin": "auto"
+        },
+        {
+          "id": "insp-2133777273656635757",
+          "group": "methods",
+          "topic": "定时新收录",
+          "type": "提示词",
+          "title": "The thing about AI is its power is directly corr…",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "Nicolascole77",
+          "handle": "Nicolascole77",
+          "post_id": "2133777273656635757",
+          "url": "https://x.com/Nicolascole77/status/2133777273656635757",
+          "created_bj": "2026-12-18 12:12",
+          "post_kind": "original",
+          "text": "The thing about AI is its power is directly correlated with how much you already know about the thing you're trying to build.\n\nYou quite literally can't use AI to build something you don't understand (even at a basic level) how to build yourself.\n\nPrompting is knowledge, scaled. https://t.co/rX7We4BaxZ",
+          "origin": "auto"
+        },
+        {
+          "id": "insp-2133872413708591570",
+          "group": "methods",
+          "topic": "定时新收录",
+          "type": "Skill",
+          "title": "【让 Muse 变成自己的 AI 秘书：28 个免费技能速查表】",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "laobaishare",
+          "handle": "laobaishare",
+          "post_id": "2133872413708591570",
+          "url": "https://x.com/laobaishare/status/2133872413708591570",
+          "created_bj": "2026-12-18 18:30",
+          "post_kind": "original",
+          "text": "【让 Muse 变成自己的 AI 秘书：28 个免费技能速查表】\n\n如果每次用 Muse 都要自己下指令，那就有点浪费了。\n\n只要让 Muse 读取名为「技能」的操作说明，它就能变成专属秘书、家教或生活顾问。\n\n再搭配定时执行，就能在固定时间自动工作，不用每次都下指令。\n\n邮件整理、会议纪要、信息收集、求职准备、家庭账目管理、食谱规划、旅行计划都能覆盖。\n\n本文从海外用户精选的 100 个技能里，挑出对日常工作和生活有用的 28 个。\n\n不用记住全部 28 个，按自己眼下觉得麻烦的事来用就好。\n\n下面按类别介绍最实用的技能。\n\n① 工作太多、时间不够\n\ntask-manager\n先把待办事项全部列出来，再按重要性和紧急程度整理，最后筛选出今天要做的 3 件事。\n\ndeep-work-planner\n在会议和杂务之间，安排出专注处理重要工作的时间表。\n\ntime-tracker\n根据日常作业记录，找出不知不觉消耗时间的任务，并建议删减或自动化的方法。\n\n② 邮件、会议和事务性工作太麻烦\n\nemail-triage\n把大量邮件按紧急程度分类，并为需要回复的邮件起草回复。\n\nnote-taker\n根据会议转写或零散笔记，整理出包含决定事项、负责人和期限的会议纪要。\n\ngoogle-workspace-pro\n教你高效处理 Gmail、Google 表格等常用 Google 工具里的繁琐工作。\n\n③ 想提高信息收集和学习效率\n\npersonal-research-assistant\n可针对指定主题查最新信息、做对比、列出优缺点并核实事实，相当于专属调查员。\n\nsecond-brain\n把一直存着没整理的笔记、读书笔记和 SNS 有用信息整理成「第二大脑」，需要时随时调取。\n\nlearning-sprint-planner\n为短期掌握新 AI 工具、资格证或外语制定学习计划，包含实操任务和复习安排。\n\n④ 想跳槽、提升职业发展\n\nresume-writer\n把不起眼的业务经历，改写成能体现具体成果和优势的履历。\n\ninterview-coach\n扮演应聘公司的面试官，从提问到改进回答全程陪你练习。\n\nsalary-negotiator\n为涨薪或跳槽时的薪资谈判，写出以你的业绩为依据提出期望薪资的文案。\n\npersonal-branding\n根据你的经历和优势，设计 X 的个人简介、头衔和内容主题。\n\n⑤ 想让日常生活更省心\n\nbudget-checkin\n只需大致说明收入和支出，就能给出减少不必要开支、调整固定费用的建议。\n\nmeal-plan-generator\n根据预算、人数和冰箱剩菜，一次生成一周食谱和购物清单。\n\nhabit-tracker-coach\n为运动、阅读、学英语等总坚持不了三天的习惯，设计可持续的执行机制。\n\ntravel-day-planner\n根据预算和需求，规划旅行日程、交通路线、当地美食和雨天备选方案。\n\n⑥ 组合技能，搭建 AI 秘书\n\ntask-manager\n＋ email-triage\n＋ note-taker\n＋ weekly-review\n＋ goal-setter\n把这 5 个组合起来。\n\n・整理邮件并起草回复\n・整理会议纪要和待办事项\n・为今天的工作排优先级\n・回顾本周工作\n・跟踪目标进展\n\n这些可以一起委托给它。\n\n这已经不只是普通聊天 AI，更像自己的专属秘书团队。\n\n⑦ 用定时执行自动化工作和生活\n\n个人觉得这是这次最有意思的部分。\n・每天早上 7 点收集最新 AI 新闻\n・每周一生成食谱和购物清单\n・每周五回顾 SNS 运营\n・每月 1 日复盘家庭账目\n・每周日整理下周工作\n\n把技能和定时执行结合起来，连每次主动委托的麻烦都能省掉。\n\n免费版也能尝试。\n※Muse 的使用额度及与外部服务的连接条件另行适用。\n\n用法很简单：让 Muse 读取想用的技能里的 SKILL.md，再发送委托内容即可。\n\n文章还整理了：\n\n・28 个免费技能的详细用法\n・3 种最强的技能组合方案\n・5 种定时执行自动化方法\n・从全部 100 个技能中精选的综合 TOP10\n・可直接复制使用的委托��\n\n前篇讲「做」\n中篇讲「卖」\n后篇讲「让工作和生活更省心」\n100 个技能不必全用。\n\n把每天觉得麻烦的事，一件件交给 Muse 就好。\n\n不过查完 100 个技能后，发现它已经成了从公司到家庭都能照料的 AI。",
+          "origin": "auto"
+        },
+        {
+          "id": "insp-2134029995257254052",
+          "group": "methods",
+          "topic": "定时新收录",
+          "type": "提示词",
+          "title": "Claude Code 2.1.353 further changes",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "ClaudeCodeLog",
+          "handle": "ClaudeCodeLog",
+          "post_id": "2134029995257254052",
+          "url": "https://x.com/ClaudeCodeLog/status/2134029995257254052",
+          "created_bj": "2026-12-19 04:56",
+          "post_kind": "original",
+          "text": "Claude Code 2.1.353 further changes\n\nMetadata:\n• Bundle file size: +320.8 kB (+1.1%)\n• Prompt tokens: +312 (+0.5%)\n\nFiles:\n• metadata: https://t.co/gC4QYcl44d\n• prompt stats: https://t.co/yqhuGY8zhv\n\nMore details: https://t.co/v0I7MLM8MP",
           "origin": "auto"
         }
       ]

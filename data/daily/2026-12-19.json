@@ -1,0 +1,95 @@
+{
+  "changelog": [],
+  "date": "2026-12-19",
+  "followers_zh": "涨粉：Anthropic +8087、OpenAI +6939、Tibo +6286、Claude +5852、ChatGPT +5705、Dario Amodei +5702；跌粉：Dr Jordan B Peterson -220、Ryan Holiday -43、George Mack -21、Jack Butcher -19、和菜头 -12、howie.serious -11。",
+  "gists": {
+    "2133718568600498511": "Google 的年度搜索回顾：BTS 成为 2026 年热度最高的回归之一。",
+    "2133727648056840367": "CZ：不要被各种叙事迷惑，他们想要的是你的加密货币。",
+    "2133735828254077216": "Tibo：token 这么多，时间却这么少。",
+    "2133743338071212488": "马斯克：Grok 1.7T 正在做强化学习，下周以 Grok 4.8 发布，比 Grok 4.7 有重大提升但还不是领先模型；Grok 1.8T 下周完成训练，约 3 到 4 周后以 Grok 4.9 发布。",
+    "2133743419722019090": "swyx：thinky 是目前最令人兴奋的美国新兴实验室，是继 Gemini Live Duplex 和 OpenAI Skydive 之后推出交互模型 API 的新兴实验室，Mira Murati 和 Soumith Chintala 正与规模和资金大 100 倍的实验室竞争。",
+    "2133749787044540649": "马斯克：随着更多父母为孩子开通账户，SpaceX 和他每月会捐出相应增加的股份。",
+    "2133750211990425714": "ChatGPT：dots 开始在 Apple Watch 上推出；可协助使用提醒事项、闹钟等日常 iPhone 应用；在 Mac 上可更方便地随时访问你的 dot。",
+    "2133872401406628086": "Mistral 预告主权 AI 峰会（Sovereign AI Summit）：4 月 13 日在巴黎卢浮宫卡鲁塞尔厅举行，评论区抽奖送门票，1 月 4 日开奖。",
+    "2133939191776186651": "Alex Hormozi：不知道送创业者什么圣诞礼物？按原价买他们的产品，并留下一条评价。",
+    "2133942286216024200": "NVIDIA 发布节日祝福。",
+    "2133952327723708743": "Sam Parr 介绍他向往拥有的生意：圣路易斯的家族制造企业 The Gund Co.，1950 年代创立，为电网制造零部件（客户包括通用电气），年收入约 4 亿美元。",
+    "2133959884995498338": "Dan Koe：你分心，是因为没有重要到让你不得不专注的责任、优先级或目标；你害怕承诺，于是淹没在各种选项里。",
+    "2133960979360985268": "OpenAI 发布 GPT-Live-1.2：能同时听、说、看的语音模型，支持实时视频、屏幕共享，ChatGPT 新增 15 种语音。",
+    "2133961310098583746": "OpenAI 开发者账号：GPT-Live-1.2 支持实时视频输入，可用 API 构建能同时看、听、说的语音智能体，并已为 ChatGPT 和 Codex 的语音功能提供支持。",
+    "2133963942745776573": "Sundar Pichai：Gemini Helium 兼具同类最佳智能与速度、效率，在更新后的 Artificial Analysis 智能指数（v5.1）xhigh 下得分 55，同类领先。",
+    "2133963958016999919": "Google DeepMind 发布 Gemini Helium：为速度和效率而设计，在编码、推理和复杂工作流上提供同类最佳的智能。",
+    "2133964274292982215": "Logan Kilpatrick 介绍 Gemini Helium：面向日常任务的新模型，价格与 Gemini Hydrogen 相同（输入 1.5、输出 7 美元），但更智能、实际使用更便宜，已在 API、AI Studio、Antigravity、Gemini 应用等上线。",
+    "2133964488571547738": "Gemini 应用：Gemini Helium 今天面向全球用户推出，回复更快、更有依据，多步骤任务处理更可靠，推理更强。",
+    "2133964671229026316": "Google AI 介绍 Gemini Helium：面向高并发负载、并行子智能体和复杂日常任务，基于 Gemini Hydrogen 以更低延迟和成本实现更强性能，在 Artificial Analysis 智能指数同类中领先。",
+    "2133965782585377042": "Google 发布 Gemini Helium 并面向全球推出：默认设置下用少 40% 以上的输出 token 达到 Gemini Hydrogen 的最高智能得分，xhigh 下编码轮次最高快 2 倍。",
+    "2133966950648643796": "Demis Hassabis 介绍 Gemini Helium：同类最佳智能、速度极快且节省 token，适合高并发负载、并行子智能体、编码和日常任务，今天起在 Gemini 应用、Antigravity 等推出。",
+    "2133971812295774491": "Paul Graham：在资本主义之前人们就需要劳动来获取食物，这是事物的自然状态，动物也要劳动才能获取食物。",
+    "2133985631860846733": "Anthropic 更新可证明推理原型 FlashProve，效率最高提升 30 倍，可证明安全防护已被应用，并能保护模型架构不被公开。",
+    "2133990381687918854": "Grok Build 获得 Mac 支持：云端智能体现在可跨所有操作系统并行运行，能在 Xcode 中构建 iOS 应用、在模拟器中测试，并为 PR 录制演示。",
+    "2134029835479499198": "ChatGPT 桌面应用推出 Windows 版 Skydive；节日福利：Plus 和 Business Standard 用户在 Windows 和 Mac 上每周可免费使用 Skydive 最多一小时，持续到 1 月 2 日。",
+    "2134035004175028414": "Meta 发布 30B 开放权重模型 Muse Glimmer 1.5，智能体和编码能力同类最佳，单张消费级 GPU 即可本地运行，以 Apache 2.0 开源并附带 muse-inference 推理包。",
+    "2134039628982423836": "OpenAI 开发者账号：Skydive（电脑操作功能）现已支持 Windows，内容由 GPT-6.3 Astra 讲述。"
+  },
+  "hide": [
+    "2133718568600498511",
+    "2133727648056840367",
+    "2133942286216024200",
+    "2133735828254077216"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Meet Gemini Helium, rolling out to everyone globally today 🎈\n\nIt's fast, focused, and ready for everyday work or heavier tasks. At its default setting, it matches Gemini Hydrogen's top intelligence score using over 40% fewer output tokens, and it completes coding turns up to 2x faster at xhigh.",
+      "excerpt_zh": "认识一下 Gemini Helium，今天起面向全球所有人推出 🎈\n\n它快速、专注，既能胜任日常工作，也能处理更重的任务。在默认设置下，它用少 40% 以上的输出 token 达到 Gemini Hydrogen 的最高智能得分；在 xhigh 下，它完成编码轮次的速度最高可达 2 倍。",
+      "handle": "Google",
+      "likes": 13694,
+      "name": "Google",
+      "post_id": "2133965782585377042",
+      "tags": [
+        "model",
+        "code"
+      ],
+      "text_zh": "模型：Google 发布 Gemini Helium，今天起面向全球所有人推出；默认设置下，它用少 40% 以上的输出 token 达到 Gemini Hydrogen 的最高智能得分，在 xhigh 下完成编码轮次的速度快至 2 倍。",
+      "url": "https://x.com/Google/status/2133965782585377042"
+    },
+    {
+      "excerpt": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:\n\n- Live video to talk about what you’re seeing\n\n- Better reasoning and instruction following\n\n- Screen sharing to show what’s happening on your phone\n\n- 15 new voices in ChatGPT and more",
+      "excerpt_zh": "一个能同时听、说、看的语音模型。GPT-Live-1.2 带来：\n\n- 实时视频，可以聊你正在看到的内容\n\n- 更好的推理和指令遵循\n\n- 屏幕共享，展示手机上正在发生的事情\n\n- ChatGPT 新增 15 种语音等",
+      "handle": "OpenAI",
+      "likes": 19226,
+      "name": "OpenAI",
+      "post_id": "2133960979360985268",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "模型/语音：OpenAI 发布 GPT-Live-1.2，一个能同时听、说、看的语音模型：支持实时视频，可边看边聊；推理和指令遵循更好；支持屏幕共享，展示手机上正在发生的内容；ChatGPT 新增 15 种语音等。",
+      "url": "https://x.com/OpenAI/status/2133960979360985268"
+    },
+    {
+      "excerpt": "Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run it locally on a supported Mac or PC with a single consumer GPU. …",
+      "excerpt_zh": "今天我们发布 Muse Glimmer 1.5，这是我们的 30B 开放权重模型，在智能体和编码方面提供同类最佳的性能。你可以在支持的 Mac 或 PC 上用单张消费级 GPU 本地运行它。\n\nMuse Glimmer 1.5 沿用 Muse Glimmer 1.0 的高效架构，并经过全面重新训练，达到以往只有数千亿参数模型才能实现的性能。……我们以 Apache 2.0 发布 Muse Glimmer 1.5，同时开源针对它优化的本地推理包 muse-inference。",
+      "handle": "AIatMeta",
+      "likes": 5495,
+      "name": "AI at Meta",
+      "post_id": "2134035004175028414",
+      "tags": [
+        "model",
+        "oss",
+        "agent"
+      ],
+      "text_zh": "模型/开源：Meta 发布 30B 开放权重模型 Muse Glimmer 1.5，称其智能体和编码能力同类最佳，可在支持的 Mac 或 PC 上用单张消费级 GPU 本地运行；以 Apache 2.0 发布，并同时开源本地推理包 muse-inference。",
+      "url": "https://x.com/AIatMeta/status/2134035004175028414"
+    }
+  ],
+  "pin": [
+    "2133965782585377042",
+    "2133960979360985268",
+    "2134035004175028414"
+  ],
+  "summary_zh": [
+    "Google 发布 Gemini Helium 并面向全球推出，默认设置下用少 40% 以上的输出 token 达到 Gemini Hydrogen 的最高智能得分，编码轮次最高快 2 倍。",
+    "OpenAI 发布能同时听、说、看的语音模型 GPT-Live-1.2；Meta 以 Apache 2.0 开源 30B 模型 Muse Glimmer 1.5；Grok Build 的云端智能体获得 Mac 支持，可构建和测试 iOS 应用。",
+    "话题热度：REA +45.4%，Opus 5.5 +20.7%，Kimi +19.8%；GLM 智谱 -33.2%，Qwen 千问 -29.7%，DeepSeek -24.7%。"
+  ],
+  "topics_zh": "话题：REA +45.4%，Opus 5.5 +20.7%，Kimi +19.8%，MCP +6.7%，vibe coding +6.4%；Dan Koe -46.1%，GLM 智谱 -33.2%，Qwen 千问 -29.7%，DeepSeek -24.7%，monk mode·dopamine detox -20.9%。"
+}

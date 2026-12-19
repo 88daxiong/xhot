@@ -2,6 +2,48 @@
   "handle": "rauchg",
   "tweets": [
     {
+      "created_at": "2026-12-18T23:10:18.000Z",
+      "id": "2134063735912460781",
+      "lang": "",
+      "metrics": {
+        "bookmark": 56,
+        "impression": 14914,
+        "like": 176,
+        "quote": 4,
+        "reply": 18,
+        "retweet": 10
+      },
+      "url": "https://x.com/rauchg/status/2134063735912460781"
+    },
+    {
+      "created_at": "2026-12-18T20:47:56.000Z",
+      "id": "2134027907999887617",
+      "lang": "",
+      "metrics": {
+        "bookmark": 17,
+        "impression": 8610,
+        "like": 89,
+        "quote": 2,
+        "reply": 35,
+        "retweet": 5
+      },
+      "url": "https://x.com/rauchg/status/2134027907999887617"
+    },
+    {
+      "created_at": "2026-12-18T16:40:27.000Z",
+      "id": "2133965628621160946",
+      "lang": "",
+      "metrics": {
+        "bookmark": 32,
+        "impression": 20381,
+        "like": 338,
+        "quote": 1,
+        "reply": 37,
+        "retweet": 11
+      },
+      "url": "https://x.com/rauchg/status/2133965628621160946"
+    },
+    {
       "created_at": "2026-12-17T23:55:29.000Z",
       "id": "2133712718234583402",
       "lang": "en",
@@ -2758,48 +2800,6 @@
         "retweet": 15
       },
       "url": "https://x.com/rauchg/status/2111315534755311931"
-    },
-    {
-      "created_at": "2026-10-17T04:28:50.000Z",
-      "id": "2111313462987231519",
-      "lang": "",
-      "metrics": {
-        "bookmark": 518,
-        "impression": 154888,
-        "like": 2402,
-        "quote": 37,
-        "reply": 244,
-        "retweet": 105
-      },
-      "url": "https://x.com/rauchg/status/2111313462987231519"
-    },
-    {
-      "created_at": "2026-10-17T01:53:39.000Z",
-      "id": "2111274408706965898",
-      "lang": "",
-      "metrics": {
-        "bookmark": 192,
-        "impression": 87574,
-        "like": 1123,
-        "quote": 7,
-        "reply": 90,
-        "retweet": 27
-      },
-      "url": "https://x.com/rauchg/status/2111274408706965898"
-    },
-    {
-      "created_at": "2026-10-16T22:00:47.000Z",
-      "id": "2111215808781394329",
-      "lang": "",
-      "metrics": {
-        "bookmark": 53,
-        "impression": 8702,
-        "like": 122,
-        "quote": 0,
-        "reply": 41,
-        "retweet": 7
-      },
-      "url": "https://x.com/rauchg/status/2111215808781394329"
     }
   ],
   "user_id": "15540222"

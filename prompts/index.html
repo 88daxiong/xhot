@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN" data-prefix="../"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="XHOT · 大佬观点、Agent Skills 与开源雷达"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E"><title>武器库 · Skills 与 Prompt · XHOT</title><script>(function(){var d=document.documentElement,t,f;try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(f==='lg')d.setAttribute('data-font','lg')})();</script><link rel="stylesheet" href="../assets/xhot.min.css?v=68473d95"><script src="../assets/xhot.js?v=e89d41a5" defer></script></head><body><header class="topbar"><div class="topbar-in"><a class="brand" href="../index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a><nav class="desk-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../prompts/index.html" aria-current="page">武器库</a><a href="../radar/index.html">开源雷达</a><a href="../deep/index.html">深解</a></nav><span class="spacer"></span><div class="top-actions"><button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd class="kbd">⌘K</kbd></button><button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button><button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg></button></div></div></header><main class="wrap"><div class="page-head"><div><h1 class="page-title">武器库</h1><p class="page-desc">14 个工程级 Skill 置顶；点「使用 / 阅读」可切换 Claude Code / Codex / Cursor 落盘路径并一键复制终端写入命令。</p></div><span class="meta-pill">19 Skills · 18 Verified · 58 候选</span></div><div data-filter-root data-default-tab="skills" data-cand-src="../assets/prompts_candidate_v3.json"><div class="toolbar"><div class="seg" data-tabs role="tablist"><button type="button" class="on" data-tab="skills">Skills <small>19</small></button><button type="button" data-tab="verified">主力 Verified <small>18</small></button><button type="button" data-tab="candidate">候选库 <small>58</small></button><button type="button" data-tab="inspire">启发 <small>93</small></button></div><input type="search" class="search-in" data-search placeholder="搜索 Skill、Prompt、仓库、机制…" autocomplete="off"></div><div class="chips" data-chips><button type="button" class="chip on" data-tag="all">全部环节</button><button type="button" class="chip" data-tag="需求澄清与规划" data-for-tab="skills">需求澄清与规划</button><button type="button" class="chip" data-tag="编码实现" data-for-tab="skills">编码实现</button><button type="button" class="chip" data-tag="代码审查与门禁" data-for-tab="skills">代码审查与门禁</button><button type="button" class="chip" data-tag="记忆与上下文" data-for-tab="skills">记忆与上下文</button><button type="button" class="chip" data-tag="coding_audit" data-for-tab="verified candidate">编码审计</button><button type="button" class="chip" data-tag="agent_system" data-for-tab="verified candidate">系统提示</button><button type="button" class="chip" data-tag="workflow_sop" data-for-tab="verified candidate">工作流 SOP</button><button type="button" class="chip" data-tag="thinking_frame" data-for-tab="verified candidate">思考框架</button><button type="button" class="chip" data-tag="info_distill" data-for-tab="verified candidate">信息提炼</button></div><div class="list-sheet"><div class="list-row" id="skill-anthropic-creator" data-item data-tab="skills" data-tags="workflow 编码实现" data-q="skill creator skill-anthropic-creator a skill for creating new skills and iteratively improving them. # skill creator
+<!doctype html><html lang="zh-CN" data-prefix="../"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="XHOT · 大佬观点、Agent Skills 与开源雷达"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E"><title>武器库 · Skills 与 Prompt · XHOT</title><script>(function(){var d=document.documentElement,t,f;try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(f==='lg')d.setAttribute('data-font','lg')})();</script><link rel="stylesheet" href="../assets/xhot.min.css?v=68473d95"><script src="../assets/xhot.js?v=e89d41a5" defer></script></head><body><header class="topbar"><div class="topbar-in"><a class="brand" href="../index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a><nav class="desk-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../prompts/index.html" aria-current="page">武器库</a><a href="../radar/index.html">开源雷达</a><a href="../deep/index.html">深解</a></nav><span class="spacer"></span><div class="top-actions"><button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd class="kbd">⌘K</kbd></button><button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button><button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg></button></div></div></header><main class="wrap"><div class="page-head"><div><h1 class="page-title">武器库</h1><p class="page-desc">14 个工程级 Skill 置顶；点「使用 / 阅读」可切换 Claude Code / Codex / Cursor 落盘路径并一键复制终端写入命令。</p></div><span class="meta-pill">19 Skills · 18 Verified · 58 候选</span></div><div data-filter-root data-default-tab="skills" data-cand-src="../assets/prompts_candidate_v3.json"><div class="toolbar"><div class="seg" data-tabs role="tablist"><button type="button" class="on" data-tab="skills">Skills <small>19</small></button><button type="button" data-tab="verified">主力 Verified <small>18</small></button><button type="button" data-tab="candidate">候选库 <small>58</small></button><button type="button" data-tab="inspire">启发 <small>96</small></button></div><input type="search" class="search-in" data-search placeholder="搜索 Skill、Prompt、仓库、机制…" autocomplete="off"></div><div class="chips" data-chips><button type="button" class="chip on" data-tag="all">全部环节</button><button type="button" class="chip" data-tag="需求澄清与规划" data-for-tab="skills">需求澄清与规划</button><button type="button" class="chip" data-tag="编码实现" data-for-tab="skills">编码实现</button><button type="button" class="chip" data-tag="代码审查与门禁" data-for-tab="skills">代码审查与门禁</button><button type="button" class="chip" data-tag="记忆与上下文" data-for-tab="skills">记忆与上下文</button><button type="button" class="chip" data-tag="coding_audit" data-for-tab="verified candidate">编码审计</button><button type="button" class="chip" data-tag="agent_system" data-for-tab="verified candidate">系统提示</button><button type="button" class="chip" data-tag="workflow_sop" data-for-tab="verified candidate">工作流 SOP</button><button type="button" class="chip" data-tag="thinking_frame" data-for-tab="verified candidate">思考框架</button><button type="button" class="chip" data-tag="info_distill" data-for-tab="verified candidate">信息提炼</button></div><div class="list-sheet"><div class="list-row" id="skill-anthropic-creator" data-item data-tab="skills" data-tags="workflow 编码实现" data-q="skill creator skill-anthropic-creator a skill for creating new skills and iteratively improving them. # skill creator
 
 a skill for creating new skills and iteratively improving them.
 
@@ -4009,7 +4009,7 @@ PDF 依赖装不上时，告诉用户卡在哪，先交 HTML 或 Markdown。
 
 别只顾着升级模型，也要定期给自己的 AI 做一次记忆体检
 
-真正强大的 AI，不仅要有足够强的推理能力，还要有一套清晰、准确、不会自相矛盾的知识体系</pre></details></div></div></div><details class="insp-more"><summary>扩充收录 <small>46 条</small><span class="insp-note">2026-09 至 12 月 · 按主题分组，点开再看</span></summary><details class="insp-topic"><summary>提示词合集 <small>8</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2129094873987092775" data-item data-tab="inspire" data-q="suu：claude 的 10 个深度用法 10 个可直接复制的提示词，覆盖信息核查、案例拆解、需求挖掘、工作流优化、模拟用户、个人复盘等用法。 suu suu766 提示词合集 花着 claude 的订阅费，却每天让它干一些免费 ai 就能搞定的活，真的太浪费了！！！
+真正强大的 AI，不仅要有足够强的推理能力，还要有一套清晰、准确、不会自相矛盾的知识体系</pre></details></div></div></div><details class="insp-more"><summary>扩充收录 <small>49 条</small><span class="insp-note">2026-09 至 12 月 · 按主题分组，点开再看</span></summary><details class="insp-topic"><summary>提示词合集 <small>8</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2129094873987092775" data-item data-tab="inspire" data-q="suu：claude 的 10 个深度用法 10 个可直接复制的提示词，覆盖信息核查、案例拆解、需求挖掘、工作流优化、模拟用户、个人复盘等用法。 suu suu766 提示词合集 花着 claude 的订阅费，却每天让它干一些免费 ai 就能搞定的活，真的太浪费了！！！
 
 这10个提示词，才是 claude 真正值得研究的玩法，有些甚至会颠覆你对 ai 的使用习惯👇
 
@@ -6732,7 +6732,7 @@ This is the whole game, happy playing.</pre></details></div></div><div class="li
 
 如培根所说，阅读使人丰富，写作使人精确。书面文字是理性思考和系统知识的载体，只要人类文明没有退化衰败，阅读就是受教育者应当具备的核心能力。
 
-若我们要建立可靠的个人知识体系，就需要针对信息细节进行重审和验证，从而做到去伪存真，去粗取精，筛选高质量的信息。</pre></details></div></div></div></details><details class="insp-topic"><summary>定时新收录 <small>20</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2132704646091206897" data-item data-tab="inspire" data-q="prompt: an entirely new game about imminence. so… 定时收录的原帖，点开看全文；说明待人工补充。 emollick emollick 定时新收录 prompt: an entirely new game about imminence. something very big, very strange is happening. a suburb. but a vast and unknowable presence is also arriving. not horror, exactly, but the eschaton, in some form or another. make it, it should be 3d the graphics should be exceptional, it should invoke the feeling of the end of all things coming, inevitably, but also not sad or scary, at least not in the way games typically portray them. deploy to netlify. make this special. but think hard about concepts first
+若我们要建立可靠的个人知识体系，就需要针对信息细节进行重审和验证，从而做到去伪存真，去粗取精，筛选高质量的信息。</pre></details></div></div></div></details><details class="insp-topic"><summary>定时新收录 <small>23</small></summary><div class="list-sheet"><div class="list-row insp-method insp-extra" id="insp-2132704646091206897" data-item data-tab="inspire" data-q="prompt: an entirely new game about imminence. so… 定时收录的原帖，点开看全文；说明待人工补充。 emollick emollick 定时新收录 prompt: an entirely new game about imminence. something very big, very strange is happening. a suburb. but a vast and unknowable presence is also arriving. not horror, exactly, but the eschaton, in some form or another. make it, it should be 3d the graphics should be exceptional, it should invoke the feeling of the end of all things coming, inevitably, but also not sad or scary, at least not in the way games typically portray them. deploy to netlify. make this special. but think hard about concepts first
 
 it took a little over an hour in persistent mode. used 1.5% of my weekly token budget on pro"><div class="lr-main"><div class="lr-top"><span class="lr-title">Prompt: an entirely new game about Imminence. so…</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：emollick @emollick · 2026-12-15 13:09 北京时间 · <a href="https://x.com/emollick/status/2132704646091206897" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">Prompt: an entirely new game about Imminence. something very big, very strange is happening. a suburb. but a vast and unknowable presence is also arriving. not horror, exactly, but the eschaton, in some form or another. make it, it should be 3D the graphics should be exceptional, it should invoke the feeling of the end of all things coming, inevitably, but also not sad or scary, at least not in the way games typically portray them. deploy to netlify. make this special. but think hard about concepts first
 
@@ -7525,4 +7525,300 @@ Files:
 • prompt stats: https://t.co/wFB1S3udwB
 
 Other prompt/string highlights:
-1) Code review findings can now be grouped">复制全文</button></div></details></div></div></div></details></details><div class="empty" data-insp-empty hidden>没有匹配的启发条目。</div></section></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-18 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../history/index.html">收录历史 (61 期)</a> · <a href="../people/index.html">132 位信源</a> · <a href="../about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>
+1) Code review findings can now be grouped">复制全文</button></div></details></div></div><div class="list-row insp-method insp-extra" id="insp-2133777273656635757" data-item data-tab="inspire" data-q="the thing about ai is its power is directly corr… 定时收录的原帖，点开看全文；说明待人工补充。 nicolascole77 nicolascole77 定时新收录 the thing about ai is its power is directly correlated with how much you already know about the thing you&#x27;re trying to build.
+
+you quite literally can&#x27;t use ai to build something you don&#x27;t understand (even at a basic level) how to build yourself.
+
+prompting is knowledge, scaled. https://t.co/rx7we4baxz"><div class="lr-main"><div class="lr-top"><span class="lr-title">The thing about AI is its power is directly corr…</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：Nicolascole77 @Nicolascole77 · 2026-12-18 12:12 北京时间 · <a href="https://x.com/Nicolascole77/status/2133777273656635757" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">The thing about AI is its power is directly correlated with how much you already know about the thing you&#x27;re trying to build.
+
+You quite literally can&#x27;t use AI to build something you don&#x27;t understand (even at a basic level) how to build yourself.
+
+Prompting is knowledge, scaled. https://t.co/rX7We4BaxZ</pre><div class="insp-act"><button type="button" class="btn" data-copy="The thing about AI is its power is directly correlated with how much you already know about the thing you&#x27;re trying to build.
+
+You quite literally can&#x27;t use AI to build something you don&#x27;t understand (even at a basic level) how to build yourself.
+
+Prompting is knowledge, scaled. https://t.co/rX7We4BaxZ">复制全文</button></div></details></div></div><div class="list-row insp-method insp-extra" id="insp-2133872413708591570" data-item data-tab="inspire" data-q="【让 muse 变成自己的 ai 秘书：28 个免费技能速查表】 定时收录的原帖，点开看全文；说明待人工补充。 laobaishare laobaishare 定时新收录 【让 muse 变成自己的 ai 秘书：28 个免费技能速查表】
+
+如果每次用 muse 都要自己下指令，那就有点浪费了。
+
+只要让 muse 读取名为「技能」的操作说明，它就能变成专属秘书、家教或生活顾问。
+
+再搭配定时执行，就能在固定时间自动工作，不用每次都下指令。
+
+邮件整理、会议纪要、信息收集、求职准备、家庭账目管理、食谱规划、旅行计划都能覆盖。
+
+本文从海外用户精选的 100 个技能里，挑出对日常工作和生活有用的 28 个。
+
+不用记住全部 28 个，按自己眼下觉得麻烦的事来用就好。
+
+下面按类别介绍最实用的技能。
+
+① 工作太多、时间不够
+
+task-manager
+先把待办事项全部列出来，再按重要性和紧急程度整理，最后筛选出今天要做的 3 件事。
+
+deep-work-planner
+在会议和杂务之间，安排出专注处理重要工作的时间表。
+
+time-tracker
+根据日常作业记录，找出不知不觉消耗时间的任务，并建议删减或自动化的方法。
+
+② 邮件、会议和事务性工作太麻烦
+
+email-triage
+把大量邮件按紧急程度分类，并为需要回复的邮件起草回复。
+
+note-taker
+根据会议转写或零散笔记，整理出包含决定事项、负责人和期限的会议纪要。
+
+google-workspace-pro
+教你高效处理 gmail、google 表格等常用 google 工具里的繁琐工作。
+
+③ 想提高信息收集和学习效率
+
+personal-research-assistant
+可针对指定主题查最新信息、做对比、列出优缺点并核实事实，相当于专属调查员。
+
+second-brain
+把一直存着没整理的笔记、读书笔记和 sns 有用信息整理成「第二大脑」，需要时随时调取。
+
+learning-sprint-planner
+为短期掌握新 ai 工具、资格证或外语制定学习计划，包含实操任务和复习安排。
+
+④ 想跳槽、提升职业发展
+
+resume-writer
+把不起眼的业务经历，改写成能体现具体成果和优势的履历。
+
+interview-coach
+扮演应聘公司的面试官，从提问到改进回答全程陪你练习。
+
+salary-negotiator
+为涨薪或跳槽时的薪资谈判，写出以你的业绩为依据提出期望薪资的文案。
+
+personal-branding
+根据你的经历和优势，设计 x 的个人简介、头衔和内容主题。
+
+⑤ 想让日常生活更省心
+
+budget-checkin
+只需大致说明收入和支出，就能给出减少不必要开支、调整固定费用的建议。
+
+meal-plan-generator
+根据预算、人数和冰箱剩菜，一次生成一周食谱和购物清单。
+
+habit-tracker-coach
+为运动、阅读、学英语等总坚持不了三天的习惯，设计可持续的执行机制。
+
+travel-day-planner
+根据预算和需求，规划旅行日程、交通路线、当地美食和雨天备选方案。
+
+⑥ 组合技能，搭建 ai 秘书
+
+task-manager
+＋ email-triage
+＋ note-taker
+＋ weekly-review
+＋ goal-setter
+把这 5 个组合起来。
+
+・整理邮件并起草回复
+・整理会议纪要和待办事项
+・为今天的工作排优先级
+・回顾本周工作
+・跟踪目标进展
+
+这些可以一起委托给它。
+
+这已经不只是普通聊天 ai，更像自己的专属秘书团队。
+
+⑦ 用定时执行自动化工作和生活
+
+个人觉得这是这次最有意思的部分。
+・每天早上 7 点收集最新 ai 新闻
+・每周一生成食谱和购物清单
+・每周五回顾 sns 运营
+・每月 1 日复盘家庭账目
+・每周日整理下周工作
+
+把技能和定时执行结合起来，连每次主动委托的麻烦都能省掉。
+
+免费版也能尝试。
+※muse 的使用额度及与外部服务的连接条件另行适用。
+
+用法很简单：让 muse 读取想用的技能里的 skill.md，再发送委托内容即可。
+
+文章还整理了：
+
+・28 个免费技能的详细用法
+・3 种最强的技能组合方案
+・5 种定时执行自动化方法
+・从全部 100 个技能中精选的综合 top10
+・可直接复制使用的委托��
+
+前篇讲「做」
+中篇讲「卖」
+后篇讲「让工作和生活更省心」
+100 个技能不必全用。
+
+把每天觉得麻烦的事，一件件交给 muse 就好。
+
+不过查完 100 个技能后，发现它已经成了从公司到家庭都能照料的 ai。"><div class="lr-main"><div class="lr-top"><span class="lr-title">【让 Muse 变成自己的 AI 秘书：28 个免费技能速查表】</span><span class="badge">Skill</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：laobaishare @laobaishare · 2026-12-18 18:30 北京时间 · <a href="https://x.com/laobaishare/status/2133872413708591570" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">【让 Muse 变成自己的 AI 秘书：28 个免费技能速查表】
+
+如果每次用 Muse 都要自己下指令，那就有点浪费了。
+
+只要让 Muse 读取名为「技能」的操作说明，它就能变成专属秘书、家教或生活顾问。
+
+再搭配定时执行，就能在固定时间自动工作，不用每次都下指令。
+
+邮件整理、会议纪要、信息收集、求职准备、家庭账目管理、食谱规划、旅行计划都能覆盖。
+
+本文从海外用户精选的 100 个技能里，挑出对日常工作和生活有用的 28 个。
+
+不用记住全部 28 个，按自己眼下觉得麻烦的事来用就好。
+
+下面按类别介绍最实用的技能。
+
+① 工作太多、时间不够
+
+task-manager
+先把待办事项全部列出来，再按重要性和紧急程度整理，最后筛选出今天要做的 3 件事。
+
+deep-work-planner
+在会议和杂务之间，安排出专注处理重要工作的时间表。
+
+time-tracker
+根据日常作业记录，找出不知不觉消耗时间的任务，并建议删减或自动化的方法。
+
+② 邮件、会议和事务性工作太麻烦
+
+email-triage
+把大量邮件按紧急程度分类，并为需要回复的邮件起草回复。
+
+note-taker
+根据会议转写或零散笔记，整理出包含决定事项、负责人和期限的会议纪要。
+
+google-workspace-pro
+教你高效处理 Gmail、Google 表格等常用 Google 工具里的繁琐工作。
+
+③ 想提高信息收集和学习效率
+
+personal-research-assistant
+可针对指定主题查最新信息、做对比、列出优缺点并核实事实，相当于专属调查员。
+
+second-brain
+把一直存着没整理的笔记、读书笔记和 SNS 有用信息整理成「第二大脑」，需要时随时调取。
+
+learning-sprint-planner
+为短期掌握新 AI 工具、资格证或外语制定学习计划，包含实操任务和复习安排。
+
+④ 想跳槽、提升职业发展
+
+resume-writer
+把不起眼的业务经历，改写成能体现具体成果和优势的履历。
+
+interview-coach
+扮演应聘公司的面试官，从提问到改进回答全程陪你练习。
+
+salary-negotiator
+为涨薪或跳槽时的薪资谈判，写出以你的业绩为依据提出期望薪资的文案。
+
+personal-branding
+根据你的经历和优势，设计 X 的个人简介、头衔和内容主题。
+
+⑤ 想让日常生活更省心
+
+budget-checkin
+只需大致说明收入和支出，就能给出减少不必要开支、调整固定费用的建议。
+
+meal-plan-generator
+根据预算、人数和冰箱剩菜，一次生成一周食谱和购物清单。
+
+habit-tracker-coach
+为运动、阅读、学英语等总坚持不了三天的习惯，设计可持续的执行机制。
+
+travel-day-planner
+根据预算和需求，规划旅行日程、交通路线、当地美食和雨天备选方案。
+
+⑥ 组合技能，搭建 AI 秘书
+
+task-manager
+＋ email-triage
+＋ note-taker
+＋ weekly-review
+＋ goal-setter
+把这 5 个组合起来。
+
+・整理邮件并起草回复
+・整理会议纪要和待办事项
+・为今天的工作排优先级
+・回顾本周工作
+・跟踪目标进展
+
+这些可以一起委托给它。
+
+这已经不只是普通聊天 AI，更像自己的专属秘书团队。
+
+⑦ 用定时执行自动化工作和生活
+
+个人觉得这是这次最有意思的部分。
+・每天早上 7 点收集最新 AI 新闻
+・每周一生成食谱和购物清单
+・每周五回顾 SNS 运营
+・每月 1 日复盘家庭账目
+・每周日整理下周工作
+
+把技能和定时执行结合起来，连每次主动委托的麻烦都能省掉。
+
+免费版也能尝试。
+※Muse 的使用额度及与外部服务的连接条件另行适用。
+
+用法很简单：让 Muse 读取想用的技能里的 SKILL.md，再发送委托内容即可。
+
+文章还整理了：
+
+・28 个免费技能的详细用法
+・3 种最强的技能组合方案
+・5 种定时执行自动化方法
+・从全部 100 个技能中精选的综合 TOP10
+・可直接复制使用的委托��
+
+前篇讲「做」
+中篇讲「卖」
+后篇讲「让工作和生活更省心」
+100 个技能不必全用。
+
+把每天觉得麻烦的事，一件件交给 Muse 就好。
+
+不过查完 100 个技能后，发现它已经成了从公司到家庭都能照料的 AI。</pre></details></div></div><div class="list-row insp-method insp-extra" id="insp-2134029995257254052" data-item data-tab="inspire" data-q="claude code 2.1.353 further changes 定时收录的原帖，点开看全文；说明待人工补充。 claudecodelog claudecodelog 定时新收录 claude code 2.1.353 further changes
+
+metadata:
+• bundle file size: +320.8 kb (+1.1%)
+• prompt tokens: +312 (+0.5%)
+
+files:
+• metadata: https://t.co/gc4qycl44d
+• prompt stats: https://t.co/yqhugy8zhv
+
+more details: https://t.co/v0i7mlm8mp"><div class="lr-main"><div class="lr-top"><span class="lr-title">Claude Code 2.1.353 further changes</span><span class="badge">提示词</span></div><p class="lr-desc">定时收录的原帖，点开看全文；说明待人工补充。</p><p class="lr-sub insp-src">来源：ClaudeCodeLog @ClaudeCodeLog · 2026-12-19 04:56 北京时间 · <a href="https://x.com/ClaudeCodeLog/status/2134029995257254052" target="_blank" rel="noopener noreferrer">原文 ↗</a></p><details class="insp-full"><summary>看全文</summary><pre class="excerpt insp-text">Claude Code 2.1.353 further changes
+
+Metadata:
+• Bundle file size: +320.8 kB (+1.1%)
+• Prompt tokens: +312 (+0.5%)
+
+Files:
+• metadata: https://t.co/gC4QYcl44d
+• prompt stats: https://t.co/yqhuGY8zhv
+
+More details: https://t.co/v0I7MLM8MP</pre><div class="insp-act"><button type="button" class="btn" data-copy="Claude Code 2.1.353 further changes
+
+Metadata:
+• Bundle file size: +320.8 kB (+1.1%)
+• Prompt tokens: +312 (+0.5%)
+
+Files:
+• metadata: https://t.co/gC4QYcl44d
+• prompt stats: https://t.co/yqhuGY8zhv
+
+More details: https://t.co/v0I7MLM8MP">复制全文</button></div></details></div></div></div></details></details><div class="empty" data-insp-empty hidden>没有匹配的启发条目。</div></section></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-19 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../history/index.html">收录历史 (62 期)</a> · <a href="../people/index.html">132 位信源</a> · <a href="../about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>

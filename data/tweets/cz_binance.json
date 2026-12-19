@@ -2,6 +2,20 @@
   "handle": "cz_binance",
   "tweets": [
     {
+      "created_at": "2026-12-18T23:42:33.000Z",
+      "id": "2134071853442551903",
+      "lang": "art",
+      "metrics": {
+        "bookmark": 18,
+        "impression": 103962,
+        "like": 430,
+        "quote": 11,
+        "reply": 57,
+        "retweet": 33
+      },
+      "url": "https://x.com/cz_binance/status/2134071853442551903"
+    },
+    {
       "created_at": "2026-12-18T00:54:48.000Z",
       "id": "2133727648056840367",
       "lang": "en",
@@ -2786,20 +2800,6 @@
         "retweet": 1891
       },
       "url": "https://x.com/cz_binance/status/2110309077175963947"
-    },
-    {
-      "created_at": "2026-10-14T09:16:45.000Z",
-      "id": "2110298755429962096",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 30,
-        "impression": 362635,
-        "like": 1572,
-        "quote": 39,
-        "reply": 386,
-        "retweet": 149
-      },
-      "url": "https://x.com/cz_binance/status/2110298755429962096"
     }
   ],
   "user_id": "902926941413453824"

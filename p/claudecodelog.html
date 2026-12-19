@@ -1,40 +1,56 @@
-<!doctype html><html lang="zh-CN" data-prefix="../"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="XHOT · 大佬观点、Agent Skills 与开源雷达"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E"><title>Claude Code Changelog (@claudecodelog) · XHOT</title><script>(function(){var d=document.documentElement,t,f;try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(f==='lg')d.setAttribute('data-font','lg')})();</script><link rel="stylesheet" href="../assets/xhot.min.css?v=68473d95"><script src="../assets/xhot.js?v=e89d41a5" defer></script></head><body><header class="topbar"><div class="topbar-in"><a class="brand" href="../index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a><nav class="desk-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../prompts/index.html">武器库</a><a href="../radar/index.html">开源雷达</a><a href="../deep/index.html" aria-current="page">深解</a></nav><span class="spacer"></span><div class="top-actions"><button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd class="kbd">⌘K</kbd></button><button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button><button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg></button></div></div></header><main class="wrap"><div class="page-head"><div class="page-head-main"><span class="av lg" style="--h:185" aria-hidden="true">C<img src="../assets/av/claudecodelog.3db50824.webp" alt="" width="46" height="46" loading="lazy" decoding="async"></span><div><h1 class="page-title">Claude Code Changelog</h1><p class="page-desc">@claudecodelog · 88.2k 粉丝 (<span class="delta-up">+4.4k 近期净增</span>) · 近 30 天收录 52 条</p></div></div><div class="actions"><span class="badge ai">AI</span><a class="btn" href="https://x.com/claudecodelog" target="_blank" rel="noopener noreferrer">X 主页 ↗</a></div></div><h2 class="sec-label"><span>近 30 天站内观点流（共 52 条）</span><a class="btn" href="../people/index.html">← 返回人物与公司</a></h2><div class="sheet"><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-17 · 18:52 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-0" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-0" lang="en">Claude Code 2.1.352 further changes
+<!doctype html><html lang="zh-CN" data-prefix="../"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="XHOT · 大佬观点、Agent Skills 与开源雷达"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E"><title>Claude Code Changelog (@claudecodelog) · XHOT</title><script>(function(){var d=document.documentElement,t,f;try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(f==='lg')d.setAttribute('data-font','lg')})();</script><link rel="stylesheet" href="../assets/xhot.min.css?v=68473d95"><script src="../assets/xhot.js?v=e89d41a5" defer></script></head><body><header class="topbar"><div class="topbar-in"><a class="brand" href="../index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a><nav class="desk-nav" aria-label="主导航"><a href="../index.html">首页</a><a href="../prompts/index.html">武器库</a><a href="../radar/index.html">开源雷达</a><a href="../deep/index.html" aria-current="page">深解</a></nav><span class="spacer"></span><div class="top-actions"><button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd class="kbd">⌘K</kbd></button><button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button><button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg></button></div></div></header><main class="wrap"><div class="page-head"><div class="page-head-main"><span class="av lg" style="--h:185" aria-hidden="true">C<img src="../assets/av/claudecodelog.3db50824.webp" alt="" width="46" height="46" loading="lazy" decoding="async"></span><div><h1 class="page-title">Claude Code Changelog</h1><p class="page-desc">@claudecodelog · 88.3k 粉丝 (<span class="delta-up">+4.5k 近期净增</span>) · 近 30 天收录 54 条</p></div></div><div class="actions"><span class="badge ai">AI</span><a class="btn" href="https://x.com/claudecodelog" target="_blank" rel="noopener noreferrer">X 主页 ↗</a></div></div><h2 class="sec-label"><span>近 30 天站内观点流（共 54 条）</span><a class="btn" href="../people/index.html">← 返回人物与公司</a></h2><div class="sheet"><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-18 · 20:56 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-0" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-0" lang="en">Claude Code 2.1.353 further changes
 
 Metadata:
-• Bundle file size: +260.6 kB (+0.9%)
-• Prompt tokens: +151 (+0.3%)
+• Bundle file size: +320.8 kB (+1.1%)
+• Prompt tokens: +312 (+0.5%)
 
 Files:
 • metadata:
 • prompt stats:
 
-Other prompt/string highlights:
-1) Code review findings can now be grouped</p></div><div class="card-foot"><div class="metrics"><span>赞 1</span><span>阅 1.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.352 further changes
+More details:</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 1</span><span>赞 3</span><span>阅 1.0k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.353 further changes
 
 Metadata:
-• Bundle file size: +260.6 kB (+0.9%)
-• Prompt tokens: +151 (+0.3%)
+• Bundle file size: +320.8 kB (+1.1%)
+• Prompt tokens: +312 (+0.5%)
 
 Files:
 • metadata:
 • prompt stats:
 
-Other prompt/string highlights:
-1) Code review findings can now be grouped">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133636441645158643" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-17 · 18:52 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-1" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-1" lang="en">Claude Code 2.1.352 system prompt updates
+More details:">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2134029995257254052" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-18 · 20:56 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-1" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-1" lang="en">Claude Code 2.1.353 system prompt updates
 
 Notable changes:
-1) System prompt, skill list: added “auto mode (&quot;what does auto mode approve&quot;, &quot;where do I manage approvals&quot;)” to the update-config description. The claude-code-guide agent prompt repeats the same wording in its project</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 1</span><span>赞 6</span><span>阅 1.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.352 system prompt updates
+1) claude-code-guide agent prompt: changed &quot;Your expertise spans five domains:&quot; to &quot;Your expertise spans six domains:&quot; and describes Claude Ship as &quot;hosted agents for an organization&#x27;s GitHub pull requests.&quot; The Agent</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 4</span><span>赞 7</span><span>阅 1.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.353 system prompt updates
 
 Notable changes:
-1) System prompt, skill list: added “auto mode (&quot;what does auto mode approve&quot;, &quot;where do I manage approvals&quot;)” to the update-config description. The claude-code-guide agent prompt repeats the same wording in its project">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133636430819696762" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-17 · 18:52 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-2" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-2" lang="en">Claude Code CLI 2.1.352 changelog:
+1) claude-code-guide agent prompt: changed &quot;Your expertise spans five domains:&quot; to &quot;Your expertise spans six domains:&quot; and describes Claude Ship as &quot;hosted agents for an organization&#x27;s GitHub pull requests.&quot; The Agent">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2134029984679239912" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-18 · 20:56 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-2" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-2" lang="en">Claude Code CLI 2.1.353 changelog:
 
 New features:
-• Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch&#x27;s pull request
-• Added support in settings files for</p></div><div class="card-foot"><div class="metrics"><span>赞 7</span><span>转 1</span><span>阅 1.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code CLI 2.1.352 changelog:
+• Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn
+• Added ctrl+x d to deny a blocked site or command and go on to the next prompt
+• Added image</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 1</span><span>赞 5</span><span>阅 969</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code CLI 2.1.353 changelog:
 
 New features:
-• Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch&#x27;s pull request
-• Added support in settings files for">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133636408631816447" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-17 · 18:52 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-3" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-3" lang="en">Claude Code 2.1.352 is now available.
+• Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn
+• Added ctrl+x d to deny a blocked site or command and go on to the next prompt
+• Added image">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2134029959777640716" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-18 · 20:56 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-3" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-3" lang="en">Claude Code 2.1.353 is now available.
+
+137 CLI changes, 4 system prompt changes
+
+Highlights:
+• Skills from MCP servers are now generally available
+• Guide checks Claude Ship docs before answering about Ship or automated PR reviews, fixes, or approvals
+• Bash rejects find</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 13</span><span>赞 81</span><span>转 5</span><span>阅 7.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.353 is now available.
+
+137 CLI changes, 4 system prompt changes
+
+Highlights:
+• Skills from MCP servers are now generally available
+• Guide checks Claude Ship docs before answering about Ship or automated PR reviews, fixes, or approvals
+• Bash rejects find">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2134029944489419182" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-18 · 17:46 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-4" lang="en">Claude Code 2.1.353 is about to be released
+#cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 5</span><span>赞 77</span><span>转 3</span><span>阅 13.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.353 is about to be released
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133982216438841529" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-17 · 18:52 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-5" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-5" lang="en">Claude Code 2.1.352 is now available.
 
 112 CLI changes, 6 system prompt changes
 
@@ -46,9 +62,9 @@ Highlights:
 
 Highlights:
 • /code-review --stack reviews a whole branch stack in one run and groups findings by branch
-• Auto-mode approval questions end the reply in a separate paragraph with plain names for">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133636394383704317" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-17 · 15:39 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-4" lang="en">Claude Code 2.1.352 is about to be released
+• Auto-mode approval questions end the reply in a separate paragraph with plain names for">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133636394383704317" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-17 · 15:39 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-6" lang="en">Claude Code 2.1.352 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 6</span><span>赞 102</span><span>阅 16.6k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.352 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133587969101451592" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 23:29 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-5" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-5" lang="en">Claude Code 2.1.351 is now available.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133587969101451592" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 23:29 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-7" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-7" lang="en">Claude Code 2.1.351 is now available.
 
 1 CLI change
 
@@ -56,9 +72,9 @@ Full details in the thread ↓</p></div><div class="card-foot"><div class="metri
 
 1 CLI change
 
-Full details in the thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133343877524328652" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 22:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-6" lang="en">Claude Code 2.1.351 is about to be released
+Full details in the thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133343877524328652" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 22:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-8" lang="en">Claude Code 2.1.351 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 2</span><span>赞 31</span><span>阅 4.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.351 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133335328987505085" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 19:53 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-7" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-7" lang="en">Claude Code 2.1.350 is now available.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133335328987505085" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 19:53 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-9" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-9" lang="en">Claude Code 2.1.350 is now available.
 
 1 CLI change
 
@@ -66,9 +82,9 @@ Full details in the thread ↓</p></div><div class="card-foot"><div class="metri
 
 1 CLI change
 
-Full details in the thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133289514445504603" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 19:19 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-8" lang="en">Claude Code 2.1.350 is about to be released
+Full details in the thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133289514445504603" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 19:19 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-10" lang="en">Claude Code 2.1.350 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 4</span><span>赞 73</span><span>阅 10.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.350 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133280994455179488" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 18:29 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-9" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-9" lang="en">Claude Code 2.1.349 is now available.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133280994455179488" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 18:29 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-11" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-11" lang="en">Claude Code 2.1.349 is now available.
 
 87 CLI changes, 2 system prompt changes
 
@@ -86,9 +102,9 @@ Highlights:
 • After a crash, resumed sessions warn Claude that a command or edit may have already run
 • Bash guidance recommends Monitor loops over long foreground sleeps when waiting for a condition
 
-Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133268211969716232" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 15:20 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-10" lang="en">Claude Code 2.1.349 is about to be released
+Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133268211969716232" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-16 · 15:20 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-12" lang="en">Claude Code 2.1.349 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 8</span><span>赞 128</span><span>转 4</span><span>阅 22.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.349 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133220673946341876" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 20:28 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-11" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-11" lang="en">Claude Code 2.1.348 is now available.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2133220673946341876" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 20:28 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-13" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-13" lang="en">Claude Code 2.1.348 is now available.
 
 104 CLI changes, 2 system prompt changes
 
@@ -100,9 +116,9 @@ Highlights:
 
 Highlights:
 • Stopped background commands, agents, monitors and MCP calls stay stopped after app restart or session reopen
-• Resuming right after compaction preserves earlier file backups so code">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2132935849792663923" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 17:19 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-12" lang="en">Claude Code 2.1.348 is about to be released
+• Resuming right after compaction preserves earlier file backups so code">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2132935849792663923" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-15 · 17:19 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-14" lang="en">Claude Code 2.1.348 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 4</span><span>赞 110</span><span>转 4</span><span>阅 15.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.348 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2132888294677442685" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 20:11 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-13" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-13" lang="en">Claude Code 2.1.347 is now available.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2132888294677442685" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 20:11 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-15" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-15" lang="en">Claude Code 2.1.347 is now available.
 
 109 CLI changes, 1 system prompt change
 
@@ -120,9 +136,9 @@ Highlights:
 • Claude Code blocks rm from deleting home folders, whole disks or top-level system folders, even in scripts
 • One-time checks report background MCP task progress, completion or stop status without polling
 
-Full details in the thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2132569132830765070" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 17:03 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-14" lang="en">Claude Code 2.1.347 is about to be released
+Full details in the thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2132569132830765070" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-14 · 17:03 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-16" lang="en">Claude Code 2.1.347 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span>赞 73</span><span>转 1</span><span>阅 12.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.347 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2132521827394084949" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 01:35 UTC</span></div><div class="card-meta"></div></div><p class="card-takeaway">Claude Code 2.1.346 发布：共 83 项 CLI 改动；新增 macOS 沙箱设置，允许沙箱内命令在项目里克隆或创建 Git 仓库；删除后台会话时保留仍被其他会话使用的 worktree。</p><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-15" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-15" lang="en">Claude Code 2.1.346 is now available.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2132521827394084949" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-12 · 01:35 UTC</span></div><div class="card-meta"></div></div><p class="card-takeaway">Claude Code 2.1.346 发布：共 83 项 CLI 改动；新增 macOS 沙箱设置，允许沙箱内命令在项目里克隆或创建 Git 仓库；删除后台会话时保留仍被其他会话使用的 worktree。</p><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-17" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-17" lang="en">Claude Code 2.1.346 is now available.
 
 83 CLI changes, 2 system prompt changes
 
@@ -140,11 +156,11 @@ Highlights:
 • Deleting a background session preserves worktrees still used by another session and their uncommitted changes
 • On most models, code reviews check project rules at medium effort or higher; cleanups are separate
 
-Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2131563675374743689" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 18:53 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-16" lang="en">Claude Code 2.1.346 is about to be released
+Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2131563675374743689" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-11 · 18:53 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-18" lang="en">Claude Code 2.1.346 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 4</span><span>赞 78</span><span>转 1</span><span>阅 12.2k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.346 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2131462307179860254" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 19:10 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-17" lang="en">Claude Code 2.1.345 is about to be released
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2131462307179860254" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 19:10 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-19" lang="en">Claude Code 2.1.345 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 2</span><span>赞 67</span><span>转 1</span><span>阅 7.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.345 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2131104295051215246" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 14:47 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-18" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-18" lang="en">Claude Code 2.1.341 has been released.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2131104295051215246" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-10 · 14:47 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-20" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-20" lang="en">Claude Code 2.1.341 has been released.
 
 90 CLI changes, 1 system prompt change
 
@@ -162,13 +178,13 @@ Highlights:
 • Raised ClaudeCode background cap to allow longer runs; exported env vars now read
 • macOS background sessions keep sign-in &amp; network through logout, so agents resume when claude agents opens
 
-Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2131038056245272626" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 18:22 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-19" lang="en">Claude Code 2.1.341 is about to be released
+Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2131038056245272626" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-09 · 18:22 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-21" lang="en">Claude Code 2.1.341 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 4</span><span>赞 76</span><span>阅 11.4k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.341 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2130729773131337735" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 20:16 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-20" lang="en">Claude Code 2.1.340 is about to be released
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2130729773131337735" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-08 · 20:16 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-22" lang="en">Claude Code 2.1.340 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 5</span><span>赞 131</span><span>转 2</span><span>阅 13.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.340 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2130396102704738436" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 19:48 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-21" lang="en">Claude Code 2.1.339 is about to be released
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2130396102704738436" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-07 · 19:48 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-23" lang="en">Claude Code 2.1.339 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 3</span><span>赞 149</span><span>转 5</span><span>阅 19.5k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.339 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2130026687735775729" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 19:42 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-22" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-22" lang="en">Claude Code 2.1.337 has been released.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2130026687735775729" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 19:42 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-24" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-24" lang="en">Claude Code 2.1.337 has been released.
 
 30 flag changes, 120 CLI changes
 
@@ -186,9 +202,9 @@ Highlights:
 • Skills can now run in background in Desktop, cloud and Remote Control so they continue without blocking
 • Artifact-publish prompts no longer mark items private when others can open them, so visibility matches access
 
-Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2128938020690645469" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 17:10 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-23" lang="en">Claude Code 2.1.337 is about to be released
+Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2128938020690645469" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-04 · 17:10 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-25" lang="en">Claude Code 2.1.337 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 3</span><span>赞 88</span><span>转 5</span><span>阅 14.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.337 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2128899859893666177" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 20:37 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-24" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-24" lang="en">Claude Code 2.1.336 has been released.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2128899859893666177" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 20:37 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-26" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-26" lang="en">Claude Code 2.1.336 has been released.
 
 43 flag changes, 182 CLI changes, 1 system prompt change
 
@@ -204,9 +220,9 @@ Highlights:
 • Status line shows context usage % from auto-compact window and percent left, indicating compaction timing
 • Admin Console hooks/settings now apply in Claude Code and show in its status line, so saved hooks are enforced
 
-Full details are in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2128589409763164611" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 18:11 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-25" lang="en">Claude Code 2.1.336 is about to be released
+Full details are in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2128589409763164611" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 18:11 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-27" lang="en">Claude Code 2.1.336 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 2</span><span>赞 78</span><span>转 1</span><span>阅 11.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.336 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2128552803240976512" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 00:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-26" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-26" lang="en">Claude Code 2.1.335 has been released.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2128552803240976512" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-03 · 00:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-28" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-28" lang="en">Claude Code 2.1.335 has been released.
 
 36 flag changes, 125 CLI changes, 1 system prompt change
 
@@ -222,7 +238,7 @@ Highlights:
 • Adds claude mcp add --web to register a remote MCP server as a http://claude.ai connector via terminal on paid plans
 • Org gateway sign-ins can finish via /login over SSH or headless Linux, enabling remote IDP sign-ins
 
-Full details are in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2128285587295600651" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 22:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-27" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-27" lang="en">Claude Code 2.1.334 has been released.
+Full details are in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2128285587295600651" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 22:30 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-29" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-29" lang="en">Claude Code 2.1.334 has been released.
 
 30 flag changes, 283 CLI changes
 
@@ -240,9 +256,9 @@ Highlights:
 • GitHub remote sessions block project reads until classifier verdict, preventing unreviewed access
 • Failed requests with thinking off are retried without the flag, preventing failures but may let models think
 
-Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2127893013254844850" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 19:00 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-28" lang="en">Claude Code 2.1.334 is about to be released
+Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2127893013254844850" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-12-01 · 19:00 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-30" lang="en">Claude Code 2.1.334 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 3</span><span>赞 65</span><span>转 1</span><span>阅 11.3k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.334 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2127840325657825693" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 22:47 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-29" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-29" lang="en">Claude Code 2.1.333 has been released.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2127840325657825693" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 22:47 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-31" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-31" lang="en">Claude Code 2.1.333 has been released.
 
 67 flag changes, 268 CLI changes
 
@@ -260,9 +276,9 @@ Highlights:
 • Local /code-review follows the repo&#x27;s root REVIEW.md on the default branch, enforcing repository review rules
 • Gateway 429s now include error.details.error_code: spend_limit_reached so systems detect spend-limit hits
 
-Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2127534925863600406" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 19:06 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-30" lang="en">Claude Code 2.1.333 is about to be released
+Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2127534925863600406" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-30 · 19:06 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-32" lang="en">Claude Code 2.1.333 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 3</span><span>赞 60</span><span>阅 12.7k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.333 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2127479497473593808" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-25 · 01:49 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-31" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-31" lang="en">Claude Code 2.1.332 system prompt updates
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2127479497473593808" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-25 · 01:49 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-33" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-33" lang="en">Claude Code 2.1.332 system prompt updates
 
 Notable changes:
 1) Claude now follows an “execute with care” rule: it should gauge reversibility and blast radius, freely do local/reversible steps, but default to transparently requesting confirmation before destructive, hard-to-reverse, shared-state, or third-party upload actions (incl. extra git-status/stash checks).
@@ -274,7 +290,7 @@ Notable changes:
 1) Claude now follows an “execute with care” rule: it should gauge reversibility and blast radius, freely do local/reversible steps, but default to transparently requesting confirmation before destructive, hard-to-reverse, shared-state, or third-party upload actions (incl. extra git-status/stash checks).
 
 Links:
-1) https://github.com/marckrenn/claude-code-changelog/commit/c1f8fd1649aa4076b1a1c7c84cde359862ff4cad/cc-prompt.md#diff-b0a16d13c25d701124251a8943c92de0ff67deacae73de1e83107722f5e5d7f1R67">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2125406469155602549" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-25 · 01:49 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-32" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-32" lang="en">Claude Code CLI 2.1.332 changelog:
+1) https://github.com/marckrenn/claude-code-changelog/commit/c1f8fd1649aa4076b1a1c7c84cde359862ff4cad/cc-prompt.md#diff-b0a16d13c25d701124251a8943c92de0ff67deacae73de1e83107722f5e5d7f1R67">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2125406469155602549" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-25 · 01:49 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-34" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-34" lang="en">Claude Code CLI 2.1.332 changelog:
 
 New features:
 • Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names
@@ -598,7 +614,7 @@ Other changes:
 • [VSCode] Changed voice dictation to stop by itself after 60 seconds without recognized speech or 10 minutes, up from 15 seconds and 2 minutes, so the microphone can stay on longer
 • [VSCode] Changed voice dictation to stop, and say why, when the microphone stops sending audio or the panel stays hidden
 
-Source: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21332">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2125406455826145354" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-25 · 01:49 UTC</span></div><div class="card-meta"></div></div><p class="card-takeaway">Claude Code 2.1.332：默认确认高风险操作；MCP 服务器托管的技能可在 / 菜单以 server:skill 使用（beta）。</p><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-33" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-33" lang="en">Claude Code 2.1.332 has been released.
+Source: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21332">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2125406455826145354" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-25 · 01:49 UTC</span></div><div class="card-meta"></div></div><p class="card-takeaway">Claude Code 2.1.332：默认确认高风险操作；MCP 服务器托管的技能可在 / 菜单以 server:skill 使用（beta）。</p><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-35" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-35" lang="en">Claude Code 2.1.332 has been released.
 
 150 CLI changes, 1 system prompt change
 
@@ -614,9 +630,9 @@ Highlights:
 • Defaults to confirmation for risky or destructive actions to prevent accidental data loss or harmful commands
 • Skills hosted on MCP servers (beta) show as server:skill in the / menu, enabling remote and local skill use
 
-Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2125406441796206946" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-24 · 22:12 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-34" lang="en">Claude Code 2.1.332 is about to be released
+Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2125406441796206946" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-24 · 22:12 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-36" lang="en">Claude Code 2.1.332 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span>赞 35</span><span>阅 4.9k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.332 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2125351991845024143" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-23 · 21:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-35" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-35" lang="en">Claude Code 2.1.331 has been released.
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2125351991845024143" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-23 · 21:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-37" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-37" lang="en">Claude Code 2.1.331 has been released.
 
 135 CLI changes, 1 system prompt change
 
@@ -634,9 +650,9 @@ Highlights:
 • Terminal sessions add Code Mode on cloud platforms, enabling code-focused workflows with syntax highlighting
 • MCP tool calls no longer hang up to 30 minutes due to malformed local or WebSocket replies, avoiding stalls
 
-Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2124985109853929758" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-23 · 18:37 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-36" lang="en">Claude Code 2.1.331 is about to be released
+Complete details in thread ↓">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2124985109853929758" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-23 · 18:37 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span></div><p class="orig-txt" id="p-orig-38" lang="en">Claude Code 2.1.331 is about to be released
 #cccnext</p></div><div class="card-foot"><div class="metrics"><span>赞 52</span><span>转 3</span><span>阅 8.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.331 is about to be released
-#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2124935376124916205" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-20 · 22:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-37" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-37" lang="en">Claude Code 2.1.330: additional changes
+#cccnext">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2124935376124916205" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-20 · 22:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-39" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-39" lang="en">Claude Code 2.1.330: additional changes
 
 CLI surface:
 Added:
@@ -692,324 +708,4 @@ Files:
 • metadata: https://github.com/marckrenn/claude-code-changelog/commit/57299b64d059eb3f1376affc22b2280ea0ed320c/meta/metadata.md#diff-a08dfa163baef97ea4f56d29009ac65f5f7dbc46e3a58e80d7aa06a2a2520899L10-R10
 • prompt stats: https://github.com/marckrenn/claude-code-changelog/commit/57299b64d059eb3f1376affc22b2280ea0ed320c/meta/prompt-stats.md#diff-fa8e31336ece71d159f37b6fd4ed0c61939849140bd5c08c7ca793b5b2ae7f58L1-R1
 
-More details: https://github.com/marckrenn/claude-code-changelog/releases/tag/v2.1.330">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2123913246771929545" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-20 · 22:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-38" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-38" lang="en">Claude Code 2.1.330 system prompt modifications
-
-Notable changes:
-1) Claude now follows a “measure twice, cut once” rule: it must weigh reversibility/blast radius and ask for confirmation before destructive, hard-to-reverse, shared-state, or public actions (rm -rf, reset --hard, force-push, PR comments, Slack/email, third-party uploads), incl. git status/stash checks.
-
-Links:
-1) https://github.com/marckrenn/claude-code-changelog/commit/7835c14d28123606c3371258bd2c08db7423c59f/cc-prompt.md#diff-b0a16d13c25d701124251a8943c92de0ff67deacae73de1e83107722f5e5d7f1R67</p></div><div class="card-foot"><div class="metrics"><span class="m-bm">收藏 1</span><span>赞 5</span><span>阅 938</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code 2.1.330 system prompt modifications
-
-Notable changes:
-1) Claude now follows a “measure twice, cut once” rule: it must weigh reversibility/blast radius and ask for confirmation before destructive, hard-to-reverse, shared-state, or public actions (rm -rf, reset --hard, force-push, PR comments, Slack/email, third-party uploads), incl. git status/stash checks.
-
-Links:
-1) https://github.com/marckrenn/claude-code-changelog/commit/7835c14d28123606c3371258bd2c08db7423c59f/cc-prompt.md#diff-b0a16d13c25d701124251a8943c92de0ff67deacae73de1e83107722f5e5d7f1R67">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2123913235829031077" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article><article class="feed-row"><div class="card-head"><div class="who"><span class="who-sub">2026-11-20 · 22:55 UTC</span></div><div class="card-meta"></div></div><div class="orig-box"><div class="orig-head"><span>EN 原文</span><button type="button" class="btn subtle sm" data-unclamp="p-orig-39" aria-expanded="false">展开全部</button></div><p class="orig-txt clamp" id="p-orig-39" lang="en">Claude Code CLI 2.1.330 changelog:
-
-New features:
-• Added sign-in to organizations managed in Anthropic&#x27;s Enterprise Admin Console: after claude auth login, Claude Code applies the organization&#x27;s settings and uses its cloud provider or gateway
-• Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts off in /config
-• Added CLAUDE_CODE_FULL_SIGN_IN_LINK=1 to print the full sign-in link, if the short one shows an error or a script reads values from it
-• Added a notice in cloud and self-hosted runner sessions when a plugin marketplace can&#x27;t be fetched because its repository isn&#x27;t one of the session&#x27;s
-• Added commandPrinted to claude plugin install --json results, true when the plugin&#x27;s install command wrote to stderr, and commandFailed when it exited with an error, was killed or timed out
-• Added claude_code_self_hosted_runner_order_to_registered_seconds to the self-hosted runner&#x27;s /metrics: seconds from work order issued to registration accepted, on orchestrator-spawned runners
-• Added claude_code_self_hosted_runner_order_to_first_session_seconds to the self-hosted runner&#x27;s /metrics: seconds from work order to first session handed over, on runners started for a session
-
-Fixes:
-• Fixed Claude Code freezing for up to several minutes right after compacting a very long conversation
-• Fixed WebFetch freezing the session for minutes on some pages, and returning an empty result for some others
-• Fixed ExitWorktree and the worktree exit dialog deleting a worktree that another running Claude Code session was working in
-• Fixed changes to user settings being lost when several Claude Code processes saved them at the same time
-• Fixed --continue and --resume opening an empty session or failing when the last saved message had a missing or invalid timestamp
-• Fixed the first prompt after a sleep of two minutes or more waiting three minutes on a connection that had died, on Linux and WSL
-• Fixed turns failing with &quot;JSON schema is invalid&quot;, and session files growing by many megabytes, when many MCP tools have an input schema that the API refuses
-• Linux: Fixed Bash commands waiting seconds and showing no file diff for the rest of a session in slow repositories with large ignored folders such as node_modules
-• Windows: Fixed Bash commands running slower for the rest of a session after Git Bash took 10 to 60 seconds to start, on machines with no custom start-up files
-• Fixed /rewind sometimes restoring an older version of a file when two queued prompts, or stacked skills, ran together right after a turn that changed it
-• Fixed text and images added when approving a permission prompt being dropped when the approved command or tool then failed
-• Fixed MCP resources from http://claude.ai connectors and plugin servers not being attached when @-mentioned in the terminal&#x27;s prompt box
-• Fixed an MCP server that subagents declare being shut down when one of them finished, while other subagents or the session were still using it
-• Fixed Claude in Chrome staying &quot;not connected&quot; after a brief connection problem, even though Chrome was open and signed in
-• Fixed terminal sessions on Amazon Bedrock (Mantle) started with no model selected ignoring a pinned Opus model, and still calling an unavailable default model after announcing a fallback
-• Fixed the rest of what you were typing being lost when a plan arrived in fullscreen mode
-• Fixed http://claude.ai connectors with different names being dropped when they share a server URL (anthropics/claude-code#101856)
-• Fixed plugins going missing from the installed list when several claude plugin commands ran at the same time
-• Fixed task dependencies and metadata being lost when several task updates ran at the same time
-• Fixed incomplete backups of ~/.claude.json being kept, and displacing good ones, when the disk was full
-• Fixed a long pause in Code Mode after code that read hundreds of files in projects with path-scoped rules or Read deny rules
-• Fixed the built-in chart tool failing when Claude called it in Code Mode
-• Fixed Code Mode ignoring an MCP tool&#x27;s request to end the turn from a script in auto and bypass permissions modes
-• Fixed Code Mode in auto mode dropping earlier thinking and rewriting the prompt cache when a mod added a note after a script loaded a skill
-• Fixed Code Mode not restoring a file that a script had read after Esc and /compact
-• Fixed /context undercounting system tools in Code Mode before Claude&#x27;s first reply
-• Fixed a stopped background subagent sometimes not staying stopped
-• Fixed Claude still waiting for a background agent that was stopped just as it finished, in sessions run by an app or the SDK
-• Fixed background sessions sometimes waking in their previous permission mode after approving a plan
-• Fixed environment variables written by a SessionStart hook being lost with claude -p --continue
-• Fixed claude -p exiting 0 with no message when its output went to a file on a full disk: it now prints an error and exits 1, though a full NFS export may go unnoticed
-• Fixed the system prompt keeping the earlier model&#x27;s instructions when the model was changed after /context but before the first message
-• Fixed Claude sometimes replying to its commit attribution reminder and ending the turn early after the model changed mid-turn; it can still happen where managed settings set the PR attribution line
-• Fixed Esc not ending an LSP tool call that was waiting for a slow or stuck language server
-• Fixed LSP tool calls and diagnostics failing when several calls or edits arrived while a language server was still starting
-• Fixed /mcp listing plugin servers as built-in: they now stand under &quot;Plugin MCPs&quot;, --mcp-config and built-in servers under &quot;Other MCPs&quot;, and a server&#x27;s page names its plugin
-• Fixed an &quot;MCP server blocked by enterprise policy: easel&quot; warning showing at every start when an MCP allowlist or denylist excludes the built-in chart tool, which stays blocked
-• Fixed /stats counting new activity in UTC days instead of your local time zone
-• Fixed /ultrareview failing or reviewing the wrong code after the shell moved into another repository: it now stops and names both folders
-• Fixed Grep reporting no matches when the pattern held a line break without multiline mode; it now reports the rejected pattern
-• Fixed Jupyter notebooks saved with a byte order mark being reported as invalid JSON by the Read and NotebookEdit tools
-• Fixed link reference definitions being dropped from CLAUDE.md and memory files that contain an HTML comment
-• Fixed running Monitors keeping the earlier conversation in memory until they end
-• Fixed some Claude Desktop sessions on third-party providers, other than scheduled tasks, ending a turn with &quot;Prompt is too long&quot; when a PDF larger than the context window followed a long conversation
-• Fixed the choice between two user or project agent files declaring the same name depending on the order the file search listed them
-• Fixed claude daemon logs never exiting inside a git repository when there is no log file
-• Fixed markdown hiding a character or two after bold or italic text when a backslash came before an emoji later in the paragraph
-• Fixed Edit refusing some valid hook commands in Claude settings files
-• Fixed Read with a page range showing both halves of a scanned two-page spread on each of its pages
-• Fixed line breaks and class stereotypes missing from Mermaid diagrams in HTML artifacts
-• Fixed the Project instructions picker in /config showing only one of its four choices in a 24-row fullscreen window
-• Fixed a subagent&#x27;s own subagents and forks running on the plan-mode model in plan mode under opusplan or haiku
-• Fixed WebFetch page summaries ignoring the /effort level when a gateway refuses the small fast model
-• Fixed claude -p on Google Cloud&#x27;s Agent Platform ignoring --settings &#x27;{&quot;fastMode&quot;:true}&#x27; when the model comes from ANTHROPIC_MODEL or a settings file; such runs now bill at the fast mode price
-• Fixed startup under forceLoginOrgUUID being refused after one temporary server error or dropped connection
-• Fixed claude mcp remove giving no way forward for a http://claude.ai connector: it now says to turn it off in /mcp or remove it on http://claude.ai
-• Fixed the /mcp &quot;Connect on http://claude.ai&quot; check saying &quot;not connected&quot; when http://claude.ai has a connector at the server&#x27;s URL without its query
-• Fixed /install-github-app and /design-login showing a generic failure for an account on hold instead of the on-hold notice and appeal link
-• Fixed a running MCP task being reported as stopped when you move a session to the background; the background session can now follow the task, but not if its server uses stdio or sets headers
-• Fixed self-hosted runners ignoring a session until they exited, after its failure report was lost or the session was given back to the same runner
-• Fixed self-hosted sessions losing the prompt cache and earlier thinking when the list of repositories a restart couldn&#x27;t prepare changed
-• Fixed resumed self-hosted runner sessions starting without their pushed work in large repositories when --push-outcome-on-release is set
-• Fixed self-hosted runner sessions being shown as working when Claude Code hangs at every start and --startup-timeout-min is from 2 to about 6
-• Fixed pkill -f in self-hosted runner sessions on Linux ending its own shell with exit code 144, or the runner (needs a pkill with --ignore-ancestors)
-• Fixed scheduled tasks on self-hosted runners having no tool to notify their owner when telemetry is off or a third-party provider is used
-• Fixed self-hosted runners&#x27; warn mode for repository settings stopping at the first finding of most kinds: it now goes on, up to 50 for a session, and says if it stops early
-• Fixed the self-hosted runner&#x27;s last_poll_age_seconds reading 0 while the runner had never polled successfully
-• Fixed the notice about a skipped scheduled task that names no organization: it now says to start Claude Code with --resume, because /resume inside a running session doesn&#x27;t run the task
-• Fixed claude plugin validate wrongly warning that a mod&#x27;s AbovePrompt or AbovePromptList hook never runs in VS Code
-• Fixed /design-sync deleting a file it had just uploaded when Claude Design stored that file under a changed name
-
-Improvements:
-• Improved the http://claude.ai sign-in link shown by /login, claude auth login and claude setup-token: it is now much shorter
-• Windows: Improved Grep and Glob speed by no longer starting a console host for each built-in ripgrep search on a local path
-• Improved the speed of file diffs
-• Improved /config search: most settings whose name starts with what you type come first, &quot;effort&quot; finds Model, and &quot;dark&quot; or &quot;light&quot; finds Theme
-• Improved /resume: sessions where you only opened a screen such as /model and left are no longer listed
-• Improved Reconnect in /mcp and /plugin: a server&#x27;s page now stays open, with the cause in view, when the server still fails or needs sign-in
-• Improved the error on macOS when sandbox deny lists are too long: it now names the long lists and how to shorten them
-• Improved /plugin in fullscreen mode: the page of a plugin with errors now starts with those errors
-• Improved /ultrareview&#x27;s cost confirmation on Team and Enterprise plans: it now says how much of your monthly spend limit is left when that is less than a review usually costs
-• Improved self-hosted runner sessions on Amazon Bedrock or Google Cloud&#x27;s Agent Platform to say so when they start on another default model because your account refused the first
-• Windows: Improved the error when a session&#x27;s folder is on a drive Claude Code can&#x27;t verify: it says why, and whether retrying can help
-• Improved Code Mode: Claude is now told how to look at images and PDFs
-• Improved Code Mode: after Esc, &quot;Interrupted&quot; now shows under the stopped command in place of a red error
-• Improved Code Mode: the terminal freezes for far less time after a subagent&#x27;s script makes thousands of tool calls
-
-Security/safety changes:
-• Self-hosted runner: Fixed tool calls behind a permission prompt vanishing with no result when a new runner took over the prompt, in sessions with telemetry off
-• [VSCode] Fixed long lines cut off in the Edit Notebook Cell row, permission rules squeezed in a narrow panel, hard-to-see question card marks, and menus moving the chat after a declined trust prompt
-
-Other changes:
-• Self-hosted runner: Added --start-dir / SELF_HOSTED_RUNNER_START_DIR to have Claude start its work in a folder of a repository, while settings and hooks load as without it
-• Self-hosted runner: Added a notice when Anthropic-managed git refuses a plugin&#x27;s own repository, naming the plugin and what to do
-• Remote Control: Fixed the note about background agents ended by a Stop from a phone or the web showing in the terminal as if you had typed it
-• Remote Control: Fixed the mobile apps hiding the Diff and pull request buttons, or showing a stopped session as working, after turning it on mid-conversation
-• Self-hosted runner: Fixed one slow spawn-runner hook keeping the orchestrator from claiming sessions for its free slots; it now polls every 4 to 6 seconds while a slot is free
-• Self-hosted runner: Fixed a 403, such as an IP allowlist&#x27;s, logged as a bad secret or token: most such lines now lead with the server&#x27;s reason, so update log alerts that match the old words
-• Self-hosted runner: Fixed runners that start on a full disk taking sessions and failing them; they now wait for room and exit 1 after a minute with no session, unless started from a work order
-• Self-hosted runner: Fixed a failed start suggesting a retry when the runner&#x27;s machine had no git credentials; the error now says whom to ask and what to do if the repository is wrong
-• Reverted 2.1.329&#x27;s removal of the automatic retry when max_tokens exceeds a model&#x27;s or gateway&#x27;s limit
-• Changed recurring scheduled tasks and /loop to run up to 30 days instead of 7 while their session keeps running, and say when they end; tasks made before this release still end at 7 days
-• Changed more rm commands aimed at the root, home, a top-level folder or the working folder to ask for approval; where nobody can answer, they&#x27;re refused
-• Changed deniedMcpServers name entries to hide only the named http://claude.ai connector, not others at its URL; to block them all, deny its exact URL
-• Changed claude --teleport in some setups to print the git commands for switching branch instead of running them; with -p it exits 1 until you switch
-• Changed unrecognized model names containing &quot;sonnet&quot; or &quot;haiku&quot; to use the shorter system prompt, like other unrecognized names; CLAUDE_CODE_SIMPLE_SYSTEM_PROMPT=0 gives every model the full one
-• Changed skills that Claude runs with a model setting, other than context: fork skills, to leave subagents, forks, compaction and /recap on the session&#x27;s model
-• Changed a subagent&#x27;s model fallback to carry over: agents with no model and forks it then starts run on the fallback, and the agents they start use its Bedrock region
-• Self-hosted runner: Changed spawn-runner hooks to start while earlier ones still run, up to --hook-concurrency per orchestrator (4 by default); set it to 1 if yours can&#x27;t run beside another
-• Self-hosted runner: Changed Bash commands to skip the file diff when nothing needs it, so transcripts can lack it; set bashEditDiffEnabled to true in managed settings to get every diff
-• Changed self-hosted runners to stop a session&#x27;s start at once, without trying other runners, when a checkout hook exits with status 108
-• Changed prompt hooks to accept model aliases such as haiku or sonnet in their model field
-• Changed /design-sync&#x27;s fallback build of the reference Storybook to use only a Storybook installed in the project
-• Changed subagent progress summaries in terminal sessions signed in to a Claude apps gateway to be written from short notes instead of the whole conversation, using far fewer tokens
-• [VSCode] Added /fork to fork a conversation after its last reply (anthropics/claude-code#69272)
-• [VSCode] Added /workflows, which opens the agent map with running workflows
-• [VSCode] Added the claudeCode.escapeStopsClaude setting; turn it off so Escape does not stop Claude (anthropics/claude-code#91536)
-• [VSCode] Added the claudeCode.pinPrompt setting to let your message scroll away instead of staying pinned
-• [VSCode] Added the claudeCode.contextUsageThreshold setting for when the context indicator shows (anthropics/claude-code#93036)
-• [VSCode] Added a prompt argument to the &quot;Open in Side Bar&quot; command for keybindings and extensions
-• [VSCode] Added Move up and Move down to a session group&#x27;s menu (anthropics/claude-code#98654)
-• [VSCode] Fixed VS Code opening and focusing its terminal on every prompt of a connected terminal session
-• [VSCode] Fixed copying a code block adding a trailing newline that ran the command on paste (anthropics/claude-code#96976)
-• [VSCode] Fixed holding Enter on /rewind restoring files, and a double click on Remove or Delete removing a memory, MCP server or plugin marketplace, without confirmation
-• [VSCode] Fixed Enter on a question card sending your earlier answer instead of picking the focused one, and arrow keys not working after an &quot;Other&quot; answer; answered questions reopen on your pick
-• [VSCode] Fixed a held-down Enter key sending a half-written message or running a typed slash command
-• [VSCode] Fixed Cmd+A, C, V, X and Z not working in the rename box and dialogs on macOS
-• [VSCode] Fixed Ctrl+F and Ctrl+P not moving the caret in the message box on macOS
-• [VSCode] Fixed the Accept and Reject buttons doing nothing on a proposed diff moved to a new window
-• [VSCode] Fixed Accept and Reject Proposed Changes showing over the chat, the terminal tab and other files; they now show only on the proposed diff
-• [VSCode] Fixed a slow-starting Claude tab taking the keyboard away from the file you had gone on typing in
-• [VSCode] Fixed unsaved changes and new problems being missed on macOS and Linux for files whose path contains #, ? or %20, such as a C# folder
-• [VSCode] Fixed whole-line selections counting one line too many in the selection chip, in @-mentions and in what Claude is told, and file links leaving out the last line of a range
-• [VSCode] Fixed a conversation forked in the panel re-running an old, unanswered prompt by itself after a window reload
-• [VSCode] Fixed a forked conversation running the original conversation&#x27;s /loop schedules a second time
-• [VSCode] Fixed /clear giving no sign that the session still runs without a newly trusted folder&#x27;s CLAUDE.md and settings
-• [VSCode] Fixed dialogs closing, and losing typed text, when a text selection was dragged past their edge
-• [VSCode] Fixed advisor calls showing as &quot;Unsupported content type&quot; (anthropics/claude-code#73499, anthropics/claude-code#64158, anthropics/claude-code#90471, anthropics/claude-code#73637)
-• [VSCode] Fixed the session list showing no status for the sidebar chat&#x27;s session (anthropics/claude-code#93898)
-• [VSCode] Fixed the plan preview&#x27;s Add Comment button vanishing after a fast double click on a word
-• [VSCode] Fixed signing in to an account on hold showing a generic failure instead of the on-hold notice and appeal link
-
-Source: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21330</p></div><div class="card-foot"><div class="metrics"><span>赞 2</span><span>阅 1.1k</span></div><div class="actions"><button type="button" class="btn" data-copy="Claude Code CLI 2.1.330 changelog:
-
-New features:
-• Added sign-in to organizations managed in Anthropic&#x27;s Enterprise Admin Console: after claude auth login, Claude Code applies the organization&#x27;s settings and uses its cloud provider or gateway
-• Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts off in /config
-• Added CLAUDE_CODE_FULL_SIGN_IN_LINK=1 to print the full sign-in link, if the short one shows an error or a script reads values from it
-• Added a notice in cloud and self-hosted runner sessions when a plugin marketplace can&#x27;t be fetched because its repository isn&#x27;t one of the session&#x27;s
-• Added commandPrinted to claude plugin install --json results, true when the plugin&#x27;s install command wrote to stderr, and commandFailed when it exited with an error, was killed or timed out
-• Added claude_code_self_hosted_runner_order_to_registered_seconds to the self-hosted runner&#x27;s /metrics: seconds from work order issued to registration accepted, on orchestrator-spawned runners
-• Added claude_code_self_hosted_runner_order_to_first_session_seconds to the self-hosted runner&#x27;s /metrics: seconds from work order to first session handed over, on runners started for a session
-
-Fixes:
-• Fixed Claude Code freezing for up to several minutes right after compacting a very long conversation
-• Fixed WebFetch freezing the session for minutes on some pages, and returning an empty result for some others
-• Fixed ExitWorktree and the worktree exit dialog deleting a worktree that another running Claude Code session was working in
-• Fixed changes to user settings being lost when several Claude Code processes saved them at the same time
-• Fixed --continue and --resume opening an empty session or failing when the last saved message had a missing or invalid timestamp
-• Fixed the first prompt after a sleep of two minutes or more waiting three minutes on a connection that had died, on Linux and WSL
-• Fixed turns failing with &quot;JSON schema is invalid&quot;, and session files growing by many megabytes, when many MCP tools have an input schema that the API refuses
-• Linux: Fixed Bash commands waiting seconds and showing no file diff for the rest of a session in slow repositories with large ignored folders such as node_modules
-• Windows: Fixed Bash commands running slower for the rest of a session after Git Bash took 10 to 60 seconds to start, on machines with no custom start-up files
-• Fixed /rewind sometimes restoring an older version of a file when two queued prompts, or stacked skills, ran together right after a turn that changed it
-• Fixed text and images added when approving a permission prompt being dropped when the approved command or tool then failed
-• Fixed MCP resources from http://claude.ai connectors and plugin servers not being attached when @-mentioned in the terminal&#x27;s prompt box
-• Fixed an MCP server that subagents declare being shut down when one of them finished, while other subagents or the session were still using it
-• Fixed Claude in Chrome staying &quot;not connected&quot; after a brief connection problem, even though Chrome was open and signed in
-• Fixed terminal sessions on Amazon Bedrock (Mantle) started with no model selected ignoring a pinned Opus model, and still calling an unavailable default model after announcing a fallback
-• Fixed the rest of what you were typing being lost when a plan arrived in fullscreen mode
-• Fixed http://claude.ai connectors with different names being dropped when they share a server URL (anthropics/claude-code#101856)
-• Fixed plugins going missing from the installed list when several claude plugin commands ran at the same time
-• Fixed task dependencies and metadata being lost when several task updates ran at the same time
-• Fixed incomplete backups of ~/.claude.json being kept, and displacing good ones, when the disk was full
-• Fixed a long pause in Code Mode after code that read hundreds of files in projects with path-scoped rules or Read deny rules
-• Fixed the built-in chart tool failing when Claude called it in Code Mode
-• Fixed Code Mode ignoring an MCP tool&#x27;s request to end the turn from a script in auto and bypass permissions modes
-• Fixed Code Mode in auto mode dropping earlier thinking and rewriting the prompt cache when a mod added a note after a script loaded a skill
-• Fixed Code Mode not restoring a file that a script had read after Esc and /compact
-• Fixed /context undercounting system tools in Code Mode before Claude&#x27;s first reply
-• Fixed a stopped background subagent sometimes not staying stopped
-• Fixed Claude still waiting for a background agent that was stopped just as it finished, in sessions run by an app or the SDK
-• Fixed background sessions sometimes waking in their previous permission mode after approving a plan
-• Fixed environment variables written by a SessionStart hook being lost with claude -p --continue
-• Fixed claude -p exiting 0 with no message when its output went to a file on a full disk: it now prints an error and exits 1, though a full NFS export may go unnoticed
-• Fixed the system prompt keeping the earlier model&#x27;s instructions when the model was changed after /context but before the first message
-• Fixed Claude sometimes replying to its commit attribution reminder and ending the turn early after the model changed mid-turn; it can still happen where managed settings set the PR attribution line
-• Fixed Esc not ending an LSP tool call that was waiting for a slow or stuck language server
-• Fixed LSP tool calls and diagnostics failing when several calls or edits arrived while a language server was still starting
-• Fixed /mcp listing plugin servers as built-in: they now stand under &quot;Plugin MCPs&quot;, --mcp-config and built-in servers under &quot;Other MCPs&quot;, and a server&#x27;s page names its plugin
-• Fixed an &quot;MCP server blocked by enterprise policy: easel&quot; warning showing at every start when an MCP allowlist or denylist excludes the built-in chart tool, which stays blocked
-• Fixed /stats counting new activity in UTC days instead of your local time zone
-• Fixed /ultrareview failing or reviewing the wrong code after the shell moved into another repository: it now stops and names both folders
-• Fixed Grep reporting no matches when the pattern held a line break without multiline mode; it now reports the rejected pattern
-• Fixed Jupyter notebooks saved with a byte order mark being reported as invalid JSON by the Read and NotebookEdit tools
-• Fixed link reference definitions being dropped from CLAUDE.md and memory files that contain an HTML comment
-• Fixed running Monitors keeping the earlier conversation in memory until they end
-• Fixed some Claude Desktop sessions on third-party providers, other than scheduled tasks, ending a turn with &quot;Prompt is too long&quot; when a PDF larger than the context window followed a long conversation
-• Fixed the choice between two user or project agent files declaring the same name depending on the order the file search listed them
-• Fixed claude daemon logs never exiting inside a git repository when there is no log file
-• Fixed markdown hiding a character or two after bold or italic text when a backslash came before an emoji later in the paragraph
-• Fixed Edit refusing some valid hook commands in Claude settings files
-• Fixed Read with a page range showing both halves of a scanned two-page spread on each of its pages
-• Fixed line breaks and class stereotypes missing from Mermaid diagrams in HTML artifacts
-• Fixed the Project instructions picker in /config showing only one of its four choices in a 24-row fullscreen window
-• Fixed a subagent&#x27;s own subagents and forks running on the plan-mode model in plan mode under opusplan or haiku
-• Fixed WebFetch page summaries ignoring the /effort level when a gateway refuses the small fast model
-• Fixed claude -p on Google Cloud&#x27;s Agent Platform ignoring --settings &#x27;{&quot;fastMode&quot;:true}&#x27; when the model comes from ANTHROPIC_MODEL or a settings file; such runs now bill at the fast mode price
-• Fixed startup under forceLoginOrgUUID being refused after one temporary server error or dropped connection
-• Fixed claude mcp remove giving no way forward for a http://claude.ai connector: it now says to turn it off in /mcp or remove it on http://claude.ai
-• Fixed the /mcp &quot;Connect on http://claude.ai&quot; check saying &quot;not connected&quot; when http://claude.ai has a connector at the server&#x27;s URL without its query
-• Fixed /install-github-app and /design-login showing a generic failure for an account on hold instead of the on-hold notice and appeal link
-• Fixed a running MCP task being reported as stopped when you move a session to the background; the background session can now follow the task, but not if its server uses stdio or sets headers
-• Fixed self-hosted runners ignoring a session until they exited, after its failure report was lost or the session was given back to the same runner
-• Fixed self-hosted sessions losing the prompt cache and earlier thinking when the list of repositories a restart couldn&#x27;t prepare changed
-• Fixed resumed self-hosted runner sessions starting without their pushed work in large repositories when --push-outcome-on-release is set
-• Fixed self-hosted runner sessions being shown as working when Claude Code hangs at every start and --startup-timeout-min is from 2 to about 6
-• Fixed pkill -f in self-hosted runner sessions on Linux ending its own shell with exit code 144, or the runner (needs a pkill with --ignore-ancestors)
-• Fixed scheduled tasks on self-hosted runners having no tool to notify their owner when telemetry is off or a third-party provider is used
-• Fixed self-hosted runners&#x27; warn mode for repository settings stopping at the first finding of most kinds: it now goes on, up to 50 for a session, and says if it stops early
-• Fixed the self-hosted runner&#x27;s last_poll_age_seconds reading 0 while the runner had never polled successfully
-• Fixed the notice about a skipped scheduled task that names no organization: it now says to start Claude Code with --resume, because /resume inside a running session doesn&#x27;t run the task
-• Fixed claude plugin validate wrongly warning that a mod&#x27;s AbovePrompt or AbovePromptList hook never runs in VS Code
-• Fixed /design-sync deleting a file it had just uploaded when Claude Design stored that file under a changed name
-
-Improvements:
-• Improved the http://claude.ai sign-in link shown by /login, claude auth login and claude setup-token: it is now much shorter
-• Windows: Improved Grep and Glob speed by no longer starting a console host for each built-in ripgrep search on a local path
-• Improved the speed of file diffs
-• Improved /config search: most settings whose name starts with what you type come first, &quot;effort&quot; finds Model, and &quot;dark&quot; or &quot;light&quot; finds Theme
-• Improved /resume: sessions where you only opened a screen such as /model and left are no longer listed
-• Improved Reconnect in /mcp and /plugin: a server&#x27;s page now stays open, with the cause in view, when the server still fails or needs sign-in
-• Improved the error on macOS when sandbox deny lists are too long: it now names the long lists and how to shorten them
-• Improved /plugin in fullscreen mode: the page of a plugin with errors now starts with those errors
-• Improved /ultrareview&#x27;s cost confirmation on Team and Enterprise plans: it now says how much of your monthly spend limit is left when that is less than a review usually costs
-• Improved self-hosted runner sessions on Amazon Bedrock or Google Cloud&#x27;s Agent Platform to say so when they start on another default model because your account refused the first
-• Windows: Improved the error when a session&#x27;s folder is on a drive Claude Code can&#x27;t verify: it says why, and whether retrying can help
-• Improved Code Mode: Claude is now told how to look at images and PDFs
-• Improved Code Mode: after Esc, &quot;Interrupted&quot; now shows under the stopped command in place of a red error
-• Improved Code Mode: the terminal freezes for far less time after a subagent&#x27;s script makes thousands of tool calls
-
-Security/safety changes:
-• Self-hosted runner: Fixed tool calls behind a permission prompt vanishing with no result when a new runner took over the prompt, in sessions with telemetry off
-• [VSCode] Fixed long lines cut off in the Edit Notebook Cell row, permission rules squeezed in a narrow panel, hard-to-see question card marks, and menus moving the chat after a declined trust prompt
-
-Other changes:
-• Self-hosted runner: Added --start-dir / SELF_HOSTED_RUNNER_START_DIR to have Claude start its work in a folder of a repository, while settings and hooks load as without it
-• Self-hosted runner: Added a notice when Anthropic-managed git refuses a plugin&#x27;s own repository, naming the plugin and what to do
-• Remote Control: Fixed the note about background agents ended by a Stop from a phone or the web showing in the terminal as if you had typed it
-• Remote Control: Fixed the mobile apps hiding the Diff and pull request buttons, or showing a stopped session as working, after turning it on mid-conversation
-• Self-hosted runner: Fixed one slow spawn-runner hook keeping the orchestrator from claiming sessions for its free slots; it now polls every 4 to 6 seconds while a slot is free
-• Self-hosted runner: Fixed a 403, such as an IP allowlist&#x27;s, logged as a bad secret or token: most such lines now lead with the server&#x27;s reason, so update log alerts that match the old words
-• Self-hosted runner: Fixed runners that start on a full disk taking sessions and failing them; they now wait for room and exit 1 after a minute with no session, unless started from a work order
-• Self-hosted runner: Fixed a failed start suggesting a retry when the runner&#x27;s machine had no git credentials; the error now says whom to ask and what to do if the repository is wrong
-• Reverted 2.1.329&#x27;s removal of the automatic retry when max_tokens exceeds a model&#x27;s or gateway&#x27;s limit
-• Changed recurring scheduled tasks and /loop to run up to 30 days instead of 7 while their session keeps running, and say when they end; tasks made before this release still end at 7 days
-• Changed more rm commands aimed at the root, home, a top-level folder or the working folder to ask for approval; where nobody can answer, they&#x27;re refused
-• Changed deniedMcpServers name entries to hide only the named http://claude.ai connector, not others at its URL; to block them all, deny its exact URL
-• Changed claude --teleport in some setups to print the git commands for switching branch instead of running them; with -p it exits 1 until you switch
-• Changed unrecognized model names containing &quot;sonnet&quot; or &quot;haiku&quot; to use the shorter system prompt, like other unrecognized names; CLAUDE_CODE_SIMPLE_SYSTEM_PROMPT=0 gives every model the full one
-• Changed skills that Claude runs with a model setting, other than context: fork skills, to leave subagents, forks, compaction and /recap on the session&#x27;s model
-• Changed a subagent&#x27;s model fallback to carry over: agents with no model and forks it then starts run on the fallback, and the agents they start use its Bedrock region
-• Self-hosted runner: Changed spawn-runner hooks to start while earlier ones still run, up to --hook-concurrency per orchestrator (4 by default); set it to 1 if yours can&#x27;t run beside another
-• Self-hosted runner: Changed Bash commands to skip the file diff when nothing needs it, so transcripts can lack it; set bashEditDiffEnabled to true in managed settings to get every diff
-• Changed self-hosted runners to stop a session&#x27;s start at once, without trying other runners, when a checkout hook exits with status 108
-• Changed prompt hooks to accept model aliases such as haiku or sonnet in their model field
-• Changed /design-sync&#x27;s fallback build of the reference Storybook to use only a Storybook installed in the project
-• Changed subagent progress summaries in terminal sessions signed in to a Claude apps gateway to be written from short notes instead of the whole conversation, using far fewer tokens
-• [VSCode] Added /fork to fork a conversation after its last reply (anthropics/claude-code#69272)
-• [VSCode] Added /workflows, which opens the agent map with running workflows
-• [VSCode] Added the claudeCode.escapeStopsClaude setting; turn it off so Escape does not stop Claude (anthropics/claude-code#91536)
-• [VSCode] Added the claudeCode.pinPrompt setting to let your message scroll away instead of staying pinned
-• [VSCode] Added the claudeCode.contextUsageThreshold setting for when the context indicator shows (anthropics/claude-code#93036)
-• [VSCode] Added a prompt argument to the &quot;Open in Side Bar&quot; command for keybindings and extensions
-• [VSCode] Added Move up and Move down to a session group&#x27;s menu (anthropics/claude-code#98654)
-• [VSCode] Fixed VS Code opening and focusing its terminal on every prompt of a connected terminal session
-• [VSCode] Fixed copying a code block adding a trailing newline that ran the command on paste (anthropics/claude-code#96976)
-• [VSCode] Fixed holding Enter on /rewind restoring files, and a double click on Remove or Delete removing a memory, MCP server or plugin marketplace, without confirmation
-• [VSCode] Fixed Enter on a question card sending your earlier answer instead of picking the focused one, and arrow keys not working after an &quot;Other&quot; answer; answered questions reopen on your pick
-• [VSCode] Fixed a held-down Enter key sending a half-written message or running a typed slash command
-• [VSCode] Fixed Cmd+A, C, V, X and Z not working in the rename box and dialogs on macOS
-• [VSCode] Fixed Ctrl+F and Ctrl+P not moving the caret in the message box on macOS
-• [VSCode] Fixed the Accept and Reject buttons doing nothing on a proposed diff moved to a new window
-• [VSCode] Fixed Accept and Reject Proposed Changes showing over the chat, the terminal tab and other files; they now show only on the proposed diff
-• [VSCode] Fixed a slow-starting Claude tab taking the keyboard away from the file you had gone on typing in
-• [VSCode] Fixed unsaved changes and new problems being missed on macOS and Linux for files whose path contains #, ? or %20, such as a C# folder
-• [VSCode] Fixed whole-line selections counting one line too many in the selection chip, in @-mentions and in what Claude is told, and file links leaving out the last line of a range
-• [VSCode] Fixed a conversation forked in the panel re-running an old, unanswered prompt by itself after a window reload
-• [VSCode] Fixed a forked conversation running the original conversation&#x27;s /loop schedules a second time
-• [VSCode] Fixed /clear giving no sign that the session still runs without a newly trusted folder&#x27;s CLAUDE.md and settings
-• [VSCode] Fixed dialogs closing, and losing typed text, when a text selection was dragged past their edge
-• [VSCode] Fixed advisor calls showing as &quot;Unsupported content type&quot; (anthropics/claude-code#73499, anthropics/claude-code#64158, anthropics/claude-code#90471, anthropics/claude-code#73637)
-• [VSCode] Fixed the session list showing no status for the sidebar chat&#x27;s session (anthropics/claude-code#93898)
-• [VSCode] Fixed the plan preview&#x27;s Add Comment button vanishing after a fast double click on a word
-• [VSCode] Fixed signing in to an account on hold showing a generic failure instead of the on-hold notice and appeal link
-
-Source: https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21330">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2123913219777380699" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-18 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../history/index.html">收录历史 (61 期)</a> · <a href="../people/index.html">132 位信源</a> · <a href="../about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>
+More details: https://github.com/marckrenn/claude-code-changelog/releases/tag/v2.1.330">复制原文</button><a class="btn subtle" href="https://x.com/claudecodelog/status/2123913246771929545" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a></div></div></article></div></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-19 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../history/index.html">收录历史 (62 期)</a> · <a href="../people/index.html">132 位信源</a> · <a href="../about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../prompts/index.html"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库</span></a><a href="../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达</span></a><a href="../deep/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解</span></a></nav><div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>

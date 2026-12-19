@@ -2,6 +2,76 @@
   "handle": "vista8",
   "tweets": [
     {
+      "created_at": "2026-12-18T18:05:17.000Z",
+      "id": "2133986977267773440",
+      "lang": "",
+      "metrics": {
+        "bookmark": 9,
+        "impression": 2266,
+        "like": 12,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 0
+      },
+      "url": "https://x.com/vista8/status/2133986977267773440"
+    },
+    {
+      "created_at": "2026-12-18T18:00:32.000Z",
+      "id": "2133985780892840211",
+      "lang": "",
+      "metrics": {
+        "bookmark": 12,
+        "impression": 848,
+        "like": 8,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 2
+      },
+      "url": "https://x.com/vista8/status/2133985780892840211"
+    },
+    {
+      "created_at": "2026-12-18T17:59:52.000Z",
+      "id": "2133985613951254932",
+      "lang": "",
+      "metrics": {
+        "bookmark": 44,
+        "impression": 5041,
+        "like": 31,
+        "quote": 2,
+        "reply": 14,
+        "retweet": 3
+      },
+      "url": "https://x.com/vista8/status/2133985613951254932"
+    },
+    {
+      "created_at": "2026-12-18T11:23:12.000Z",
+      "id": "2133885788291264574",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 10381,
+        "like": 21,
+        "quote": 0,
+        "reply": 11,
+        "retweet": 0
+      },
+      "url": "https://x.com/vista8/status/2133885788291264574"
+    },
+    {
+      "created_at": "2026-12-18T00:20:56.000Z",
+      "id": "2133719122668392751",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 16181,
+        "like": 54,
+        "quote": 2,
+        "reply": 61,
+        "retweet": 0
+      },
+      "url": "https://x.com/vista8/status/2133719122668392751"
+    },
+    {
       "created_at": "2026-12-16T12:02:56.000Z",
       "id": "2133171014049857557",
       "lang": "zh",
@@ -2730,76 +2800,6 @@
         "retweet": 7
       },
       "url": "https://x.com/vista8/status/2125889784971493763"
-    },
-    {
-      "created_at": "2026-11-26T06:46:36.000Z",
-      "id": "2125843646130147811",
-      "lang": "",
-      "metrics": {
-        "bookmark": 47,
-        "impression": 22952,
-        "like": 121,
-        "quote": 8,
-        "reply": 63,
-        "retweet": 7
-      },
-      "url": "https://x.com/vista8/status/2125843646130147811"
-    },
-    {
-      "created_at": "2026-11-26T05:29:55.000Z",
-      "id": "2125824350981161404",
-      "lang": "",
-      "metrics": {
-        "bookmark": 49,
-        "impression": 7126,
-        "like": 42,
-        "quote": 0,
-        "reply": 12,
-        "retweet": 5
-      },
-      "url": "https://x.com/vista8/status/2125824350981161404"
-    },
-    {
-      "created_at": "2026-11-26T05:03:57.000Z",
-      "id": "2125817814313533830",
-      "lang": "",
-      "metrics": {
-        "bookmark": 4,
-        "impression": 1739,
-        "like": 2,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/vista8/status/2125817814313533830"
-    },
-    {
-      "created_at": "2026-11-26T05:03:48.000Z",
-      "id": "2125817777458127330",
-      "lang": "",
-      "metrics": {
-        "bookmark": 7,
-        "impression": 3947,
-        "like": 8,
-        "quote": 0,
-        "reply": 6,
-        "retweet": 0
-      },
-      "url": "https://x.com/vista8/status/2125817777458127330"
-    },
-    {
-      "created_at": "2026-11-26T04:46:17.000Z",
-      "id": "2125813368883916937",
-      "lang": "",
-      "metrics": {
-        "bookmark": 4,
-        "impression": 1897,
-        "like": 1,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/vista8/status/2125813368883916937"
     }
   ],
   "user_id": "6690032"
