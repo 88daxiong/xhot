@@ -1,0 +1,93 @@
+{
+  "changelog": [],
+  "date": "2026-12-20",
+  "followers_zh": "涨粉：Tibo +15591、Elon Musk +7751、ChatGPT +7446、OpenAI +6918、Andrej Karpathy +5856、Anthropic +5389；跌粉：Dr Jordan B Peterson -28、viggo -11、howie.serious -5、Corey Chiu -3、Brian Tracy -3、George Mack -2。",
+  "gists": {
+    "2134079715489054867": "Greg Isenberg：Grok Bot 做营销越来越强，做法是接入带广告、AEO 和社交数据的工具，为每项工作建一个专长智能体，并每周记录有效做法以改进技能。",
+    "2134086124452876781": "吴说援引彭博：币安确认 CITA Lab 是那起 63 亿美元加密资产盗窃案中，以虚假招聘诱使员工下载恶意软件的公司。",
+    "2134086822766759970": "Perplexity 上线 Gemini Helium：Frontier Knowledge Work 基准 Extra High 档比 Claude Opus 5.5 高 43%，成本低 32%，搜索和 Computer 已可选。",
+    "2134094308823159053": "马斯克：创作者变现正在变得更好。",
+    "2134111438629163043": "Sam Parr 的「如何花钱提升幸福感」系列第一部分：少数能带来真正幸福感的奢侈品，是一栋能让子女、配偶和孙辈一起住下的度假屋。",
+    "2134129929541259409": "Aravind Srinivas：Elad Gil 很擅长预测未来。",
+    "2134136642709688813": "吴说引用 Tether CEO Paolo Ardoino：多数代币是炒作产物，比特币、稳定币和代币化现实资产才有价值。",
+    "2134146781516882116": "OpenRouter 上线 Prime Intellect 的 INTELLECT-4：基于 DeepSeek V4 Flash Base 后训练的原生递归语言模型，通过编写 Python 代码来行动；有付费零数据保留选项，也有保留数据以改进模型的免费选项。",
+    "2134162240869916889": "Tibo：用量重置将在明天太平洋时间下午 4 点前落地，并写道 Merry GPT-6.3 Astra。",
+    "2134167242871042178": "Amjad Masad：我们已经把精神分裂式分析民主化了。",
+    "2134173987920113918": "Amjad Masad：从字里行间看，AI 即将显著提高预训练效率、降低成本，并降低进入门槛，即便目前仍被少数方掌握。",
+    "2134179540150935869": "Greg Brockman 分享 Windows 版 Skydive 的链接。",
+    "2134185146978902229": "Greg Brockman：现在是构建和创造的最好时机。",
+    "2134185595442270462": "马斯克回复「Yeah」，并附上一条链接。",
+    "2134219943998874092": "levelsio：如果做空（他本人不做），会长期做空商业写字楼和共享办公，因为他认为知识工作未来大概不会再在常规办公室或共享办公里完成。",
+    "2134225876715978912": "Peter Yang 询问：有没有简单办法让大模型一次性分析全部 iPhone 照片，去掉重复、清理废片，或通过对话整理照片。",
+    "2134240359479681116": "Tibo（tibo_maker）：AI 需要好的设计作为输入，才能交付有品味的设计，并分享了一份可直接拿来用的材料。",
+    "2134261314658726157": "Aravind Srinivas：Astra 6.3 在 Perplexity 上的用量已超过 2 万亿 token；并展示它用约 8 小时、约 1780 美元 Perplexity Computer 额度，在 Unreal 引擎里做出的西部片演示。",
+    "2134352342481006697": "Gary Vaynerchuk 同意葡萄牙葡萄酒被严重低估。",
+    "2134356098538942876": "levelsio：以他的经验，中国人在日常生活中通常更直接、更开放，因此他觉得去中国比去日本更自在；他也说明不是说日本人不友好。",
+    "2134383291226787907": "Thariq：直播模式已上线；他们发现模型其实很难输出敏感信息，所以效果可能不明显，侧边栏还能隐藏什么也还不清楚。",
+    "2134388852693598414": "Paul Graham 转发一条内容，因为听起来很离谱，而他知道 Harj 并不离谱，这种组合通常意味着值得一看。",
+    "2134413765903069224": "Tibo：已经回到 100%，并问大家这个周末打算做什么。",
+    "2134419454968971293": "NVIDIA AI 发布开放研究 NOCA：用模型之外的五种控制帮助电脑操作智能体不越出范围，并提供开放框架供测试和改进。"
+  },
+  "hide": [
+    "2134185595442270462",
+    "2134185146978902229",
+    "2134352342481006697",
+    "2134283704625148343",
+    "2134148930904760453"
+  ],
+  "highlights": [
+    {
+      "excerpt": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "excerpt_zh": "好吧。重置将在明天太平洋时间下午 4 点前落地。Merry GPT-6.3 Astra。",
+      "handle": "thsottiaux",
+      "likes": 29508,
+      "name": "Tibo",
+      "post_id": "2134162240869916889",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "产品：Tibo 表示用量重置将在明天太平洋时间下午 4 点前落地，并写道「Merry GPT-6.3 Astra」。随后他又发帖称已回到 100%。",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889"
+    },
+    {
+      "excerpt": "Open research helps everyone build safer AI agents.\n\nNVIDIA-Labs Open Computer Agent (NOCA) explores five controls outside the model to help agents stay within scope. It also gives developers an open framework to test and improve them.\n\nSee the research:",
+      "excerpt_zh": "开放研究帮助所有人构建更安全的 AI 智能体。NVIDIA-Labs Open Computer Agent（NOCA）探索了模型之外的五种控制，帮助智能体保持在任务范围内，并给开发者一套开放框架来测试和改进它们。",
+      "handle": "NVIDIAAI",
+      "likes": 737,
+      "name": "NVIDIA AI",
+      "post_id": "2134419454968971293",
+      "tags": [
+        "agent",
+        "oss"
+      ],
+      "text_zh": "研究/智能体：NVIDIA AI 发布开放研究 NVIDIA-Labs Open Computer Agent（NOCA），用模型之外的五种控制帮助智能体不越出任务范围，并提供开放框架供开发者测试和改进这些控制。",
+      "url": "https://x.com/NVIDIAAI/status/2134419454968971293"
+    },
+    {
+      "excerpt": "Gemini Helium is now live on Perplexity.\n\nOn our Frontier Knowledge Work benchmark, it scores 43% higher at Extra High reasoning (23.3% vs. 16.3%) at 32% lower cost than Claude Opus 5.5.\n\nAvailable now in the model selector across Search and Computer.",
+      "excerpt_zh": "Gemini Helium 现已在 Perplexity 上线。在我们的 Frontier Knowledge Work 基准上，它在 Extra High 推理档比 Claude Opus 5.5 高 43%（23.3% 对 16.3%），成本低 32%。搜索和 Computer 的模型选择器中现已可用。",
+      "handle": "perplexity_ai",
+      "likes": 512,
+      "name": "Perplexity",
+      "post_id": "2134086822766759970",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "模型：Perplexity 上线 Gemini Helium。在其 Frontier Knowledge Work 基准的 Extra High 推理档，得分比 Claude Opus 5.5 高 43%（23.3% 对 16.3%），成本低 32%；搜索和 Computer 的模型选择器中现已可用。",
+      "url": "https://x.com/perplexity_ai/status/2134086822766759970"
+    }
+  ],
+  "pin": [
+    "2134162240869916889",
+    "2134419454968971293",
+    "2134086822766759970"
+  ],
+  "summary_zh": [
+    "Tibo 表示用量重置将在明天太平洋时间下午 4 点前落地，随后称额度已回到 100%；Suu 观察到部分 ChatGPT Plus 用户的 ChatGPT 与 Codex 额度重新分开计算，但官方尚未宣布全面回滚。",
+    "NVIDIA 发布开放研究 NOCA，用模型之外的五种控制约束电脑操作智能体；Perplexity 上线 Gemini Helium；OpenRouter 上线 Prime Intellect 的递归语言模型 INTELLECT-4。",
+    "话题热度：solopreneur +26.6%，Opus 5.5 +20.2%，Kimi +15.7%；Dan Koe -54.7%，GLM 智谱 -39.9%，DeepSeek -36.8%。"
+  ],
+  "topics_zh": "话题：solopreneur +26.6%，Opus 5.5 +20.2%，Kimi +15.7%；Dan Koe -54.7%，GLM 智谱 -39.9%，DeepSeek -36.8%，Qwen 千问 -24.9%，vibe coding -20.7%。"
+}

@@ -2,6 +2,48 @@
   "handle": "lxfater",
   "tweets": [
     {
+      "created_at": "2026-12-19T09:48:13.000Z",
+      "id": "2134224273292104012",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 31,
+        "impression": 4748,
+        "like": 25,
+        "quote": 0,
+        "reply": 13,
+        "retweet": 1
+      },
+      "url": "https://x.com/lxfater/status/2134224273292104012"
+    },
+    {
+      "created_at": "2026-12-19T07:56:34.000Z",
+      "id": "2134196177537277991",
+      "lang": "ja",
+      "metrics": {
+        "bookmark": 10,
+        "impression": 4542,
+        "like": 10,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/lxfater/status/2134196177537277991"
+    },
+    {
+      "created_at": "2026-12-19T03:53:13.000Z",
+      "id": "2134134935468568849",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 3260,
+        "like": 3,
+        "quote": 1,
+        "reply": 10,
+        "retweet": 0
+      },
+      "url": "https://x.com/lxfater/status/2134134935468568849"
+    },
+    {
       "created_at": "2026-12-18T11:04:36.000Z",
       "id": "2133881110010749261",
       "lang": "zh",
@@ -2758,48 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/lxfater/status/2125778025824600370"
-    },
-    {
-      "created_at": "2026-11-26T02:20:16.000Z",
-      "id": "2125776623794618654",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 21,
-        "impression": 3634,
-        "like": 9,
-        "quote": 1,
-        "reply": 3,
-        "retweet": 1
-      },
-      "url": "https://x.com/lxfater/status/2125776623794618654"
-    },
-    {
-      "created_at": "2026-11-26T01:45:04.000Z",
-      "id": "2125767763826282982",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 7,
-        "impression": 3154,
-        "like": 10,
-        "quote": 0,
-        "reply": 7,
-        "retweet": 0
-      },
-      "url": "https://x.com/lxfater/status/2125767763826282982"
-    },
-    {
-      "created_at": "2026-11-26T01:15:11.000Z",
-      "id": "2125760245146247461",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 3,
-        "impression": 2370,
-        "like": 9,
-        "quote": 0,
-        "reply": 18,
-        "retweet": 0
-      },
-      "url": "https://x.com/lxfater/status/2125760245146247461"
     }
   ],
   "user_id": "452072245"

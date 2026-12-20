@@ -2,6 +2,34 @@
   "handle": "gefei55",
   "tweets": [
     {
+      "created_at": "2026-12-19T05:16:40.000Z",
+      "id": "2134155935543357532",
+      "lang": "",
+      "metrics": {
+        "bookmark": 47,
+        "impression": 6215,
+        "like": 38,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 4
+      },
+      "url": "https://x.com/gefei55/status/2134155935543357532"
+    },
+    {
+      "created_at": "2026-12-19T01:54:56.000Z",
+      "id": "2134105169587789824",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 12214,
+        "like": 10,
+        "quote": 1,
+        "reply": 31,
+        "retweet": 0
+      },
+      "url": "https://x.com/gefei55/status/2134105169587789824"
+    },
+    {
       "created_at": "2026-12-18T05:32:04.000Z",
       "id": "2133797423537434915",
       "lang": "zh",
@@ -2772,34 +2800,6 @@
         "retweet": 3
       },
       "url": "https://x.com/gefei55/status/2115014018771697897"
-    },
-    {
-      "created_at": "2026-10-27T05:30:09.000Z",
-      "id": "2114952774098063797",
-      "lang": "",
-      "metrics": {
-        "bookmark": 40,
-        "impression": 12545,
-        "like": 76,
-        "quote": 0,
-        "reply": 17,
-        "retweet": 3
-      },
-      "url": "https://x.com/gefei55/status/2114952774098063797"
-    },
-    {
-      "created_at": "2026-10-27T03:39:23.000Z",
-      "id": "2114924894958018569",
-      "lang": "",
-      "metrics": {
-        "bookmark": 13,
-        "impression": 5827,
-        "like": 25,
-        "quote": 0,
-        "reply": 15,
-        "retweet": 1
-      },
-      "url": "https://x.com/gefei55/status/2114924894958018569"
     }
   ],
   "user_id": "362252075"

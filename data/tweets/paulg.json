@@ -2,6 +2,34 @@
   "handle": "paulg",
   "tweets": [
     {
+      "created_at": "2026-12-19T20:42:12.000Z",
+      "id": "2134388852693598414",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1337,
+        "impression": 127020,
+        "like": 1028,
+        "quote": 10,
+        "reply": 91,
+        "retweet": 43
+      },
+      "url": "https://x.com/paulg/status/2134388852693598414"
+    },
+    {
+      "created_at": "2026-12-19T13:44:22.000Z",
+      "id": "2134283704625148343",
+      "lang": "",
+      "metrics": {
+        "bookmark": 63,
+        "impression": 108717,
+        "like": 1507,
+        "quote": 7,
+        "reply": 102,
+        "retweet": 16
+      },
+      "url": "https://x.com/paulg/status/2134283704625148343"
+    },
+    {
       "created_at": "2026-12-18T17:05:01.000Z",
       "id": "2133971812295774491",
       "lang": "en",
@@ -2772,34 +2800,6 @@
         "retweet": 1
       },
       "url": "https://x.com/paulg/status/2107830475154923547"
-    },
-    {
-      "created_at": "2026-10-07T13:36:04.000Z",
-      "id": "2107827299383197924",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 29,
-        "impression": 68606,
-        "like": 287,
-        "quote": 1,
-        "reply": 32,
-        "retweet": 11
-      },
-      "url": "https://x.com/paulg/status/2107827299383197924"
-    },
-    {
-      "created_at": "2026-10-06T14:33:52.000Z",
-      "id": "2107479457657397720",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 343,
-        "impression": 168396,
-        "like": 1926,
-        "quote": 14,
-        "reply": 136,
-        "retweet": 86
-      },
-      "url": "https://x.com/paulg/status/2107479457657397720"
     }
   ],
   "user_id": "183749519"
