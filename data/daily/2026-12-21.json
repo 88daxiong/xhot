@@ -1,0 +1,94 @@
+{
+  "changelog": [],
+  "date": "2026-12-21",
+  "followers_zh": "涨粉：NVIDIA AI +16478、Tibo +8562、Elon Musk +7565、Sam Altman +6393、OpenAI +5278、Anthropic +4392；跌粉：Dr Jordan B Peterson -201、老白 -16、Brian Tracy -16、Jason Zhu -4、和菜头 -3、viggo -2。",
+  "gists": {
+    "2134458337437864235": "NVIDIA AI：试图限制研究让我们感到困惑。",
+    "2134459705598894566": "Sam Altman 分享有理数域上椭圆曲线的 Birch 和 Swinnerton-Dyer 秩猜想。",
+    "2134463393884967064": "Greg Brockman 分享 Birch 和 Swinnerton-Dyer 猜想的证明链接。",
+    "2134473298998341910": "Matthew Berman：每当 Anthropic 做出伤害行业的事，都提醒人们竞争和开源至关重要。",
+    "2134475607366828218": "Greg Isenberg 给 2027 年值得做的 AI 代理业务排序，把定制微调模型即服务列为最高档：拥有 AI 员工和智能，再租给公司。",
+    "2134477091307446503": "马斯克：过去大约 5 年生产的所有特斯拉都能做到这一点。",
+    "2134479556639674569": "Gary Vaynerchuk：薄荷巧克力碎片冰淇淋被严重低估。",
+    "2134481599676690781": "CZ：保护用户。",
+    "2134485526275358817": "Aravind Srinivas：做出最好的 harness，用代码暴露原语，评估并衡量，再闭环；他们也在把这套做法部署到其他公司。",
+    "2134489649657852221": "Guillermo Rauch：会在回复里送出一批免费 Pro 加一个月 Token Pass，并询问大家想发布什么。",
+    "2134552024582955390": "levelsio：双方都不愿承认的是，美国人和中国人如今是最相似的文化，务实、勤劳且民族自豪感极强。",
+    "2134563051043205382": "swyx：一如既往，总能找到一段相关的 Silicon Valley（HBO）片段。",
+    "2134624646037225690": "孙宇晨：有传言说他对 World Liberty Financial 的诉讼已经结束，这是假新闻，案件仍在加州州法院推进。",
+    "2134638701602844805": "Dickie Bush 询问大家今年听过的最好的一期播客是什么。",
+    "2134668245349089637": "Gary Vaynerchuk：我们都是普通人，你欣赏、想成为的人也有缺点和痛苦。",
+    "2134668655048741087": "Ethan Mollick：今年 AI 更强也更好用，提示词公式变成对话，上下文管理被自动化，知道该问什么正被主动的友好智能体取代。",
+    "2134670675000557708": "Sahil Bloom：年纪越大越觉得，人们愿意和自己喜欢的人做生意，讨人喜欢本身就是持久的竞争优势。",
+    "2134702022662426881": "Matt Shumer：95% 的创始人在自我欺骗想法的持久性，不要去做一件会变成 GPT-7 一条提示词的事。",
+    "2134702631868321927": "Ethan Mollick：2026 年被低估的教训是政府相当能左右 AI 实验室能做什么、能发布什么，受政府影响的职业可能会放慢 AI 使用并要求人类参与某些工作。",
+    "2134734679341433298": "Demis Hassabis 回顾与 Magnus Carlsen、Hikaru 的棋牌之夜，并以此庆祝前一天才得知的诺贝尔奖。",
+    "2134737488992436615": "Huberman：尼古丁少见地能同时提高警觉和带来平静，但很容易形成习惯，部分人或许有健康益处，仍需更多研究。",
+    "2134743412075024535": "Jeff Dean 赞同 Stefano Ermon：科学发现的传播，以及更容易地发现新事物，是 Discovery Loop 使命的核心。",
+    "2134756778826990060": "马斯克：星舰发射推迟到明天，原因包括天气存疑、有船只过于靠近飞行路径，以及发射台故障。",
+    "2134758004881031382": "Perplexity：可以把 Claude Code 和 Codex 的项目、技能和连接器导入 Perplexity。",
+    "2134763663517200446": "Thariq 开玩笑说今天在做完整的递归自我改进，其实是卧推刷新了个人纪录。"
+  },
+  "hide": [
+    "2134479556639674569",
+    "2134468575520035326",
+    "2134763663517200446",
+    "2134563051043205382",
+    "2134638701602844805"
+  ],
+  "highlights": [
+    {
+      "excerpt": "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes.",
+      "excerpt_zh": "对 Grok Bot 来说，「用你的数据训练」其实就是能够找出 Bot 出错时该修什么。",
+      "handle": "elonmusk",
+      "likes": 22020,
+      "name": "Elon Musk",
+      "post_id": "2134671113447731499",
+      "tags": [
+        "agent",
+        "product"
+      ],
+      "text_zh": "产品/智能体：马斯克解释，对 Grok Bot 来说，「用你的数据训练」其实是找出 Bot 做错或没完成任务的情况，以便修 bug；就像 Tesla FSD，不需要再多一百万个已经做对的简单样本。",
+      "url": "https://x.com/elonmusk/status/2134671113447731499"
+    },
+    {
+      "excerpt": "grok @bot 1.14.0 is rolling out\n\n- point and chat stays pinned on top while you work in other apps\n- connect apps inline from the @ menu\n- erase your bot's computer in settings anytime to start fresh",
+      "excerpt_zh": "Grok Bot 1.14.0 正在推送：指向并对话在你使用其他应用时保持置顶；可从 @ 菜单内联连接应用；可随时在设置里清空 Bot 的电脑，重新开始。",
+      "handle": "ericzakariasson",
+      "likes": 459,
+      "name": "Eric Zakariasson",
+      "post_id": "2134736446410064000",
+      "tags": [
+        "agent",
+        "product"
+      ],
+      "text_zh": "产品：Eric Zakariasson 称 Grok Bot 1.14.0 正在推送：指向并对话会在你使用其他应用时保持置顶；可从 @ 菜单内联连接应用；也可随时在设置里清空 Bot 的电脑，重新开始。",
+      "url": "https://x.com/ericzakariasson/status/2134736446410064000"
+    },
+    {
+      "excerpt": "You can close your laptop and Copilot will keep building.\n\nFind out how Copilot cloud sandboxes give you a terminal, computer use, and port forwarding, so you can test your agent's work from anywhere, even your phone.",
+      "excerpt_zh": "你可以合上笔记本，Copilot 仍会继续构建。了解 Copilot 云沙箱如何提供终端、电脑操作和端口转发，让你随时随地检查智能体的工作，甚至用手机。",
+      "handle": "github",
+      "likes": 103,
+      "name": "GitHub",
+      "post_id": "2134768431610130776",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "产品/编码代理：GitHub 称可以合上笔记本，Copilot 仍会继续构建；Copilot 云沙箱提供终端、电脑操作和端口转发，方便随时随地检查智能体的工作，包括用手机。",
+      "url": "https://x.com/github/status/2134768431610130776"
+    }
+  ],
+  "pin": [
+    "2134671113447731499",
+    "2134736446410064000",
+    "2134768431610130776"
+  ],
+  "summary_zh": [
+    "马斯克解释，Grok Bot 所说的「用你的数据训练」，是指找出它做错或没完成的任务并修 bug；他还说本周三会和 SpaceX 团队做一小时问答，讨论怎样让 Bot 更有用。",
+    "Eric Zakariasson 称 Grok Bot 1.14.0 正在推送：指向并对话可置顶在其他应用之上，可从 @ 菜单内联连接应用，也可在设置里清空 Bot 的电脑重新开始。GitHub 称合上笔记本后 Copilot 仍可继续构建，云沙箱提供终端、电脑操作和端口转发。",
+    "话题热度：solopreneur +32.7%，REA +22.2%，monk mode·dopamine detox +6.5%；Dan Koe -68.2%，Gemini -33.8%，GLM 智谱 -28.5%，DeepSeek -28.1%。"
+  ],
+  "topics_zh": "话题：solopreneur +32.7%，REA +22.2%，monk mode·dopamine detox +6.5%；Dan Koe -68.2%，Gemini -33.8%，GLM 智谱 -28.5%，DeepSeek -28.1%，Qwen 千问 -23.4%，vibe coding -23.0%。"
+}

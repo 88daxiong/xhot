@@ -1,0 +1,106 @@
+{
+  "exclude": [
+    "Suu766",
+    "SoulSloop99"
+  ],
+  "people": {
+    "aiatmeta": {
+      "bullets": [
+        "以 Apache 2.0 发布 30B 开放权重模型 Muse Glimmer 1.5，并开源本地推理包 muse-inference。"
+      ]
+    },
+    "anthropicai": {
+      "bullets": [
+        "Anthropic Institute 介绍智能体团队如何改变内部研究，称自 2025 年底以来智能体工作时长增长约 500 倍。",
+        "公开首批数百条 Claude 参与产出的分子生物学猜想，并提供最高 1 亿美元资助供科学家验证。"
+      ]
+    },
+    "aravsrinivas": {
+      "bullets": [
+        "称 GPT 6.3 Astra 在 Perplexity 上线一天多后外部用量超过 1000 亿 token。",
+        "概括做法：做出最好的 harness，用代码暴露原语，评估并衡量，再闭环。"
+      ]
+    },
+    "claudeai": {
+      "bullets": [
+        "Claude for Outlook 全面上线，与 Excel、PowerPoint、Word 一起向所有付费方案开放。",
+        "桌面应用推出语音输入 quick write 测试版。"
+      ]
+    },
+    "deepseek_ai": {
+      "bullets": [
+        "发布 DeepSeek-V4.1-Flash-1214，称智能体能力更强、任务完成更快，并在 Hugging Face 和 ModelScope 开源。"
+      ]
+    },
+    "dotey": {
+      "bullets": [
+        "建议 Agent 需要访问 Twitter 内容时使用开源免费的 fxtwitter API，包括 X Article。"
+      ]
+    },
+    "elonmusk": {
+      "bullets": [
+        "解释 Grok Bot 所说的「用你的数据训练」，是找出它做错或没完成的任务并修 bug（2.2 万赞）。",
+        "称本周三会和 SpaceX 团队做一小时问答，讨论怎样让 Bot 更有用。"
+      ]
+    },
+    "ericzakariasson": {
+      "bullets": [
+        "称 Grok Bot 1.14.0 正在推送：指向并对话可置顶，可从 @ 菜单内联连接应用，也可清空 Bot 的电脑重新开始。"
+      ]
+    },
+    "geminiapp": {
+      "bullets": [
+        "推出新的 Gemini 智能体，主打个人化、主动式，打字和语音都在一段连续对话中完成。"
+      ]
+    },
+    "github": {
+      "bullets": [
+        "称合上笔记本后 Copilot 仍可继续构建，云沙箱提供终端、电脑操作和端口转发。"
+      ]
+    },
+    "goan999999": {
+      "bullets": [
+        "让 Codex 学习 Anthropic 公开的 Agent 工程技术并转成 Skills，称能力提升 70%。"
+      ]
+    },
+    "google": {
+      "bullets": [
+        "发布 Gemini Helium 并面向全球推出，默认设置下用少 40% 以上的输出 token 达到 Gemini Hydrogen 的最高智能得分，编码轮次最高快 2 倍。",
+        "发布决策模型 Gemini Decision 2、音乐模型 Lyria 4，以及网络安全模型 Gemini Titanium 和全双工语音模型 Gemini Live Duplex 1。"
+      ]
+    },
+    "mistralai": {
+      "bullets": [
+        "发布开放权重模型 Mistral 5 Nano 和 Flash，称按单位权重衡量是迄今最好的开放模型。"
+      ]
+    },
+    "nvidiaai": {
+      "bullets": [
+        "发布开放研究 NOCA，用模型之外的五种控制帮助电脑操作智能体不越出任务范围。"
+      ]
+    },
+    "openai": {
+      "bullets": [
+        "在 ChatGPT 推出 Skydive，用语音或文字说出需求即可操控电脑。",
+        "发布能同时听、说、看的语音模型 GPT-Live-1.2，支持实时视频和屏幕共享。"
+      ]
+    },
+    "perplexity_ai": {
+      "bullets": [
+        "上线 Gemini Helium，称在 Frontier Knowledge Work 基准 Extra High 档比 Claude Opus 5.5 高 43%，成本低 32%。",
+        "支持把 Claude Code 和 Codex 的项目、技能和连接器导入 Perplexity。"
+      ]
+    },
+    "thsottiaux": {
+      "bullets": [
+        "表示用量重置将在次日太平洋时间下午 4 点前落地，随后称额度已回到 100%。"
+      ]
+    },
+    "trq212": {
+      "bullets": [
+        "给出用智能体做复杂新项目的流程：先写详细规格并让模型采访你，做交互式原型，再拆开逐块构建。"
+      ]
+    }
+  },
+  "week": "2026-W52"
+}

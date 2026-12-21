@@ -2,6 +2,34 @@
   "handle": "op7418",
   "tweets": [
     {
+      "created_at": "2026-12-20T09:20:05.000Z",
+      "id": "2134579582925991951",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 13,
+        "impression": 10287,
+        "like": 37,
+        "quote": 0,
+        "reply": 42,
+        "retweet": 2
+      },
+      "url": "https://x.com/op7418/status/2134579582925991951"
+    },
+    {
+      "created_at": "2026-12-20T03:01:11.000Z",
+      "id": "2134484227244851574",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 5,
+        "impression": 14718,
+        "like": 24,
+        "quote": 2,
+        "reply": 26,
+        "retweet": 1
+      },
+      "url": "https://x.com/op7418/status/2134484227244851574"
+    },
+    {
       "created_at": "2026-12-19T16:50:38.000Z",
       "id": "2134330580338950458",
       "lang": "zh",
@@ -2772,34 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/op7418/status/2127332077708423638"
-    },
-    {
-      "created_at": "2026-11-30T09:02:23.000Z",
-      "id": "2127327371288318076",
-      "lang": "",
-      "metrics": {
-        "bookmark": 16,
-        "impression": 19087,
-        "like": 195,
-        "quote": 2,
-        "reply": 43,
-        "retweet": 4
-      },
-      "url": "https://x.com/op7418/status/2127327371288318076"
-    },
-    {
-      "created_at": "2026-11-30T05:38:25.000Z",
-      "id": "2127276038363451634",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 2404,
-        "like": 1,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/op7418/status/2127276038363451634"
     }
   ],
   "user_id": "1669276256"

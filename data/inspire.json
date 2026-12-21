@@ -603,6 +603,69 @@
       "excerpt": "模型越聪明，任务时间也越来越长，Claude Devs 的这篇文章就是讲模型变聪明后，我们要怎么调整与模型协作的方式。\n\n最根本性的变化就是不再依赖于提示词，不需要再加很多“必须…”、“绝不允许…”这样的提示词，也不需要一直盯着 AI 干活，重点要放在搭建安全护栏和自动验收上面，把主要精力放到两头： https://t",
       "origin": "auto",
       "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2134546121569817074",
+      "handle": "goan999999",
+      "url": "https://x.com/goan999999/status/2134546121569817074",
+      "created_bj": "2026-12-20 15:07",
+      "excerpt": "专业的人都懂这个项目的含金量，48K Star 真不是白给的！\n\n专治大模型的过度拒绝、废话连篇、阿谀奉承和各种 AI 味\n\n无需重新训练，一张 RTX 3090，30～40 分钟就能完成对 4B 模型的改造\n\n直接从模型权重层面下手，而不是折腾提示词\n\n完全开源免费，懂的都懂 🤫\n\nhttps://t.co/JcQc",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2134571765691032046",
+      "handle": "oran_ge",
+      "url": "https://x.com/oran_ge/status/2134571765691032046",
+      "created_bj": "2026-12-20 16:49",
+      "excerpt": "2026 年末，人类的整个科技文明正在 10 倍加速\n\n有人在今天发明了一个新的 3D 工具 Bob，只有 1.35M，却比 Blender 都快…\n开发这个工具的语言，用的竟然是 2 天前刚刚发布的新的编程语言 Rattle，这也是面向未来无需人机过多交互的一种编程语言…\n最近的科学突破就不必再提，人类今年解决了比过",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2134655451568685475",
+      "handle": "Pluvio9yte",
+      "url": "https://x.com/Pluvio9yte/status/2134655451568685475",
+      "created_bj": "2026-12-20 22:21",
+      "excerpt": "Kling 4.5绝对是目前做动作打斗的T1模型了，下面这个视频是一句提示词直出版本\n\n过去我们调教出来的一切motion skill在此时都如此苍白无力 https://t.co/YiQmmXq25b",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2134668655048741087",
+      "handle": "emollick",
+      "url": "https://x.com/emollick/status/2134668655048741087",
+      "created_bj": "2026-12-20 23:14",
+      "excerpt": "This year, AI became much more powerful which also had the effect of making AI much more accessible &amp; easy-to-use for most people.\n\nPrompting formulas are n",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2134679482577621047",
+      "handle": "Gorden_Sun",
+      "url": "https://x.com/Gorden_Sun/status/2134679482577621047",
+      "created_bj": "2026-12-20 23:57",
+      "excerpt": "NVIDIA开源NOCA：更安全的Computer Use\n\n以后很有必要，xQc直播SkyDive时，就被语音连麦提示词注入攻击了，直接让GPT把他电脑关了。\n\nNOCA通过英伟达的OpenShell沙盒与独立虚拟机实现环境隔离，能从单个终端同时指挥多个AI智能体，在桌面应用、浏览器和命令行中执行任务。内置规划、执行",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2134702022662426881",
+      "handle": "mattshumer_",
+      "url": "https://x.com/mattshumer_/status/2134702022662426881",
+      "created_bj": "2026-12-21 01:26",
+      "excerpt": "95% of founders are lying to themselves about the durability of their ideas\n\nPlease don’t build something that will be a prompt for GPT-7",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2134744715446645061",
+      "handle": "dotey",
+      "url": "https://x.com/dotey/status/2134744715446645061",
+      "created_bj": "2026-12-21 04:16",
+      "excerpt": "最近有个 Claude Code 使用习惯上的改变：更多用 Sub Session 而不是 SubAgent，主要差别在于 Sub Session 可以更好的监控和干预，它和普通 Session 会话差不多，你可以随时去追加提示词，调整模型类型和推理强度。\n\n另外根据需要并行起多个会话也没问题的，Codex 也支持。\n",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
     }
   ],
   "auto_excluded": [],
@@ -16602,7 +16665,18 @@
     "2134190465981542892",
     "2134211770386407852",
     "2134296211037261901",
-    "2134296678148747605"
+    "2134296678148747605",
+    "2134496005374775545",
+    "2134546121569817074",
+    "2134571765691032046",
+    "2134652852589219891",
+    "2134655451568685475",
+    "2134668655048741087",
+    "2134679482577621047",
+    "2134679541247361434",
+    "2134702022662426881",
+    "2134744715446645061",
+    "2134758004881031382"
   ],
   "collections": [
     {
@@ -16936,6 +17010,22 @@
           "created_bj": "2026-12-19 22:35",
           "post_kind": "original",
           "text": "心理承受能力差的大学生，真的不建议在睡前做这个 AI 测试……\n\n这篇关于 2027 年 AI 发展趋势的文章，连 Elon Musk 都亲自回复了一句「Sounds about right」\n\n把这篇文章丢给最了解你的 ChatGPT 或 Claude，再发给它这段提示词：\n\n「读完这篇文章，结合我们过去的聊天记录，判断2027年的我更接近被时代甩下的99%，还是借助AI加速成长的1%？\n如果明天毕业，面对同样会使用AI的应届生，企业凭什么选择我？别安慰我，直接指出我目前最致命的问题，以及毕业前最应该补齐的能力」\n\n有些答案，趁着还在读大学的时候听到，总比毕业后投了几百份简历，才慢慢醒悟要好",
+          "origin": "auto"
+        },
+        {
+          "id": "insp-2134496005374775545",
+          "group": "self",
+          "topic": "定时新收录",
+          "type": "提示词",
+          "title": "太疯狂了！这简直是 Gemini 的大救星！Gemini 又香了",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "goan999999",
+          "handle": "goan999999",
+          "post_id": "2134496005374775545",
+          "url": "https://x.com/goan999999/status/2134496005374775545",
+          "created_bj": "2026-12-20 11:47",
+          "post_kind": "original",
+          "text": "太疯狂了！这简直是 Gemini 的大救星！Gemini 又香了\n\n9 个 GitHub 项目，6 大核心能力，直接让 Gemini 学习 OpenAI 的 Agent 工程体系！\n\nGemini 本身的创作力、视觉审美、多模态理解能力就非常惊艳，再让它掌握 OpenAI 的通用任务执行方法、自主纠错和工程化思维，这两者的结合简直是天作之合！\n\n通过这 9 个项目，重点强化 Gemini 的 6 大能力：\n\n01、复杂任务规划与自主执行\n\n02、Skills 技能构建与复用\n\n03、多智能体协作与任务编排\n\n04、MCP 工具调用与浏览器操作\n\n05、上下文管理与 Token 优化\n\n06、自动化测试与自我纠错\n\n不要自己花时间逐个研究，更不要让 Gemini 只是阅读文档、总结内容，而是让它学习源码、运行案例，把兼容的工程方法融入自己的工作环境\n\n直接将下面这段提示词发给 Google Antigravity：\n\n「请深入学习以下 9 个 GitHub 项目的官方文档、核心源码、工程架构及实践案例\n\n1、https://t.co/B22U09ljD5⁠\n\n2、https://t.co/aDaweALzzu⁠\n\n3、https://t.co/4GKfl2Rk1B⁠\n\n4、https://t.co/IVlBq5BTTC⁠\n\n5、https://t.co/Zq7rfvAZkw⁠\n\n6、https://t.co/zFiglsQmht⁠\n\n7、https://t.co/ppXjQ8vrrD⁠\n\n8、https://t.co/69jwB8o7XS⁠\n\n9、https://t.co/OP48KUNKDp⁠\n\n在保留 Gemini 原有创作力、视觉审美和多模态能力的基础上，吸收 OpenAI 及开源社区的 Agent 工程方法，全面强化通用任务执行能力\n\n检查当前环境与配置，核验项目兼容性、许可证及运行成本，优化 GEMINI.md、Skills、MCP 和 Agent 工作流，建立可复用的技能库\n\n构建自主规划、独立执行、自动测试、持续纠错和结果验收的完整工作闭环\n\n通过真实任务对比优化前后的 Token 消耗、执行效率、任务完成率及交付质量，禁止虚构数据，并根据测试结果持续优化」\n\nGoogle 的创作力 + OpenAI 的工程化思维 + 开源社区的技术积累\n\n不用重新训练模型，就能从工程层面扩展 Gemini 的能力边界",
           "origin": "auto"
         }
       ]
