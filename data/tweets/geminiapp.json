@@ -2,6 +2,62 @@
   "handle": "geminiapp",
   "tweets": [
     {
+      "created_at": "2026-12-21T03:36:06.000Z",
+      "id": "2134855404450623688",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 37,
+        "impression": 66537,
+        "like": 116,
+        "quote": 0,
+        "reply": 4,
+        "retweet": 4
+      },
+      "url": "https://x.com/GeminiApp/status/2134855404450623688"
+    },
+    {
+      "created_at": "2026-12-21T03:35:44.000Z",
+      "id": "2134855310074683501",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 54,
+        "impression": 85624,
+        "like": 201,
+        "quote": 5,
+        "reply": 7,
+        "retweet": 8
+      },
+      "url": "https://x.com/GeminiApp/status/2134855310074683501"
+    },
+    {
+      "created_at": "2026-12-21T03:35:34.000Z",
+      "id": "2134855269050163462",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 56,
+        "impression": 104855,
+        "like": 314,
+        "quote": 1,
+        "reply": 8,
+        "retweet": 13
+      },
+      "url": "https://x.com/GeminiApp/status/2134855269050163462"
+    },
+    {
+      "created_at": "2026-12-21T03:35:07.000Z",
+      "id": "2134855153945903390",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 5649,
+        "impression": 1213178,
+        "like": 9747,
+        "quote": 385,
+        "reply": 389,
+        "retweet": 798
+      },
+      "url": "https://x.com/GeminiApp/status/2134855153945903390"
+    },
+    {
       "created_at": "2026-12-19T01:50:44.000Z",
       "id": "2134104112803488137",
       "lang": "",
@@ -2744,34 +2800,6 @@
         "retweet": 17
       },
       "url": "https://x.com/GeminiApp/status/2102792083379753094"
-    },
-    {
-      "created_at": "2026-09-23T16:02:59.000Z",
-      "id": "2102790841270210746",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 418,
-        "impression": 308085,
-        "like": 1992,
-        "quote": 35,
-        "reply": 183,
-        "retweet": 220
-      },
-      "url": "https://x.com/GeminiApp/status/2102790841270210746"
-    },
-    {
-      "created_at": "2026-09-21T20:14:34.000Z",
-      "id": "2102129380042666458",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 43,
-        "impression": 79973,
-        "like": 450,
-        "quote": 4,
-        "reply": 54,
-        "retweet": 42
-      },
-      "url": "https://x.com/GeminiApp/status/2102129380042666458"
     }
   ],
   "user_id": "1806359170830172162"

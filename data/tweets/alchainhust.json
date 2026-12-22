@@ -2,6 +2,20 @@
   "handle": "alchainhust",
   "tweets": [
     {
+      "created_at": "2026-12-21T10:00:21.000Z",
+      "id": "2134952103177326679",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 7967,
+        "like": 20,
+        "quote": 0,
+        "reply": 4,
+        "retweet": 0
+      },
+      "url": "https://x.com/AlchainHust/status/2134952103177326679"
+    },
+    {
       "created_at": "2026-12-19T11:02:14.000Z",
       "id": "2134242901588914347",
       "lang": "",
@@ -2786,20 +2800,6 @@
         "retweet": 1
       },
       "url": "https://x.com/AlchainHust/status/2116099985821585794"
-    },
-    {
-      "created_at": "2026-10-30T08:46:39.000Z",
-      "id": "2116089387046052097",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 199,
-        "impression": 14189,
-        "like": 217,
-        "quote": 4,
-        "reply": 43,
-        "retweet": 24
-      },
-      "url": "https://x.com/AlchainHust/status/2116089387046052097"
     }
   ],
   "user_id": "232519529"

@@ -1,0 +1,86 @@
+{
+  "changelog": [],
+  "date": "2026-12-22",
+  "followers_zh": "涨粉：OpenAI +14107、Claude +10336、Tibo +8395、Elon Musk +7348、NVIDIA AI +6262、Anthropic +6074；跌粉：Dr Jordan B Peterson -213、Tim Ferriss -23、铁锤人 -10、老白（每日 AI 干货✊） -9、Daniel Vassallo -5、Ryan Carson -2。",
+  "gists": {
+    "2134831458250326025": "Greg Isenberg：用 OpenAI Skydive 让 ChatGPT 看屏幕操作电脑，给它新邮箱和注册页，让它注册并完成新客户的第一步，记录卡住的地方再去修。",
+    "2134855153945903390": "Gemini：转到 Gemini 时，可以把其他 AI 应用里的记忆和聊天记录一起带过来。",
+    "2134916389551132815": "Tibo：GPT-6.3 Astra 的需求增长前所未见；一周内新增的 TPM 大约相当于去年 7 月整个 ChatGPT 的处理量。",
+    "2134965303528550427": "Paul Graham：大公司官僚员工主要怕显得不好，所以可以设计成「不买才会显得不好」的销售方式，比如拍卖。",
+    "2134999197296271591": "Sahil Bloom：被低估的人生建议是，交上那笔「过路费」；你想要的每样东西都藏在你一直回避的事情后面。",
+    "2135014448427565210": "OpenAI 推出 Voyager 计划，向企业和研究者开放前沿能力；首个模型 GPT-Ada 已用于芯片设计、软件工程、游戏开发和科学研究等。",
+    "2135014455620846027": "OpenAI：Voyager 模型仅凭文字描述，就在 Blender 中做出拉力赛车场景，连驾驶员转头时反光的变化都有。",
+    "2135018330360844609": "Naval：AI 是世界上有史以来最大的一次把公共资源私有化的尝试。",
+    "2135018874408239401": "Sam Altman：这是一个非常强大的新模型，现在能帮助科学发现和多种发明；他们会把从该计划学到的东西用于面向所有人的模型。",
+    "2135049463123288355": "马斯克：如果孩子领取 SpaceX 股份时遇到问题，请告诉他，他会马上处理。",
+    "2135053639202844831": "Mistral 汇总基准：Mistral 5 在 Artificial Analysis 和 Agent Arena 指数上刷新帕累托前沿，并在企业工作和真实智能体任务中位居开源前列。",
+    "2135070130212159638": "Anthropic 发布技术概述，介绍如何训练模型对齐，以及如何评估对齐方法的效果。",
+    "2135080508904329337": "OpenAI Devs：GPT-6.3 Astra 在 API Fast 模式下的输出速度中位数提升 48%，从 12 月 16 日的 124 tokens/s 到 18 日的 183 tokens/s。",
+    "2135089834607911418": "swyx：这相当于每个 GitHub star 超过 1000 美元，每位工程师约 400 万美元。",
+    "2135097185549070631": "Claude 发布 Opus 5.6 和 Sonnet 5.6，编码、分析和设计能力更强，高风险领域有较强安全防护。",
+    "2135097186740224220": "Claude：Opus 5.6 相比 Opus 5.5 大幅提升，尤其是视觉和空间感知；Sonnet 5.6 更聪明，也更适合大批量工作。",
+    "2135097431272693850": "Anthropic：Claude Opus 5.6 和 Sonnet 5.6 来了。",
+    "2135099444387520717": "Matthew Berman：Opus 5.6 是他见过最强也最让人困惑的模型，3D 和游戏一次成型、设计出色，但频繁请求许可、幻觉多、输出难懂且很慢。",
+    "2135100921264971953": "Alex Albert 用同一个提示词对比年初最强的 Opus 4.5 和年末的 Opus 5.6。",
+    "2135110060615356871": "Mistral 发布 Voxtral 3.1 多语言转录和语音模型，支持把通话、会议和录音留在欧洲、美国或自有服务器。",
+    "2135111451014565979": "Google Antigravity 推出 Android 和 iOS 原生应用，离开电脑也能调度自己的智能体。",
+    "2135115179168072052": "Alex Albert：Opus 5.6 一次生成、完全用代码写的赛车模拟看起来不错。",
+    "2135124215925707195": "马斯克：我们接住了助推器！"
+  },
+  "hide": [
+    "2135049463123288355",
+    "2135124215925707195"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m",
+      "handle": "claudeai",
+      "likes": 73883,
+      "name": "Claude",
+      "post_id": "2135097185549070631",
+      "tags": [
+        "model",
+        "code"
+      ],
+      "text_zh": "产品/模型：Claude 发布 Opus 5.6 和 Sonnet 5.6，称两者在编码、分析和设计上明显更聪明，并在高风险领域加入较强的安全防护。",
+      "url": "https://x.com/claudeai/status/2135097185549070631"
+    },
+    {
+      "excerpt": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previou…",
+      "handle": "OpenAI",
+      "likes": 46140,
+      "name": "OpenAI",
+      "post_id": "2135014448427565210",
+      "tags": [
+        "model",
+        "research"
+      ],
+      "text_zh": "研究/模型：OpenAI 推出 Voyager 计划，向企业和研究者开放下一代前沿能力；首个模型 GPT-Ada 早期测试已用于芯片设计、内核优化、软件工程、动画与游戏开发、科学研究和预测等。",
+      "url": "https://x.com/OpenAI/status/2135014448427565210"
+    },
+    {
+      "excerpt": "Google @Antigravity is now available as a native mobile app on @Android and iOS, giving you a mission control for your agents away from your desk 🧵 https://t.co/nHkdWNbZsH",
+      "handle": "Google",
+      "likes": 1564,
+      "name": "Google",
+      "post_id": "2135111451014565979",
+      "tags": [
+        "agent",
+        "product"
+      ],
+      "text_zh": "产品/智能体：Google Antigravity 推出 Android 和 iOS 原生应用，让你可以离开电脑也能统一调度和管理自己的智能体。",
+      "url": "https://x.com/Google/status/2135111451014565979"
+    }
+  ],
+  "pin": [
+    "2135097185549070631",
+    "2135014448427565210",
+    "2135111451014565979"
+  ],
+  "summary_zh": [
+    "Claude 发布 Opus 5.6 和 Sonnet 5.6，称两者在编码、分析和设计上明显更聪明；Claude 还说 Opus 5.6 相比 Opus 5.5 在视觉和空间感知上提升明显，Grok Build 也已接入这两个模型。",
+    "OpenAI 推出 Voyager 计划，向企业和研究者开放下一代前沿能力，首个模型是 GPT-Ada，早期用于芯片设计、软件工程、游戏开发和科学研究等；Google 则推出 Antigravity 的 Android 和 iOS 原生应用，方便离开电脑调度智能体。",
+    "话题热度：Opus 5.5 +39.3%，solopreneur +39.3%，monk mode·dopamine detox +31.0%，智能体 Agent +30.9%，Kimi +29.2%；Gemini -23.6%，vibe coding -10.2%，Qwen 千问 -3.5%，DeepSeek -1.9%。"
+  ],
+  "topics_zh": "话题：Opus 5.5 +39.3%，solopreneur +39.3%，monk mode·dopamine detox +31.0%，智能体 Agent +30.9%，Kimi +29.2%；Gemini -23.6%，vibe coding -10.2%，Qwen 千问 -3.5%，DeepSeek -1.9%。"
+}
