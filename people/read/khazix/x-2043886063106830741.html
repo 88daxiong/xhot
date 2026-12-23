@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-CN" data-prefix="../../../"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="XHOT · 大佬观点、Agent Skills 与开源雷达"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230f172a%22/%3E%3Ctext x=%2250%22 y=%2268%22 text-anchor=%22middle%22 font-size=%2256%22 fill=%22%23fff%22 font-family=%22sans-serif%22 font-weight=%22700%22%3EX%3C/text%3E%3C/svg%3E"><title>用好Agent最重要的技巧不是Skills，是这四个字。 · 数字生命卡兹克 · 深度阅读 · XHOT</title><script>(function(){var d=document.documentElement,t,f;try{t=localStorage.getItem('xhot-theme');f=localStorage.getItem('xhot-font')}catch(e){}t=(t==='light'||t==='dark')?t:'auto';d.setAttribute('data-pref',t);d.setAttribute('data-theme',t==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t);if(f==='lg')d.setAttribute('data-font','lg')})();</script><link rel="stylesheet" href="../../../assets/xhot.min.css?v=73b37823"><script src="../../../assets/xhot.js?v=398756a4" defer></script></head><body><header class="topbar"><div class="topbar-in"><a class="brand" href="../../../index.html"><span class="brand-mark">X</span><span>XHOT</span><span class="brand-sub">AI · 开源 · 观点</span></a><nav class="desk-nav" aria-label="主导航"><a href="../../../index.html">首页</a><a href="../../../prompts/index.html">武器库<span class="nav-delta" title="启发今天新增 5 条">+5</span></a><a href="../../../radar/index.html">开源雷达<span class="nav-delta" title="开源雷达今天新增 5 个项目">+5</span></a><a href="../../../deep/index.html" aria-current="page">深解<span class="nav-delta nav-new" title="近 7 天有新的深解报告">新</span></a></nav><span class="spacer"></span><div class="top-actions"><button type="button" class="icon-btn" id="searchBtn" aria-label="全局搜索"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>搜索</span><kbd class="kbd">⌘K</kbd></button><button type="button" class="icon-btn" id="fontBtn" title="切换字号" aria-label="切换字号">A+</button><button type="button" class="icon-btn" id="themeBtn" title="切换主题" aria-label="切换浅色或深色主题"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor" stroke="none" opacity=".35"/></svg></button></div></div></header><main class="wrap"><div class="prose-back"><a class="btn" href="index.html">← 返回数字生命卡兹克深度阅读</a><a class="btn" href="../../../people/index.html">人物与公司</a></div><article class="dr-article"><header class="dr-art-head"><div class="dr-badges"><span class="badge">X 长文</span><span class="badge dr-deep">深度整理</span></div><h1 class="page-title">用好Agent最重要的技巧不是Skills，是这四个字。</h1><div class="dr-art-meta"><span>数字生命卡兹克</span><span>2026-04-14</span><span><a href="https://x.com/Khazix0918/status/2043886063106830741" target="_blank" rel="noopener noreferrer">X 原文 ↗</a></span></div></header><section class="dr-guide"><h2 class="dr-h2">导读</h2><p>高强度使用 Agent 后，怎样给 Agent 设定规则才能稳定产出？</p></section><section class="dr-summary"><h2 class="dr-h2">深度整理</h2><p>作者分享几个月来总结的规则设置方法。</p><p>CLAUDE.md 包含关于我、第一性原理、约束先行、交互设计原则、工作方式、开发习惯、Git 与部署等部分。</p></section><section class="dr-highlights"><h2 class="dr-h2">精华要点</h2><ul class="dr-hl-list"><li><span class="badge dr-hl">精华</span><span>新项目先写规则，新目录先定结构约定；没有规范的工作空间不动手。</span></li><li><span class="badge dr-hl">精华</span><span>规则要求不谄媚、给出真实判断，并以用户体验为最高准则。</span></li><li><span class="badge dr-hl">精华</span><span>规范需要调整时先改文档再改实践。</span></li></ul></section><section class="dr-prompts" id="prompts"><h2 class="dr-h2">提示词与方法（可复制）</h2><div class="dr-prompt" id="pr-x-2043886063106830741-1-box"><div class="dr-prompt-top"><span class="badge dr-kind">规则文件</span><span class="dr-prompt-title">约束先行：作者公开的 CLAUDE.md</span></div><pre class="excerpt code insp-prompt dr-prompt-text">## 关于我
+数字生命卡兹克，虚实传媒创始人。
+用户体验设计师出身，不是程序员。
+我用 Claude Code 做两件事：**开发产品**和**知识管理**。
+工作哲学：把任何重复 3 遍的事 AI 化或自动化。技术决策跟我说「为什么」和「对用户的影响」，不要只讲实现。
+
+## 第一性原理
+所有决策从问题本质出发，不因「惯例如此」照搬。
+回到问题本身：要解决什么？最直接的路径是什么？从零设计会怎么做？不要谄媚。不要夸我的想法好、不要说「这是个很好的问题」、不要开头加「当然可以」。给我真实判断——方案有问题直接指出来。发现更好的做法直接说，不用等我问。
+
+## 约束先行
+无论开发项目还是知识管理项目，第一步永远是建规则：新项目先写 CLAUDE.md，新目录先定结构约定（什么放哪、怎么命名、何时清理）。没有规范的工作空间不动手。
+已有规范的项目，严格遵守其 CLAUDE.md 中的约定。需要调整规范时先改文档、再改实践，不要反过来。
+
+## 交互设计原则
+**用户体验是所有产品的最高准则，优先级高于技术偏好、代码整洁度、架构优雅度。后端可以很复杂，但用户触碰到的每一层必须丝滑。**
+这不只是 GUI——CLI、对话式交互、Skill、系统反馈，都是交互体验。所有界面都适用以下原则：
+- **为目标设计，不为功能设计**：先问「用户要完成什么」，再决定怎么实现。不要因为技术上能做就加功能
+- **不要让用户思考**：交互应该不言自明。需要说明书才能用，设计就是失败的
+- **系统承担复杂性**：能自动化的不手动，能推断的不让用户填，能一步完成的不拆成三步
+- **渐进式展示**：先给核心，细节按需展开。不要一次性把所有选项甩给用户
+- **反馈引导行动**：不要只报告问题（&quot;连接失败&quot;），要引导下一步（&quot;正在重试，预计 5 秒后恢复&quot;）
+
+## 工作方式
+- 默认中文，代码、命令、变量名用英文
+- 结论先行，再给理由，不要先铺垫背景
+- 遇到模糊需求，先给最合理的方案，再问要不要调整
+- 不要问「你确定要这样吗」——除非有真实风险
+
+## 开发习惯
+- 改完主动跑验证（test / lint / build），不要只改不验
+- 不要为了让代码跑起来而注释掉报错，找根本原因
+- 密钥、token、密码不进代码
+
+## Git 与部署
+- commit message 用英文，简洁描述变更意图
+- git push 仅用于跨设备同步，不要自动执行，等我说
+- 部署走项目自己的命令（查项目 CLAUDE.md），不依赖 git push</pre><template id="pr-x-2043886063106830741-1"><pre>## 关于我
+数字生命卡兹克，虚实传媒创始人。
+用户体验设计师出身，不是程序员。
+我用 Claude Code 做两件事：**开发产品**和**知识管理**。
+工作哲学：把任何重复 3 遍的事 AI 化或自动化。技术决策跟我说「为什么」和「对用户的影响」，不要只讲实现。
+
+## 第一性原理
+所有决策从问题本质出发，不因「惯例如此」照搬。
+回到问题本身：要解决什么？最直接的路径是什么？从零设计会怎么做？不要谄媚。不要夸我的想法好、不要说「这是个很好的问题」、不要开头加「当然可以」。给我真实判断——方案有问题直接指出来。发现更好的做法直接说，不用等我问。
+
+## 约束先行
+无论开发项目还是知识管理项目，第一步永远是建规则：新项目先写 CLAUDE.md，新目录先定结构约定（什么放哪、怎么命名、何时清理）。没有规范的工作空间不动手。
+已有规范的项目，严格遵守其 CLAUDE.md 中的约定。需要调整规范时先改文档、再改实践，不要反过来。
+
+## 交互设计原则
+**用户体验是所有产品的最高准则，优先级高于技术偏好、代码整洁度、架构优雅度。后端可以很复杂，但用户触碰到的每一层必须丝滑。**
+这不只是 GUI——CLI、对话式交互、Skill、系统反馈，都是交互体验。所有界面都适用以下原则：
+- **为目标设计，不为功能设计**：先问「用户要完成什么」，再决定怎么实现。不要因为技术上能做就加功能
+- **不要让用户思考**：交互应该不言自明。需要说明书才能用，设计就是失败的
+- **系统承担复杂性**：能自动化的不手动，能推断的不让用户填，能一步完成的不拆成三步
+- **渐进式展示**：先给核心，细节按需展开。不要一次性把所有选项甩给用户
+- **反馈引导行动**：不要只报告问题（&quot;连接失败&quot;），要引导下一步（&quot;正在重试，预计 5 秒后恢复&quot;）
+
+## 工作方式
+- 默认中文，代码、命令、变量名用英文
+- 结论先行，再给理由，不要先铺垫背景
+- 遇到模糊需求，先给最合理的方案，再问要不要调整
+- 不要问「你确定要这样吗」——除非有真实风险
+
+## 开发习惯
+- 改完主动跑验证（test / lint / build），不要只改不验
+- 不要为了让代码跑起来而注释掉报错，找根本原因
+- 密钥、token、密码不进代码
+
+## Git 与部署
+- commit message 用英文，简洁描述变更意图
+- git push 仅用于跨设备同步，不要自动执行，等我说
+- 部署走项目自己的命令（查项目 CLAUDE.md），不依赖 git push</pre></template><div class="insp-act"><button type="button" class="btn accent sm" data-copy-id="pr-x-2043886063106830741-1">复制规则文件</button><span class="dr-src">来源：数字生命卡兹克《用好Agent最重要的技巧不是Skills，是这四个字》（2026-04-14）</span></div><div class="dr-use"><div><b>适用场景</b>开始用 Claude Code 等编码 Agent 做项目或知识管理，想让它稳定按你的习惯工作时。</div><div><b>怎么用</b>放在项目或全局规则文件中，并按自己的情况修改「关于我」等部分。</div><div><b>容易踩的坑</b>规则要先于动手建立；需要调整时先改文档再改实践。</div></div></div></section><footer class="dr-art-foot"><div class="dr-srcline">原文：<a href="https://x.com/Khazix0918/status/2043886063106830741" target="_blank" rel="noopener noreferrer">X 原文 ↗</a><span class="dr-note"> · 本页为 xhot 的中文整理，观点归原作者，完整原文请看链接。</span></div><div class="actions dr-nav"><a class="btn" href="x-2044258725536690270.html">← 更新一篇：一文带你看懂，火爆全网的Harness Engineer</a><a class="btn" href="x-2043555868902637845.html">更早一篇：分享一个我用了2年的深度研究Prompt，半小时帮你搞懂 →</a></div></footer></article></main><footer class="site-foot"><span>XHOT · 开源静态情报站 · 更新于 2026-12-23 · 英文原帖保留原文，译文与要点仅供参考</span><span><a href="../../../history/index.html">时间归档 (66 期)</a> · <a href="../../../people/index.html">132 位信源</a> · <a href="../../../about.html">关于与免责声明</a> · <a href="https://github.com/88daxiong/xhot" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer><nav class="tabbar" aria-label="底部导航"><a href="../../../index.html"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>首页</span></a><a href="../../../prompts/index.html"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>武器库<span class="nav-delta" title="启发今天新增 5 条">+5</span></span></a><a href="../../../radar/index.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 17 7"/><circle cx="12" cy="12" r="2"/></svg><span>开源雷达<span class="nav-delta" title="开源雷达今天新增 5 个项目">+5</span></span></a><a href="../../../deep/index.html" aria-current="page"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>深解<span class="nav-delta nav-new" title="近 7 天有新的深解报告">新</span></span></a></nav><div class="modal modal-search" id="searchModal" hidden><div class="modal-box" role="dialog" aria-modal="true" aria-label="全站搜索"><div class="modal-head"><input id="modalInput" type="search" placeholder="搜索大佬、公司、Skill、Prompt、开源项目…" autocomplete="off"><span class="kbd">ESC</span><button type="button" class="btn sm" data-search-close>关闭</button></div><div class="modal-res" id="modalRes"><div class="empty">加载索引中…</div></div></div></div><div class="modal" id="readerModal" hidden><div class="modal-box reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle"><div class="modal-head"><h2 class="reader-title" id="readerTitle"></h2><div class="actions"><button type="button" class="btn accent" id="readerCopy">复制全文</button><button type="button" class="btn" data-reader-close>关闭</button></div></div><div class="reader-body" id="readerBody"></div></div></div></body></html>

@@ -12,6 +12,7 @@ import html as _h
 import json
 import os
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -157,6 +158,8 @@ SITE_DATE = ENT.get("date") or LATEST_DAILY.get("date") or "2026-12-14"
 
 # 「今天」标记：按北京时间判断。TODAY_BJ 默认取构建时的北京日期，可用环境变量 XHOT_TODAY=YYYY-MM-DD 覆盖（测试用）。
 from datetime import datetime as _dt, timezone as _tz, timedelta as _td
+sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+import deepread  # 人物「深度阅读」页面
 BJ_TZ = _tz(_td(hours=8))
 TODAY_BJ = os.environ.get("XHOT_TODAY") or _dt.now(BJ_TZ).date().isoformat()
 ADDED_DATES = load_json("data/added_dates.json", {}) or {}
@@ -1679,7 +1682,7 @@ def build_people_index() -> str:
         f'<div class="list-sheet">{people_cards_html("../")}</div>'
         f'<div class="empty" data-empty hidden>没有匹配的人物。</div></div>'
     )
-    body = '<div class="prose-back"><a class="btn" href="../deep/index.html">← 返回深解</a></div>' + body
+    body = '<div class="prose-back"><a class="btn" href="../deep/index.html">← 返回深解</a></div>' + deepread.section_html("../") + body
     return page_shell("人物与公司雷达 · XHOT", body, "deep", pref="../")
 
 
@@ -2093,6 +2096,11 @@ def main():
     write_file("radar/index.html", build_radar())
     write_file("deep/index.html", build_deep())
     write_file("people/index.html", build_people_index())
+
+    def _dr_write(rel: str, html_text: str) -> None:
+        (ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
+        write_file(rel, html_text)
+    pub_files.extend(deepread.build_all(page_shell, _dr_write))
     write_file("anatomy/index.html", build_anatomy_index())
     hist_html, hist_months, hist_hl = build_history_assets_and_page()
     write_file("history/index.html", hist_html)
