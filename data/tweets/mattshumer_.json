@@ -2,6 +2,34 @@
   "handle": "mattshumer_",
   "tweets": [
     {
+      "created_at": "2026-12-22T18:23:06.000Z",
+      "id": "2135441011178713347",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 13,
+        "impression": 17086,
+        "like": 137,
+        "quote": 1,
+        "reply": 25,
+        "retweet": 1
+      },
+      "url": "https://x.com/mattshumer_/status/2135441011178713347"
+    },
+    {
+      "created_at": "2026-12-22T04:09:17.000Z",
+      "id": "2135226140813934850",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 6,
+        "impression": 23224,
+        "like": 205,
+        "quote": 1,
+        "reply": 39,
+        "retweet": 1
+      },
+      "url": "https://x.com/mattshumer_/status/2135226140813934850"
+    },
+    {
       "created_at": "2026-12-21T20:32:59.000Z",
       "id": "2135111308764987589",
       "lang": "",
@@ -2772,34 +2800,6 @@
         "retweet": 65
       },
       "url": "https://x.com/mattshumer_/status/2119877065701036047"
-    },
-    {
-      "created_at": "2026-11-09T19:17:48.000Z",
-      "id": "2119872098306810226",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 56,
-        "impression": 76166,
-        "like": 223,
-        "quote": 4,
-        "reply": 13,
-        "retweet": 9
-      },
-      "url": "https://x.com/mattshumer_/status/2119872098306810226"
-    },
-    {
-      "created_at": "2026-11-09T19:13:18.000Z",
-      "id": "2119870965106483384",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 185,
-        "impression": 108184,
-        "like": 527,
-        "quote": 9,
-        "reply": 38,
-        "retweet": 29
-      },
-      "url": "https://x.com/mattshumer_/status/2119870965106483384"
     }
   ],
   "user_id": "1194889317388374016"

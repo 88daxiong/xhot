@@ -1,0 +1,87 @@
+{
+  "changelog": [],
+  "date": "2026-12-23",
+  "followers_zh": "涨粉：OpenAI +17275、Claude +14750、Elon Musk +11852、Anthropic +8096、Ethan Mollick +8022、Tibo +7307；跌粉：Dr Jordan B Peterson -110、Yanhua -12、Jack Butcher -11、howie.serious -7、Brian Tracy -6、和菜头 -5。",
+  "gists": {
+    "2135163825662177436": "Anthropic 试点给 AI 自我改进设限：14 天内，一个新的内部前沿模型可用于安全和其它工作，但不能用来构建更强的模型，并分享了经验。",
+    "2135170005365039398": "Naval：上帝、孩子和使命——三样都要。",
+    "2135170896855990490": "孙宇晨：把一切都开源。",
+    "2135178547841114533": "Peter Yang：个人应用和开源工具更容易做了，但独立开发者靠纯软件做成生意更难；更多人把开源当作获客渠道，再卖服务。",
+    "2135195945151471724": "Kimi 发布首个面向日常工作的 Flash 模型 Kimi K3.2 Flash，主打速度和成本，支持 100 万上下文以及原生图像和视频输入，已在 Kimi Work、Kimi Code 和 Kimi 应用推出。",
+    "2135224274512417104": "Matthew Berman：他开始相信编程语言会消亡，并问为什么 AI 不直接写机器码。",
+    "2135243751832363451": "Tibo 询问 Daybreak 用户希望改进什么，大小都可以。",
+    "2135321963732037878": "Tibo 给创始人列了一份 2027 年前值得看的演讲清单，包括乔布斯斯坦福演讲、马斯克 TED 等。",
+    "2135344261591896449": "Mistral：最先进。就是字面意思。",
+    "2135366058005742064": "Sahil Bloom：压力和焦虑靠无所事事滋长，采取行动就能让它们失去生存空间。",
+    "2135381546328838246": "levelsio：预期 AGI 会带来价格下降。",
+    "2135383248587067510": "levelsio：以 2027 年为基准，优质土地和线下活动价格会上涨，多数东西会降价，并承认这只是推测。",
+    "2135407515081064800": "Claude 现在可以保存常用网站的登录信息；任务需要时可以登录并继续，默认每次登录都要你批准。目前在美国向 Pro、Max、Ultra 的 Mac 和 iOS 测试开放。",
+    "2135411818650534072": "Mistral 成立 Discovery 研究团队，目标是公开做出能加速科学研究的 AI，并批评少数公司决定科学家能用哪些前沿模型。",
+    "2135416130495775173": "Thariq 整理最近喜欢的、由 AI 促成的艺术、游戏和创作，认为认真打磨细节能做出全新的审美。",
+    "2135433598224195809": "NVIDIA：黄仁勋在播客中谈美国 AI 领导力、开源模型为何重要，以及 NVIDIA 如何加强技术保护。",
+    "2135433803820892562": "Anthropic 客座文章：Ben Safdi 教授讲述如何与 Claude 一起做理论、计算和实验设计，寻找暗物质候选粒子轴子。",
+    "2135436352342855978": "Logan Kilpatrick：智能体集群是目前让 AI 模型产生多样性的最好办法。",
+    "2135451845967634938": "马斯克：Neuralink Blindsight 已准备好首次人体植入，只等 FDA 批准，目标是让完全失明的人恢复视力。",
+    "2135463296618938651": "Perplexity Computer 现在可以按需加 GPU，用来在自己的数据上训练模型、渲染高分辨率 3D 场景或做游戏原型，并可设置花费上限。",
+    "2135465970013499459": "马斯克：历史上首次完整回收一枚入轨火箭，飞船和助推器状态良好，将再次飞行。",
+    "2135466129850249397": "OpenAI 升级面向金融服务的 ChatGPT，结合 GPT-6.3 Astra 的金融推理，并加入公司筛选、更精确的金融搜索和更丰富的内置数据。",
+    "2135487821628752302": "NVIDIA AI：Zyphra 发布开放模型 ZONOS3-Small，把语音生成、转录和音频理解放进一个模型。",
+    "2135495906405532006": "OpenAI：GPT-Ada 很擅长游戏开发。他们用 Voyager 计划的首个模型 GPT-Ada，两周做出了两款游戏。",
+    "2135497794446372898": "Claude 3D Builds 进入测试：描述一个物体，在模拟里试用，再打印或自己动手做。"
+  },
+  "hide": [
+    "2135465970013499459"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Meet Kimi K3.2 Flash — our first Flash model for everyday work, built for speed and cost efficiency.\n\n1M context. Native image & video inputs.\n\nRolling out today across Kimi Work, Kimi Code, , and the Kimi app.\n\n🔗 Tech Blog:",
+      "handle": "Kimi_Moonshot",
+      "likes": 11777,
+      "name": "Kimi.ai",
+      "post_id": "2135195945151471724",
+      "tags": [
+        "model",
+        "product"
+      ],
+      "text_zh": "产品/模型：Kimi 发布首个面向日常工作的 Flash 模型 Kimi K3.2 Flash，主打速度和成本，支持 100 万上下文以及原生图像和视频输入。",
+      "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724"
+    },
+    {
+      "excerpt": "You can now save logins for the sites you use with Claude.\n\nWhen a task needs one, Claude can sign in and keep going. By default, you approve each sign-in.\n\nRolling out in beta on Pro, Max, and Ultra plans in the US. Works on Mac and iOS, in Claude and Claude Duet.",
+      "handle": "claudeai",
+      "likes": 10282,
+      "name": "Claude",
+      "post_id": "2135407515081064800",
+      "tags": [
+        "agent",
+        "product"
+      ],
+      "text_zh": "产品/智能体：Claude 现在可以保存常用网站的登录信息；任务需要时可以登录并继续，默认每次登录都要你批准。",
+      "url": "https://x.com/claudeai/status/2135407515081064800"
+    },
+    {
+      "excerpt": "Two engineers built our Android app in one month with Grok Build Projects.\n\nThey ran seven Projects like engineering teams, each owning one area. Agents merged 6,806 PRs. Each passed CI, review by a separate agent, and a test in the running app.\n\nHere's how they did it:",
+      "handle": "cursor_ai",
+      "likes": 980,
+      "name": "Grok Build",
+      "post_id": "2135497703597772862",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "工程/智能体：两名工程师用 Grok Build Projects 一个月做出 Android 应用；七个 Project 各负责一块，智能体合并了 6806 个 PR。",
+      "url": "https://x.com/cursor_ai/status/2135497703597772862"
+    }
+  ],
+  "pin": [
+    "2135195945151471724",
+    "2135407515081064800",
+    "2135497703597772862"
+  ],
+  "summary_zh": [
+    "Kimi 发布首个面向日常工作的 Flash 模型 Kimi K3.2 Flash，主打速度和成本，支持 100 万上下文以及原生图像和视频输入，已在 Kimi Work、Kimi Code 和 Kimi 应用推出。",
+    "Claude 开始支持保存网站登录信息，任务需要时可以登录并继续，默认每次登录需你批准；Grok Build 则介绍两名工程师用 Projects 在一个月内做出 Android 应用，智能体合并了 6806 个 PR。",
+    "话题热度：Kimi +157.6%，Opus 5.5 +24.9%，Claude Code +19.6%，智能体 Agent +17.4%，monk mode·dopamine detox +15.6%；Dan Koe -30.5%，Gemini -29.1%，solopreneur -21.0%，REA -9.0%。"
+  ],
+  "topics_zh": "话题：Kimi +157.6%，Opus 5.5 +24.9%，Claude Code +19.6%，智能体 Agent +17.4%，monk mode·dopamine detox +15.6%；Dan Koe -30.5%，Gemini -29.1%，solopreneur -21.0%，REA -9.0%。"
+}

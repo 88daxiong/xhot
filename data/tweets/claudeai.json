@@ -2,6 +2,188 @@
   "handle": "claudeai",
   "tweets": [
     {
+      "created_at": "2026-12-22T22:08:49.000Z",
+      "id": "2135497814029594905",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 80,
+        "impression": 29593,
+        "like": 126,
+        "quote": 4,
+        "reply": 13,
+        "retweet": 9
+      },
+      "url": "https://x.com/claudeai/status/2135497814029594905"
+    },
+    {
+      "created_at": "2026-12-22T22:08:48.000Z",
+      "id": "2135497812338995303",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 17,
+        "impression": 31680,
+        "like": 80,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 1
+      },
+      "url": "https://x.com/claudeai/status/2135497812338995303"
+    },
+    {
+      "created_at": "2026-12-22T22:08:48.000Z",
+      "id": "2135497810346922182",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 15,
+        "impression": 11065,
+        "like": 83,
+        "quote": 2,
+        "reply": 3,
+        "retweet": 3
+      },
+      "url": "https://x.com/claudeai/status/2135497810346922182"
+    },
+    {
+      "created_at": "2026-12-22T22:08:47.000Z",
+      "id": "2135497807557697743",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 15,
+        "impression": 10522,
+        "like": 69,
+        "quote": 2,
+        "reply": 2,
+        "retweet": 4
+      },
+      "url": "https://x.com/claudeai/status/2135497807557697743"
+    },
+    {
+      "created_at": "2026-12-22T22:08:47.000Z",
+      "id": "2135497806341165130",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 11,
+        "impression": 10554,
+        "like": 47,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 3
+      },
+      "url": "https://x.com/claudeai/status/2135497806341165130"
+    },
+    {
+      "created_at": "2026-12-22T22:08:46.000Z",
+      "id": "2135497804424622165",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 13,
+        "impression": 10998,
+        "like": 71,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 2
+      },
+      "url": "https://x.com/claudeai/status/2135497804424622165"
+    },
+    {
+      "created_at": "2026-12-22T22:08:46.000Z",
+      "id": "2135497801761173695",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 10,
+        "impression": 12066,
+        "like": 60,
+        "quote": 1,
+        "reply": 2,
+        "retweet": 2
+      },
+      "url": "https://x.com/claudeai/status/2135497801761173695"
+    },
+    {
+      "created_at": "2026-12-22T22:08:45.000Z",
+      "id": "2135497799705993541",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 19,
+        "impression": 14093,
+        "like": 79,
+        "quote": 1,
+        "reply": 2,
+        "retweet": 5
+      },
+      "url": "https://x.com/claudeai/status/2135497799705993541"
+    },
+    {
+      "created_at": "2026-12-22T22:08:45.000Z",
+      "id": "2135497798241992825",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 22,
+        "impression": 20844,
+        "like": 164,
+        "quote": 0,
+        "reply": 4,
+        "retweet": 2
+      },
+      "url": "https://x.com/claudeai/status/2135497798241992825"
+    },
+    {
+      "created_at": "2026-12-22T22:08:44.000Z",
+      "id": "2135497796354556313",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 75,
+        "impression": 28768,
+        "like": 287,
+        "quote": 1,
+        "reply": 3,
+        "retweet": 7
+      },
+      "url": "https://x.com/claudeai/status/2135497796354556313"
+    },
+    {
+      "created_at": "2026-12-22T22:08:44.000Z",
+      "id": "2135497794446372898",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 2091,
+        "impression": 329303,
+        "like": 6044,
+        "quote": 193,
+        "reply": 250,
+        "retweet": 390
+      },
+      "url": "https://x.com/claudeai/status/2135497794446372898"
+    },
+    {
+      "created_at": "2026-12-22T16:10:00.000Z",
+      "id": "2135407517861822973",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 51,
+        "impression": 62962,
+        "like": 291,
+        "quote": 1,
+        "reply": 18,
+        "retweet": 11
+      },
+      "url": "https://x.com/claudeai/status/2135407517861822973"
+    },
+    {
+      "created_at": "2026-12-22T16:10:00.000Z",
+      "id": "2135407515081064800",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 2344,
+        "impression": 675327,
+        "like": 10282,
+        "quote": 393,
+        "reply": 525,
+        "retweet": 461
+      },
+      "url": "https://x.com/claudeai/status/2135407515081064800"
+    },
+    {
       "created_at": "2026-12-21T22:47:42.000Z",
       "id": "2135145214217965960",
       "lang": "",
