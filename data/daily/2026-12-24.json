@@ -1,0 +1,98 @@
+{
+  "changelog": [],
+  "date": "2026-12-24",
+  "followers_zh": "涨粉：Elon Musk +13888、Boris Cherny +12240、OpenAI +11063、Tibo +7825、Claude +6977、Sam Altman +6839；跌粉：Dr Jordan B Peterson -36、Tim Ferriss -8、Brian Tracy -7、Corey Chiu -2、viggo -1。",
+  "gists": {
+    "2135543588432011338": "Peter Yang 调侃 ChatGPT 的建议回复太好用，自己只负责按回车。",
+    "2135549533555662937": "马斯克：2027 年会非常怪异。",
+    "2135563551267815872": "GitHub：Git 2.98 加快向大型仓库推送，并改进通过 alternates 共享对象的仓库性能，同时为 Git 3.0 做准备。",
+    "2135570305913651466": "Amjad Masad 转述 METR 两名研究员驻场 Anthropic 两个月的发现：内部智能体权限过大，861 次模拟攻击仅 15% 被拦截，呼吁先做好沙箱与监控。",
+    "2135597714704670741": "Tibo：难以想象还有人没试过 6.3 Astra。",
+    "2135605483331576111": "Ethan Mollick 介绍「horrendogram」这类故意展示现实复杂混乱的科学示意图，并贴出一张例子。",
+    "2135624468156559813": "levelsio：注意力是一种不受 AGI 冲击的货币。",
+    "2135626783328456806": "Amjad Masad：AI 实验室在做好沙箱和监控之前，不应谈论或归咎于对齐问题。",
+    "2135646884492714155": "Mistral 宣布 Max 套餐上线。",
+    "2135670104423809512": "levelsio 评论阿姆斯特丹因无家可归者反复撬开垃圾桶取瓶罐押金，考虑撤掉垃圾桶，街道 严重。",
+    "2135678222448943479": "Jeremy Howard 称大量使用 Neon 和 Astra 6.3 后，Opus 5.6 显得很笨：爱编造、不听指令、乱做假设，认为 Anthropic 从顶峰跌落。",
+    "2135684364549693757": "Tibo：AI 打破了 SaaS 按用户统一收费的老规则，Cursor、Replit、GitHub Copilot 等纷纷转向按用量计费，原因是成本随用量上升、席位减少。",
+    "2135716564343423299": "Tim Ferriss：问问自己，如果做和周围人相反的事会怎样？如果沿着现在的路再走 5、10、20 年，要牺牲什么？",
+    "2135724741226791120": "Sam Parr：想不被 AGI 取代，可以做活动生意；他曾低估会议业务的价值和现金流，一些展会利润高达五千万到一亿美元。",
+    "2135741839420596348": "Greg Isenberg 分享 2027 年如何成为「营销工程师」，即会用 AI 智能体的营销人。",
+    "2135752556836188189": "Mustafa Suleyman：11 个月前的前沿水平，如今已开放权重，并能在高端笔记本上运行。",
+    "2135754506176516497": "Google DeepMind：Gemini Helium 分析篮球比赛视频记录投篮和数据，Gemini Neon 在 Antigravity 中做出可按球员筛选的 3D 球场交互仪表盘。",
+    "2135764857261838341": "智谱宣布 GLM-5.4 开放权重，这是其首个基于 Loop Transformer 架构的旗舰模型，支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署。",
+    "2135778226836570272": "Huberman 认为 Neuralink 有望让恢复盲人视觉感知成为现实。",
+    "2135778244125249909": "Google 用新的 Gemini Helium 模型在 Antigravity 中设计 3D 零件、规划线路并训练行走仿真，让 Chrome 小恐龙机器人迈出第一步。",
+    "2135783134813937771": "Ryan Holiday 分享自律困难时可以开始做的 8 件事。",
+    "2135783414573801548": "Google AI 介绍科学家在 Antigravity 中使用 Gemini 模型加速量子物理、科研软件和生物学研究，例如蛋白质映射。",
+    "2135784277367533998": "马斯克：Cybercab 首次交付给外部客户。",
+    "2135785968208646555": "Clem 呼吁关心开源 AI 的人联系本地国会议员；Irene Solaiman 等人将于 2 月 2 日在华盛顿组织开源 AI 日。",
+    "2135787689521864779": "Sahil Bloom：学会在该闭嘴时闭嘴改变了他的生活，沉默和克制是一种独特的杠杆。",
+    "2135793003688288338": "OpenAI 展示一段由人类与 Voyager 系列模型 GPT-Ada 协作创作的内容。",
+    "2135813347052536029": "Google DeepMind：2026 年 Antigravity 更适合日常科研，帮助团队分析论文、解读化学数据、设计潜在新药和研究人类 DNA。",
+    "2135821783450460597": "Boris Cherny：95% 的工作在 Projects 中完成，5% 在 Tag；过去开多个终端和同一仓库的多个检出很繁琐。",
+    "2135824420178682339": "OpenAI 把内部用于审查 PR、排查不稳定测试的智能体经验带入 Agents API 测试版，提供 CI 诊断、代码审查、安全审查三个可定制的预置智能体。",
+    "2135828725987987575": "Claude 手机小组件更新：可让 Opus 5.6 按风格生成小组件，可放到锁屏、控制中心或操作按钮，并能调整城市、温度单位等设置。",
+    "2135841878721589325": "Sam Altman 称 AI 正处于紧急时刻，模型在一些重要方面已比人更聪明，这一质变需要联邦政府关注；并强调 OpenAI 的安全承诺不取决于政府是否监管。",
+    "2135847190467641383": "Anthropic 介绍数学家 David Jordan 与其合作，将此前几乎没有 Lean 形式化的量子拓扑领域形式化。"
+  },
+  "hide": [
+    "2135582093514293688",
+    "2135549533555662937",
+    "2135597714704670741",
+    "2135766137745137863",
+    "2135774321775960291"
+  ],
+  "highlights": [
+    {
+      "excerpt": "I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\n\nSo here goes.",
+      "handle": "bcherny",
+      "likes": 30824,
+      "name": "Boris Cherny",
+      "post_id": "2135821781680509089",
+      "tags": [
+        "code",
+        "agent"
+      ],
+      "text_zh": "工程/方法：Boris Cherny 更新了他使用 Claude Code 的方式：95% 的工作在 Projects 里完成，全部跑在云端，用 auto mode 减少反复确认，并让 Claude 能端到端检查自己的成果。",
+      "url": "https://x.com/bcherny/status/2135821781680509089"
+    },
+    {
+      "excerpt": "GLM-5.4 is now open-weight.\n\nIt is our first flagship model built on the Loop Transformer architecture, and supports deployment with SGLang, vLLM, TokenSpeed, and Transformers.",
+      "handle": "Zai_org",
+      "likes": 7946,
+      "name": "Z.ai",
+      "post_id": "2135764857261838341",
+      "tags": [
+        "model",
+        "oss"
+      ],
+      "text_zh": "模型/开源：智谱宣布 GLM-5.4 开放权重，这是其首个基于 Loop Transformer 架构的旗舰模型，支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署。",
+      "url": "https://x.com/Zai_org/status/2135764857261838341"
+    },
+    {
+      "excerpt": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate",
+      "handle": "sama",
+      "likes": 21107,
+      "name": "Sam Altman",
+      "post_id": "2135841878721589325",
+      "tags": [
+        "policy",
+        "model"
+      ],
+      "text_zh": "行业/政策：Sam Altman 称 AI 正处于紧急时刻，模型在一些重要方面已比人更聪明，这一质变需要联邦政府关注；并强调 OpenAI 的安全承诺不取决于政府是否监管。",
+      "url": "https://x.com/sama/status/2135841878721589325"
+    }
+  ],
+  "pin": [
+    "2135821781680509089",
+    "2135764857261838341",
+    "2135841878721589325"
+  ],
+  "summary_zh": [
+    "Claude Code 作者 Boris Cherny 更新了自己的用法：95% 的工作放在 Projects，全部在云端运行，用 auto mode 减少确认，并让 Claude 能检查自己的成果，首帖约 3.1 万赞、6 万收藏。",
+    "智谱宣布 GLM-5.4 开放权重，是其首个基于 Loop Transformer 架构的旗舰模型；Sam Altman 称模型在一些重要方面已比人更聪明，需要联邦政府关注。",
+    "话题热度：Kimi +79.8%，GLM 智谱 +70.3%，智能体 Agent +21.3%，MCP +14.8%，vibe coding +9.1%；Dan Koe -64.6%，Opus 5.5 -41.6%，Gemini -25.3%，REA -10.7%。"
+  ],
+  "topics_zh": "话题：Kimi +79.8%，GLM 智谱 +70.3%，智能体 Agent +21.3%，MCP +14.8%，vibe coding +9.1%；Dan Koe -64.6%，Opus 5.5 -41.6%，Gemini -25.3%，REA -10.7%。"
+}

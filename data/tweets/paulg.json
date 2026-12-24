@@ -2,6 +2,20 @@
   "handle": "paulg",
   "tweets": [
     {
+      "created_at": "2026-12-23T20:57:38.000Z",
+      "id": "2135842288551014509",
+      "lang": "",
+      "metrics": {
+        "bookmark": 12,
+        "impression": 43329,
+        "like": 124,
+        "quote": 1,
+        "reply": 33,
+        "retweet": 3
+      },
+      "url": "https://x.com/paulg/status/2135842288551014509"
+    },
+    {
       "created_at": "2026-12-22T20:57:12.000Z",
       "id": "2135479790564159948",
       "lang": "en",
@@ -2786,20 +2800,6 @@
         "retweet": 118
       },
       "url": "https://x.com/paulg/status/2108015662505529830"
-    },
-    {
-      "created_at": "2026-10-08T02:02:52.000Z",
-      "id": "2108015238226587794",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 258,
-        "impression": 538550,
-        "like": 3286,
-        "quote": 32,
-        "reply": 81,
-        "retweet": 90
-      },
-      "url": "https://x.com/paulg/status/2108015238226587794"
     }
   ],
   "user_id": "183749519"
