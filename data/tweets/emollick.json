@@ -2,6 +2,76 @@
   "handle": "emollick",
   "tweets": [
     {
+      "created_at": "2026-12-24T22:36:15.000Z",
+      "id": "2136229495782678698",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 4000,
+        "like": 18,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/emollick/status/2136229495782678698"
+    },
+    {
+      "created_at": "2026-12-24T22:13:20.000Z",
+      "id": "2136223729151565939",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 29,
+        "impression": 12044,
+        "like": 117,
+        "quote": 4,
+        "reply": 41,
+        "retweet": 10
+      },
+      "url": "https://x.com/emollick/status/2136223729151565939"
+    },
+    {
+      "created_at": "2026-12-24T17:24:48.000Z",
+      "id": "2136151116970971512",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 149,
+        "impression": 34597,
+        "like": 505,
+        "quote": 26,
+        "reply": 106,
+        "retweet": 35
+      },
+      "url": "https://x.com/emollick/status/2136151116970971512"
+    },
+    {
+      "created_at": "2026-12-24T04:41:46.000Z",
+      "id": "2135959094016262246",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 25,
+        "impression": 23092,
+        "like": 253,
+        "quote": 0,
+        "reply": 41,
+        "retweet": 12
+      },
+      "url": "https://x.com/emollick/status/2135959094016262246"
+    },
+    {
+      "created_at": "2026-12-24T03:57:04.000Z",
+      "id": "2135947844054114547",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 74,
+        "impression": 34834,
+        "like": 413,
+        "quote": 3,
+        "reply": 78,
+        "retweet": 22
+      },
+      "url": "https://x.com/emollick/status/2135947844054114547"
+    },
+    {
       "created_at": "2026-12-23T20:00:39.000Z",
       "id": "2135827950323048848",
       "lang": "en",
@@ -2730,76 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/emollick/status/2127160858908217393"
-    },
-    {
-      "created_at": "2026-11-29T21:58:37.000Z",
-      "id": "2127160325669621890",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 56,
-        "impression": 34364,
-        "like": 1151,
-        "quote": 6,
-        "reply": 39,
-        "retweet": 56
-      },
-      "url": "https://x.com/emollick/status/2127160325669621890"
-    },
-    {
-      "created_at": "2026-11-29T21:41:41.000Z",
-      "id": "2127156067075608708",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 120,
-        "impression": 46531,
-        "like": 421,
-        "quote": 1,
-        "reply": 29,
-        "retweet": 23
-      },
-      "url": "https://x.com/emollick/status/2127156067075608708"
-    },
-    {
-      "created_at": "2026-11-29T18:56:48.000Z",
-      "id": "2127114570179162172",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 14,
-        "impression": 10385,
-        "like": 64,
-        "quote": 0,
-        "reply": 6,
-        "retweet": 2
-      },
-      "url": "https://x.com/emollick/status/2127114570179162172"
-    },
-    {
-      "created_at": "2026-11-29T18:47:17.000Z",
-      "id": "2127112175215136807",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 165,
-        "impression": 60465,
-        "like": 649,
-        "quote": 19,
-        "reply": 123,
-        "retweet": 62
-      },
-      "url": "https://x.com/emollick/status/2127112175215136807"
-    },
-    {
-      "created_at": "2026-11-29T04:37:40.000Z",
-      "id": "2126898366047297669",
-      "lang": "",
-      "metrics": {
-        "bookmark": 41,
-        "impression": 19019,
-        "like": 189,
-        "quote": 7,
-        "reply": 73,
-        "retweet": 9
-      },
-      "url": "https://x.com/emollick/status/2126898366047297669"
     }
   ],
   "user_id": "39125788"

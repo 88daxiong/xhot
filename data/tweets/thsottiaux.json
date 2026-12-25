@@ -2,6 +2,20 @@
   "handle": "thsottiaux",
   "tweets": [
     {
+      "created_at": "2026-12-24T00:24:54.000Z",
+      "id": "2135894450614550969",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 3040,
+        "impression": 2119252,
+        "like": 13062,
+        "quote": 449,
+        "reply": 2908,
+        "retweet": 616
+      },
+      "url": "https://x.com/thsottiaux/status/2135894450614550969"
+    },
+    {
       "created_at": "2026-12-23T23:02:01.000Z",
       "id": "2135873593020199358",
       "lang": "en",
@@ -2786,20 +2800,6 @@
         "retweet": 137
       },
       "url": "https://x.com/thsottiaux/status/2108773703064657936"
-    },
-    {
-      "created_at": "2026-10-09T20:05:17.000Z",
-      "id": "2108650026671231468",
-      "lang": "",
-      "metrics": {
-        "bookmark": 17,
-        "impression": 267261,
-        "like": 350,
-        "quote": 2,
-        "reply": 119,
-        "retweet": 6
-      },
-      "url": "https://x.com/thsottiaux/status/2108650026671231468"
     }
   ],
   "user_id": "1953337039510003712"

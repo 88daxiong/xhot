@@ -2,6 +2,62 @@
   "handle": "claudecodelog",
   "tweets": [
     {
+      "created_at": "2026-12-24T04:13:01.000Z",
+      "id": "2135951857675571308",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2552,
+        "like": 7,
+        "quote": 1,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/ClaudeCodeLog/status/2135951857675571308"
+    },
+    {
+      "created_at": "2026-12-24T04:12:59.000Z",
+      "id": "2135951847152132546",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2812,
+        "like": 10,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/ClaudeCodeLog/status/2135951847152132546"
+    },
+    {
+      "created_at": "2026-12-24T04:12:56.000Z",
+      "id": "2135951836699939223",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 6,
+        "impression": 15553,
+        "like": 110,
+        "quote": 1,
+        "reply": 3,
+        "retweet": 3
+      },
+      "url": "https://x.com/ClaudeCodeLog/status/2135951836699939223"
+    },
+    {
+      "created_at": "2026-12-24T03:48:35.000Z",
+      "id": "2135945707940921715",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 7923,
+        "like": 50,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 1
+      },
+      "url": "https://x.com/ClaudeCodeLog/status/2135945707940921715"
+    },
+    {
       "created_at": "2026-12-23T03:53:00.000Z",
       "id": "2135584431314227568",
       "lang": "",
@@ -2744,48 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/ClaudeCodeLog/status/2107321286942703951"
-    },
-    {
-      "created_at": "2026-10-06T04:05:19.000Z",
-      "id": "2107321276800909499",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 19,
-        "impression": 28131,
-        "like": 260,
-        "quote": 0,
-        "reply": 9,
-        "retweet": 12
-      },
-      "url": "https://x.com/ClaudeCodeLog/status/2107321276800909499"
-    },
-    {
-      "created_at": "2026-10-06T03:36:40.000Z",
-      "id": "2107314068918767751",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 11533,
-        "like": 53,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 1
-      },
-      "url": "https://x.com/ClaudeCodeLog/status/2107314068918767751"
-    },
-    {
-      "created_at": "2026-10-05T23:45:02.000Z",
-      "id": "2107255777450713553",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 38,
-        "impression": 43152,
-        "like": 318,
-        "quote": 2,
-        "reply": 24,
-        "retweet": 16
-      },
-      "url": "https://x.com/ClaudeCodeLog/status/2107255777450713553"
     }
   ],
   "user_id": "1952842390525693952"

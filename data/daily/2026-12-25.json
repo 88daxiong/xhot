@@ -1,0 +1,94 @@
+{
+  "changelog": [],
+  "date": "2026-12-25",
+  "followers_zh": "涨粉：Boris Cherny +31973、Sam Altman +22033、Tibo +11301、OpenAI +8347、OpenAI Developers +5479、Elon Musk +5325；跌粉：Dr Jordan B Peterson -151、Microsoft Research -14、Brian Tracy -8、Wu Blockchain -4、George Mack -4、Corey Chiu -1。",
+  "gists": {
+    "2135891963798765935": "GitHub 推出 gh secure，一条命令打开分支保护、密钥扫描、Dependabot 和 CodeQL 等五项仓库安全设置。",
+    "2135893530501685493": "OpenAI 改进了 ChatGPT 和 Codex 的声音生成，可叠加音效、环境声、器乐和语音，输出高保真立体声。",
+    "2135893542556123305": "OpenAI 称 ChatGPT 和 Codex 可调用专门的声音生成模型，GPT-6.3 Astra 还能看懂并听懂场景，把声音对齐到画面。",
+    "2135894450614550969": "Tibo：现在可以为动画、游戏开发、播客和视频生成声音。",
+    "2135897554567184725": "Satya Nadella 谈攻击者智能体对齐问题：攻击者能点火却控制不了蔓延，防守方需要机器速度的安全机制。",
+    "2135899855835041926": "Jeremy Howard 说 Opus 5.6 因系统提示写了 explain your thinking 而拒绝执行，改成 explain what you are doing 后才恢复。",
+    "2135914839273075083": "Suu 称 Devin 允许用 ChatGPT 账号免费领取最高相当于 Max 套餐的额度，有效期 30 天。",
+    "2135926353816146028": "玉伯转述：模型厂商最大的毛利来自企业合规，高昂的企业 API 调用是主要生意。",
+    "2135930717792309732": "Cell 细胞指出连声音都是 GPT-6.3 Astra 用 OpenAI 新能力做的，并问视频模型是不是走了弯路。",
+    "2135952563614953820": "Jason Zhu 认为多数独立开发者不愿意为增长花钱，并建议研究 Higgsfield 早期从 0 到 1 的打法，找到别人非付不可的痛点。",
+    "2135958710250066183": "Aravind Srinivas 说这段内容正因为不是 AI 生成才显得惊人。",
+    "2135970269974200713": "levelsio 认为即便支持 AGI 也五味杂陈，人类需要从人性、真实、爱和玩乐中找到 AGI 给不了的意义。",
+    "2135973484761436600": "levelsio 说有人卖掉全部 ETF、只买 AI 股票，他也在加仓 AI 股票，并用国债做对冲，认为 AI 实验室会吃掉一切。",
+    "2135975197568319502": "Jeremy Howard 说 Opus 5.6 试尽办法仍不能正确遵循指令，并建议他换模型，他打算采纳。",
+    "2135984626216890509": "Greg Brockman 转发并说这件事每天都更成立。",
+    "2135992233744867551": "govin.eth 介绍 NVIDIA Research 开源 nanolize：减少冗余代码并精简已有项目，称会话 Token 消耗降低 68.7%、成本降低 53.2%。",
+    "2135993548679827766": "宝玉推荐让 AI 做讲解视频的技巧，并引用 Boris 的精简提示词：用旁白解释仓库架构，大约 15 秒。",
+    "2136002606157955165": "马斯克：如果太阳能不能在 12 个月内开始量产，他会失望。",
+    "2136003011277414722": "向阳乔木准备学习一个 94k 的专用 HTML 处理模型。",
+    "2136046745574383970": "Tibo 说 AI 让客户可能自己做一套 SaaS，但问责、合规等特质仍能让客户继续付费。",
+    "2136051751610646696": "CZ 只发了 Bitcoin 和一个链接。",
+    "2136084529513423035": "Alex Hormozi：你其实已经知道该做什么，只是做得不够狠、不够持续、不够久。",
+    "2136086849206853715": "Alex Hormozi：回报更多取决于勇气、坚持和速度，而不是智力、天赋或意图。",
+    "2136105640640856334": "CZ 发了一句圣诞快乐。",
+    "2136113685974421903": "Mistral 发布更好的 Vibe 编码智能体 harness，Nano 从 31 升到 42，Flash 从 43 升到 47。",
+    "2136114693060313461": "Alex Albert 建议在提示词里假定观众没有上下文、只会快速看一遍，只讲两三个要点，以改进 Opus 5.6 生成的讲解视频。",
+    "2136135224207569197": "Hassan 说自己喜欢以每秒 1200 以上 token 的速度写代码。",
+    "2136137127520043098": "马斯克：日本每年死亡人数是出生人数的两倍，日本和许多国家都在萎缩。",
+    "2136161304981176604": "GitHub 发了一张 ASCII 篝火的节日帖。",
+    "2136195685477486879": "Greg Brockman 分享一段 GPT-Ada 模拟的幕后内容。"
+  },
+  "hide": [
+    "2136105640640856334",
+    "2136161304981176604",
+    "2136051751610646696"
+  ],
+  "highlights": [
+    {
+      "excerpt": "We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.",
+      "handle": "OpenAIDevs",
+      "likes": 17345,
+      "name": "OpenAI Developers",
+      "post_id": "2135893530501685493",
+      "tags": [
+        "model",
+        "code"
+      ],
+      "text_zh": "产品/模型：OpenAI 改进了 ChatGPT 和 Codex 的声音生成，可为游戏、视频和场景叠加逼真的音效、环境声、器乐和语音，输出高保真立体声。",
+      "url": "https://x.com/OpenAIDevs/status/2135893530501685493"
+    },
+    {
+      "excerpt": "One week after Mistral 5, we are releasing a better harness for Vibe.\nNano: 31 → 42\nFlash: 43 → 47\n\nScores on the Artificial Analysis Coding Agent Index.",
+      "handle": "MistralAI",
+      "likes": 4544,
+      "name": "Mistral",
+      "post_id": "2136113685974421903",
+      "tags": [
+        "model",
+        "agent"
+      ],
+      "text_zh": "工程/智能体：Mistral 在 Mistral 5 发布一周后推出更好的 Vibe harness；在 Artificial Analysis Coding Agent Index 上，Nano 从 31 升到 42，Flash 从 43 升到 47。",
+      "url": "https://x.com/MistralAI/status/2136113685974421903"
+    },
+    {
+      "excerpt": "英伟达这次直接从代码本身下手，NVIDIA Research 开源了一个叫 nanolize 的项目，已经斩获 2.1K Star",
+      "handle": "goan999999",
+      "likes": 548,
+      "name": "govin.eth | G哥",
+      "post_id": "2135992233744867551",
+      "tags": [
+        "code",
+        "oss"
+      ],
+      "text_zh": "开源/编码：govin.eth 介绍 NVIDIA Research 开源项目 nanolize，用 nano-skill 从一开始减少冗余代码，并对已有项目做保留行为的精简重构；帖中称会话 Token 消耗降低 68.7%、成本降低 53.2%。",
+      "url": "https://x.com/goan999999/status/2135992233744867551"
+    }
+  ],
+  "pin": [
+    "2135893530501685493",
+    "2136113685974421903",
+    "2135992233744867551"
+  ],
+  "summary_zh": [
+    "OpenAI 改进了 ChatGPT 和 Codex 的声音生成，可叠加音效、环境声、器乐和语音，生成高保真立体声；Tibo 也转发了这项能力可用于动画、游戏和视频。",
+    "Mistral 在 Mistral 5 发布一周后推出更好的 Vibe 编码智能体 harness，Artificial Analysis Coding Agent Index 上 Nano 从 31 升到 42、Flash 从 43 升到 47；govin.eth 介绍 NVIDIA Research 开源 nanolize，称会话 Token 消耗降低 68.7%、成本降低 53.2%。",
+    "话题热度：GLM 智谱 +67.0%，Kimi +13.5%，Claude Code +8.0%，智能体 Agent +7.6%，Codex +5.8%；Opus 5.5 -53.5%，Dan Koe -52.5%，monk mode·dopamine detox -21.2%，Gemini -20.8%。"
+  ],
+  "topics_zh": "话题：GLM 智谱 +67.0%，Kimi +13.5%，Claude Code +8.0%，智能体 Agent +7.6%，Codex +5.8%；Opus 5.5 -53.5%，Dan Koe -52.5%，monk mode·dopamine detox -21.2%，Gemini -20.8%。"
+}
