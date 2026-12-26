@@ -1262,6 +1262,51 @@
       "excerpt": "Mistral 5 Flash and Nano are 50% off on OpenRouter through Dec 31. \n\nGive Flash a one-line prompt and it writes the code for a 3D world you can explore in your ",
       "origin": "auto",
       "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136258119969935823",
+      "handle": "Pluvio9yte",
+      "url": "https://x.com/Pluvio9yte/status/2136258119969935823",
+      "created_bj": "2026-12-25 08:30",
+      "excerpt": "太干了，这么好的文章不火太可惜了，你的AI做产品没赚到钱有可能是因为它没有阅读过这篇文章\n\n很多人用 AI 做好网站、挂个广告就不管了。\n泊舟拿自己的免费工具站跑了一遍 AI 精细化运营，把广告点击率从 0.91% 做到了 3.48%，还沉淀成了 Bot 定时盯盘的流程。\n\n最值得我们用来抄的就 4 点：\n\n①别让 A",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136435574609432725",
+      "handle": "laobaishare",
+      "url": "https://x.com/laobaishare/status/2136435574609432725",
+      "created_bj": "2026-12-25 20:15",
+      "excerpt": "66 条 Claude 提示词，带你从 0 写东西到真正赚到钱\n\n发帖、标题、个人简介\n广告、销售页、客户案例\n短视频、直播课\n私信、催单、唤回老客户\n\n方括号里换成你自己的东西，复制就能用。\n\n不知道从哪条开始？先用第 14 条，把你的口吻喂给它。\n\n不然剩下 65 条写出来，全是一个味儿。 https://t.co",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136505195354067383",
+      "handle": "OpenRouter",
+      "url": "https://x.com/OpenRouter/status/2136505195354067383",
+      "created_bj": "2026-12-26 00:51",
+      "excerpt": "An OpenRouter employee asked an agent to compare multiple models on making a Santa animation.\n\nUsing just the OpenRouter MCP, it tried 13 image and video models",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136508265571721228",
+      "handle": "elonmusk",
+      "url": "https://x.com/elonmusk/status/2136508265571721228",
+      "created_bj": "2026-12-26 01:03",
+      "excerpt": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first ",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136588060007833946",
+      "handle": "petergyang",
+      "url": "https://x.com/petergyang/status/2136588060007833946",
+      "created_bj": "2026-12-26 06:21",
+      "excerpt": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel:\n\n1. Connect your phone via cable to your laptop\n2. Make sure it's unlo",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
     }
   ],
   "auto_excluded": [],
@@ -17387,7 +17432,16 @@
     "2136114693060313461",
     "2136122907910967448",
     "2136125024155091108",
-    "2136237446836998519"
+    "2136237446836998519",
+    "2136258119969935823",
+    "2136296602809565620",
+    "2136317806211739799",
+    "2136336349104156733",
+    "2136359541101261101",
+    "2136435574609432725",
+    "2136505195354067383",
+    "2136508265571721228",
+    "2136588060007833946"
   ],
   "collections": [
     {
@@ -19263,6 +19317,54 @@
           "created_bj": "2026-12-24 23:00",
           "post_kind": "original",
           "text": "Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generates much better\n\n\"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\"\n\nreally helps Claude with theory of mind of the viewer",
+          "origin": "auto"
+        },
+        {
+          "id": "insp-2136296602809565620",
+          "group": "methods",
+          "topic": "定时新收录",
+          "type": "提示词",
+          "title": "再分享一条找爆款数据商单的提示词：",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "AI_Jasonyu",
+          "handle": "AI_Jasonyu",
+          "post_id": "2136296602809565620",
+          "url": "https://x.com/AI_Jasonyu/status/2136296602809565620",
+          "created_bj": "2026-12-25 11:02",
+          "post_kind": "original",
+          "text": "再分享一条找爆款数据商单的提示词：\n\n在 X 上搜近 30 天提到【XXXX】的中文帖子，一直翻页翻到 30 天前为止，去掉官方号和回复。列出作者、粉丝数、曝光、点赞、发布时间和帖子链接，按曝光排序。\n帖子里带品牌追踪链接、邀请码，或者写了付费合作、#广告的，标「商单」。整条都在推这个品牌、带官网链接的，标「疑似」。\n\n最后看曝光前 20 条，总结开头都是怎么写的。开跑前先告诉我预计花多少钱。",
+          "origin": "auto"
+        },
+        {
+          "id": "insp-2136336349104156733",
+          "group": "methods",
+          "topic": "定时新收录",
+          "type": "提示词",
+          "title": "提示词：",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "yhslgg",
+          "handle": "yhslgg",
+          "post_id": "2136336349104156733",
+          "url": "https://x.com/yhslgg/status/2136336349104156733",
+          "created_bj": "2026-12-25 13:40",
+          "post_kind": "original",
+          "text": "提示词：\n使用 OpenAI 官方 Sound 插件完成以下要求\n通用声音描述（每条开头都接这段）\n成年女性，25岁左右，声音低软慵懒，气声重，语速慢，音量小，像贴着耳朵说话，气息近，带一点鼻音和笑意，吐字慵懒，句尾拖长或轻轻上扬。近距离录音，干净，无明显背景噪音。\n一、舒服的声音\n\nSPA / 按摩：SPA 按摩场景。她躺着，身体放松下来，发出轻轻的舒服叹息，偶尔低声说“嗯……好舒服”“再轻一点”“就是那里”，声音里带着放松和享受，不夸张，自然。\n\n瑜伽拉伸：瑜伽拉伸场景。她在缓慢拉伸，呼吸绵长，呼气时带一声轻柔的“呼……”，偶尔小声说“好酸，但是好舒服”，语气松弛、慵懒。\nSPA 精油按摩：她被慢慢按开肩膀，长长呼出一口气：“嗯……好舒服，你手好暖。”声音软下来，尾音带一点颤。\n头皮按摩：她闭着眼，声音懒懒的：“再按一会儿……别停。”中间夹着轻缓的呼吸声。\n瑜伽深度拉伸：她在拉伸中慢慢呼气：“呼……好酸，可是好舒服。”声音松弛，带着放松后的笑。\n泡温泉 / 泡澡：热水漫上来，她轻轻叹了一声：“嗯……整个人都化了。”声音湿润、慵懒。\n睡前放松：她快睡着了，声音很轻很黏：“你再陪我一会儿嘛……”尾音拖长。\n二、耳边暧昧\n\n商 K 包厢：KTV 包厢，灯光暗，背景有很轻的音乐。她凑近对方耳边，小声笑着说：“你怎么一直看着我？”停顿，轻笑，“被我发现了哦。”\n\n情侣贴耳：她靠在对方肩边，软软地说：“累了吧？过来一点。”停顿，“再近一点。”语气宠、黏，声音很轻。\n她贴着耳边轻笑：“你心跳好快哦。”停顿，“是因为我吗？”\n她小声说：“别动。”停一下，声音更低，“让我看看你。”\n她带着笑意：“你今天怎么这么乖？”停顿，“那……奖励你靠近一点。”\n她耳语：“我说话你要认真听哦。”轻笑，“只说一遍。”\n她软软地问：“你是不是在等我开口？”停顿，“那我偏不说。”\n三、极限拉扯\n\n欲拒还迎：她贴在对方耳边，语气又近又远：先轻声说“你离我这么近干嘛”，停一下，声音更低，“……可是你别走开。”最后一句带笑，像在逗对方。\n\n若即若离：她耳语，语速很慢，每句之间留停顿：“我知道你在想什么。”轻笑，“但我不告诉你我在想什么。”句尾气声，带着挑逗但不直白。\n她先冷淡一点：“离我远点。”停顿，声音变软，“……算了，再近一点也行。”\n她轻声说：“你想听我说什么？”停顿，笑，“想得美。”\n她贴着耳朵，慢悠悠：“你再看我一眼，我可就不理你了。”停顿，“骗你的。”\n她压低声音：“现在不许说话。”停顿，“听我的。”语气软，但带着一点命令。\n她笑着逗对方：“求我呀。”停顿，声音放轻，“小声一点求。”\n她在耳边慢慢说：“今晚……你只能听我的。”最后轻轻笑了一声。",
+          "origin": "auto"
+        },
+        {
+          "id": "insp-2136359541101261101",
+          "group": "methods",
+          "topic": "定时新收录",
+          "type": "Skill",
+          "title": "2026 年末，一定一定要让你的 Agent 清理一下 Skill",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "oran_ge",
+          "handle": "oran_ge",
+          "post_id": "2136359541101261101",
+          "url": "https://x.com/oran_ge/status/2136359541101261101",
+          "created_bj": "2026-12-25 15:13",
+          "post_kind": "original",
+          "text": "2026 年末，一定一定要让你的 Agent 清理一下 Skill\n\n年初火爆的 Skill，如今成了很多 Agent 能力的绊脚石 \nSkill 这种东西装了一次就容易忘，一年下来不知不觉攒了上百个 \n而且年初很多 Skill 都是给弱模型写的最优路径，到年底反而成了强模型的路径依赖，反而影响智能的涌现 😂\n趁年底直接清一遍 不用的干脆删掉 \n还要留着的，在 SKILL.md 头部加上下面这个参数，改成只通过斜杠命令触发\ndisable-model-invocation: true\n以后装新 Skill 也可以直接定成一条规则，让 Agent 安装时判断要不要开启\n\n把这条推文发给你的 Agent，你的 Agent 会感谢我的",
           "origin": "auto"
         }
       ]

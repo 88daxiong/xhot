@@ -2,6 +2,76 @@
   "handle": "alchainhust",
   "tweets": [
     {
+      "created_at": "2026-12-25T23:29:48.000Z",
+      "id": "2136605357892100404",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 453,
+        "like": 0,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 0
+      },
+      "url": "https://x.com/AlchainHust/status/2136605357892100404"
+    },
+    {
+      "created_at": "2026-12-25T10:33:02.000Z",
+      "id": "2136409881381097850",
+      "lang": "ja",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 2791,
+        "like": 6,
+        "quote": 0,
+        "reply": 5,
+        "retweet": 0
+      },
+      "url": "https://x.com/AlchainHust/status/2136409881381097850"
+    },
+    {
+      "created_at": "2026-12-25T10:05:18.000Z",
+      "id": "2136402901564350772",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 3781,
+        "like": 5,
+        "quote": 0,
+        "reply": 6,
+        "retweet": 0
+      },
+      "url": "https://x.com/AlchainHust/status/2136402901564350772"
+    },
+    {
+      "created_at": "2026-12-25T06:39:05.000Z",
+      "id": "2136351002714689835",
+      "lang": "zxx",
+      "metrics": {
+        "bookmark": 18,
+        "impression": 5232,
+        "like": 16,
+        "quote": 1,
+        "reply": 9,
+        "retweet": 5
+      },
+      "url": "https://x.com/AlchainHust/status/2136351002714689835"
+    },
+    {
+      "created_at": "2026-12-25T06:39:01.000Z",
+      "id": "2136350987959066717",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 32,
+        "impression": 41019,
+        "like": 136,
+        "quote": 0,
+        "reply": 21,
+        "retweet": 0
+      },
+      "url": "https://x.com/AlchainHust/status/2136350987959066717"
+    },
+    {
       "created_at": "2026-12-24T12:43:16.000Z",
       "id": "2136080265743310948",
       "lang": "",
@@ -2730,76 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/AlchainHust/status/2117255710245519729"
-    },
-    {
-      "created_at": "2026-11-02T13:58:12.000Z",
-      "id": "2117254954805326186",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 4,
-        "impression": 2017,
-        "like": 2,
-        "quote": 0,
-        "reply": 4,
-        "retweet": 0
-      },
-      "url": "https://x.com/AlchainHust/status/2117254954805326186"
-    },
-    {
-      "created_at": "2026-11-02T09:34:35.000Z",
-      "id": "2117188611926089935",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 5,
-        "impression": 4448,
-        "like": 15,
-        "quote": 0,
-        "reply": 8,
-        "retweet": 0
-      },
-      "url": "https://x.com/AlchainHust/status/2117188611926089935"
-    },
-    {
-      "created_at": "2026-11-02T06:21:41.000Z",
-      "id": "2117140067106144731",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 9,
-        "impression": 21789,
-        "like": 46,
-        "quote": 6,
-        "reply": 82,
-        "retweet": 1
-      },
-      "url": "https://x.com/AlchainHust/status/2117140067106144731"
-    },
-    {
-      "created_at": "2026-11-01T14:50:33.000Z",
-      "id": "2116905742276219128",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1893,
-        "like": 4,
-        "quote": 0,
-        "reply": 4,
-        "retweet": 0
-      },
-      "url": "https://x.com/AlchainHust/status/2116905742276219128"
-    },
-    {
-      "created_at": "2026-10-31T11:49:54.000Z",
-      "id": "2116497892320088222",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 532,
-        "like": 3,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/AlchainHust/status/2116497892320088222"
     }
   ],
   "user_id": "232519529"

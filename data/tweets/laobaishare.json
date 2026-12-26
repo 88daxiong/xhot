@@ -2,6 +2,48 @@
   "handle": "laobaishare",
   "tweets": [
     {
+      "created_at": "2026-12-25T12:15:08.000Z",
+      "id": "2136435574609432725",
+      "lang": "",
+      "metrics": {
+        "bookmark": 26,
+        "impression": 4035,
+        "like": 16,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 7
+      },
+      "url": "https://x.com/laobaishare/status/2136435574609432725"
+    },
+    {
+      "created_at": "2026-12-25T10:30:07.000Z",
+      "id": "2136409144844595436",
+      "lang": "",
+      "metrics": {
+        "bookmark": 11,
+        "impression": 3563,
+        "like": 2,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/laobaishare/status/2136409144844595436"
+    },
+    {
+      "created_at": "2026-12-25T01:00:03.000Z",
+      "id": "2136265681830281390",
+      "lang": "",
+      "metrics": {
+        "bookmark": 41,
+        "impression": 6679,
+        "like": 17,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 1
+      },
+      "url": "https://x.com/laobaishare/status/2136265681830281390"
+    },
+    {
       "created_at": "2026-12-24T12:15:02.000Z",
       "id": "2136073162047775035",
       "lang": "zh",
@@ -2758,48 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/laobaishare/status/2131275307382669588"
-    },
-    {
-      "created_at": "2026-12-11T06:30:04.000Z",
-      "id": "2131275305667154125",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 262,
-        "like": 0,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/laobaishare/status/2131275305667154125"
-    },
-    {
-      "created_at": "2026-12-11T06:30:04.000Z",
-      "id": "2131275303964287328",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 288,
-        "like": 0,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/laobaishare/status/2131275303964287328"
-    },
-    {
-      "created_at": "2026-12-11T06:30:03.000Z",
-      "id": "2131275302278144372",
-      "lang": "zh",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 303,
-        "like": 0,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 0
-      },
-      "url": "https://x.com/laobaishare/status/2131275302278144372"
     }
   ],
   "user_id": "1398934230407606278"

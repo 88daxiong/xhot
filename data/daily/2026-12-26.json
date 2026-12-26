@@ -1,0 +1,95 @@
+{
+  "changelog": [],
+  "date": "2026-12-26",
+  "followers_zh": "涨粉：Tibo +17750、Boris Cherny +12175、Elon Musk +8370、Sam Altman +7117、OpenAI +6949、Naval +4741；跌粉：George Mack -23、viggo -10、月落知秋 -9、Ryan Carson -5、和菜头 -3、老杨啊 | AI产品商业化 -2。",
+  "gists": {
+    "2136253509662101849": "Jeff Dean 祝贺前 Google Gemini 同事，称最新 Gemini 模型在医疗任务上表现出色。",
+    "2136260661214630355": "鱼总聊 AI 说用 agent 查了 413 位中文 AI 博主，整理出品牌合作名单，并发现 5 到 10 万粉接推广的比例最高。",
+    "2136262651785195963": "Dickie Bush 列出他为 2027 年准备的互联网业务组合，第一条是在各大平台分发社交内容。",
+    "2136293319206633670": "Naval 提出应用末日：工具类应用会被冲掉，记录系统变成利润被压缩的 API，多人体验更能留下。",
+    "2136294647265947691": "Naval 认为就 AI 而言，Apple 并不是真正的硬件公司，而是无晶圆厂、无工厂的设计与软件公司，最终会被数字奇点吞没。",
+    "2136300288298590266": "Qwen 发布年终感谢和节日问候。",
+    "2136314128528740462": "歸藏尝试用 6.3 Astra 做人形精细建模和动作绑定，流程包括参考图、360 度视频拆帧建模和材质重绘。",
+    "2136314721976582580": "向阳乔木介绍 Screen Studio 的开源平替 Capwise，支持本地转写生成双语字幕，并换了新 Logo。",
+    "2136321626929258704": "Jack Clark 发圣诞问候，并说发现妻子从没看过《虎胆龙威》。",
+    "2136330436267622853": "Elon Musk 称数字超级智能将在 2027 年于几乎所有事情上超过几乎所有人类。",
+    "2136350987959066717": "花叔发了一句圣诞快乐。",
+    "2136358465413234784": "Aravind Srinivas 展示由 Astra 6.3 和 Opus 5.6 智能体群写出路径追踪器的浏览器生存游戏。",
+    "2136359541101261101": "Orange AI 建议年底清理 Agent 里堆积的 Skill，不用的删掉，仍要保留的可设为只通过斜杠命令触发。",
+    "2136366195767226543": "Greg Brockman 写道：以思考的速度来构建。",
+    "2136366913672347659": "鱼总聊 AI 介绍 Topview 的 Seedance 积分返还活动，生成成功后返还等量限时积分，截止北京时间元旦早 8 点。",
+    "2136384368046399518": "Peter Yang 抱怨信息流里大量只有夸张反应、没有可玩链接和做法说明的演示短片，并问怎样屏蔽这类内容。",
+    "2136385193288339707": "Peter Yang 回复了一句同意。",
+    "2136402992245182583": "Simon Willison 说这是他第一次出现在片尾彩蛋里。",
+    "2136409131816722845": "Tibo 发圣诞问候，祝大家和所爱的人在一起、少被通知打扰。",
+    "2136430169187356719": "Wu Blockchain 援引链上分析，称约 8000 万美元从 Coinbase 转出，ZachXBT 怀疑可能与企业或银行被黑有关，当时官方尚未确认失窃。",
+    "2136433819645571307": "心灵书舫分享 15 条人生经验，包括祛魅、攒钱、少比较和高质量独处。",
+    "2136436665887695197": "Cell 细胞建议先买小容量，因为自己买的那瓶临近过期还没用完。",
+    "2136442422242799797": "Wu Blockchain 称 Coinbase 确认因平台漏洞被盗约 8000 万美元，系统和账户未被攻破，漏洞已修补，客户资金不受影响。",
+    "2136450306691170538": "Alex Hormozi 区分「试试看」和「志在必得」：前者给自己留借口，后者会一直做到做成。",
+    "2136465370194031005": "Greg Isenberg 讨论 2027 年一个人如何运转由 AI 智能体部门组成的公司。",
+    "2136474367517507698": "OpenRouter 称 Kimi K3.2 Flash 已上线：月之暗面首个 Flash 模型，100 万上下文，支持图像和视频输入。",
+    "2136480770621358562": "Elon Musk 发了一句圣诞快乐。",
+    "2136547424890200433": "Tibo 说重置会在今天太平洋时间下午 1 点前落地。",
+    "2136559629744197909": "Codie Sanchez 说晚年真正的财富，是仍爱你的伴侣、愿意陪伴你的家人，以及一个让你愿意起床的有趣问题。",
+    "2136595292728484104": "Tibo 说重置已基本生效，第二次重置将在明天太平洋时间下午 4 点前落地。"
+  },
+  "hide": [
+    "2136480770621358562",
+    "2136436665887695197",
+    "2136321626929258704",
+    "2136300288298590266",
+    "2136350987959066717",
+    "2136409131816722845"
+  ],
+  "highlights": [
+    {
+      "excerpt": "The Appocalypse: • Tools, aggregators, utilities (Photoshop, Kayak) - wiped out • E-commerce & systems of record (banks, most SaaS) become APIs w/ compressed margins • Multiplayer experiences (games, social media, messengers, marketplaces) survive • The OS goes invisible",
+      "handle": "naval",
+      "likes": 14005,
+      "name": "Naval",
+      "post_id": "2136293319206633670",
+      "tags": [
+        "startup"
+      ],
+      "text_zh": "观点/行业：Naval 提出「应用末日」：Photoshop、Kayak 这类工具、聚合器和实用程序会被冲掉；电商和银行、多数 SaaS 等记录系统会变成利润被压缩的 API；游戏、社交媒体、通讯和交易市场这类多人体验会留下来；操作系统会变得不可见。",
+      "url": "https://x.com/naval/status/2136293319206633670"
+    },
+    {
+      "excerpt": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027",
+      "handle": "elonmusk",
+      "likes": 36543,
+      "name": "Elon Musk",
+      "post_id": "2136330436267622853",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "观点/模型：Elon Musk 称，数字超级智能将在 2027 年于几乎所有事情上超过几乎所有人类，甚至可能是所有人。",
+      "url": "https://x.com/elonmusk/status/2136330436267622853"
+    },
+    {
+      "excerpt": "A browser-based first-person survival game built on Perplexity Computer set in ten interconnected liminal spaces using Three.js. A swarm of Astra 6.3 and Opus 5.6 agents wrote a custom C++ and CUDA path tracer from scratch to bake five-bounce global illumination into 4K lightmaps",
+      "handle": "AravSrinivas",
+      "likes": 426,
+      "name": "Aravind Srinivas",
+      "post_id": "2136358465413234784",
+      "tags": [
+        "model",
+        "agent"
+      ],
+      "text_zh": "工程/智能体：Aravind Srinivas 展示一款基于 Perplexity Computer、用 Three.js 搭建的浏览器第一人称生存游戏，场景是十个相连的阈限空间；由 Astra 6.3 和 Opus 5.6 组成的智能体群从零写出定制的 C++ 与 CUDA 路径追踪器，把五次反弹的全局光照烘焙进 4K 光照贴图。",
+      "url": "https://x.com/AravSrinivas/status/2136358465413234784"
+    }
+  ],
+  "pin": [
+    "2136293319206633670",
+    "2136330436267622853",
+    "2136358465413234784"
+  ],
+  "summary_zh": [
+    "Naval 提出「应用末日」：工具、聚合器和实用程序会被冲掉，电商和记录系统变成利润被压缩的 API，游戏、社交、通讯和交易市场这类多人体验更能留下，操作系统会变得不可见。",
+    "Elon Musk 称数字超级智能将在 2027 年于几乎所有事情上超过几乎所有人；Aravind Srinivas 展示一款基于 Perplexity Computer 的浏览器第一人称生存游戏，由 Astra 6.3 和 Opus 5.6 组成的智能体群从零写出 C++ 与 CUDA 路径追踪器，把五次反弹的全局光照烘焙进 4K 光照贴图。",
+    "话题热度：Codex +8.6%，GLM 智谱 +0.7%；Dan Koe -58.1%，Opus 5.5 -56.2%，Kimi -31.4%，monk mode·dopamine detox -31.2%，solopreneur -28.6%。"
+  ],
+  "topics_zh": "话题：Codex +8.6%，GLM 智谱 +0.7%；Dan Koe -58.1%，Opus 5.5 -56.2%，Kimi -31.4%，monk mode·dopamine detox -31.2%，solopreneur -28.6%。"
+}

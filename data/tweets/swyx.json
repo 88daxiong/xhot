@@ -2,6 +2,34 @@
   "handle": "swyx",
   "tweets": [
     {
+      "created_at": "2026-12-25T01:30:53.000Z",
+      "id": "2136273442525884711",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 4825,
+        "like": 38,
+        "quote": 1,
+        "reply": 35,
+        "retweet": 1
+      },
+      "url": "https://x.com/swyx/status/2136273442525884711"
+    },
+    {
+      "created_at": "2026-12-25T00:15:23.000Z",
+      "id": "2136254440751665297",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 3702,
+        "like": 5,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 1
+      },
+      "url": "https://x.com/swyx/status/2136254440751665297"
+    },
+    {
       "created_at": "2026-12-24T23:11:47.000Z",
       "id": "2136238437384781891",
       "lang": "en",
@@ -2772,34 +2800,6 @@
         "retweet": 3
       },
       "url": "https://x.com/swyx/status/2119824420059697455"
-    },
-    {
-      "created_at": "2026-11-09T15:09:21.000Z",
-      "id": "2119809574563922263",
-      "lang": "",
-      "metrics": {
-        "bookmark": 8,
-        "impression": 7352,
-        "like": 61,
-        "quote": 4,
-        "reply": 85,
-        "retweet": 1
-      },
-      "url": "https://x.com/swyx/status/2119809574563922263"
-    },
-    {
-      "created_at": "2026-11-09T08:39:19.000Z",
-      "id": "2119711420912939220",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 90,
-        "impression": 6843,
-        "like": 111,
-        "quote": 4,
-        "reply": 85,
-        "retweet": 5
-      },
-      "url": "https://x.com/swyx/status/2119711420912939220"
     }
   ],
   "user_id": "33521530"

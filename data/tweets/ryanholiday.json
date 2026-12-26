@@ -2,6 +2,20 @@
   "handle": "ryanholiday",
   "tweets": [
     {
+      "created_at": "2026-12-25T14:02:04.000Z",
+      "id": "2136462484995444962",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 7,
+        "impression": 21006,
+        "like": 213,
+        "quote": 0,
+        "reply": 11,
+        "retweet": 4
+      },
+      "url": "https://x.com/RyanHoliday/status/2136462484995444962"
+    },
+    {
       "created_at": "2026-12-24T16:58:28.000Z",
       "id": "2136144488880087232",
       "lang": "en",
@@ -2786,20 +2800,6 @@
         "retweet": 25
       },
       "url": "https://x.com/RyanHoliday/status/2107546004597911898"
-    },
-    {
-      "created_at": "2026-10-06T16:00:02.000Z",
-      "id": "2107501140862525785",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 11,
-        "impression": 18937,
-        "like": 33,
-        "quote": 0,
-        "reply": 3,
-        "retweet": 4
-      },
-      "url": "https://x.com/RyanHoliday/status/2107501140862525785"
     }
   ],
   "user_id": "3764301"

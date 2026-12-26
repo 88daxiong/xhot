@@ -2,6 +2,48 @@
   "handle": "tibo_maker",
   "tweets": [
     {
+      "created_at": "2026-12-25T18:50:02.000Z",
+      "id": "2136534952627810416",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 940,
+        "like": 5,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/tibo_maker/status/2136534952627810416"
+    },
+    {
+      "created_at": "2026-12-25T18:43:05.000Z",
+      "id": "2136533206132535585",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 5291,
+        "like": 64,
+        "quote": 0,
+        "reply": 26,
+        "retweet": 1
+      },
+      "url": "https://x.com/tibo_maker/status/2136533206132535585"
+    },
+    {
+      "created_at": "2026-12-25T10:30:04.000Z",
+      "id": "2136409131816722845",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 6170,
+        "like": 112,
+        "quote": 1,
+        "reply": 44,
+        "retweet": 1
+      },
+      "url": "https://x.com/tibo_maker/status/2136409131816722845"
+    },
+    {
       "created_at": "2026-12-24T14:11:56.000Z",
       "id": "2136102578601558419",
       "lang": "en",
@@ -2758,48 +2800,6 @@
         "retweet": 3
       },
       "url": "https://x.com/tibo_maker/status/2118713787918569795"
-    },
-    {
-      "created_at": "2026-11-06T10:30:40.000Z",
-      "id": "2118652277326057666",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 1104,
-        "like": 3,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 1
-      },
-      "url": "https://x.com/tibo_maker/status/2118652277326057666"
-    },
-    {
-      "created_at": "2026-11-06T10:30:39.000Z",
-      "id": "2118652274750677421",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 4,
-        "impression": 5707,
-        "like": 65,
-        "quote": 4,
-        "reply": 85,
-        "retweet": 2
-      },
-      "url": "https://x.com/tibo_maker/status/2118652274750677421"
-    },
-    {
-      "created_at": "2026-11-05T13:04:40.000Z",
-      "id": "2118328644674195703",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1147,
-        "like": 2,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 1
-      },
-      "url": "https://x.com/tibo_maker/status/2118328644674195703"
     }
   ],
   "user_id": "470129898"
