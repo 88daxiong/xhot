@@ -2,6 +2,34 @@
   "handle": "ryanholiday",
   "tweets": [
     {
+      "created_at": "2026-12-26T19:57:33.000Z",
+      "id": "2136914334643314825",
+      "lang": "",
+      "metrics": {
+        "bookmark": 17,
+        "impression": 9888,
+        "like": 28,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 4
+      },
+      "url": "https://x.com/RyanHoliday/status/2136914334643314825"
+    },
+    {
+      "created_at": "2026-12-26T16:58:20.000Z",
+      "id": "2136869233216921742",
+      "lang": "",
+      "metrics": {
+        "bookmark": 26,
+        "impression": 11084,
+        "like": 86,
+        "quote": 0,
+        "reply": 7,
+        "retweet": 7
+      },
+      "url": "https://x.com/RyanHoliday/status/2136869233216921742"
+    },
+    {
       "created_at": "2026-12-25T14:02:04.000Z",
       "id": "2136462484995444962",
       "lang": "en",
@@ -2772,34 +2800,6 @@
         "retweet": 5
       },
       "url": "https://x.com/RyanHoliday/status/2107851302676132301"
-    },
-    {
-      "created_at": "2026-10-07T13:02:00.000Z",
-      "id": "2107818728234905937",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 62,
-        "impression": 32714,
-        "like": 238,
-        "quote": 0,
-        "reply": 26,
-        "retweet": 23
-      },
-      "url": "https://x.com/RyanHoliday/status/2107818728234905937"
-    },
-    {
-      "created_at": "2026-10-06T18:58:18.000Z",
-      "id": "2107546004597911898",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 171,
-        "impression": 31198,
-        "like": 258,
-        "quote": 2,
-        "reply": 11,
-        "retweet": 25
-      },
-      "url": "https://x.com/RyanHoliday/status/2107546004597911898"
     }
   ],
   "user_id": "3764301"

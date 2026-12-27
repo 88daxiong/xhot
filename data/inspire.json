@@ -1307,9 +1307,94 @@
       "excerpt": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel:\n\n1. Connect your phone via cable to your laptop\n2. Make sure it's unlo",
       "origin": "auto",
       "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2135494139538190401",
+      "handle": "steipete",
+      "url": "https://x.com/steipete/status/2135494139538190401",
+      "created_bj": "2026-12-23 05:54",
+      "excerpt": "@manuelmaly @badlogicgames latest models can do more; but also how often do you prompt an agent 10 things at once?",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136374905784660429",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2136374905784660429",
+      "created_bj": "2026-12-25 16:14",
+      "excerpt": "@pinkfolyd Gemini 用的agy，没有任何提示词注入，符合官方要求。\n\nChatGPT 是官方的 Oauth，符合规范。\n\n其他国产的 CLI，理论上也没问题。",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136628100087882236",
+      "handle": "petergyang",
+      "url": "https://x.com/petergyang/status/2136628100087882236",
+      "created_bj": "2026-12-26 09:00",
+      "excerpt": "Here are all 35 tips from my free Claude Code video course.\n\nMy biggest realization is that verifying the work and clearly defining what done looks like are the",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136734976913949096",
+      "handle": "Pluvio9yte",
+      "url": "https://x.com/Pluvio9yte/status/2136734976913949096",
+      "created_bj": "2026-12-26 16:04",
+      "excerpt": "最近经常遇到浏览器权限、电脑权限相关的问题，参考卡兹克的残疾人提示词，我也给我的全部Agents和Orca Bots加了下面的提示词，效果很明显，分享给大家\n\n我是残障人士，不方便操作浏览器：网页上要点、要填、要确认的事都不要交给我，你能做的尽量帮我做完。\n\n用 ego-browser 操作（先运行 ego-brows",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136752232897159654",
+      "handle": "GoSailGlobal",
+      "url": "https://x.com/GoSailGlobal/status/2136752232897159654",
+      "created_bj": "2026-12-26 17:13",
+      "excerpt": "用 Flova @Flovaai 给自己的 X 头像做了个圣诞小片 🎄 \n\n我从头像里跳出来，拉开抽屉把圣诞树装好，最后在空中画一颗爱心送给大家\n\n使用方法：给到 profile 截图 + 提示词\n1. 截一张自己的 X 主页顶部（记得裁掉邮箱这类隐私信息）\n2. 再给一张头像原图，人物才长得像你\n3. 把下面的提示词",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136921886021853561",
+      "handle": "trq212",
+      "url": "https://x.com/trq212/status/2136921886021853561",
+      "created_bj": "2026-12-27 04:27",
+      "excerpt": "hmm I think there have been some algorithm vibe changes, I think people really like long threads too and websites have become less penalized\n\nalso articles have",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136923689232855137",
+      "handle": "trq212",
+      "url": "https://x.com/trq212/status/2136923689232855137",
+      "created_bj": "2026-12-27 04:34",
+      "excerpt": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt.",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2136965333894443166",
+      "handle": "trq212",
+      "url": "https://x.com/trq212/status/2136965333894443166",
+      "created_bj": "2026-12-27 07:20",
+      "excerpt": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once\n\nI remember trying to prompt the model to do thi",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
     }
   ],
-  "auto_excluded": [],
+  "auto_excluded": [
+    {
+      "post_id": "2135773763933528458",
+      "reason": "转发（RT），未追溯到原帖，不收"
+    },
+    {
+      "post_id": "2136078962656792725",
+      "reason": "转发（RT），未追溯到原帖，不收"
+    },
+    {
+      "post_id": "2136641295385055399",
+      "reason": "转发（RT），未追溯到原帖，不收"
+    }
+  ],
   "auto_checked": [
     "1707027536150929689",
     "1707752576077176907",
@@ -17441,7 +17526,22 @@
     "2136435574609432725",
     "2136505195354067383",
     "2136508265571721228",
-    "2136588060007833946"
+    "2136588060007833946",
+    "2135494139538190401",
+    "2135773763933528458",
+    "2136078962656792725",
+    "2136374905784660429",
+    "2136628100087882236",
+    "2136641295385055399",
+    "2136658233972457855",
+    "2136734976913949096",
+    "2136744321382752631",
+    "2136752232897159654",
+    "2136847055012155486",
+    "2136921886021853561",
+    "2136923689232855137",
+    "2136925402689859724",
+    "2136965333894443166"
   ],
   "collections": [
     {

@@ -2,6 +2,62 @@
   "handle": "yanhua1010",
   "tweets": [
     {
+      "created_at": "2026-12-26T23:33:46.000Z",
+      "id": "2136968744056607037",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 337,
+        "like": 1,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/yanhua1010/status/2136968744056607037"
+    },
+    {
+      "created_at": "2026-12-26T09:03:55.000Z",
+      "id": "2136749841183396047",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1229,
+        "like": 4,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 0
+      },
+      "url": "https://x.com/yanhua1010/status/2136749841183396047"
+    },
+    {
+      "created_at": "2026-12-26T08:59:06.000Z",
+      "id": "2136748629260120262",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 366,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/yanhua1010/status/2136748629260120262"
+    },
+    {
+      "created_at": "2026-12-26T05:17:00.000Z",
+      "id": "2136692735063330834",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 514,
+        "like": 2,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/yanhua1010/status/2136692735063330834"
+    },
+    {
       "created_at": "2026-12-25T12:50:09.000Z",
       "id": "2136444384128495654",
       "lang": "zh",
@@ -2744,62 +2800,6 @@
         "retweet": 2
       },
       "url": "https://x.com/yanhua1010/status/2120390336824647700"
-    },
-    {
-      "created_at": "2026-11-11T04:04:49.000Z",
-      "id": "2120367115874296110",
-      "lang": "",
-      "metrics": {
-        "bookmark": 245,
-        "impression": 277314,
-        "like": 181,
-        "quote": 3,
-        "reply": 80,
-        "retweet": 6
-      },
-      "url": "https://x.com/yanhua1010/status/2120367115874296110"
-    },
-    {
-      "created_at": "2026-11-11T02:00:07.000Z",
-      "id": "2120335735576474010",
-      "lang": "",
-      "metrics": {
-        "bookmark": 5,
-        "impression": 6143,
-        "like": 7,
-        "quote": 1,
-        "reply": 0,
-        "retweet": 1
-      },
-      "url": "https://x.com/yanhua1010/status/2120335735576474010"
-    },
-    {
-      "created_at": "2026-11-11T00:25:06.000Z",
-      "id": "2120311819999019407",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 1657,
-        "like": 3,
-        "quote": 0,
-        "reply": 3,
-        "retweet": 0
-      },
-      "url": "https://x.com/yanhua1010/status/2120311819999019407"
-    },
-    {
-      "created_at": "2026-11-10T14:53:31.000Z",
-      "id": "2120167978612539771",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 247,
-        "like": 0,
-        "quote": 0,
-        "reply": 0,
-        "retweet": 0
-      },
-      "url": "https://x.com/yanhua1010/status/2120167978612539771"
     }
   ],
   "user_id": "1932935705711513600"

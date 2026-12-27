@@ -2,6 +2,160 @@
   "handle": "karpathy",
   "tweets": [
     {
+      "created_at": "2026-12-22T17:17:00.000Z",
+      "id": "2135424375449080069",
+      "lang": "",
+      "metrics": {
+        "bookmark": 6,
+        "impression": 17338,
+        "like": 86,
+        "quote": 0,
+        "reply": 9,
+        "retweet": 1
+      },
+      "url": "https://x.com/karpathy/status/2135424375449080069"
+    },
+    {
+      "created_at": "2026-12-22T17:13:23.000Z",
+      "id": "2135423469009678683",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1321,
+        "impression": 1177495,
+        "like": 8245,
+        "quote": 270,
+        "reply": 647,
+        "retweet": 372
+      },
+      "url": "https://x.com/karpathy/status/2135423469009678683"
+    },
+    {
+      "created_at": "2026-12-22T16:48:33.000Z",
+      "id": "2135417218179740080",
+      "lang": "",
+      "metrics": {
+        "bookmark": 15,
+        "impression": 37686,
+        "like": 211,
+        "quote": 9,
+        "reply": 13,
+        "retweet": 8
+      },
+      "url": "https://x.com/karpathy/status/2135417218179740080"
+    },
+    {
+      "created_at": "2026-12-22T16:42:58.000Z",
+      "id": "2135415813972897808",
+      "lang": "",
+      "metrics": {
+        "bookmark": 374,
+        "impression": 267111,
+        "like": 2670,
+        "quote": 10,
+        "reply": 104,
+        "retweet": 49
+      },
+      "url": "https://x.com/karpathy/status/2135415813972897808"
+    },
+    {
+      "created_at": "2026-12-11T16:46:58.000Z",
+      "id": "2131430554851811792",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 38923,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 338
+      },
+      "url": "https://x.com/karpathy/status/2131430554851811792"
+    },
+    {
+      "created_at": "2026-11-30T16:29:46.000Z",
+      "id": "2127439959070277764",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 36077,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 2400
+      },
+      "url": "https://x.com/karpathy/status/2127439959070277764"
+    },
+    {
+      "created_at": "2026-11-27T16:25:41.000Z",
+      "id": "2126351765033689519",
+      "lang": "",
+      "metrics": {
+        "bookmark": 31,
+        "impression": 69010,
+        "like": 595,
+        "quote": 2,
+        "reply": 26,
+        "retweet": 5
+      },
+      "url": "https://x.com/karpathy/status/2126351765033689519"
+    },
+    {
+      "created_at": "2026-11-27T16:06:48.000Z",
+      "id": "2126347015198302437",
+      "lang": "",
+      "metrics": {
+        "bookmark": 166,
+        "impression": 47852,
+        "like": 860,
+        "quote": 3,
+        "reply": 57,
+        "retweet": 25
+      },
+      "url": "https://x.com/karpathy/status/2126347015198302437"
+    },
+    {
+      "created_at": "2026-11-26T23:07:20.000Z",
+      "id": "2126090458107703716",
+      "lang": "",
+      "metrics": {
+        "bookmark": 504,
+        "impression": 184422,
+        "like": 7463,
+        "quote": 29,
+        "reply": 102,
+        "retweet": 257
+      },
+      "url": "https://x.com/karpathy/status/2126090458107703716"
+    },
+    {
+      "created_at": "2026-11-26T19:03:03.000Z",
+      "id": "2126028982059761936",
+      "lang": "",
+      "metrics": {
+        "bookmark": 47,
+        "impression": 31355,
+        "like": 317,
+        "quote": 2,
+        "reply": 17,
+        "retweet": 7
+      },
+      "url": "https://x.com/karpathy/status/2126028982059761936"
+    },
+    {
+      "created_at": "2026-11-26T03:01:34.000Z",
+      "id": "2125787014880702868",
+      "lang": "",
+      "metrics": {
+        "bookmark": 18,
+        "impression": 116668,
+        "like": 925,
+        "quote": 4,
+        "reply": 20,
+        "retweet": 1
+      },
+      "url": "https://x.com/karpathy/status/2125787014880702868"
+    },
+    {
       "created_at": "2026-11-26T02:31:52.000Z",
       "id": "2125779541952246039",
       "lang": "en",

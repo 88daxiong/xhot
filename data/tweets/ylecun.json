@@ -2,18 +2,2804 @@
   "handle": "ylecun",
   "tweets": [
     {
-      "created_at": "2026-11-07T21:45:19.000Z",
-      "id": "2119184445987287449",
+      "created_at": "2026-12-26T23:43:43.000Z",
+      "id": "2136971250064863725",
+      "lang": "qme",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 2320,
+        "like": 54,
+        "quote": 0,
+        "reply": 6,
+        "retweet": 3
+      },
+      "url": "https://x.com/ylecun/status/2136971250064863725"
+    },
+    {
+      "created_at": "2026-12-26T23:41:14.000Z",
+      "id": "2136970626262876239",
+      "lang": "qme",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 180,
+        "like": 3,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2136970626262876239"
+    },
+    {
+      "created_at": "2026-12-26T23:39:52.000Z",
+      "id": "2136970281860157515",
+      "lang": "qme",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 1942,
+        "like": 16,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2136970281860157515"
+    },
+    {
+      "created_at": "2026-12-26T18:21:16.000Z",
+      "id": "2136890103595168025",
       "lang": "en",
       "metrics": {
-        "bookmark": 158,
-        "impression": 65812,
-        "like": 800,
-        "quote": 6,
-        "reply": 66,
-        "retweet": 87
+        "bookmark": 0,
+        "impression": 2155,
+        "like": 25,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
       },
-      "url": "https://x.com/ylecun/status/2119184445987287449"
+      "url": "https://x.com/ylecun/status/2136890103595168025"
+    },
+    {
+      "created_at": "2026-12-26T17:07:30.000Z",
+      "id": "2136871537168842841",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 176
+      },
+      "url": "https://x.com/ylecun/status/2136871537168842841"
+    },
+    {
+      "created_at": "2026-12-26T17:06:29.000Z",
+      "id": "2136871281437868136",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 46,
+        "impression": 7232,
+        "like": 104,
+        "quote": 1,
+        "reply": 6,
+        "retweet": 4
+      },
+      "url": "https://x.com/ylecun/status/2136871281437868136"
+    },
+    {
+      "created_at": "2026-12-26T17:00:46.000Z",
+      "id": "2136869843613704225",
+      "lang": "de",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 2668,
+        "like": 22,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2136869843613704225"
+    },
+    {
+      "created_at": "2026-12-26T16:57:38.000Z",
+      "id": "2136869055516512726",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4272,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 9
+      },
+      "url": "https://x.com/ylecun/status/2136869055516512726"
+    },
+    {
+      "created_at": "2026-12-26T16:56:02.000Z",
+      "id": "2136868654033633348",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4033,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 3648
+      },
+      "url": "https://x.com/ylecun/status/2136868654033633348"
+    },
+    {
+      "created_at": "2026-12-26T16:51:56.000Z",
+      "id": "2136867620615774556",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 13,
+        "impression": 10991,
+        "like": 135,
+        "quote": 0,
+        "reply": 9,
+        "retweet": 6
+      },
+      "url": "https://x.com/ylecun/status/2136867620615774556"
+    },
+    {
+      "created_at": "2026-12-26T16:49:30.000Z",
+      "id": "2136867010155835682",
+      "lang": "fr",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4153,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 23
+      },
+      "url": "https://x.com/ylecun/status/2136867010155835682"
+    },
+    {
+      "created_at": "2026-12-26T16:48:45.000Z",
+      "id": "2136866820111933564",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 805,
+        "impression": 270748,
+        "like": 3053,
+        "quote": 71,
+        "reply": 147,
+        "retweet": 176
+      },
+      "url": "https://x.com/ylecun/status/2136866820111933564"
+    },
+    {
+      "created_at": "2026-12-26T16:26:50.000Z",
+      "id": "2136861305319354659",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4450,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 48
+      },
+      "url": "https://x.com/ylecun/status/2136861305319354659"
+    },
+    {
+      "created_at": "2026-12-25T15:10:00.000Z",
+      "id": "2136479579338399895",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5528,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 296
+      },
+      "url": "https://x.com/ylecun/status/2136479579338399895"
+    },
+    {
+      "created_at": "2026-12-25T15:08:04.000Z",
+      "id": "2136479095407911411",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 3440,
+        "like": 15,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2136479095407911411"
+    },
+    {
+      "created_at": "2026-12-25T14:27:04.000Z",
+      "id": "2136468777285910770",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 10144,
+        "like": 54,
+        "quote": 0,
+        "reply": 6,
+        "retweet": 7
+      },
+      "url": "https://x.com/ylecun/status/2136468777285910770"
+    },
+    {
+      "created_at": "2026-12-25T14:24:55.000Z",
+      "id": "2136468234433974710",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5542,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 6
+      },
+      "url": "https://x.com/ylecun/status/2136468234433974710"
+    },
+    {
+      "created_at": "2026-12-25T14:19:04.000Z",
+      "id": "2136466764242284721",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5151,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 76
+      },
+      "url": "https://x.com/ylecun/status/2136466764242284721"
+    },
+    {
+      "created_at": "2026-12-25T14:12:35.000Z",
+      "id": "2136465132758650994",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 4672,
+        "like": 99,
+        "quote": 0,
+        "reply": 5,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2136465132758650994"
+    },
+    {
+      "created_at": "2026-12-25T14:12:16.000Z",
+      "id": "2136465050005020702",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5026,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 212
+      },
+      "url": "https://x.com/ylecun/status/2136465050005020702"
+    },
+    {
+      "created_at": "2026-12-25T14:11:43.000Z",
+      "id": "2136464914592010572",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 6,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 85
+      },
+      "url": "https://x.com/ylecun/status/2136464914592010572"
+    },
+    {
+      "created_at": "2026-12-25T14:11:39.000Z",
+      "id": "2136464897282035908",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 429,
+        "impression": 111732,
+        "like": 825,
+        "quote": 18,
+        "reply": 56,
+        "retweet": 85
+      },
+      "url": "https://x.com/ylecun/status/2136464897282035908"
+    },
+    {
+      "created_at": "2026-12-25T14:02:38.000Z",
+      "id": "2136462625936400806",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 5982,
+        "like": 44,
+        "quote": 0,
+        "reply": 6,
+        "retweet": 2
+      },
+      "url": "https://x.com/ylecun/status/2136462625936400806"
+    },
+    {
+      "created_at": "2026-12-25T14:02:27.000Z",
+      "id": "2136462580226949350",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5149,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 11
+      },
+      "url": "https://x.com/ylecun/status/2136462580226949350"
+    },
+    {
+      "created_at": "2026-12-25T14:01:57.000Z",
+      "id": "2136462455739908334",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 17,
+        "impression": 4218,
+        "like": 128,
+        "quote": 2,
+        "reply": 17,
+        "retweet": 26
+      },
+      "url": "https://x.com/ylecun/status/2136462455739908334"
+    },
+    {
+      "created_at": "2026-12-25T13:44:38.000Z",
+      "id": "2136458098562814363",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 3,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 106
+      },
+      "url": "https://x.com/ylecun/status/2136458098562814363"
+    },
+    {
+      "created_at": "2026-12-25T13:43:26.000Z",
+      "id": "2136457794903531616",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1222,
+        "like": 8,
+        "quote": 0,
+        "reply": 5,
+        "retweet": 2
+      },
+      "url": "https://x.com/ylecun/status/2136457794903531616"
+    },
+    {
+      "created_at": "2026-12-25T13:11:50.000Z",
+      "id": "2136449842477928668",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 13525,
+        "like": 26,
+        "quote": 1,
+        "reply": 3,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2136449842477928668"
+    },
+    {
+      "created_at": "2026-12-25T13:08:32.000Z",
+      "id": "2136449013754863647",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 14523,
+        "like": 40,
+        "quote": 3,
+        "reply": 16,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2136449013754863647"
+    },
+    {
+      "created_at": "2026-12-25T13:02:15.000Z",
+      "id": "2136447431382319256",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 1355,
+        "like": 4,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2136447431382319256"
+    },
+    {
+      "created_at": "2026-12-25T12:38:55.000Z",
+      "id": "2136441558631141884",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 6541,
+        "like": 89,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2136441558631141884"
+    },
+    {
+      "created_at": "2026-12-25T10:06:44.000Z",
+      "id": "2136403260797821206",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5414,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 68
+      },
+      "url": "https://x.com/ylecun/status/2136403260797821206"
+    },
+    {
+      "created_at": "2026-12-25T10:03:30.000Z",
+      "id": "2136402448050737575",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 345
+      },
+      "url": "https://x.com/ylecun/status/2136402448050737575"
+    },
+    {
+      "created_at": "2026-12-25T09:58:57.000Z",
+      "id": "2136401302053634200",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5089,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 58
+      },
+      "url": "https://x.com/ylecun/status/2136401302053634200"
+    },
+    {
+      "created_at": "2026-12-25T04:06:50.000Z",
+      "id": "2136312689697685583",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 356,
+        "impression": 42787,
+        "like": 466,
+        "quote": 2,
+        "reply": 21,
+        "retweet": 28
+      },
+      "url": "https://x.com/ylecun/status/2136312689697685583"
+    },
+    {
+      "created_at": "2026-12-24T20:50:40.000Z",
+      "id": "2136202924447637647",
+      "lang": "qme",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 3462,
+        "like": 18,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 3
+      },
+      "url": "https://x.com/ylecun/status/2136202924447637647"
+    },
+    {
+      "created_at": "2026-12-24T19:37:39.000Z",
+      "id": "2136184550183280995",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 199,
+        "impression": 186121,
+        "like": 2174,
+        "quote": 34,
+        "reply": 53,
+        "retweet": 221
+      },
+      "url": "https://x.com/ylecun/status/2136184550183280995"
+    },
+    {
+      "created_at": "2026-12-24T19:36:23.000Z",
+      "id": "2136184230384156810",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5373,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 61
+      },
+      "url": "https://x.com/ylecun/status/2136184230384156810"
+    },
+    {
+      "created_at": "2026-12-24T19:35:09.000Z",
+      "id": "2136183919452000633",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4714,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 187
+      },
+      "url": "https://x.com/ylecun/status/2136183919452000633"
+    },
+    {
+      "created_at": "2026-12-24T19:34:19.000Z",
+      "id": "2136183709728465319",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 76,
+        "impression": 67892,
+        "like": 1316,
+        "quote": 4,
+        "reply": 45,
+        "retweet": 25
+      },
+      "url": "https://x.com/ylecun/status/2136183709728465319"
+    },
+    {
+      "created_at": "2026-12-24T19:14:16.000Z",
+      "id": "2136178662479151388",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 5,
+        "impression": 1648,
+        "like": 12,
+        "quote": 0,
+        "reply": 4,
+        "retweet": 2
+      },
+      "url": "https://x.com/ylecun/status/2136178662479151388"
+    },
+    {
+      "created_at": "2026-12-24T19:09:53.000Z",
+      "id": "2136177561524953533",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1773,
+        "like": 13,
+        "quote": 1,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2136177561524953533"
+    },
+    {
+      "created_at": "2026-12-24T18:47:22.000Z",
+      "id": "2136171895452053996",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5351,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1090
+      },
+      "url": "https://x.com/ylecun/status/2136171895452053996"
+    },
+    {
+      "created_at": "2026-12-24T14:35:04.000Z",
+      "id": "2136108400400335220",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5575,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 446
+      },
+      "url": "https://x.com/ylecun/status/2136108400400335220"
+    },
+    {
+      "created_at": "2026-12-24T13:44:34.000Z",
+      "id": "2136095691814367343",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 13,
+        "impression": 9289,
+        "like": 308,
+        "quote": 3,
+        "reply": 10,
+        "retweet": 18
+      },
+      "url": "https://x.com/ylecun/status/2136095691814367343"
+    },
+    {
+      "created_at": "2026-12-24T13:41:16.000Z",
+      "id": "2136094862613114930",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5705,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 84
+      },
+      "url": "https://x.com/ylecun/status/2136094862613114930"
+    },
+    {
+      "created_at": "2026-12-24T13:40:17.000Z",
+      "id": "2136094615895711959",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 26,
+        "impression": 15042,
+        "like": 159,
+        "quote": 1,
+        "reply": 14,
+        "retweet": 5
+      },
+      "url": "https://x.com/ylecun/status/2136094615895711959"
+    },
+    {
+      "created_at": "2026-12-24T13:25:06.000Z",
+      "id": "2136090792074543275",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 123,
+        "impression": 62135,
+        "like": 3507,
+        "quote": 35,
+        "reply": 97,
+        "retweet": 404
+      },
+      "url": "https://x.com/ylecun/status/2136090792074543275"
+    },
+    {
+      "created_at": "2026-12-24T12:42:04.000Z",
+      "id": "2136079963627385313",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 421,
+        "impression": 201701,
+        "like": 1550,
+        "quote": 18,
+        "reply": 47,
+        "retweet": 106
+      },
+      "url": "https://x.com/ylecun/status/2136079963627385313"
+    },
+    {
+      "created_at": "2026-12-24T12:34:03.000Z",
+      "id": "2136077946917937285",
+      "lang": "pt",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2216,
+        "like": 15,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2136077946917937285"
+    },
+    {
+      "created_at": "2026-12-24T12:33:23.000Z",
+      "id": "2136077777191223621",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5513,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 10
+      },
+      "url": "https://x.com/ylecun/status/2136077777191223621"
+    },
+    {
+      "created_at": "2026-12-24T12:32:36.000Z",
+      "id": "2136077582739128552",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4913,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 68
+      },
+      "url": "https://x.com/ylecun/status/2136077582739128552"
+    },
+    {
+      "created_at": "2026-12-24T12:32:09.000Z",
+      "id": "2136077466640732575",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4868,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 82
+      },
+      "url": "https://x.com/ylecun/status/2136077466640732575"
+    },
+    {
+      "created_at": "2026-12-23T19:39:06.000Z",
+      "id": "2135822527628771758",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5363,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 120
+      },
+      "url": "https://x.com/ylecun/status/2135822527628771758"
+    },
+    {
+      "created_at": "2026-12-23T19:39:04.000Z",
+      "id": "2135822516576764161",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 5014,
+        "like": 66,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2135822516576764161"
+    },
+    {
+      "created_at": "2026-12-23T19:31:53.000Z",
+      "id": "2135820708148338815",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5103,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 666
+      },
+      "url": "https://x.com/ylecun/status/2135820708148338815"
+    },
+    {
+      "created_at": "2026-12-23T19:13:46.000Z",
+      "id": "2135816149476544609",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 38
+      },
+      "url": "https://x.com/ylecun/status/2135816149476544609"
+    },
+    {
+      "created_at": "2026-12-23T19:13:37.000Z",
+      "id": "2135816114085204176",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 260,
+        "impression": 64236,
+        "like": 485,
+        "quote": 7,
+        "reply": 22,
+        "retweet": 38
+      },
+      "url": "https://x.com/ylecun/status/2135816114085204176"
+    },
+    {
+      "created_at": "2026-12-23T18:15:00.000Z",
+      "id": "2135801362193564071",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5211,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 271
+      },
+      "url": "https://x.com/ylecun/status/2135801362193564071"
+    },
+    {
+      "created_at": "2026-12-23T18:14:58.000Z",
+      "id": "2135801352559251798",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4684,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 18
+      },
+      "url": "https://x.com/ylecun/status/2135801352559251798"
+    },
+    {
+      "created_at": "2026-12-23T18:13:16.000Z",
+      "id": "2135800926141362465",
+      "lang": "qme",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 4886,
+        "like": 78,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2135800926141362465"
+    },
+    {
+      "created_at": "2026-12-23T18:12:53.000Z",
+      "id": "2135800830750028110",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4804,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 513
+      },
+      "url": "https://x.com/ylecun/status/2135800830750028110"
+    },
+    {
+      "created_at": "2026-12-23T18:10:23.000Z",
+      "id": "2135800201658961959",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4750,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 128
+      },
+      "url": "https://x.com/ylecun/status/2135800201658961959"
+    },
+    {
+      "created_at": "2026-12-23T03:12:30.000Z",
+      "id": "2135574238668927090",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5125,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 2914
+      },
+      "url": "https://x.com/ylecun/status/2135574238668927090"
+    },
+    {
+      "created_at": "2026-12-23T03:12:27.000Z",
+      "id": "2135574227591770509",
+      "lang": "qme",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 10397,
+        "like": 229,
+        "quote": 0,
+        "reply": 5,
+        "retweet": 6
+      },
+      "url": "https://x.com/ylecun/status/2135574227591770509"
+    },
+    {
+      "created_at": "2026-12-23T03:11:30.000Z",
+      "id": "2135573988004770056",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4889,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 20
+      },
+      "url": "https://x.com/ylecun/status/2135573988004770056"
+    },
+    {
+      "created_at": "2026-12-22T23:36:38.000Z",
+      "id": "2135519914299359625",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2615,
+        "like": 6,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2135519914299359625"
+    },
+    {
+      "created_at": "2026-12-22T21:58:54.000Z",
+      "id": "2135495321727721555",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 2636,
+        "like": 13,
+        "quote": 0,
+        "reply": 6,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2135495321727721555"
+    },
+    {
+      "created_at": "2026-12-22T21:49:59.000Z",
+      "id": "2135493077666324897",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5097,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 14
+      },
+      "url": "https://x.com/ylecun/status/2135493077666324897"
+    },
+    {
+      "created_at": "2026-12-22T21:49:55.000Z",
+      "id": "2135493058099622163",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 20,
+        "impression": 23145,
+        "like": 249,
+        "quote": 0,
+        "reply": 17,
+        "retweet": 7
+      },
+      "url": "https://x.com/ylecun/status/2135493058099622163"
+    },
+    {
+      "created_at": "2026-12-22T14:02:23.000Z",
+      "id": "2135375399425048885",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5697,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1026
+      },
+      "url": "https://x.com/ylecun/status/2135375399425048885"
+    },
+    {
+      "created_at": "2026-12-22T13:40:00.000Z",
+      "id": "2135369768790114779",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 9,
+        "impression": 9218,
+        "like": 94,
+        "quote": 1,
+        "reply": 10,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2135369768790114779"
+    },
+    {
+      "created_at": "2026-12-22T13:32:10.000Z",
+      "id": "2135367796766781855",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5531,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 229
+      },
+      "url": "https://x.com/ylecun/status/2135367796766781855"
+    },
+    {
+      "created_at": "2026-12-22T00:57:16.000Z",
+      "id": "2135177818921124207",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 2477,
+        "like": 19,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2135177818921124207"
+    },
+    {
+      "created_at": "2026-12-22T00:54:47.000Z",
+      "id": "2135177192946422154",
+      "lang": "qme",
+      "metrics": {
+        "bookmark": 8,
+        "impression": 22111,
+        "like": 110,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 4
+      },
+      "url": "https://x.com/ylecun/status/2135177192946422154"
+    },
+    {
+      "created_at": "2026-12-22T00:54:32.000Z",
+      "id": "2135177129834791274",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5242,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 38
+      },
+      "url": "https://x.com/ylecun/status/2135177129834791274"
+    },
+    {
+      "created_at": "2026-12-21T20:50:42.000Z",
+      "id": "2135115770027991418",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5146,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 68
+      },
+      "url": "https://x.com/ylecun/status/2135115770027991418"
+    },
+    {
+      "created_at": "2026-12-21T20:49:05.000Z",
+      "id": "2135115363155079638",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 2342,
+        "like": 44,
+        "quote": 1,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2135115363155079638"
+    },
+    {
+      "created_at": "2026-12-21T20:42:34.000Z",
+      "id": "2135113723480281120",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5064,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 48
+      },
+      "url": "https://x.com/ylecun/status/2135113723480281120"
+    },
+    {
+      "created_at": "2026-12-21T20:30:28.000Z",
+      "id": "2135110677572309304",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5029,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 634
+      },
+      "url": "https://x.com/ylecun/status/2135110677572309304"
+    },
+    {
+      "created_at": "2026-12-21T20:25:53.000Z",
+      "id": "2135109524600095204",
+      "lang": "",
+      "metrics": {
+        "bookmark": 69,
+        "impression": 44814,
+        "like": 3138,
+        "quote": 20,
+        "reply": 51,
+        "retweet": 345
+      },
+      "url": "https://x.com/ylecun/status/2135109524600095204"
+    },
+    {
+      "created_at": "2026-12-21T20:24:25.000Z",
+      "id": "2135109154750554176",
+      "lang": "",
+      "metrics": {
+        "bookmark": 35,
+        "impression": 33015,
+        "like": 1526,
+        "quote": 6,
+        "reply": 34,
+        "retweet": 113
+      },
+      "url": "https://x.com/ylecun/status/2135109154750554176"
+    },
+    {
+      "created_at": "2026-12-21T20:20:05.000Z",
+      "id": "2135108063774290186",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5149,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 32
+      },
+      "url": "https://x.com/ylecun/status/2135108063774290186"
+    },
+    {
+      "created_at": "2026-12-21T20:18:25.000Z",
+      "id": "2135107643983217071",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 2816,
+        "like": 37,
+        "quote": 1,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2135107643983217071"
+    },
+    {
+      "created_at": "2026-12-21T20:18:05.000Z",
+      "id": "2135107558968852599",
+      "lang": "",
+      "metrics": {
+        "bookmark": 11,
+        "impression": 19495,
+        "like": 380,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 15
+      },
+      "url": "https://x.com/ylecun/status/2135107558968852599"
+    },
+    {
+      "created_at": "2026-12-21T20:17:10.000Z",
+      "id": "2135107331100647623",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 2119
+      },
+      "url": "https://x.com/ylecun/status/2135107331100647623"
+    },
+    {
+      "created_at": "2026-12-21T20:16:57.000Z",
+      "id": "2135107275480277207",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1662,
+        "impression": 481330,
+        "like": 10823,
+        "quote": 276,
+        "reply": 310,
+        "retweet": 2119
+      },
+      "url": "https://x.com/ylecun/status/2135107275480277207"
+    },
+    {
+      "created_at": "2026-12-21T18:53:18.000Z",
+      "id": "2135086224474030135",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5445,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 3
+      },
+      "url": "https://x.com/ylecun/status/2135086224474030135"
+    },
+    {
+      "created_at": "2026-12-21T18:48:23.000Z",
+      "id": "2135084988806906275",
+      "lang": "",
+      "metrics": {
+        "bookmark": 52,
+        "impression": 54897,
+        "like": 3823,
+        "quote": 2,
+        "reply": 29,
+        "retweet": 84
+      },
+      "url": "https://x.com/ylecun/status/2135084988806906275"
+    },
+    {
+      "created_at": "2026-12-21T15:16:28.000Z",
+      "id": "2135031657522422021",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5719,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2135031657522422021"
+    },
+    {
+      "created_at": "2026-12-21T14:45:02.000Z",
+      "id": "2135023746087895190",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 5500,
+        "like": 57,
+        "quote": 1,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2135023746087895190"
+    },
+    {
+      "created_at": "2026-12-21T14:40:50.000Z",
+      "id": "2135022689936933201",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5811,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2135022689936933201"
+    },
+    {
+      "created_at": "2026-12-21T14:05:25.000Z",
+      "id": "2135013778018210045",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 785
+      },
+      "url": "https://x.com/ylecun/status/2135013778018210045"
+    },
+    {
+      "created_at": "2026-12-21T14:05:19.000Z",
+      "id": "2135013752055439590",
+      "lang": "",
+      "metrics": {
+        "bookmark": 233,
+        "impression": 126054,
+        "like": 4745,
+        "quote": 39,
+        "reply": 91,
+        "retweet": 785
+      },
+      "url": "https://x.com/ylecun/status/2135013752055439590"
+    },
+    {
+      "created_at": "2026-12-21T13:37:46.000Z",
+      "id": "2135006817281286286",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5944,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 52
+      },
+      "url": "https://x.com/ylecun/status/2135006817281286286"
+    },
+    {
+      "created_at": "2026-12-21T06:57:05.000Z",
+      "id": "2134905980668276815",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5858,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 5
+      },
+      "url": "https://x.com/ylecun/status/2134905980668276815"
+    },
+    {
+      "created_at": "2026-12-21T06:56:08.000Z",
+      "id": "2134905742544998702",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5297,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 103
+      },
+      "url": "https://x.com/ylecun/status/2134905742544998702"
+    },
+    {
+      "created_at": "2026-12-21T06:31:06.000Z",
+      "id": "2134899445015670935",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5737,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 20
+      },
+      "url": "https://x.com/ylecun/status/2134899445015670935"
+    },
+    {
+      "created_at": "2026-12-21T05:57:03.000Z",
+      "id": "2134890875880640823",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5775,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 188
+      },
+      "url": "https://x.com/ylecun/status/2134890875880640823"
+    },
+    {
+      "created_at": "2026-12-21T05:16:16.000Z",
+      "id": "2134880609189114249",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5738,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 29
+      },
+      "url": "https://x.com/ylecun/status/2134880609189114249"
+    },
+    {
+      "created_at": "2026-12-21T04:52:41.000Z",
+      "id": "2134874674324508982",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5527,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 54
+      },
+      "url": "https://x.com/ylecun/status/2134874674324508982"
+    },
+    {
+      "created_at": "2026-12-21T02:59:08.000Z",
+      "id": "2134846099701526901",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5472,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 23
+      },
+      "url": "https://x.com/ylecun/status/2134846099701526901"
+    },
+    {
+      "created_at": "2026-12-21T02:58:52.000Z",
+      "id": "2134846032361992685",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4883,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 59
+      },
+      "url": "https://x.com/ylecun/status/2134846032361992685"
+    },
+    {
+      "created_at": "2026-12-20T19:37:51.000Z",
+      "id": "2134735046955225544",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 0,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 48
+      },
+      "url": "https://x.com/ylecun/status/2134735046955225544"
+    },
+    {
+      "created_at": "2026-12-20T19:37:22.000Z",
+      "id": "2134734924812816825",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 2468,
+        "like": 9,
+        "quote": 1,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2134734924812816825"
+    },
+    {
+      "created_at": "2026-12-20T19:36:12.000Z",
+      "id": "2134734631014654191",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 36,
+        "impression": 15363,
+        "like": 324,
+        "quote": 0,
+        "reply": 18,
+        "retweet": 16
+      },
+      "url": "https://x.com/ylecun/status/2134734631014654191"
+    },
+    {
+      "created_at": "2026-12-20T19:33:55.000Z",
+      "id": "2134734057984393434",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2310,
+        "like": 10,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134734057984393434"
+    },
+    {
+      "created_at": "2026-12-20T19:32:49.000Z",
+      "id": "2134733779403248066",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1931,
+        "like": 2,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134733779403248066"
+    },
+    {
+      "created_at": "2026-12-20T19:31:06.000Z",
+      "id": "2134733349860069857",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1921,
+        "like": 2,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134733349860069857"
+    },
+    {
+      "created_at": "2026-12-20T19:30:12.000Z",
+      "id": "2134733123640598813",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 2119,
+        "like": 23,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134733123640598813"
+    },
+    {
+      "created_at": "2026-12-20T19:17:27.000Z",
+      "id": "2134729914628665694",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 1726,
+        "like": 6,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2134729914628665694"
+    },
+    {
+      "created_at": "2026-12-20T19:15:34.000Z",
+      "id": "2134729440437653700",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1635,
+        "like": 4,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134729440437653700"
+    },
+    {
+      "created_at": "2026-12-20T19:15:01.000Z",
+      "id": "2134729300545044673",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1527,
+        "like": 1,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134729300545044673"
+    },
+    {
+      "created_at": "2026-12-20T16:38:22.000Z",
+      "id": "2134689877849432503",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 40,
+        "impression": 12061,
+        "like": 219,
+        "quote": 2,
+        "reply": 7,
+        "retweet": 7
+      },
+      "url": "https://x.com/ylecun/status/2134689877849432503"
+    },
+    {
+      "created_at": "2026-12-20T15:26:21.000Z",
+      "id": "2134671755495035087",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5895,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 12
+      },
+      "url": "https://x.com/ylecun/status/2134671755495035087"
+    },
+    {
+      "created_at": "2026-12-20T15:23:30.000Z",
+      "id": "2134671038776483974",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5548,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 19
+      },
+      "url": "https://x.com/ylecun/status/2134671038776483974"
+    },
+    {
+      "created_at": "2026-12-20T14:47:30.000Z",
+      "id": "2134661980359098615",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5901,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 189
+      },
+      "url": "https://x.com/ylecun/status/2134661980359098615"
+    },
+    {
+      "created_at": "2026-12-20T14:46:21.000Z",
+      "id": "2134661689328959565",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 125,
+        "impression": 91778,
+        "like": 629,
+        "quote": 11,
+        "reply": 47,
+        "retweet": 48
+      },
+      "url": "https://x.com/ylecun/status/2134661689328959565"
+    },
+    {
+      "created_at": "2026-12-20T14:45:20.000Z",
+      "id": "2134661434088771948",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5586,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 50
+      },
+      "url": "https://x.com/ylecun/status/2134661434088771948"
+    },
+    {
+      "created_at": "2026-12-20T14:36:50.000Z",
+      "id": "2134659292934381751",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5758,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 92
+      },
+      "url": "https://x.com/ylecun/status/2134659292934381751"
+    },
+    {
+      "created_at": "2026-12-20T14:36:35.000Z",
+      "id": "2134659232351797345",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5379,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1359
+      },
+      "url": "https://x.com/ylecun/status/2134659232351797345"
+    },
+    {
+      "created_at": "2026-12-20T14:35:39.000Z",
+      "id": "2134658995721785377",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 189,
+        "impression": 35572,
+        "like": 344,
+        "quote": 1,
+        "reply": 6,
+        "retweet": 12
+      },
+      "url": "https://x.com/ylecun/status/2134658995721785377"
+    },
+    {
+      "created_at": "2026-12-20T14:18:59.000Z",
+      "id": "2134654802004947106",
+      "lang": "qme",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 4394,
+        "like": 36,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134654802004947106"
+    },
+    {
+      "created_at": "2026-12-20T14:11:28.000Z",
+      "id": "2134652912068432191",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 6008,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 111
+      },
+      "url": "https://x.com/ylecun/status/2134652912068432191"
+    },
+    {
+      "created_at": "2026-12-20T14:01:09.000Z",
+      "id": "2134650315987104168",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2512,
+        "like": 18,
+        "quote": 0,
+        "reply": 4,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134650315987104168"
+    },
+    {
+      "created_at": "2026-12-20T13:54:53.000Z",
+      "id": "2134648735791526367",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 82
+      },
+      "url": "https://x.com/ylecun/status/2134648735791526367"
+    },
+    {
+      "created_at": "2026-12-20T13:46:39.000Z",
+      "id": "2134646666439336229",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 1890,
+        "like": 19,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2134646666439336229"
+    },
+    {
+      "created_at": "2026-12-20T13:43:47.000Z",
+      "id": "2134645943341351086",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1774,
+        "like": 7,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 2
+      },
+      "url": "https://x.com/ylecun/status/2134645943341351086"
+    },
+    {
+      "created_at": "2026-12-20T13:40:48.000Z",
+      "id": "2134645192976155066",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 2010,
+        "like": 9,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134645192976155066"
+    },
+    {
+      "created_at": "2026-12-20T13:36:50.000Z",
+      "id": "2134644196409544972",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 1404,
+        "like": 8,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134644196409544972"
+    },
+    {
+      "created_at": "2026-12-20T13:34:57.000Z",
+      "id": "2134643720771252606",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 1614,
+        "like": 17,
+        "quote": 1,
+        "reply": 3,
+        "retweet": 2
+      },
+      "url": "https://x.com/ylecun/status/2134643720771252606"
+    },
+    {
+      "created_at": "2026-12-20T13:25:35.000Z",
+      "id": "2134641364700692656",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1387,
+        "like": 11,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2134641364700692656"
+    },
+    {
+      "created_at": "2026-12-20T13:23:21.000Z",
+      "id": "2134640801409880310",
+      "lang": "",
+      "metrics": {
+        "bookmark": 17,
+        "impression": 7251,
+        "like": 99,
+        "quote": 4,
+        "reply": 16,
+        "retweet": 6
+      },
+      "url": "https://x.com/ylecun/status/2134640801409880310"
+    },
+    {
+      "created_at": "2026-12-20T12:53:32.000Z",
+      "id": "2134633299045712018",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 7193,
+        "like": 74,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2134633299045712018"
+    },
+    {
+      "created_at": "2026-12-20T12:49:10.000Z",
+      "id": "2134632198934339953",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5968,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1165
+      },
+      "url": "https://x.com/ylecun/status/2134632198934339953"
+    },
+    {
+      "created_at": "2026-12-20T12:41:52.000Z",
+      "id": "2134630361380388880",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 4192,
+        "like": 47,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134630361380388880"
+    },
+    {
+      "created_at": "2026-12-20T12:41:38.000Z",
+      "id": "2134630304048390223",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5031,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 913
+      },
+      "url": "https://x.com/ylecun/status/2134630304048390223"
+    },
+    {
+      "created_at": "2026-12-20T12:37:55.000Z",
+      "id": "2134629366294368520",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5333,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 107
+      },
+      "url": "https://x.com/ylecun/status/2134629366294368520"
+    },
+    {
+      "created_at": "2026-12-20T12:33:47.000Z",
+      "id": "2134628328233402540",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1105,
+        "like": 6,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134628328233402540"
+    },
+    {
+      "created_at": "2026-12-20T05:27:32.000Z",
+      "id": "2134521059378389002",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5832,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 134
+      },
+      "url": "https://x.com/ylecun/status/2134521059378389002"
+    },
+    {
+      "created_at": "2026-12-19T20:45:29.000Z",
+      "id": "2134389680648978600",
+      "lang": "",
+      "metrics": {
+        "bookmark": 41,
+        "impression": 32438,
+        "like": 594,
+        "quote": 6,
+        "reply": 10,
+        "retweet": 33
+      },
+      "url": "https://x.com/ylecun/status/2134389680648978600"
+    },
+    {
+      "created_at": "2026-12-19T20:44:34.000Z",
+      "id": "2134389451434696855",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5348,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 83
+      },
+      "url": "https://x.com/ylecun/status/2134389451434696855"
+    },
+    {
+      "created_at": "2026-12-19T20:34:11.000Z",
+      "id": "2134386835904467061",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 2901,
+        "like": 20,
+        "quote": 0,
+        "reply": 5,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134386835904467061"
+    },
+    {
+      "created_at": "2026-12-19T20:27:36.000Z",
+      "id": "2134385177992237132",
+      "lang": "",
+      "metrics": {
+        "bookmark": 204,
+        "impression": 71071,
+        "like": 999,
+        "quote": 18,
+        "reply": 54,
+        "retweet": 82
+      },
+      "url": "https://x.com/ylecun/status/2134385177992237132"
+    },
+    {
+      "created_at": "2026-12-19T20:20:20.000Z",
+      "id": "2134383353096982563",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 8150,
+        "like": 57,
+        "quote": 0,
+        "reply": 5,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134383353096982563"
+    },
+    {
+      "created_at": "2026-12-19T20:03:03.000Z",
+      "id": "2134379003226083466",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 6745,
+        "like": 41,
+        "quote": 0,
+        "reply": 6,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2134379003226083466"
+    },
+    {
+      "created_at": "2026-12-19T18:38:42.000Z",
+      "id": "2134357775652360465",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5806,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 25
+      },
+      "url": "https://x.com/ylecun/status/2134357775652360465"
+    },
+    {
+      "created_at": "2026-12-19T18:32:58.000Z",
+      "id": "2134356331893059747",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 1757,
+        "like": 5,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2134356331893059747"
+    },
+    {
+      "created_at": "2026-12-19T17:44:46.000Z",
+      "id": "2134344200980410517",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 32772,
+        "like": 170,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2134344200980410517"
+    },
+    {
+      "created_at": "2026-12-19T17:43:28.000Z",
+      "id": "2134343874734702717",
+      "lang": "",
+      "metrics": {
+        "bookmark": 36,
+        "impression": 25100,
+        "like": 1080,
+        "quote": 2,
+        "reply": 22,
+        "retweet": 48
+      },
+      "url": "https://x.com/ylecun/status/2134343874734702717"
+    },
+    {
+      "created_at": "2026-12-19T17:43:08.000Z",
+      "id": "2134343790764699842",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5710,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 2071
+      },
+      "url": "https://x.com/ylecun/status/2134343790764699842"
+    },
+    {
+      "created_at": "2026-12-19T15:36:38.000Z",
+      "id": "2134311954332127255",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5977,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 45
+      },
+      "url": "https://x.com/ylecun/status/2134311954332127255"
+    },
+    {
+      "created_at": "2026-12-19T15:27:04.000Z",
+      "id": "2134309547602821481",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 329
+      },
+      "url": "https://x.com/ylecun/status/2134309547602821481"
+    },
+    {
+      "created_at": "2026-12-19T15:14:29.000Z",
+      "id": "2134306383331770761",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5802,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 14
+      },
+      "url": "https://x.com/ylecun/status/2134306383331770761"
+    },
+    {
+      "created_at": "2026-12-19T15:14:23.000Z",
+      "id": "2134306358182731875",
+      "lang": "",
+      "metrics": {
+        "bookmark": 18,
+        "impression": 13381,
+        "like": 254,
+        "quote": 3,
+        "reply": 16,
+        "retweet": 14
+      },
+      "url": "https://x.com/ylecun/status/2134306358182731875"
+    },
+    {
+      "created_at": "2026-12-19T15:13:21.000Z",
+      "id": "2134306094956625944",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 536
+      },
+      "url": "https://x.com/ylecun/status/2134306094956625944"
+    },
+    {
+      "created_at": "2026-12-19T15:13:15.000Z",
+      "id": "2134306072785563740",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1421,
+        "impression": 544544,
+        "like": 4476,
+        "quote": 202,
+        "reply": 465,
+        "retweet": 536
+      },
+      "url": "https://x.com/ylecun/status/2134306072785563740"
+    },
+    {
+      "created_at": "2026-12-19T14:36:49.000Z",
+      "id": "2134296903567200592",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 8975,
+        "like": 152,
+        "quote": 0,
+        "reply": 8,
+        "retweet": 5
+      },
+      "url": "https://x.com/ylecun/status/2134296903567200592"
+    },
+    {
+      "created_at": "2026-12-19T14:36:31.000Z",
+      "id": "2134296826685587806",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 7027,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 388
+      },
+      "url": "https://x.com/ylecun/status/2134296826685587806"
+    },
+    {
+      "created_at": "2026-12-19T14:35:40.000Z",
+      "id": "2134296613568831700",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5324,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 68
+      },
+      "url": "https://x.com/ylecun/status/2134296613568831700"
+    },
+    {
+      "created_at": "2026-12-19T14:31:02.000Z",
+      "id": "2134295445706813742",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 1,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 2245
+      },
+      "url": "https://x.com/ylecun/status/2134295445706813742"
+    },
+    {
+      "created_at": "2026-12-19T14:30:58.000Z",
+      "id": "2134295429923676256",
+      "lang": "",
+      "metrics": {
+        "bookmark": 958,
+        "impression": 909593,
+        "like": 19411,
+        "quote": 357,
+        "reply": 423,
+        "retweet": 2245
+      },
+      "url": "https://x.com/ylecun/status/2134295429923676256"
+    },
+    {
+      "created_at": "2026-12-19T14:29:06.000Z",
+      "id": "2134294961390510217",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5590,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 377
+      },
+      "url": "https://x.com/ylecun/status/2134294961390510217"
+    },
+    {
+      "created_at": "2026-12-19T14:28:01.000Z",
+      "id": "2134294688811122995",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5103,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 382
+      },
+      "url": "https://x.com/ylecun/status/2134294688811122995"
+    },
+    {
+      "created_at": "2026-12-19T14:27:51.000Z",
+      "id": "2134294646784209365",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5215,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 507
+      },
+      "url": "https://x.com/ylecun/status/2134294646784209365"
+    },
+    {
+      "created_at": "2026-12-19T14:24:54.000Z",
+      "id": "2134293904262328333",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 0,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 192
+      },
+      "url": "https://x.com/ylecun/status/2134293904262328333"
+    },
+    {
+      "created_at": "2026-12-19T14:23:58.000Z",
+      "id": "2134293669138104788",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5407,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 69
+      },
+      "url": "https://x.com/ylecun/status/2134293669138104788"
+    },
+    {
+      "created_at": "2026-12-19T14:21:29.000Z",
+      "id": "2134293044937564216",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 0,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 17
+      },
+      "url": "https://x.com/ylecun/status/2134293044937564216"
+    },
+    {
+      "created_at": "2026-12-19T14:21:19.000Z",
+      "id": "2134293001019047937",
+      "lang": "",
+      "metrics": {
+        "bookmark": 36,
+        "impression": 45780,
+        "like": 378,
+        "quote": 2,
+        "reply": 21,
+        "retweet": 17
+      },
+      "url": "https://x.com/ylecun/status/2134293001019047937"
+    },
+    {
+      "created_at": "2026-12-19T14:11:17.000Z",
+      "id": "2134290477008449905",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5743,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 88
+      },
+      "url": "https://x.com/ylecun/status/2134290477008449905"
+    },
+    {
+      "created_at": "2026-12-19T13:38:07.000Z",
+      "id": "2134282129185865939",
+      "lang": "",
+      "metrics": {
+        "bookmark": 120,
+        "impression": 80002,
+        "like": 1633,
+        "quote": 22,
+        "reply": 32,
+        "retweet": 192
+      },
+      "url": "https://x.com/ylecun/status/2134282129185865939"
+    },
+    {
+      "created_at": "2026-12-19T13:33:41.000Z",
+      "id": "2134281015984070783",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5929,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 49
+      },
+      "url": "https://x.com/ylecun/status/2134281015984070783"
+    },
+    {
+      "created_at": "2026-12-19T13:33:27.000Z",
+      "id": "2134280957049921806",
+      "lang": "",
+      "metrics": {
+        "bookmark": 109,
+        "impression": 79584,
+        "like": 3152,
+        "quote": 16,
+        "reply": 34,
+        "retweet": 329
+      },
+      "url": "https://x.com/ylecun/status/2134280957049921806"
+    },
+    {
+      "created_at": "2026-12-19T13:32:15.000Z",
+      "id": "2134280651981394178",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5478,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 533
+      },
+      "url": "https://x.com/ylecun/status/2134280651981394178"
+    },
+    {
+      "created_at": "2026-12-19T13:20:00.000Z",
+      "id": "2134277570279469381",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5805,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 6297
+      },
+      "url": "https://x.com/ylecun/status/2134277570279469381"
+    },
+    {
+      "created_at": "2026-12-19T13:02:59.000Z",
+      "id": "2134273287978947002",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5708,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1279
+      },
+      "url": "https://x.com/ylecun/status/2134273287978947002"
+    },
+    {
+      "created_at": "2026-12-19T13:02:46.000Z",
+      "id": "2134273232479891928",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5237,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 15
+      },
+      "url": "https://x.com/ylecun/status/2134273232479891928"
+    },
+    {
+      "created_at": "2026-12-19T12:58:46.000Z",
+      "id": "2134272229177172437",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5548,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 3624
+      },
+      "url": "https://x.com/ylecun/status/2134272229177172437"
+    },
+    {
+      "created_at": "2026-12-19T12:40:54.000Z",
+      "id": "2134267729385332738",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5484,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1927
+      },
+      "url": "https://x.com/ylecun/status/2134267729385332738"
+    },
+    {
+      "created_at": "2026-12-19T04:56:16.000Z",
+      "id": "2134150803053011253",
+      "lang": "",
+      "metrics": {
+        "bookmark": 44,
+        "impression": 43748,
+        "like": 746,
+        "quote": 7,
+        "reply": 18,
+        "retweet": 49
+      },
+      "url": "https://x.com/ylecun/status/2134150803053011253"
+    },
+    {
+      "created_at": "2026-12-19T04:15:19.000Z",
+      "id": "2134140498545635522",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5761,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 319
+      },
+      "url": "https://x.com/ylecun/status/2134140498545635522"
+    },
+    {
+      "created_at": "2026-12-19T03:35:23.000Z",
+      "id": "2134130445138743508",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5385,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 5
+      },
+      "url": "https://x.com/ylecun/status/2134130445138743508"
+    },
+    {
+      "created_at": "2026-12-19T02:00:05.000Z",
+      "id": "2134106463115063453",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5362,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 19
+      },
+      "url": "https://x.com/ylecun/status/2134106463115063453"
+    },
+    {
+      "created_at": "2026-12-18T20:36:16.000Z",
+      "id": "2134024973887115378",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5165,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 17
+      },
+      "url": "https://x.com/ylecun/status/2134024973887115378"
+    },
+    {
+      "created_at": "2026-12-18T20:36:14.000Z",
+      "id": "2134024963208200591",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 3766,
+        "like": 53,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2134024963208200591"
+    },
+    {
+      "created_at": "2026-12-18T20:33:42.000Z",
+      "id": "2134024328542847075",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5004,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 19
+      },
+      "url": "https://x.com/ylecun/status/2134024328542847075"
+    },
+    {
+      "created_at": "2026-12-18T18:54:26.000Z",
+      "id": "2133999346983080397",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5515,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 50
+      },
+      "url": "https://x.com/ylecun/status/2133999346983080397"
+    },
+    {
+      "created_at": "2026-12-18T17:51:46.000Z",
+      "id": "2133983573858197988",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5655,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 11
+      },
+      "url": "https://x.com/ylecun/status/2133983573858197988"
+    },
+    {
+      "created_at": "2026-12-18T17:51:42.000Z",
+      "id": "2133983557844643903",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 3716,
+        "like": 41,
+        "quote": 1,
+        "reply": 5,
+        "retweet": 1
+      },
+      "url": "https://x.com/ylecun/status/2133983557844643903"
+    },
+    {
+      "created_at": "2026-12-18T13:34:48.000Z",
+      "id": "2133918906628612155",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 3478,
+        "like": 53,
+        "quote": 0,
+        "reply": 4,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2133918906628612155"
+    },
+    {
+      "created_at": "2026-12-18T09:01:26.000Z",
+      "id": "2133850110945636432",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5903,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 54
+      },
+      "url": "https://x.com/ylecun/status/2133850110945636432"
+    },
+    {
+      "created_at": "2026-12-18T01:27:12.000Z",
+      "id": "2133735800865009713",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5253,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 41
+      },
+      "url": "https://x.com/ylecun/status/2133735800865009713"
+    },
+    {
+      "created_at": "2026-12-18T00:40:26.000Z",
+      "id": "2133724033535365535",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5192,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 39
+      },
+      "url": "https://x.com/ylecun/status/2133724033535365535"
+    },
+    {
+      "created_at": "2026-12-18T00:35:35.000Z",
+      "id": "2133722809658470414",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 6113,
+        "like": 125,
+        "quote": 0,
+        "reply": 9,
+        "retweet": 2
+      },
+      "url": "https://x.com/ylecun/status/2133722809658470414"
+    },
+    {
+      "created_at": "2026-12-18T00:26:10.000Z",
+      "id": "2133720439729865093",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4940,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 7
+      },
+      "url": "https://x.com/ylecun/status/2133720439729865093"
+    },
+    {
+      "created_at": "2026-12-18T00:24:03.000Z",
+      "id": "2133719909964169573",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4761,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 22
+      },
+      "url": "https://x.com/ylecun/status/2133719909964169573"
+    },
+    {
+      "created_at": "2026-12-17T21:06:57.000Z",
+      "id": "2133670305147068653",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 2292,
+        "like": 1,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2133670305147068653"
+    },
+    {
+      "created_at": "2026-12-17T21:05:26.000Z",
+      "id": "2133669923964833979",
+      "lang": "",
+      "metrics": {
+        "bookmark": 14,
+        "impression": 5269,
+        "like": 65,
+        "quote": 0,
+        "reply": 5,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2133669923964833979"
+    },
+    {
+      "created_at": "2026-12-17T21:03:25.000Z",
+      "id": "2133669417833689404",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 5152,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 72
+      },
+      "url": "https://x.com/ylecun/status/2133669417833689404"
+    },
+    {
+      "created_at": "2026-12-17T21:03:20.000Z",
+      "id": "2133669397407350914",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 2516,
+        "like": 5,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 0
+      },
+      "url": "https://x.com/ylecun/status/2133669397407350914"
     }
   ],
   "user_id": "48008938"
