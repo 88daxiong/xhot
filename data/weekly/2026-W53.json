@@ -1,0 +1,112 @@
+{
+  "exclude": [
+    "Suu766",
+    "SoulSloop99"
+  ],
+  "people": {
+    "aravsrinivas": {
+      "bullets": [
+        "展示基于 Perplexity Computer 的浏览器第一人称生存游戏，由 Astra 6.3 和 Opus 5.6 组成的智能体群从零写出 C++ 与 CUDA 路径追踪器。"
+      ]
+    },
+    "bcherny": {
+      "bullets": [
+        "更新 Claude Code 用法：95% 的工作在 Projects 里完成，全部跑在云端，用 auto mode 减少反复确认，并让 Claude 能端到端检查自己的成果。"
+      ]
+    },
+    "build": {
+      "bullets": [
+        "介绍两名工程师用 Grok Build Projects 一个月做出 Android 应用；七个 Project 各负责一块，智能体合并了 6806 个 PR。"
+      ]
+    },
+    "claudeai": {
+      "bullets": [
+        "发布 Opus 5.6 和 Sonnet 5.6，称两者在编码、分析和设计上明显更聪明，并在高风险领域加入较强的安全防护。",
+        "开始支持保存常用网站的登录信息；任务需要时可以登录并继续，默认每次登录都要你批准。"
+      ]
+    },
+    "dotey": {
+      "bullets": [
+        "解释 shift left：每当你发现自己在纠正智能体时，就告诉它把检查前置。"
+      ]
+    },
+    "elonmusk": {
+      "bullets": [
+        "称数字超级智能将在 2027 年于几乎所有事情上超过几乎所有人类。"
+      ]
+    },
+    "goan999999": {
+      "bullets": [
+        "介绍 NVIDIA Research 开源项目 nanolize，帖中称会话 Token 消耗降低 68.7%、成本降低 53.2%。"
+      ]
+    },
+    "google": {
+      "bullets": [
+        "Google Antigravity 推出 Android 和 iOS 原生应用，离开电脑也能统一调度和管理自己的智能体。"
+      ]
+    },
+    "kimi_moonshot": {
+      "bullets": [
+        "发布首个面向日常工作的 Flash 模型 Kimi K3.2 Flash，主打速度和成本，支持 100 万上下文以及原生图像和视频输入。"
+      ]
+    },
+    "levelsio": {
+      "bullets": [
+        "认为软件正变成短暂、即时生成、只给提出需求的人使用的个人软件；最终被使用的往往是 AI 本身，例外是网络效应、分发和资本。"
+      ]
+    },
+    "mistralai": {
+      "bullets": [
+        "在 Mistral 5 发布一周后推出更好的 Vibe harness；Artificial Analysis Coding Agent Index 上 Nano 从 31 升到 42，Flash 从 43 升到 47。"
+      ]
+    },
+    "naval": {
+      "bullets": [
+        "提出「应用末日」：工具、聚合器和实用程序会被冲掉，电商和记录系统会变成利润被压缩的 API；游戏、社交、通讯和交易市场这类多人体验更能留下。",
+        "认为若由单一超级智能 AI 统治世界，无论它多么仁慈或公正，都是地狱。"
+      ]
+    },
+    "officiallogank": {
+      "bullets": [
+        "称很快就能从 Antigravity、Codex、Claude Code 等编码智能体免费部署到 Google AI Studio，目前在早期内测。"
+      ]
+    },
+    "openai": {
+      "bullets": [
+        "推出 Voyager 计划，向企业和研究者开放下一代前沿能力；首个模型 GPT-Ada 早期测试用于芯片设计、内核优化、软件工程、游戏开发、科学研究和预测等。"
+      ]
+    },
+    "openaidevs": {
+      "bullets": [
+        "改进 ChatGPT 和 Codex 的声音生成，可为游戏、视频和场景叠加音效、环境声、器乐和语音，输出高保真立体声。"
+      ]
+    },
+    "petergyang": {
+      "bullets": [
+        "汇总 Claude Code 课程的 35 条技巧，认为验证结果、事先定义怎样才算完成，是最重要的步骤。",
+        "评选 2026 年最佳模型是 Gemini 4 Neon，最佳智能体是 Grok Bot。"
+      ]
+    },
+    "rauchg": {
+      "bullets": [
+        "认为 AI 做出东西之后，真正难的是签字上线、维护，并处理安全和正确性。"
+      ]
+    },
+    "sama": {
+      "bullets": [
+        "称 AI 正处于紧急时刻，模型在一些重要方面已比人更聪明，这一质变需要联邦政府关注。"
+      ]
+    },
+    "trq212": {
+      "bullets": [
+        "分享避免平庸产出的提示词：实现时记录提示词没写到的品味和设计决定，结束时连同每项考虑过的其他选项一起列出。"
+      ]
+    },
+    "zai_org": {
+      "bullets": [
+        "宣布 GLM-5.4 开放权重，这是其首个基于 Loop Transformer 架构的旗舰模型，支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署。"
+      ]
+    }
+  },
+  "week": "2026-W53"
+}
