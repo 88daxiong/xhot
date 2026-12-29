@@ -1,0 +1,87 @@
+{
+  "changelog": [],
+  "date": "2026-12-29",
+  "followers_zh": "涨粉：Tibo +25229、Satya Nadella +7801、Elon Musk +6495、OpenAI +5153、Sam Altman +4294、Andrej Karpathy +4026。",
+  "gists": {
+    "2137348547515502600": "Paul Graham 说，得知 Elizabeth Holmes 账户上的许多推文是她丈夫写的后松了口气，因为他曾觉得她在狱中嘲讽自己很奇怪。",
+    "2137359316642562251": "Guillermo Rauch 开玩笑说，Mountain Dew 解决了 P vs NP，这大概就是他们 Lean 证明的 zk-SNARK。",
+    "2137379906271252804": "Naval 认为，最先达到 ASI 的一方会用它保持唯一；无论是国家、安全实验室还是 ASI 自身，都会排斥未对齐的对手，而这里没有可以毁掉它的末日火山。",
+    "2137393998381953215": "Peter Yang 说，Claude Projects 适合同时推进多个功能来做应用和游戏，但不太适合需要深入单条线索的知识工作。",
+    "2137399881270530067": "Elon Musk 只发了 “grok” 并附上链接，没有展开说明。",
+    "2137406946567213372": "Codie Sanchez 引用亚历山大大帝：他征服半个世界，靠的不是听从那些什么都没征服过的人。",
+    "2137407287161672076": "Matthew Berman 说，他本不想再做一条批评 Anthropic 的视频，但对方让这件事越来越难避免。",
+    "2137422060796403767": "levelsio 说，开源模型是获得真正自由的唯一选择。",
+    "2137426912049852442": "levelsio 认为 luke10ferrari 和 fedesimio 像独立开发者一样经营 Bending Spoons：人更少，修 bug 和加功能更快，利润率也更高。",
+    "2137496300459372918": "Tibo 列出假期里想教给孩子的 10 件事，包括允许无聊、追问如何知道、先自己尝试、做完再开始下一件，以及道歉后把事情修好。",
+    "2137555778240499999": "Greg Isenberg 分享如何在公司动手之前，先用 AI 智能体把自己的工作自动化。",
+    "2137566361631273076": "Sahil Bloom 说，对自己无法控制的事降低预期，对自己能控制的事提高标准，这改变了他的生活。",
+    "2137584473013453165": "Amjad Masad 说，上一代大型科技公司监视用户但产品免费，这一代既监视又收费。",
+    "2137586762100748749": "Elon Musk 说，大约三四年后，Starship 一天送入轨道的载荷会超过地球其他运载工具一年的总和。",
+    "2137593804224098795": "Naval 说，对聪明人来说，环境里最稀缺的是其他聪明人。",
+    "2137596389567946766": "Clem 只说 “This is cool”，并附上链接，没有展开。",
+    "2137619269257191865": "OpenAI Developers 说，预览支持 iPhone 和 iPad 应用开发；ChatGPT Plus、Pro 或 Business 用户可在 Codex 里选择云环境开始构建。",
+    "2137635018843603293": "Greg Brockman 说，自己写了近 20 年代码却从未做过 iOS 应用，今天第一次在手机上做出来，构建从未如此容易。",
+    "2137646794469192013": "Codie Sanchez 说，为了显得像弱者而专挑最难的路并不高尚，应该用上人脉、外貌、金钱和姓氏等所有不公平优势。",
+    "2137670351353974803": "Sahil Bloom 列出自己拒绝习以为常的事，包括抱怨伴侣、背后议论朋友、对服务员无礼、沉迷手机等。",
+    "2137685978311720999": "Tibo 开玩笑说本想发布间谍软件，但还是按计划在太平洋时间下午 4 点前放出一次额度重置。"
+  },
+  "hide": [
+    "2137399881270530067",
+    "2137442197025050982",
+    "2137596389567946766",
+    "2137342835355742642",
+    "2137363929709900002"
+  ],
+  "highlights": [
+    {
+      "excerpt": "You can now build and preview iPhone apps from your iPhone 📱\n\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\n\nNo Xcode setup required. https://t.co/DRPYQUuSJ3",
+      "handle": "OpenAIDevs",
+      "likes": 16371,
+      "name": "OpenAI Developers",
+      "post_id": "2137619257206976604",
+      "tags": [
+        "code",
+        "product"
+      ],
+      "text_zh": "产品/编码：OpenAI Developers 说，现在可以在 iPhone 上用 Codex Cloud 描述、构建并实时预览 iPhone 应用，不必配置 Xcode。",
+      "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+    },
+    {
+      "excerpt": "Kimi K3.2 Flash is now live on the Kimi API.  \n\nFast, cost-efficient coding, reasoning, and agentic workflows—with a 1M-token context window and native image/video input.\n\n🔹$0.30/MTok input\n🔹$0.006/MTok cached input\n🔹$1.20/MTok output  \n\nStart building → https://t.co/PWS5yTpvt7",
+      "handle": "Kimi_Moonshot",
+      "likes": 2976,
+      "name": "Kimi.ai",
+      "post_id": "2137580165806903682",
+      "tags": [
+        "model",
+        "agent"
+      ],
+      "text_zh": "模型/智能体：Kimi 宣布 K3.2 Flash 上线 API，面向编码、推理和智能体工作流，支持 100 万 token 上下文，并原生支持图片和视频输入。",
+      "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682"
+    },
+    {
+      "excerpt": "老黄的反击开始来了！！\n\n之前谷歌、Anthropic 和亚马逊这帮大厂，一直在拼命上 TPU、Trainium 这些自研芯片，明摆着想绕开英伟达\n\n结果老黄这回动真格了，直接反手往闭源大厂的饭碗里砸开源，一口气甩出三张牌：\n\n1. 预训练研究员刚在 NeurIPS 现场透露，英伟达正在练约 2 万亿参数、1000 亿激活的 Nemotron 旗舰，明年晚些时候发。同时也在把小模型剪掉冷门专家、压成更稠密的版本塞进本地设备里跑",
+      "handle": "lxfater",
+      "likes": 346,
+      "name": "铁锤人",
+      "post_id": "2137423369016340988",
+      "tags": [
+        "oss",
+        "model"
+      ],
+      "text_zh": "行业/开源：铁锤人梳理英伟达用开源模型反击自研芯片：约 2 万亿参数的 Nemotron 旗舰、Nemotron 联盟，以及可在笔记本运行的编程模型 Cascade-3 和电脑操作框架 NOCA。",
+      "url": "https://x.com/lxfater/status/2137423369016340988"
+    }
+  ],
+  "pin": [
+    "2137619257206976604",
+    "2137580165806903682",
+    "2137423369016340988"
+  ],
+  "summary_zh": [
+    "OpenAI Developers 说，现在可以在 iPhone 上用 Codex Cloud 描述、构建并实时预览 iPhone 应用，不必配置 Xcode。",
+    "Kimi 宣布 K3.2 Flash 上线 API，面向编码、推理和智能体工作流，支持 100 万 token 上下文；铁锤人则梳理英伟达用开源模型反击自研芯片。",
+    "话题热度：vibe coding +26.2%，Gemini +24.9%，Codex +23.8%，Dan Koe +22.8%；Kimi -33.9%，Opus 5.5 -23.8%，GLM 智谱 -14.4%。"
+  ],
+  "topics_zh": "话题：vibe coding +26.2%，Gemini +24.9%，Codex +23.8%，Dan Koe +22.8%，搞钱·副业 +20.8%，REA +20.8%；Kimi -33.9%，Opus 5.5 -23.8%，GLM 智谱 -14.4%。"
+}

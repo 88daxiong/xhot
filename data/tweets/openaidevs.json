@@ -2,6 +2,34 @@
   "handle": "openaidevs",
   "tweets": [
     {
+      "created_at": "2026-12-28T18:38:43.000Z",
+      "id": "2137619269257191865",
+      "lang": "",
+      "metrics": {
+        "bookmark": 414,
+        "impression": 132134,
+        "like": 837,
+        "quote": 11,
+        "reply": 13,
+        "retweet": 33
+      },
+      "url": "https://x.com/OpenAIDevs/status/2137619269257191865"
+    },
+    {
+      "created_at": "2026-12-28T18:38:40.000Z",
+      "id": "2137619257206976604",
+      "lang": "",
+      "metrics": {
+        "bookmark": 8043,
+        "impression": 1939563,
+        "like": 16371,
+        "quote": 1123,
+        "reply": 600,
+        "retweet": 1241
+      },
+      "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+    },
+    {
       "created_at": "2026-12-26T22:28:36.000Z",
       "id": "2136952343635894503",
       "lang": "",
@@ -2772,34 +2800,6 @@
         "retweet": 2
       },
       "url": "https://x.com/OpenAIDevs/status/2114726666459320392"
-    },
-    {
-      "created_at": "2026-10-26T14:31:40.000Z",
-      "id": "2114726662873190759",
-      "lang": "",
-      "metrics": {
-        "bookmark": 1,
-        "impression": 739,
-        "like": 13,
-        "quote": 0,
-        "reply": 1,
-        "retweet": 1
-      },
-      "url": "https://x.com/OpenAIDevs/status/2114726662873190759"
-    },
-    {
-      "created_at": "2026-10-26T14:31:39.000Z",
-      "id": "2114726658494337052",
-      "lang": "",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 820,
-        "like": 11,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 2
-      },
-      "url": "https://x.com/OpenAIDevs/status/2114726658494337052"
     }
   ],
   "user_id": "1633874951508721686"
