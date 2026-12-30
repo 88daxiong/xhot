@@ -1,0 +1,91 @@
+{
+  "changelog": [],
+  "date": "2026-12-30",
+  "followers_zh": "涨粉：Tibo +27350、Mustafa Suleyman +11225、OpenAI Developers +7354、OpenAI +4808、Sam Altman +3793、Naval +3656。",
+  "gists": {
+    "2137705438259085554": "Greg Isenberg 免费放出一堂约两小时的课，讲如何用 AI 智能体和开源工具做增长，成为前 1% 的营销工程师。",
+    "2137705674062623208": "Jack Butcher 说，你的词汇就是你的工具箱。",
+    "2137708650168992166": "Elon Musk 说这居然不是恶搞，并附上链接。",
+    "2137713814384570604": "Elon Musk 回复说，那他就该滚蛋，没有展开。",
+    "2137714741552595054": "Tibo 回复说，明天还会再重置一次。",
+    "2137716606306504907": "Peter Yang 认为，负责推出这项改动的 Anthropic 负责人应听取 Addy Osmani 和 Edwin Arbus 等长期以开发者为先的人，并说他们已经失去许多开发者的信任。",
+    "2137731721760227552": "Google Gemini 说，在 Gemini 里选「Images」标签，或在「+」菜单里选「Create images」，不用复杂提示词也能给照片换一种全新风格。",
+    "2137739150040383817": "Guillermo Rauch 请大家晒出自己 2026 年最好的一次发布。",
+    "2137742735243423836": "Andrew Huberman 说，目标是外在的，给自己定标准是内在的；想改变自己和人生时，这个区别并不小。",
+    "2137745702688370805": "Peter Yang 说这是在日本的最后一餐，想到回去又要吃鸡胸肉就有点丧。",
+    "2137750474485084550": "Matthew Berman 说，带刺的 Tibo 是他最喜欢的 Tibo。",
+    "2137765288414241133": "levelsio 说时隔四年回到泰国，感觉比以前更好：万物都能在 5 到 10 分钟送达，修东西的师傅会上门，还能挑指定产地的咖啡豆。",
+    "2137766204886409402": "Thariq 说，这个方案在浏览器里用了兼容 iOS 的运行时，所以不必使用 Xcode。",
+    "2137803751914405904": "Amjad Masad 问：如果黎曼猜想被解决了，却没有人能理解，它还算被解决了吗？",
+    "2137822421038014858": "Yann LeCun 欢迎尊重、建设性且有实质内容的批评，但会忽略或屏蔽为了流量而无端贬低、以及辱骂的人。",
+    "2137840638540312913": "levelsio 认为，在别人 30 天后就放弃项目时还能坚持下去，本身就是一种壁垒，因为多数人的注意力很短。",
+    "2137911574006477098": "Clem Delangue 说很喜欢在 IIMB 的时光，并提到联合创始人 Julien 也曾在班加罗尔实习。",
+    "2137914908972851563": "Tibo 建议创始人去读当代优秀创始人和投资人的 24 篇文章，包括 Marc Andreessen、Paul Graham、Naval 等人的文章。",
+    "2137930110845976996": "Yann LeCun 说，他把这些人当作有用的对照，因为他有 140 万粉丝，其中多数人能从他的回复里学到东西。",
+    "2137934261034606776": "Jack Butcher 说，能说清自己想要什么，就能把它做出来；能说清别人想要什么，就能把它卖出去。",
+    "2137947065804095795": "Sahil Bloom 认为锻炼是最好的解题方式：它不会替你解决问题，但会让你觉得自己有能力解决，问题也会显得小一些。",
+    "2137951205087396289": "Andrew Huberman 称赞 David 在上帝与信仰上的研究影响了很多人，并说 Anna Lembke 出版带有医学和科学界信仰证词的书，说明有些事情正在转变。",
+    "2137962226292031755": "Clem Delangue 说，把能力集中在少数实验室并不安全，因为权重可能被盗；如果它们比别人强十倍，风险会很大，所以需要开源来缩小能力、权力和财富的不对称。",
+    "2137980066672112019": "Tibo 问大家，明年一开始最该先改进什么，尤其是更复杂或还不太顺的地方。",
+    "2137989116163707147": "OpenAI Developers 说，他们用声音生成和 Codex 里的 GPT-6.3 Astra，为反重力泳池、国际空间站复原和阿尔卑斯翼装飞行游戏做了声景。"
+  },
+  "hide": [
+    "2137713814384570604",
+    "2137708650168992166",
+    "2137745702688370805",
+    "2137750474485084550",
+    "2137911574006477098"
+  ],
+  "highlights": [
+    {
+      "excerpt": "15 Predictions for AI in 2027",
+      "handle": "mustafasuleyman",
+      "likes": 5933,
+      "name": "Mustafa Suleyman",
+      "post_id": "2137942334503370810",
+      "tags": [
+        "model",
+        "industry"
+      ],
+      "text_zh": "行业/判断：Mustafa Suleyman 发布《15 Predictions for AI in 2027》，认为 2027 年底前会出现远超人类的智能，并预测头部实验室算力拉开差距、递归自我改进、开放权重模型落后、前沿 API 按风险做身份核验，以及自主赚钱的智能体更难关停。",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+    },
+    {
+      "excerpt": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.",
+      "handle": "thsottiaux",
+      "likes": 16646,
+      "name": "Tibo",
+      "post_id": "2137718503365054966",
+      "tags": [
+        "model",
+        "agent"
+      ],
+      "text_zh": "方法/成本：Tibo 用同一句「生日快乐」说明 GPT-3 要 14 个 token、GPT-4 只要 9 个，指出没有通用 token；再叠加推理、工具调用和重试后，便宜的百万 token 未必便宜，应该比较成功完成一项任务的成本。",
+      "url": "https://x.com/thsottiaux/status/2137718503365054966"
+    },
+    {
+      "excerpt": "how to become a top 1% marketing engineer (using ai agents + open source to grow your business)\n\n2 hour crash course\n\nhere it is for free https://t.co/zKsZseL91S",
+      "handle": "gregisenberg",
+      "likes": 3182,
+      "name": "Greg Isenberg",
+      "post_id": "2137705438259085554",
+      "tags": [
+        "agent",
+        "oss"
+      ],
+      "text_zh": "方法/增长：Greg Isenberg 免费放出一堂约两小时的课，讲如何用 AI 智能体和开源工具做增长，成为前 1% 的营销工程师。",
+      "url": "https://x.com/gregisenberg/status/2137705438259085554"
+    }
+  ],
+  "pin": [
+    "2137942334503370810",
+    "2137718503365054966",
+    "2137705438259085554"
+  ],
+  "summary_zh": [
+    "Mustafa Suleyman 发文《15 Predictions for AI in 2027》，认为到 2027 年底会出现远超人类的智能，并列出算力拉开差距、递归自我改进、开放权重落后、前沿 API 按风险做身份核验等预测。",
+    "Tibo 说不存在通用的 token，比较每百万 token 的价格会问错问题，应该比较成功完成一项任务要花多少钱；Greg Isenberg 则免费放出一堂用 AI 智能体和开源做增长的营销工程课。",
+    "话题热度：Gemini +82.0%，Codex +43.3%，solopreneur +28.1%，MCP +22.5%，vibe coding +21.7%；Opus 5.5 -32.8%，Dan Koe -20.9%，GLM 智谱 -19.3%。"
+  ],
+  "topics_zh": "话题：Gemini +82.0%，Codex +43.3%，solopreneur +28.1%，MCP +22.5%，vibe coding +21.7%，搞钱·副业 +19.0%；Opus 5.5 -32.8%，Dan Koe -20.9%，GLM 智谱 -19.3%。"
+}

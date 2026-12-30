@@ -1505,6 +1505,105 @@
       "excerpt": "如果你更喜欢看文字版的播客视频摘要，可以试试用 Open Artifacts 的播客精华摘要模板，安装 Open Artifacts 插件后，输入下面的提示词，把占位符的内容替换为 YouTube URL 就可以，配合 Antigravity + Gemini Neon 效果最佳。\n\n默认会生成一份精华摘要和一份精华文",
       "origin": "auto",
       "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2137715241710731517",
+      "handle": "laobaishare",
+      "url": "https://x.com/laobaishare/status/2137715241710731517",
+      "created_bj": "2026-12-29 09:00",
+      "excerpt": "Claude Code 变笨了？先把这 6 个删了。\n\n以前的模型笨，得一条条盯着。现在的新模型，管太死反而跑偏。这是 Anthropic 官方新指南里说的。\n\n先跑这条命令，让它自己查，你不点头它不会改：\n\n/doctor prompt-audit\n\n重点看这 6 种：\n\n① 项目目录、代码说明\n它自己会读。代码改了",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2137731721760227552",
+      "handle": "GeminiApp",
+      "url": "https://x.com/GeminiApp/status/2137731721760227552",
+      "created_bj": "2026-12-29 10:05",
+      "excerpt": "Select the “Images” tab or “Create images” in the “+” menu in Gemini to apply a whole new aesthetic to your photos without complex prompting.",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2137758875604660248",
+      "handle": "Gorden_Sun",
+      "url": "https://x.com/Gorden_Sun/status/2137758875604660248",
+      "created_bj": "2026-12-29 11:53",
+      "excerpt": "我发现，AI领域能火的低粉爆款内容，还是关于提示词，像下面这种随便引用一个文章，然后让AI根据记忆分析你的缺点。实际没什么技术含量，但大多数人也就能看懂这种级别的内容。 https://t.co/DZJ56EvGKf",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2137760618921054506",
+      "handle": "cellinlab",
+      "url": "https://x.com/cellinlab/status/2137760618921054506",
+      "created_bj": "2026-12-29 12:00",
+      "excerpt": "给造物矩阵 Maker Matrix 做的这支 40.9 秒品牌片，从开场动态排版、官网产品 MG 到尾段红印矢量落版和 120 BPM 配乐，全程 @Flovaai 没开一次 AE！\n\n实话实说，它也不是一句提示词一次直出——分了 4 个工程、挂了自编品牌 Skill，配乐也是我从两首里挑的\n\n但第 32 https",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2137819027703730199",
+      "handle": "vista8",
+      "url": "https://x.com/vista8/status/2137819027703730199",
+      "created_bj": "2026-12-29 15:52",
+      "excerpt": "再次感慨，开发还是用 Gemini neon 或 opus 5.6 \n\nAstra 6.3 太墨迹了，而且经常理解错意思。\n\n最可气的是它的 follow-up 提示词也知道它理解了...\n\n另外，如苹果电脑开发 ，一定要安装 sccache。\n\n编译 Worktree 代码从 10 分钟降到不到 4 秒！\n\n开发小白",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2137819354519756935",
+      "handle": "goan999999",
+      "url": "https://x.com/goan999999/status/2137819354519756935",
+      "created_bj": "2026-12-29 15:53",
+      "excerpt": "卧槽！我用一张 RTX 5080 跑Qwen 4，实测速度居然接近 300 tokens/s！\n\n单卡 16GB 显存，默认 360W 功耗上限，Basalt 推理引擎 + NVFP4 量化，跑 Qwen4-35B-A3B\n\n实测数据如下：\n\n日常对话：191 tok/s\n结构化输出：290.7 tok/s\n长文写作：",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2137859394067152975",
+      "handle": "SoulSloop99",
+      "url": "https://x.com/SoulSloop99/status/2137859394067152975",
+      "created_bj": "2026-12-29 18:32",
+      "excerpt": "一位社会学家说：“当今社会已进入情绪价值时代。你漂亮、有钱、有趣、有才华，都不如你能提供稳定的情绪价值。真正的魅力，不是让别人多看你一眼，而是让别人多想你一分。”\n\n这句话之所以被许多人认同，是因为现代生活中的人，已经承受了太多压力。工作的竞争、生活的琐碎、未来的不确定，都会不断消耗人的精力。在这样的环境里，一个人是否",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2137964990716055851",
+      "handle": "WuBlockchain",
+      "url": "https://x.com/WuBlockchain/status/2137964990716055851",
+      "created_bj": "2026-12-30 01:32",
+      "excerpt": "Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down\n\nSolana lending protocol Save (formerly Solend) has announced",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2137982919658643918",
+      "handle": "leerob",
+      "url": "https://x.com/leerob/status/2137982919658643918",
+      "created_bj": "2026-12-30 02:43",
+      "excerpt": "@smehmood I'm working on a new post, which is what prompted this reflection tweet. Here's my public accountability to actually finish it 😂",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2137989118311170332",
+      "handle": "OpenAIDevs",
+      "url": "https://x.com/OpenAIDevs/status/2137989118311170332",
+      "created_bj": "2026-12-30 03:08",
+      "excerpt": "Learn how to prompt for individual sounds, simulate the acoustics of a space, and sync music and sound effects to the action on screen in your own games, videos",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2138009064491663700",
+      "handle": "thesamparr",
+      "url": "https://x.com/thesamparr/status/2138009064491663700",
+      "created_bj": "2026-12-30 04:27",
+      "excerpt": "I bought a teleprompter from a Chinese company. \n\nThe directions for the prompter had CCP propaganda in it. \n\nAlways be marketing. https://t.co/0XylnuuvwF",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
     }
   ],
   "auto_excluded": [
@@ -17721,7 +17820,28 @@
     "2137589463870308460",
     "2137616924444078101",
     "2137618016510570693",
-    "2137684072419696924"
+    "2137684072419696924",
+    "2137715241710731517",
+    "2137715245087170974",
+    "2137731721760227552",
+    "2137758875604660248",
+    "2137759312508264647",
+    "2137760618921054506",
+    "2137773877677937123",
+    "2137778355407896608",
+    "2137819027703730199",
+    "2137819354519756935",
+    "2137839697464324377",
+    "2137859394067152975",
+    "2137872301437907405",
+    "2137877906361925815",
+    "2137896432472605116",
+    "2137917605801279612",
+    "2137956071516045758",
+    "2137964990716055851",
+    "2137982919658643918",
+    "2137989118311170332",
+    "2138009064491663700"
   ],
   "collections": [
     {
@@ -19747,6 +19867,22 @@
           "created_bj": "2026-12-29 00:40",
           "post_kind": "original",
           "text": "🎄Claude Code/Codex Wrapped🎄\n\nFun little holiday hack project\n\nUse raven-1 (on @OpenRouter) to help produce a \"wrapped\" report of your coding agent usage\n\nPrompt to run it in codex/claude code:\n\n&gt; Install the skills from here and run agent wrapped: https://t.co/xG0kHVpSW8 https://t.co/xmIlddUpRv",
+          "origin": "auto"
+        },
+        {
+          "id": "insp-2137773877677937123",
+          "group": "methods",
+          "topic": "定时新收录",
+          "type": "提示词",
+          "title": "卧槽！不需要露脸，不需要会剪辑，也能用 AI 做出有爆款视频！",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "goan999999",
+          "handle": "goan999999",
+          "post_id": "2137773877677937123",
+          "url": "https://x.com/goan999999/status/2137773877677937123",
+          "created_bj": "2026-12-29 12:53",
+          "post_kind": "original",
+          "text": "卧槽！不需要露脸，不需要会剪辑，也能用 AI 做出有爆款视频！\n\n很多人做自媒体担心露脸，我今天终于帮你找到解决办法啦！\n\n我在 GitHub 上找到了 3 个累计超过 5.2 万 Star 的开源项目，搭配 Codex 或 Claude Code，完全可以组建一个人的 AI 无需露脸的工作站\n\n做历史故事、财经解说、心理学科普、儿童教育、商业案例、无脸频道，都可以用上\n\n① Cinetic｜15.3K Star\n\n让 AI 担任视频导演，负责脚本、分镜、动态特效、转场、音效和成片质量检查\n\nhttps://t.co/Uf7eYnI9BL\n\n② Motion Canvas｜21.8K Star\n\n让 AI 担任动画师，用代码制作二维动画、火柴人故事、知识科普和动态数据图表\n\nhttps://t.co/uU6XFw5WaQ\n\n③ MoviePy｜15.5K Star\n\n让 AI 担任剪辑师，完成素材拼接、字幕、配音合成、视频特效和批量渲染\n\nhttps://t.co/zbAFWZLk9m\n\n3 个项目均采用 MIT 开源协议，未发现明显商业引流\n\n使用方法：直接把下面这段提示词发给 Codex 或 Claude Code\n\n「请研究以上 3 个 GitHub 开源项目，安装必要依赖，将视频策划、动画制作、字幕配音、自动剪辑和成片检查整合成一个可重复调用的 Skill。优先使用纯代码和本地渲染，不依赖付费视频生成模型」\n\n以后你负责提供选题和创意，AI 负责把故事变成视频\n\n一个人也能拥有一条低成本的视频生产流水线",
           "origin": "auto"
         }
       ]
