@@ -1,0 +1,95 @@
+{
+  "changelog": [],
+  "date": "2026-12-31",
+  "followers_zh": "涨粉：Mustafa Suleyman +57053、Tibo +26216、OpenAI +4896、Sam Altman +3929、Andrej Karpathy +3698、Anthropic +3232。",
+  "gists": {
+    "2138064766333804799": "Tibo 只问了一句：什么时候比较合适？",
+    "2138068963082780816": "Greg Isenberg 说当下最抢手的是会用 AI 智能体的营销工程师。",
+    "2138070510382821494": "Jeff Dean 说自己有了新主页，旧的 Google 托管主页在他八月离开后消失；新主页更完整，并借助 Gemini 整理了演讲视频。",
+    "2138072611011621004": "Amjad Masad 用一句话批评所谓 AI 对齐，把它和盗窃、种族灭绝联系在一起。",
+    "2138079145955590471": "Sahil Bloom 说地下室漏水时，妻子半夜下来和他一起把水扫进泵里，这比蜜月更能说明该找什么样的伴侣。",
+    "2138085313545457866": "Simon Willison 说用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述一个简单 3D 物体后它完成建模并送到打印机，是他体验过最像贾维斯的一次。",
+    "2138086935554113935": "Tibo 说重置已经开始，会在太平洋时间下午 6 点前生效，并说这是一段时间内的最后一次。",
+    "2138091180613398757": "Guillermo Rauch 认为个人计算正进入类似 Gentoo 的阶段：编码智能体为个人构建、验证软件，基础来自开源，最后一公里更定制也更安全。",
+    "2138091427443749220": "Lee Robinson 说内部测试中对 Grok 4.8 印象很深，期待把它交给用户。",
+    "2138092000532726110": "心灵书舫列出所谓鬼谷子智慧十四诀，把嘴甜、攒钱、装傻、拒绝等说成处世方法。",
+    "2138113067044995143": "Sam Parr 讲 Hulken Bag：纽约很流行的带轮大包，约 10 名员工，年收入约 1 亿美元。",
+    "2138120583703646329": "歸藏展示用 6.3 Astra 做视频背景更换和 MR 特效，不用绿幕、动作捕捉或激光雷达，只用单目手机视频。",
+    "2138133318482985326": "Matthew Berman 惊讶对方居然没有报道 Ant 那件事。",
+    "2138143469185249699": "yihong0618 看了前后对比后感叹，厉害的人在任何时候都厉害。",
+    "2138150729554829402": "swyx 调侃：想象成功黑进 Google 偷模型权重，却偏偏漏掉了 neon。",
+    "2138151589672362133": "levelsio 只说这张图很疯狂，并附上链接。",
+    "2138184689110405281": "Qwen 发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑，可稳定经过上百轮修改，最多融合 10 张参考图，并直接输出透明 RGBA 图。",
+    "2138187559565971732": "Amjad Masad 认为许多做 AI 的人带有厌世倾向，并再次为黄仁勋辩护：AI 应是受人类控制、人人可用的工具，安全是可解决的技术问题。",
+    "2138193486511780192": "宝玉推荐开源书籍翻译 Skill：支持 EPUB、MOBI、PDF、DOCX 和 Markdown，可并行翻译整本书，并输出逐段对照的双语页面或电子书。",
+    "2138221201373778125": "Tibo 转发 Elon 谈在 AI 什么都能做时，年轻人应该学什么。",
+    "2138241201019277808": "Ethan Mollick 说，今天美欧几乎没人经历过世界社会技术系统的重大转变，而我们现在无疑正在经历一次。",
+    "2138263111329013907": "levelsio 说第一次在现实中看到自己应用生成的结果：一个完全用他的应用设计出来的停车场。",
+    "2138267839509549186": "yihong0618 说一个工作流分享了三个月，仍没看到有人因此成为下一个 yetone 或 xuanwo，觉得能不能做成还是在人。",
+    "2138276671379890615": "Elon Musk 说会调整服务条款，让人们无论宠物是否为服务动物都能带宠出行；保持 Cybercab 清洁的责任仍在乘客。",
+    "2138315060007030864": "NVIDIA 的 SceneAnything 用智能体从一段视频生成可探索、可编辑的 3D 场景，在 Blender 中拆成带语义标签的网格。",
+    "2138327597641601030": "Elon Musk 辱骂纽约时报，称它毫无可信度。",
+    "2138335640353976756": "Clem Delangue 感谢 Hugging Face 团队和社区度过忙碌的 2026，并说 2027 要进入战时创始人模式，让开源 AI 赢。",
+    "2138353421724041677": "Greg Isenberg 发了一份 AI 智能体安全入门，讲如何设置智能体，避免它弄坏文件、账号、邮件或资金。",
+    "2138359792116875559": "Logan Kilpatrick 说，现在做 AI 很容易把宏观顺风误当成个人天才。",
+    "2138379835974050275": "Sahil Bloom 说，面对新事物时默认告诉自己「我会想办法」，这种高能动性会吸引高质量的人和机会。"
+  },
+  "hide": [
+    "2138327597641601030",
+    "2138064766333804799",
+    "2138092000532726110",
+    "2138204431409619194",
+    "2138109609004990669",
+    "2138151589672362133"
+  ],
+  "highlights": [
+    {
+      "excerpt": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model!\n\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution. …",
+      "handle": "Alibaba_Qwen",
+      "likes": 10409,
+      "name": "Qwen",
+      "post_id": "2138184689110405281",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "模型/图像：Qwen 发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑；宣称可稳定经过 100 多次编辑仍保持像素级一致，最多融合 10 张参考图，并能直接输出带透明通道的 RGBA 图。",
+      "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281"
+    },
+    {
+      "excerpt": "A 3D scene you can explore and edit, built from a single video.\n\nSceneAnything, from @NVIDIA, uses agents to build separate, semantically labeled meshes in Blender. Move objects, relight the scene, or render it from a new camera angle.",
+      "handle": "NVIDIAAI",
+      "likes": 2963,
+      "name": "NVIDIA AI",
+      "post_id": "2138315060007030864",
+      "tags": [
+        "agent"
+      ],
+      "text_zh": "智能体/3D：NVIDIA 的 SceneAnything 用智能体从一段视频重建可探索、可编辑的 3D 场景，在 Blender 里生成分开的、带语义标签的网格，之后可以移动物体、重新打光或换机位渲染。",
+      "url": "https://x.com/NVIDIAAI/status/2138315060007030864"
+    },
+    {
+      "excerpt": "20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.\n\nThe pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.\n\nIn return you got architecture-optimized programs and you got to feel hardcore 😂 …",
+      "handle": "rauchg",
+      "likes": 849,
+      "name": "Guillermo Rauch",
+      "post_id": "2138091180613398757",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "工程/编码智能体：Guillermo Rauch 回顾当年从源码编译一切的 Gentoo，认为个人计算正在进入类似阶段：软件由编码智能体按个人需要构建、加固和验证，基础组件仍来自开源，最后一公里则持续做成更快、更定制、也比不透明的第三方二进制更安全。",
+      "url": "https://x.com/rauchg/status/2138091180613398757"
+    }
+  ],
+  "pin": [
+    "2138184689110405281",
+    "2138315060007030864",
+    "2138091180613398757"
+  ],
+  "summary_zh": [
+    "Qwen 发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑，并强调上百轮修改后的一致性、多参考图融合和透明通道输出。",
+    "NVIDIA 的 SceneAnything 用智能体把一段视频变成可编辑的 3D 场景；Guillermo Rauch 则认为编码智能体会把个人软件做成按需构建、验证的形态。",
+    "话题热度：monk mode·dopamine detox +91.0%，Gemini +85.1%，Qwen 千问 +65.8%，vibe coding +17.0%，REA +16.4%；Dan Koe -29.2%，Opus 5.5 -9.6%。"
+  ],
+  "topics_zh": "话题：monk mode·dopamine detox +91.0%，Gemini +85.1%，Qwen 千问 +65.8%，vibe coding +17.0%，REA +16.4%，solopreneur +15.8%；Dan Koe -29.2%，Opus 5.5 -9.6%，Claude Code -1.8%。"
+}

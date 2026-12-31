@@ -2,6 +2,20 @@
   "handle": "thesamparr",
   "tweets": [
     {
+      "created_at": "2026-12-30T03:20:54.000Z",
+      "id": "2138113067044995143",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 463,
+        "impression": 113165,
+        "like": 572,
+        "quote": 11,
+        "reply": 67,
+        "retweet": 23
+      },
+      "url": "https://x.com/thesamparr/status/2138113067044995143"
+    },
+    {
       "created_at": "2026-12-29T20:27:37.000Z",
       "id": "2138009064491663700",
       "lang": "en",
@@ -2786,20 +2800,6 @@
         "retweet": 9
       },
       "url": "https://x.com/thesamparr/status/2107889951627227239"
-    },
-    {
-      "created_at": "2026-10-05T16:01:12.000Z",
-      "id": "2107139049991631262",
-      "lang": "",
-      "metrics": {
-        "bookmark": 118,
-        "impression": 32079,
-        "like": 101,
-        "quote": 4,
-        "reply": 13,
-        "retweet": 6
-      },
-      "url": "https://x.com/thesamparr/status/2107139049991631262"
     }
   ],
   "user_id": "625733783"
