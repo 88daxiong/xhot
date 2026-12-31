@@ -336,6 +336,8 @@ def main() -> None:
     editorial = Path(a.editorial_dir)
     if a.cmd in ("morning", "evening"):
         db = find_db(a.db)
+        if not a.dry_run:
+            run([sys.executable, "src/account_ids.py", "--db", str(db)])
         recent = a.recent_days or (3 if a.cmd == "morning" else 2)
         if a.cmd == "morning":
             sync_editorial(editorial, "daily", a.dry_run)

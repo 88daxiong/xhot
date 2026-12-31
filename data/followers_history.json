@@ -6538,56 +6538,6 @@
         "tweets": 18169
       }
     ],
-    "build": [
-      {
-        "followers": 540858,
-        "following": 40,
-        "ts": "20261224_080736",
-        "tweets": 640
-      },
-      {
-        "followers": 541178,
-        "following": 40,
-        "ts": "20261225_080722",
-        "tweets": 641
-      },
-      {
-        "followers": 541394,
-        "following": 40,
-        "ts": "20261226_080535",
-        "tweets": 641
-      },
-      {
-        "followers": 541575,
-        "following": 40,
-        "ts": "20261227_080822",
-        "tweets": 641
-      },
-      {
-        "followers": 541794,
-        "following": 40,
-        "ts": "20261228_081039",
-        "tweets": 641
-      },
-      {
-        "followers": 542076,
-        "following": 40,
-        "ts": "20261229_080727",
-        "tweets": 643
-      },
-      {
-        "followers": 542636,
-        "following": 40,
-        "ts": "20261230_080532",
-        "tweets": 643
-      },
-      {
-        "followers": 543278,
-        "following": 40,
-        "ts": "20261231_080358",
-        "tweets": 644
-      }
-    ],
     "cellinlab": [
       {
         "followers": 34543,
@@ -10190,10 +10140,52 @@
         "tweets": 638
       },
       {
-        "followers": 0,
-        "following": 0,
+        "followers": 540858,
+        "following": 40,
+        "ts": "20261224_080736",
+        "tweets": 640
+      },
+      {
+        "followers": 541178,
+        "following": 40,
+        "ts": "20261225_080722",
+        "tweets": 641
+      },
+      {
+        "followers": 541394,
+        "following": 40,
+        "ts": "20261226_080535",
+        "tweets": 641
+      },
+      {
+        "followers": 541575,
+        "following": 40,
+        "ts": "20261227_080822",
+        "tweets": 641
+      },
+      {
+        "followers": 541794,
+        "following": 40,
+        "ts": "20261228_081039",
+        "tweets": 641
+      },
+      {
+        "followers": 542076,
+        "following": 40,
+        "ts": "20261229_080727",
+        "tweets": 643
+      },
+      {
+        "followers": 542636,
+        "following": 40,
+        "ts": "20261230_080532",
+        "tweets": 643
+      },
+      {
+        "followers": 543278,
+        "following": 40,
         "ts": "20261231_080358",
-        "tweets": 0
+        "tweets": 644
       }
     ],
     "cz_binance": [
@@ -35454,56 +35446,6 @@
         "tweets": 12148
       }
     ],
-    "minimax__ai": [
-      {
-        "followers": 145373,
-        "following": 1018,
-        "ts": "20261224_080736",
-        "tweets": 2158
-      },
-      {
-        "followers": 145537,
-        "following": 1018,
-        "ts": "20261225_080722",
-        "tweets": 2159
-      },
-      {
-        "followers": 145687,
-        "following": 1018,
-        "ts": "20261226_080535",
-        "tweets": 2159
-      },
-      {
-        "followers": 145756,
-        "following": 1018,
-        "ts": "20261227_080822",
-        "tweets": 2159
-      },
-      {
-        "followers": 145825,
-        "following": 1018,
-        "ts": "20261228_081039",
-        "tweets": 2159
-      },
-      {
-        "followers": 145901,
-        "following": 1018,
-        "ts": "20261229_080727",
-        "tweets": 2162
-      },
-      {
-        "followers": 146171,
-        "following": 1018,
-        "ts": "20261230_080532",
-        "tweets": 2164
-      },
-      {
-        "followers": 146303,
-        "following": 1018,
-        "ts": "20261231_080358",
-        "tweets": 2164
-      }
-    ],
     "minimax_ai": [
       {
         "followers": 123686,
@@ -35918,6 +35860,54 @@
         "following": 1018,
         "ts": "20261223_080436",
         "tweets": 2156
+      },
+      {
+        "followers": 145373,
+        "following": 1018,
+        "ts": "20261224_080736",
+        "tweets": 2158
+      },
+      {
+        "followers": 145537,
+        "following": 1018,
+        "ts": "20261225_080722",
+        "tweets": 2159
+      },
+      {
+        "followers": 145687,
+        "following": 1018,
+        "ts": "20261226_080535",
+        "tweets": 2159
+      },
+      {
+        "followers": 145756,
+        "following": 1018,
+        "ts": "20261227_080822",
+        "tweets": 2159
+      },
+      {
+        "followers": 145825,
+        "following": 1018,
+        "ts": "20261228_081039",
+        "tweets": 2159
+      },
+      {
+        "followers": 145901,
+        "following": 1018,
+        "ts": "20261229_080727",
+        "tweets": 2162
+      },
+      {
+        "followers": 146171,
+        "following": 1018,
+        "ts": "20261230_080532",
+        "tweets": 2164
+      },
+      {
+        "followers": 146303,
+        "following": 1018,
+        "ts": "20261231_080358",
+        "tweets": 2164
       }
     ],
     "miramurati": [

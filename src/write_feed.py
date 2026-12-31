@@ -153,7 +153,16 @@ def lang_ok(text: str, lang) -> bool:
 
 
 def build_posts(db: sqlite3.Connection, handles: set[str], takedown: set[str]) -> list[dict]:
-    id2u = {i: (u or "").lower() for u, i in db.execute("select username, user_id from followers")}
+    sys.path.insert(0, str(SRC))
+    from account_ids import STABLE_IDS, ID_TO_HANDLE
+
+    id2u = {}
+    for u, i in db.execute("select username, user_id from followers"):
+        u = (u or "").lower()
+        if i in ID_TO_HANDLE:
+            id2u[i] = ID_TO_HANDLE[i]
+        elif u not in STABLE_IDS:
+            id2u[i] = u
     posts: list[dict] = []
     for uid, handle in id2u.items():
         if handles and handle not in handles:

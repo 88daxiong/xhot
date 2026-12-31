@@ -9,3 +9,5 @@
 - `weekly/YYYY-Www.json`：每周 Top 人物的「本周要点」。
 
 数据来源：X API。只做备份和展示，版权归原作者。
+
+改名账号：`cursor_ai` 与 `minimax_ai` 保留为站内固定标识和页面路径，分别按用户 ID 跟踪现为 @build 的 Grok Build 和现为 @MiniMax__AI 的 MiniMax。映射见 `src/account_ids.py`；运行 `python3 src/account_ids.py --db PATH` 可迁移本地数据库并保持后续入库一致。

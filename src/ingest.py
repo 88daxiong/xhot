@@ -13,6 +13,15 @@ for label,f in zip(a[0::2],a[1::2]):
     out=os.path.join(RAW,f'{ts}_{label}.json'); json.dump(j,open(out,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
     if label.startswith('users_'):
         for u in j.get('data',[]):
-            m=u['public_metrics']; db.execute('insert or replace into followers values(?,?,?,?,?,?,?)',(ts,u['username'].lower(),u['id'],u['name'],m['followers_count'],m['following_count'],m['tweet_count']))
+            m=u['public_metrics']
+            sys.path.insert(0,D)
+            from account_ids import STABLE_IDS, ID_TO_HANDLE
+            username=u['username'].lower()
+            if u['id'] in ID_TO_HANDLE:
+                username=ID_TO_HANDLE[u['id']]
+            elif username in STABLE_IDS:
+                print('skipped reused username',username)
+                continue
+            db.execute('insert or replace into followers values(?,?,?,?,?,?,?)',(ts,username,u['id'],u['name'],m['followers_count'],m['following_count'],m['tweet_count']))
     print('saved',out)
 db.commit()

@@ -1,5 +1,1266 @@
 {
   "handle": "cursor_ai",
-  "tweets": [],
-  "user_id": "2137941557705863168"
+  "tweets": [
+    {
+      "created_at": "2026-12-28T23:29:29.000Z",
+      "id": "2137692445034914245",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 1567,
+        "like": 12,
+        "quote": 1,
+        "reply": 7,
+        "retweet": 3
+      },
+      "url": "https://x.com/build/status/2137692445034914245"
+    },
+    {
+      "created_at": "2026-12-28T07:52:33.000Z",
+      "id": "2137456657630114121",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 722,
+        "like": 4,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 0
+      },
+      "url": "https://x.com/build/status/2137456657630114121"
+    },
+    {
+      "created_at": "2026-12-24T02:35:20.000Z",
+      "id": "2135927273001816444",
+      "lang": "",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 517,
+        "like": 0,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/build/status/2135927273001816444"
+    },
+    {
+      "created_at": "2026-12-23T17:17:10.000Z",
+      "id": "2135786807124218264",
+      "lang": "",
+      "metrics": {
+        "bookmark": 12,
+        "impression": 8799,
+        "like": 46,
+        "quote": 1,
+        "reply": 0,
+        "retweet": 2
+      },
+      "url": "https://x.com/build/status/2135786807124218264"
+    },
+    {
+      "created_at": "2026-12-23T17:17:09.000Z",
+      "id": "2135786803621687596",
+      "lang": "",
+      "metrics": {
+        "bookmark": 179,
+        "impression": 55775,
+        "like": 1216,
+        "quote": 22,
+        "reply": 64,
+        "retweet": 63
+      },
+      "url": "https://x.com/build/status/2135786803621687596"
+    },
+    {
+      "created_at": "2026-12-22T22:08:22.000Z",
+      "id": "2135497703597772862",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 318,
+        "impression": 38952,
+        "like": 980,
+        "quote": 21,
+        "reply": 64,
+        "retweet": 50
+      },
+      "url": "https://x.com/build/status/2135497703597772862"
+    },
+    {
+      "created_at": "2026-12-21T22:36:14.000Z",
+      "id": "2135142326679019936",
+      "lang": "",
+      "metrics": {
+        "bookmark": 155,
+        "impression": 36431,
+        "like": 768,
+        "quote": 31,
+        "reply": 29,
+        "retweet": 64
+      },
+      "url": "https://x.com/build/status/2135142326679019936"
+    },
+    {
+      "created_at": "2026-12-21T20:24:59.000Z",
+      "id": "2135109296333713532",
+      "lang": "",
+      "metrics": {
+        "bookmark": 7,
+        "impression": 14463,
+        "like": 80,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 1
+      },
+      "url": "https://x.com/build/status/2135109296333713532"
+    },
+    {
+      "created_at": "2026-12-21T20:24:58.000Z",
+      "id": "2135109293951406285",
+      "lang": "",
+      "metrics": {
+        "bookmark": 111,
+        "impression": 100709,
+        "like": 1932,
+        "quote": 40,
+        "reply": 78,
+        "retweet": 81
+      },
+      "url": "https://x.com/build/status/2135109293951406285"
+    },
+    {
+      "created_at": "2026-12-18T23:33:33.000Z",
+      "id": "2134069589407678966",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 4400,
+        "like": 26,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 1
+      },
+      "url": "https://x.com/build/status/2134069589407678966"
+    },
+    {
+      "created_at": "2026-12-18T23:33:33.000Z",
+      "id": "2134069587792781466",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 27,
+        "impression": 17240,
+        "like": 438,
+        "quote": 10,
+        "reply": 19,
+        "retweet": 21
+      },
+      "url": "https://x.com/build/status/2134069587792781466"
+    },
+    {
+      "created_at": "2026-12-18T18:18:49.000Z",
+      "id": "2133990382908453180",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 46,
+        "impression": 26468,
+        "like": 190,
+        "quote": 1,
+        "reply": 3,
+        "retweet": 7
+      },
+      "url": "https://x.com/build/status/2133990382908453180"
+    },
+    {
+      "created_at": "2026-12-18T18:18:49.000Z",
+      "id": "2133990381687918854",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1940,
+        "impression": 500161,
+        "like": 5538,
+        "quote": 224,
+        "reply": 259,
+        "retweet": 328
+      },
+      "url": "https://x.com/build/status/2133990381687918854"
+    },
+    {
+      "created_at": "2026-12-17T17:16:33.000Z",
+      "id": "2133612326733701585",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 8950,
+        "like": 58,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 5
+      },
+      "url": "https://x.com/build/status/2133612326733701585"
+    },
+    {
+      "created_at": "2026-12-17T16:22:30.000Z",
+      "id": "2133598724538744852",
+      "lang": "",
+      "metrics": {
+        "bookmark": 275,
+        "impression": 289053,
+        "like": 2455,
+        "quote": 113,
+        "reply": 150,
+        "retweet": 196
+      },
+      "url": "https://x.com/build/status/2133598724538744852"
+    },
+    {
+      "created_at": "2026-12-16T18:22:26.000Z",
+      "id": "2133266518662353357",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 5546,
+        "like": 41,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 2
+      },
+      "url": "https://x.com/build/status/2133266518662353357"
+    },
+    {
+      "created_at": "2026-12-16T18:19:56.000Z",
+      "id": "2133265889986486682",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 5,
+        "impression": 7945,
+        "like": 86,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 4
+      },
+      "url": "https://x.com/build/status/2133265889986486682"
+    },
+    {
+      "created_at": "2026-12-16T18:19:56.000Z",
+      "id": "2133265888111702139",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 6,
+        "impression": 4170,
+        "like": 98,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 4
+      },
+      "url": "https://x.com/build/status/2133265888111702139"
+    },
+    {
+      "created_at": "2026-12-16T18:19:56.000Z",
+      "id": "2133265886790451230",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 198,
+        "impression": 77409,
+        "like": 1406,
+        "quote": 37,
+        "reply": 54,
+        "retweet": 113
+      },
+      "url": "https://x.com/build/status/2133265886790451230"
+    },
+    {
+      "created_at": "2026-12-14T21:25:41.000Z",
+      "id": "2132587857533690062",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1396,
+        "impression": 97031,
+        "like": 1337,
+        "quote": 25,
+        "reply": 55,
+        "retweet": 95
+      },
+      "url": "https://x.com/build/status/2132587857533690062"
+    },
+    {
+      "created_at": "2026-12-12T01:24:19.000Z",
+      "id": "2131560749286019114",
+      "lang": "",
+      "metrics": {
+        "bookmark": 6,
+        "impression": 19947,
+        "like": 73,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 2
+      },
+      "url": "https://x.com/build/status/2131560749286019114"
+    },
+    {
+      "created_at": "2026-12-12T01:24:16.000Z",
+      "id": "2131560737151811803",
+      "lang": "",
+      "metrics": {
+        "bookmark": 207,
+        "impression": 223396,
+        "like": 4101,
+        "quote": 45,
+        "reply": 150,
+        "retweet": 137
+      },
+      "url": "https://x.com/build/status/2131560737151811803"
+    },
+    {
+      "created_at": "2026-12-09T23:56:43.000Z",
+      "id": "2130813926279434263",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 1517,
+        "like": 9,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/build/status/2130813926279434263"
+    },
+    {
+      "created_at": "2026-12-09T20:16:47.000Z",
+      "id": "2130758579200356632",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 5533,
+        "like": 19,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 3
+      },
+      "url": "https://x.com/build/status/2130758579200356632"
+    },
+    {
+      "created_at": "2026-12-09T20:16:46.000Z",
+      "id": "2130758576549351583",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2,
+        "impression": 5920,
+        "like": 20,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 3
+      },
+      "url": "https://x.com/build/status/2130758576549351583"
+    },
+    {
+      "created_at": "2026-12-09T20:16:46.000Z",
+      "id": "2130758574171398562",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 2113,
+        "like": 39,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 3
+      },
+      "url": "https://x.com/build/status/2130758574171398562"
+    },
+    {
+      "created_at": "2026-12-09T20:16:45.000Z",
+      "id": "2130758570929266797",
+      "lang": "",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 3017,
+        "like": 52,
+        "quote": 1,
+        "reply": 3,
+        "retweet": 4
+      },
+      "url": "https://x.com/build/status/2130758570929266797"
+    },
+    {
+      "created_at": "2026-12-09T20:16:44.000Z",
+      "id": "2130758567326261450",
+      "lang": "",
+      "metrics": {
+        "bookmark": 122,
+        "impression": 49248,
+        "like": 653,
+        "quote": 21,
+        "reply": 60,
+        "retweet": 39
+      },
+      "url": "https://x.com/build/status/2130758567326261450"
+    },
+    {
+      "created_at": "2026-12-07T19:17:21.000Z",
+      "id": "2130018844945403982",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 12,
+        "impression": 12627,
+        "like": 112,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 4
+      },
+      "url": "https://x.com/build/status/2130018844945403982"
+    },
+    {
+      "created_at": "2026-12-07T19:17:18.000Z",
+      "id": "2130018832937038272",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 9,
+        "impression": 14966,
+        "like": 136,
+        "quote": 0,
+        "reply": 4,
+        "retweet": 4
+      },
+      "url": "https://x.com/build/status/2130018832937038272"
+    },
+    {
+      "created_at": "2026-12-07T19:17:15.000Z",
+      "id": "2130018821020987417",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 346,
+        "impression": 519629,
+        "like": 1513,
+        "quote": 86,
+        "reply": 116,
+        "retweet": 106
+      },
+      "url": "https://x.com/build/status/2130018821020987417"
+    },
+    {
+      "created_at": "2026-12-05T00:19:56.000Z",
+      "id": "2129007832523792545",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 3384,
+        "impression": 2661468,
+        "like": 7339,
+        "quote": 170,
+        "reply": 285,
+        "retweet": 891
+      },
+      "url": "https://x.com/build/status/2129007832523792545"
+    },
+    {
+      "created_at": "2026-12-02T23:46:02.000Z",
+      "id": "2128274521883054094",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 95,
+        "impression": 34964,
+        "like": 1121,
+        "quote": 103,
+        "reply": 102,
+        "retweet": 102
+      },
+      "url": "https://x.com/build/status/2128274521883054094"
+    },
+    {
+      "created_at": "2026-11-30T18:30:23.000Z",
+      "id": "2127470312220676455",
+      "lang": "",
+      "metrics": {
+        "bookmark": 68,
+        "impression": 101617,
+        "like": 1207,
+        "quote": 3,
+        "reply": 20,
+        "retweet": 18
+      },
+      "url": "https://x.com/build/status/2127470312220676455"
+    },
+    {
+      "created_at": "2026-11-30T18:30:22.000Z",
+      "id": "2127470306210312323",
+      "lang": "",
+      "metrics": {
+        "bookmark": 81,
+        "impression": 144729,
+        "like": 1874,
+        "quote": 11,
+        "reply": 33,
+        "retweet": 53
+      },
+      "url": "https://x.com/build/status/2127470306210312323"
+    },
+    {
+      "created_at": "2026-11-30T18:30:20.000Z",
+      "id": "2127470300136964424",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3700,
+        "impression": 2321163,
+        "like": 22847,
+        "quote": 1985,
+        "reply": 1572,
+        "retweet": 2032
+      },
+      "url": "https://x.com/build/status/2127470300136964424"
+    },
+    {
+      "created_at": "2026-11-18T23:35:10.000Z",
+      "id": "2123198359309853169",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 4486,
+        "like": 20,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/cursor_ai/status/2123198359309853169"
+    },
+    {
+      "created_at": "2026-11-18T23:35:07.000Z",
+      "id": "2123198346802450926",
+      "lang": "",
+      "metrics": {
+        "bookmark": 31,
+        "impression": 21670,
+        "like": 467,
+        "quote": 18,
+        "reply": 28,
+        "retweet": 31
+      },
+      "url": "https://x.com/cursor_ai/status/2123198346802450926"
+    },
+    {
+      "created_at": "2026-11-14T01:13:26.000Z",
+      "id": "2121411147714970092",
+      "lang": "",
+      "metrics": {
+        "bookmark": 906,
+        "impression": 810400,
+        "like": 2259,
+        "quote": 224,
+        "reply": 225,
+        "retweet": 204
+      },
+      "url": "https://x.com/cursor_ai/status/2121411147714970092"
+    },
+    {
+      "created_at": "2026-11-12T18:19:44.000Z",
+      "id": "2120944651960291781",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 4,
+        "impression": 14037,
+        "like": 62,
+        "quote": 1,
+        "reply": 1,
+        "retweet": 3
+      },
+      "url": "https://x.com/cursor_ai/status/2120944651960291781"
+    },
+    {
+      "created_at": "2026-11-12T18:19:41.000Z",
+      "id": "2120944639633211619",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 97,
+        "impression": 107899,
+        "like": 1599,
+        "quote": 37,
+        "reply": 124,
+        "retweet": 68
+      },
+      "url": "https://x.com/cursor_ai/status/2120944639633211619"
+    },
+    {
+      "created_at": "2026-11-10T23:20:30.000Z",
+      "id": "2120295565305282658",
+      "lang": "",
+      "metrics": {
+        "bookmark": 6,
+        "impression": 5411,
+        "like": 42,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 2
+      },
+      "url": "https://x.com/cursor_ai/status/2120295565305282658"
+    },
+    {
+      "created_at": "2026-11-10T23:20:27.000Z",
+      "id": "2120295553309565139",
+      "lang": "",
+      "metrics": {
+        "bookmark": 211,
+        "impression": 39094,
+        "like": 844,
+        "quote": 57,
+        "reply": 77,
+        "retweet": 59
+      },
+      "url": "https://x.com/cursor_ai/status/2120295553309565139"
+    },
+    {
+      "created_at": "2026-11-10T16:35:19.000Z",
+      "id": "2120193596972474586",
+      "lang": "",
+      "metrics": {
+        "bookmark": 17,
+        "impression": 26950,
+        "like": 165,
+        "quote": 3,
+        "reply": 0,
+        "retweet": 9
+      },
+      "url": "https://x.com/cursor_ai/status/2120193596972474586"
+    },
+    {
+      "created_at": "2026-11-10T16:35:16.000Z",
+      "id": "2120193584670580857",
+      "lang": "",
+      "metrics": {
+        "bookmark": 299,
+        "impression": 321107,
+        "like": 3813,
+        "quote": 171,
+        "reply": 222,
+        "retweet": 210
+      },
+      "url": "https://x.com/cursor_ai/status/2120193584670580857"
+    },
+    {
+      "created_at": "2026-11-09T19:52:32.000Z",
+      "id": "2119880841728000057",
+      "lang": "",
+      "metrics": {
+        "bookmark": 5,
+        "impression": 15534,
+        "like": 115,
+        "quote": 1,
+        "reply": 7,
+        "retweet": 2
+      },
+      "url": "https://x.com/cursor_ai/status/2119880841728000057"
+    },
+    {
+      "created_at": "2026-11-09T19:52:29.000Z",
+      "id": "2119880829212172509",
+      "lang": "",
+      "metrics": {
+        "bookmark": 88,
+        "impression": 82107,
+        "like": 1551,
+        "quote": 35,
+        "reply": 116,
+        "retweet": 75
+      },
+      "url": "https://x.com/cursor_ai/status/2119880829212172509"
+    },
+    {
+      "created_at": "2026-11-05T21:41:13.000Z",
+      "id": "2118458641171013820",
+      "lang": "",
+      "metrics": {
+        "bookmark": 21,
+        "impression": 9219,
+        "like": 81,
+        "quote": 0,
+        "reply": 5,
+        "retweet": 0
+      },
+      "url": "https://x.com/cursor_ai/status/2118458641171013820"
+    },
+    {
+      "created_at": "2026-11-05T21:41:10.000Z",
+      "id": "2118458629091426304",
+      "lang": "",
+      "metrics": {
+        "bookmark": 430,
+        "impression": 111868,
+        "like": 1411,
+        "quote": 122,
+        "reply": 152,
+        "retweet": 120
+      },
+      "url": "https://x.com/cursor_ai/status/2118458629091426304"
+    },
+    {
+      "created_at": "2026-10-30T07:46:39.000Z",
+      "id": "2116074289053175808",
+      "lang": "",
+      "metrics": {
+        "bookmark": 955,
+        "impression": 434199,
+        "like": 3756,
+        "quote": 369,
+        "reply": 304,
+        "retweet": 627
+      },
+      "url": "https://x.com/cursor_ai/status/2116074289053175808"
+    },
+    {
+      "created_at": "2026-10-27T19:12:00.000Z",
+      "id": "2115159597489225937",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 23,
+        "impression": 10851,
+        "like": 77,
+        "quote": 1,
+        "reply": 3,
+        "retweet": 0
+      },
+      "url": "https://x.com/cursor_ai/status/2115159597489225937"
+    },
+    {
+      "created_at": "2026-10-27T19:11:57.000Z",
+      "id": "2115159585548021814",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 597,
+        "impression": 129457,
+        "like": 2362,
+        "quote": 128,
+        "reply": 191,
+        "retweet": 138
+      },
+      "url": "https://x.com/cursor_ai/status/2115159585548021814"
+    },
+    {
+      "created_at": "2026-10-26T22:02:01.000Z",
+      "id": "2114839997568405608",
+      "lang": "",
+      "metrics": {
+        "bookmark": 147,
+        "impression": 61351,
+        "like": 1284,
+        "quote": 60,
+        "reply": 123,
+        "retweet": 66
+      },
+      "url": "https://x.com/cursor_ai/status/2114839997568405608"
+    },
+    {
+      "created_at": "2026-10-26T18:58:10.000Z",
+      "id": "2114793726602285211",
+      "lang": "",
+      "metrics": {
+        "bookmark": 86,
+        "impression": 16052,
+        "like": 101,
+        "quote": 1,
+        "reply": 9,
+        "retweet": 2
+      },
+      "url": "https://x.com/cursor_ai/status/2114793726602285211"
+    },
+    {
+      "created_at": "2026-10-26T18:58:07.000Z",
+      "id": "2114793714531102901",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1264,
+        "impression": 177035,
+        "like": 2433,
+        "quote": 128,
+        "reply": 228,
+        "retweet": 146
+      },
+      "url": "https://x.com/cursor_ai/status/2114793714531102901"
+    },
+    {
+      "created_at": "2026-10-23T15:59:10.000Z",
+      "id": "2113661518780998003",
+      "lang": "",
+      "metrics": {
+        "bookmark": 32,
+        "impression": 15201,
+        "like": 218,
+        "quote": 6,
+        "reply": 17,
+        "retweet": 6
+      },
+      "url": "https://x.com/cursor_ai/status/2113661518780998003"
+    },
+    {
+      "created_at": "2026-10-23T15:59:07.000Z",
+      "id": "2113661506634305834",
+      "lang": "",
+      "metrics": {
+        "bookmark": 899,
+        "impression": 214807,
+        "like": 4573,
+        "quote": 235,
+        "reply": 374,
+        "retweet": 301
+      },
+      "url": "https://x.com/cursor_ai/status/2113661506634305834"
+    },
+    {
+      "created_at": "2026-10-16T20:34:03.000Z",
+      "id": "2111193980981665837",
+      "lang": "",
+      "metrics": {
+        "bookmark": 8,
+        "impression": 7124,
+        "like": 59,
+        "quote": 0,
+        "reply": 3,
+        "retweet": 1
+      },
+      "url": "https://x.com/cursor_ai/status/2111193980981665837"
+    },
+    {
+      "created_at": "2026-10-16T20:34:01.000Z",
+      "id": "2111193969355084011",
+      "lang": "",
+      "metrics": {
+        "bookmark": 9,
+        "impression": 8050,
+        "like": 74,
+        "quote": 0,
+        "reply": 9,
+        "retweet": 0
+      },
+      "url": "https://x.com/cursor_ai/status/2111193969355084011"
+    },
+    {
+      "created_at": "2026-10-16T20:33:58.000Z",
+      "id": "2111193957527146711",
+      "lang": "",
+      "metrics": {
+        "bookmark": 223,
+        "impression": 46237,
+        "like": 1134,
+        "quote": 34,
+        "reply": 108,
+        "retweet": 63
+      },
+      "url": "https://x.com/cursor_ai/status/2111193957527146711"
+    },
+    {
+      "created_at": "2026-10-15T22:56:58.000Z",
+      "id": "2110867556693430293",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 28,
+        "impression": 28378,
+        "like": 523,
+        "quote": 26,
+        "reply": 74,
+        "retweet": 30
+      },
+      "url": "https://x.com/cursor_ai/status/2110867556693430293"
+    },
+    {
+      "created_at": "2026-10-13T19:17:44.000Z",
+      "id": "2110087611763368271",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 181,
+        "impression": 95032,
+        "like": 2115,
+        "quote": 48,
+        "reply": 123,
+        "retweet": 96
+      },
+      "url": "https://x.com/cursor_ai/status/2110087611763368271"
+    },
+    {
+      "created_at": "2026-10-13T18:30:09.000Z",
+      "id": "2110075636094242941",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 11,
+        "impression": 7584,
+        "like": 51,
+        "quote": 0,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/cursor_ai/status/2110075636094242941"
+    },
+    {
+      "created_at": "2026-10-13T18:30:06.000Z",
+      "id": "2110075624253751796",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 8772,
+        "like": 85,
+        "quote": 0,
+        "reply": 5,
+        "retweet": 4
+      },
+      "url": "https://x.com/cursor_ai/status/2110075624253751796"
+    },
+    {
+      "created_at": "2026-10-13T18:30:03.000Z",
+      "id": "2110075611633074295",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 126,
+        "impression": 55844,
+        "like": 1178,
+        "quote": 48,
+        "reply": 104,
+        "retweet": 87
+      },
+      "url": "https://x.com/cursor_ai/status/2110075611633074295"
+    },
+    {
+      "created_at": "2026-10-12T23:10:49.000Z",
+      "id": "2109783879490191502",
+      "lang": "",
+      "metrics": {
+        "bookmark": 975,
+        "impression": 331460,
+        "like": 4490,
+        "quote": 232,
+        "reply": 404,
+        "retweet": 330
+      },
+      "url": "https://x.com/cursor_ai/status/2109783879490191502"
+    },
+    {
+      "created_at": "2026-10-08T20:13:40.000Z",
+      "id": "2108289748628566496",
+      "lang": "",
+      "metrics": {
+        "bookmark": 202,
+        "impression": 75002,
+        "like": 1275,
+        "quote": 19,
+        "reply": 114,
+        "retweet": 77
+      },
+      "url": "https://x.com/cursor_ai/status/2108289748628566496"
+    },
+    {
+      "created_at": "2026-10-07T18:14:03.000Z",
+      "id": "2107897257651769464",
+      "lang": "",
+      "metrics": {
+        "bookmark": 6,
+        "impression": 29289,
+        "like": 107,
+        "quote": 4,
+        "reply": 18,
+        "retweet": 4
+      },
+      "url": "https://x.com/cursor_ai/status/2107897257651769464"
+    },
+    {
+      "created_at": "2026-10-07T18:14:00.000Z",
+      "id": "2107897245282799864",
+      "lang": "",
+      "metrics": {
+        "bookmark": 176,
+        "impression": 255228,
+        "like": 2744,
+        "quote": 95,
+        "reply": 178,
+        "retweet": 126
+      },
+      "url": "https://x.com/cursor_ai/status/2107897245282799864"
+    },
+    {
+      "created_at": "2026-10-06T23:47:05.000Z",
+      "id": "2107618677470494728",
+      "lang": "",
+      "metrics": {
+        "bookmark": 9,
+        "impression": 17157,
+        "like": 80,
+        "quote": 2,
+        "reply": 8,
+        "retweet": 6
+      },
+      "url": "https://x.com/cursor_ai/status/2107618677470494728"
+    },
+    {
+      "created_at": "2026-10-06T23:47:02.000Z",
+      "id": "2107618665751576970",
+      "lang": "",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 21769,
+        "like": 121,
+        "quote": 1,
+        "reply": 5,
+        "retweet": 6
+      },
+      "url": "https://x.com/cursor_ai/status/2107618665751576970"
+    },
+    {
+      "created_at": "2026-10-06T23:46:59.000Z",
+      "id": "2107618653701296162",
+      "lang": "",
+      "metrics": {
+        "bookmark": 366,
+        "impression": 172634,
+        "like": 2305,
+        "quote": 113,
+        "reply": 302,
+        "retweet": 156
+      },
+      "url": "https://x.com/cursor_ai/status/2107618653701296162"
+    },
+    {
+      "created_at": "2026-10-05T16:09:13.000Z",
+      "id": "2107141066403275081",
+      "lang": "",
+      "metrics": {
+        "bookmark": 9,
+        "impression": 9164,
+        "like": 31,
+        "quote": 0,
+        "reply": 5,
+        "retweet": 0
+      },
+      "url": "https://x.com/cursor_ai/status/2107141066403275081"
+    },
+    {
+      "created_at": "2026-10-05T16:09:10.000Z",
+      "id": "2107141054071968154",
+      "lang": "",
+      "metrics": {
+        "bookmark": 5,
+        "impression": 9808,
+        "like": 38,
+        "quote": 1,
+        "reply": 4,
+        "retweet": 1
+      },
+      "url": "https://x.com/cursor_ai/status/2107141054071968154"
+    },
+    {
+      "created_at": "2026-10-05T16:09:07.000Z",
+      "id": "2107141038427308473",
+      "lang": "",
+      "metrics": {
+        "bookmark": 6,
+        "impression": 4544,
+        "like": 44,
+        "quote": 0,
+        "reply": 6,
+        "retweet": 0
+      },
+      "url": "https://x.com/cursor_ai/status/2107141038427308473"
+    },
+    {
+      "created_at": "2026-10-05T16:09:03.000Z",
+      "id": "2107141021947904430",
+      "lang": "",
+      "metrics": {
+        "bookmark": 8,
+        "impression": 12480,
+        "like": 92,
+        "quote": 1,
+        "reply": 9,
+        "retweet": 2
+      },
+      "url": "https://x.com/cursor_ai/status/2107141021947904430"
+    },
+    {
+      "created_at": "2026-10-05T16:08:58.000Z",
+      "id": "2107141004482793827",
+      "lang": "",
+      "metrics": {
+        "bookmark": 221,
+        "impression": 136959,
+        "like": 1340,
+        "quote": 66,
+        "reply": 145,
+        "retweet": 84
+      },
+      "url": "https://x.com/cursor_ai/status/2107141004482793827"
+    },
+    {
+      "created_at": "2026-10-02T17:00:24.000Z",
+      "id": "2106066782155157603",
+      "lang": "",
+      "metrics": {
+        "bookmark": 131,
+        "impression": 76547,
+        "like": 860,
+        "quote": 16,
+        "reply": 93,
+        "retweet": 44
+      },
+      "url": "https://x.com/cursor_ai/status/2106066782155157603"
+    },
+    {
+      "created_at": "2026-10-01T22:30:04.000Z",
+      "id": "2105787358557999585",
+      "lang": "",
+      "metrics": {
+        "bookmark": 346,
+        "impression": 256462,
+        "like": 3726,
+        "quote": 103,
+        "reply": 210,
+        "retweet": 179
+      },
+      "url": "https://x.com/cursor_ai/status/2105787358557999585"
+    },
+    {
+      "created_at": "2026-09-30T21:15:54.000Z",
+      "id": "2105406306966511773",
+      "lang": "",
+      "metrics": {
+        "bookmark": 266,
+        "impression": 147614,
+        "like": 1394,
+        "quote": 34,
+        "reply": 89,
+        "retweet": 110
+      },
+      "url": "https://x.com/cursor_ai/status/2105406306966511773"
+    },
+    {
+      "created_at": "2026-09-29T19:09:31.000Z",
+      "id": "2105012114200887434",
+      "lang": "",
+      "metrics": {
+        "bookmark": 983,
+        "impression": 442202,
+        "like": 3845,
+        "quote": 87,
+        "reply": 203,
+        "retweet": 231
+      },
+      "url": "https://x.com/cursor_ai/status/2105012114200887434"
+    },
+    {
+      "created_at": "2026-09-28T20:14:22.000Z",
+      "id": "2104666044220821594",
+      "lang": "",
+      "metrics": {
+        "bookmark": 149,
+        "impression": 227738,
+        "like": 3154,
+        "quote": 70,
+        "reply": 147,
+        "retweet": 125
+      },
+      "url": "https://x.com/cursor_ai/status/2104666044220821594"
+    },
+    {
+      "created_at": "2026-09-23T20:45:01.000Z",
+      "id": "2102861820457521655",
+      "lang": "",
+      "metrics": {
+        "bookmark": 42,
+        "impression": 23894,
+        "like": 181,
+        "quote": 1,
+        "reply": 6,
+        "retweet": 6
+      },
+      "url": "https://x.com/cursor_ai/status/2102861820457521655"
+    },
+    {
+      "created_at": "2026-09-23T20:45:01.000Z",
+      "id": "2102861818905727328",
+      "lang": "",
+      "metrics": {
+        "bookmark": 20,
+        "impression": 35255,
+        "like": 252,
+        "quote": 3,
+        "reply": 20,
+        "retweet": 5
+      },
+      "url": "https://x.com/cursor_ai/status/2102861818905727328"
+    },
+    {
+      "created_at": "2026-09-23T20:45:01.000Z",
+      "id": "2102861817160904808",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1167,
+        "impression": 416103,
+        "like": 3111,
+        "quote": 108,
+        "reply": 205,
+        "retweet": 159
+      },
+      "url": "https://x.com/cursor_ai/status/2102861817160904808"
+    },
+    {
+      "created_at": "2026-09-23T15:46:59.000Z",
+      "id": "2102786816340562200",
+      "lang": "",
+      "metrics": {
+        "bookmark": 198,
+        "impression": 29979,
+        "like": 237,
+        "quote": 3,
+        "reply": 17,
+        "retweet": 16
+      },
+      "url": "https://x.com/cursor_ai/status/2102786816340562200"
+    },
+    {
+      "created_at": "2026-09-23T15:46:59.000Z",
+      "id": "2102786814633464159",
+      "lang": "",
+      "metrics": {
+        "bookmark": 590,
+        "impression": 309943,
+        "like": 4633,
+        "quote": 90,
+        "reply": 252,
+        "retweet": 194
+      },
+      "url": "https://x.com/cursor_ai/status/2102786814633464159"
+    },
+    {
+      "created_at": "2026-09-22T17:22:13.000Z",
+      "id": "2102448392773435706",
+      "lang": "",
+      "metrics": {
+        "bookmark": 282,
+        "impression": 526930,
+        "like": 4704,
+        "quote": 156,
+        "reply": 268,
+        "retweet": 198
+      },
+      "url": "https://x.com/cursor_ai/status/2102448392773435706"
+    },
+    {
+      "created_at": "2026-09-10T21:31:35.000Z",
+      "id": "2098162493663146411",
+      "lang": "",
+      "metrics": {
+        "bookmark": 128,
+        "impression": 56872,
+        "like": 474,
+        "quote": 3,
+        "reply": 51,
+        "retweet": 3
+      },
+      "url": "https://x.com/cursor_ai/status/2098162493663146411"
+    },
+    {
+      "created_at": "2026-09-10T21:31:34.000Z",
+      "id": "2098162491754741780",
+      "lang": "",
+      "metrics": {
+        "bookmark": 46,
+        "impression": 72932,
+        "like": 433,
+        "quote": 3,
+        "reply": 29,
+        "retweet": 7
+      },
+      "url": "https://x.com/cursor_ai/status/2098162491754741780"
+    }
+  ],
+  "user_id": "1695890961094909952"
 }

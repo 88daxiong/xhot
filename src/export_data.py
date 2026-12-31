@@ -17,16 +17,39 @@ if not os.path.exists(db_path):
     if os.path.exists(alt): db_path=alt
     else: raise SystemExit('ABORT: 找不到 xhot.db（试过 %s）' % db_path)
 db=sqlite3.connect(db_path)
+sys.path.insert(0,D)
+from account_ids import STABLE_IDS, ID_TO_HANDLE
 W=json.load(open(os.path.join(D,'watchlist.json'),encoding='utf-8'))
 STRIP={'text_orig','text_orig_zh','text'}
 def dump(p,o):
     os.makedirs(os.path.dirname(p) or '.',exist_ok=True)
     s=json.dumps(o,ensure_ascii=False,indent=2,sort_keys=True)+'\n'
     if not os.path.exists(p) or open(p,encoding='utf-8').read()!=s: open(p,'w',encoding='utf-8').write(s)
+def follower_rows():
+    for ts,u,uid,name,f,fg,tw in db.execute('select ts,username,user_id,name,followers,following,tweets from followers order by username,ts'):
+        if uid in ID_TO_HANDLE:
+            u=ID_TO_HANDLE[uid]
+        elif (u or '').lower() in STABLE_IDS:
+            continue
+        yield ts,u,uid,name,f,fg,tw
+FOLLOWER_ROWS=list(follower_rows())
 ids={u:i for u,i in db.execute('select username,user_id from followers')}
+for k,uid in STABLE_IDS.items():
+    if any(row[2]==uid for row in FOLLOWER_ROWS):
+        ids[k]=uid
+    else:
+        ids.pop(k,None)
 hist={}
-for ts,u,uid,name,f,fg,tw in db.execute('select ts,username,user_id,name,followers,following,tweets from followers order by username,ts'):
-    hist.setdefault(u,[]).append({'ts':ts,'followers':f,'following':fg,'tweets':tw})
+stable_history={}
+for ts,u,uid,name,f,fg,tw in FOLLOWER_ROWS:
+    point={'ts':ts,'followers':f,'following':fg,'tweets':tw}
+    if u in STABLE_IDS:
+        stable_history.setdefault(u,{})[ts]=point
+    else:
+        hist.setdefault(u,[]).append(point)
+for u,points in stable_history.items():
+    hist[u]=[points[ts] for ts in sorted(points)]
+hist={u:hist[u] for u in sorted(hist)}
 acc={}
 for dom,cfg in W.items():
     if dom.startswith('_'): continue
@@ -40,7 +63,11 @@ for dom,cfg in W.items():
         if u in cfg.get('accounts_zh',[]): a['zh']=True
 n=0
 for k,a in acc.items():
-    r=db.execute('select ts,name,followers from followers where username=? order by ts desc limit 1',(k,)).fetchone()
+    if k in STABLE_IDS:
+        stable=db.execute('select ts,name,followers from followers where user_id=? order by ts desc, rowid desc limit 1',(STABLE_IDS[k],)).fetchone()
+        r=stable
+    else:
+        r=db.execute('select ts,name,followers from followers where username=? order by ts desc limit 1',(k,)).fetchone()
     a.update(user_id=ids.get(k),name=r[1] if r else None,followers=r[2] if r else None,followers_ts=r[0] if r else None)
     uid=ids.get(k); tw=[]
     if uid:

@@ -101,6 +101,17 @@ for a in ACCS_LIST:
     if u:
         ACCS[u] = a
 
+sys.path.insert(0, str(ROOT / "src"))
+from account_ids import DEFAULT_CURRENT as _RENAMED_HANDLES, STABLE_IDS as _RENAMED_IDS
+
+
+def x_username(acc, fallback):
+    handle = str(acc.get("handle", fallback)).lower()
+    if handle in _RENAMED_IDS and acc.get("user_id") == _RENAMED_IDS[handle]:
+        return _RENAMED_HANDLES[handle]
+    return acc.get("handle", fallback)
+
+
 ENT_PEOPLE = {}
 for p in ENT.get("people", []):
     u = str(p.get("handle", "")).lower()
@@ -883,7 +894,7 @@ def build_home() -> str:
         used_ids.add(pid)
         active_handles.append(u)
         acc = ACCS.get(u, {"handle": h.get("handle", u), "name": h.get("name", u), "domains": ["ai"]})
-        url = h.get("url") or f"https://x.com/{acc.get('handle', u)}/status/{pid}"
+        url = h.get("url") or f"https://x.com/{x_username(acc, u)}/status/{pid}"
         sig = sig_by_url.get(url, {})
         why = sig.get("why_it_matters") or ""
         ex_orig = str(h.get("excerpt") or "").strip()
@@ -909,7 +920,7 @@ def build_home() -> str:
             f'data-dom="{" ".join(doms)}" data-person="{esc(u)}" data-core="1" data-co="{"1" if is_co else "0"}" data-q="{esc(q_blob)}">'
             f'<div class="card-head">{avatar_html(u, acc.get("name", u), "")}'
             f'<div class="who"><a class="who-name" href="p/{esc(u)}.html">{esc(acc.get("name", u))} <span class="badge pick">今日必看</span>{today_tag(SITE_DATE == TODAY_BJ)}{bm_badge}</a>'
-            f'<span class="who-sub">@{esc(acc.get("handle", u))} · {esc(SITE_DATE)}</span></div>'
+            f'<span class="who-sub">@{esc(x_username(acc, u))} · {esc(SITE_DATE)}</span></div>'
             f'<div class="card-meta">{dom_badges(doms, is_co)}</div></div>'
             f'<p class="card-takeaway">{esc(h.get("text_zh", ""))}</p>'
             f"{orig_block}"
@@ -964,12 +975,12 @@ def build_home() -> str:
         is_core = (u in CORE_VIP) or (ep.get("tier") == "core")
         is_co = u in COMPANIES
         doms = acc.get("domains") or ["ai"]
-        url = f"https://x.com/{acc.get('handle', u)}/status/{p['id']}"
+        url = f"https://x.com/{x_username(acc, u)}/status/{p['id']}"
         headline = p["gist"] if p["gist"] else ""
         date_short = bj_day(p["ts"])[5:10]
         is_today = bj_day(p["ts"]) == TODAY_BJ
         bm_badge = '<span class="badge bm">高收藏率</span>' if (p["bm"] >= 100 and p["bmr"] >= 0.8) else ""
-        copy_txt = f"{acc.get('name', u)} (@{acc.get('handle', u)}): {headline or p['excerpt']}\n{url}"
+        copy_txt = f"{acc.get('name', u)} (@{x_username(acc, u)}): {headline or p['excerpt']}\n{url}"
         q_blob = f"{acc.get('name','')} {acc.get('handle','')} {headline} {p['excerpt']}".lower()
         ord_seq += 1
 
@@ -979,7 +990,7 @@ def build_home() -> str:
             f'data-dom="{" ".join(doms)}" data-person="{esc(u)}" data-core="{"1" if is_core else "0"}" data-co="{"1" if is_co else "0"}" data-q="{esc(q_blob)}">'
             f'<div class="card-head">{avatar_html(u, acc.get("name", u), "")}'
             f'<div class="who"><a class="who-name" href="p/{esc(u)}.html">{esc(acc.get("name", u))}{today_tag(is_today)}{bm_badge}</a>'
-            f'<span class="who-sub">@{esc(acc.get("handle", u))} · {esc(date_short)}</span></div>'
+            f'<span class="who-sub">@{esc(x_username(acc, u))} · {esc(date_short)}</span></div>'
             f'<div class="card-meta">{dom_badges(doms, is_co)}</div></div>'
             + (f'<p class="card-takeaway">{esc(headline)}</p>' if headline else "")
             + orig_block
@@ -1517,7 +1528,7 @@ def people_cards_html(pref: str) -> str:
             f'<div class="list-row" data-item data-tab="people" data-tags="{" ".join(doms)}{" company" if is_co else ""}" data-q="{esc(q)}">'
             f'<div class="lr-main"><div class="lr-top">{avatar_html(u, acc.get("name", u), pref)}'
             f'<a class="lr-title" href="{pref}p/{esc(u)}.html">{esc(acc.get("name", u))}</a>'
-            f'<span class="lr-owner">@{esc(acc.get("handle", u))} · {fmt_num(acc.get("followers", 0))} 粉丝' + (f' · <span class="delta-up">+{fmt_num(FOLLOWER_DELTA[u])}</span>' if FOLLOWER_DELTA.get(u, 0) >= 100 else '') + f' · {p_cnt} 帖</span>'
+            f'<span class="lr-owner">@{esc(x_username(acc, u))} · {fmt_num(acc.get("followers", 0))} 粉丝' + (f' · <span class="delta-up">+{fmt_num(FOLLOWER_DELTA[u])}</span>' if FOLLOWER_DELTA.get(u, 0) >= 100 else '') + f' · {p_cnt} 帖</span>'
             f'{dom_badges(doms, is_co)}</div>'
             f'<p class="lr-desc">{esc(desc_txt)}</p></div>'
             f'<div class="lr-act"><a class="btn" href="{pref}p/{esc(u)}.html">站内动态 →</a></div></div>'
@@ -1702,9 +1713,15 @@ def build_person_page(u: str) -> str:
             f'<ul class="brief-list">{"".join(f"<li>{esc(b)}</li>" for b in bullets)}</ul></section>'
         )
 
+    sys.path.insert(0, str(ROOT / "src"))
+    from account_ids import DEFAULT_CURRENT, STABLE_IDS
+
+    x_handle = acc.get("current_handle") or (
+        DEFAULT_CURRENT[u] if u in STABLE_IDS and acc.get("user_id") == STABLE_IDS[u] else None
+    ) or acc.get("handle", u)
     p_rows = []
     for idx, p in enumerate(posts[:40]):
-        url = f"https://x.com/{acc.get('handle', u)}/status/{p['id']}"
+        url = f"https://x.com/{x_handle}/status/{p['id']}"
         headline = p["gist"] if p["gist"] else ""
         orig_block = render_orig_box(f"p-orig-{idx}", p["excerpt"], p["is_en"], p["zh_trans"], full_id=str(p["id"]), full_url=url)
         bm_badge = '<span class="badge bm">高收藏率</span>' if (p["bm"] >= 100 and p["bmr"] >= 0.8) else ""
@@ -1727,14 +1744,14 @@ def build_person_page(u: str) -> str:
         f'<div class="page-head">'
         f'<div class="page-head-main">{avatar_html(u, acc.get("name", u), "../", "lg")}'
         f'<div><h1 class="page-title">{esc(acc.get("name", u))}</h1>'
-        f'<p class="page-desc">@{esc(acc.get("handle", u))} · {fmt_num(acc.get("followers", 0))} 粉丝' + (f' (<span class="delta-up">+{fmt_num(FOLLOWER_DELTA[u])} 近期净增</span>)' if FOLLOWER_DELTA.get(u, 0) >= 100 else '') + f' · 近 30 天收录 {len(posts)} 条</p></div></div>'
+        f'<p class="page-desc">@{esc(x_handle)} · {fmt_num(acc.get("followers", 0))} 粉丝' + (f' (<span class="delta-up">+{fmt_num(FOLLOWER_DELTA[u])} 近期净增</span>)' if FOLLOWER_DELTA.get(u, 0) >= 100 else '') + f' · 近 30 天收录 {len(posts)} 条</p></div></div>'
         f'<div class="actions">{dom_badges(doms, is_co)}'
-        f'<a class="btn" href="https://x.com/{esc(acc.get("handle", u))}" target="_blank" rel="noopener noreferrer">X 主页 ↗</a></div></div>'
+        f'<a class="btn" href="https://x.com/{esc(x_handle)}" target="_blank" rel="noopener noreferrer">X 主页 ↗</a></div></div>'
         f"{b_html}"
         f'<h2 class="sec-label"><span>近 30 天站内观点流（共 {len(posts)} 条）</span><a class="btn" href="../people/index.html">← 返回人物与公司</a></h2>'
         f'<div class="sheet">{"".join(p_rows)}</div>'
     )
-    return page_shell(f"{acc.get('name', u)} (@{acc.get('handle', u)}) · XHOT", body, "deep", pref="../")
+    return page_shell(f"{acc.get('name', u)} (@{x_handle}) · XHOT", body, "deep", pref="../")
 
 
 def split_report_paragraphs(inner: str) -> str:
@@ -1874,7 +1891,7 @@ def build_search_index():
     idx = []
     for u, acc in ACCS.items():
         idx.append({
-            "t": f"{acc.get('name', u)} (@{acc.get('handle', u)})",
+            "t": f"{acc.get('name', u)} (@{x_username(acc, u)})",
             "k": "公司" if u in COMPANIES else "人物",
             "u": f"p/{u}.html",
             "q": f"{acc.get('name','')} {acc.get('handle','')} {u}".lower(),

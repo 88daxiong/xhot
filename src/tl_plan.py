@@ -9,7 +9,13 @@ for d,v in W.items():
     for k,x in v.items():
         if k=='groups': [hs.extend(l) for l in x.values()]
         elif k.startswith('accounts'): hs+=x
+import sys
+sys.path.insert(0,D)
+from account_ids import STABLE_IDS
 ids=dict(db.execute('select username,user_id from followers'))
+for k,uid in STABLE_IDS.items():
+    if db.execute('select 1 from followers where user_id=? limit 1',(uid,)).fetchone():
+        ids[k]=uid
 for h in dict.fromkeys(h.lower() for h in hs):
     if h in SKIP or h not in ids: continue
     s=db.execute('select cast(max(cast(id as integer)) as text) from tweets where author_id=?',(ids[h],)).fetchone()[0] or ''
