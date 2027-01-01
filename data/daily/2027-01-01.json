@@ -1,0 +1,98 @@
+{
+  "changelog": [],
+  "date": "2027-01-01",
+  "followers_zh": "涨粉：Tibo +28840、Mustafa Suleyman +10331、Dario Amodei +7827、OpenAI +4009、Andrej Karpathy +3574、Sam Altman +3029。",
+  "gists": {
+    "2138451240434667821": "向阳乔木介绍 OPDS，可理解为电子书版的 RSS，用来搭建可浏览、搜索和下载的电子书房。",
+    "2138456364330443216": "swyx 认为 Pangram 的 AI 文本检测误报率高得惊人，不该轻信句子级检测的高置信度。",
+    "2138460521330598397": "Peter Yang 预测 HBO 新版《哈利·波特》全部播完后会比《权力的游戏》更受欢迎。",
+    "2138470285439598687": "Qwen 发布 Qwen-Audio-4 系列：全双工实时语音、153 种语言的多模态识别，以及 138 种语言、可分别控制音色和风格的语音合成。",
+    "2138487252342980949": "老杨开源小红书工作台“红探”，覆盖选品、写笔记、商品图、热词和违规词检查，并能拆解爆款。",
+    "2138488687654748540": "Tibo 为 12 月密集发布却不够透明道歉，并承认用量重置由人工决定、这次是他关掉了限制；宣布年内最后一次重置时，其实已安排下一次。",
+    "2138501025049030907": "卡尔说有人发现关闭历史记录后 GPT-6.3 Astra 的数学推理有所恢复，Tibo 回应使用时间不应影响模型能力。",
+    "2138504257687179695": "老白整理了 2026 年 X 上刷屏的 10 篇长文中文长图，包括 Dan Koe《如何在一天内重启你的人生》，以及 Claude Code 的用法分享。",
+    "2138505541286584657": "levelsio 说奢侈品市场正在塌陷，因为多数商品成本很低却以高倍加价出售。",
+    "2138521957599457758": "levelsio 说法国创始人分红和工资税负很高，很多人宁可把钱留在公司或控股公司里。",
+    "2138528530237706577": "孙宇晨说勤奋只是 AI 时代成功的充分不必要条件，还需要对 AI 的洞察、提前布局、快速执行和一点运气。",
+    "2138580643252744533": "Greg Brockman 展示用 Astra 创造一种新游戏。",
+    "2138612126964969930": "Paul Graham 认为，若 Epstein 文件全部公开，就不再有为转移选民注意而对外开战的动机。",
+    "2138629600372818354": "CZ 说今年剩下的时间不会再买加密货币。",
+    "2138629787178430794": "Sahil Bloom 回顾 2026 年跑步：全年 2107 英里，并完成多次马拉松。",
+    "2138630362536518061": "Clem Delangue 问 2027 年会是 p(doom) 之年，还是 p(orwell) 之年。",
+    "2138651547093422168": "Huberman Lab 发布 30 分钟的 Essentials 精要节目。",
+    "2138674308386009437": "Gary Vaynerchuk 祝大家 2027 年成为最好的一年。",
+    "2138682344882196642": "Logan Kilpatrick 问大家进入 2027 年时对什么感到乐观。",
+    "2138698859706515649": "Greg Isenberg 分享一个 12 个月做到 100 万美元的数据收集生意。",
+    "2138703305237041183": "NVIDIA AI 祝贺 River AI 用 GB300 GPU 从零预训练出 River-1-Base。",
+    "2138704288365101503": "Amjad Masad 为美国开源权重模型叫好。",
+    "2138721438525751578": "Greg Isenberg 分享如何在 2027 年用 AI 智能体做一人公司。",
+    "2138723985147982294": "Elon Musk 说这些不是预先录好的演示，Optimus 整天都在自主完成这些任务。",
+    "2138730097662202209": "Paul Graham 说人类至少有一件 AI 永远做不到的事：如实写下自己作为人的经历。",
+    "2138745027358831032": "Guillermo Rauch 说发布前深度测试了 Grok 5 beta，认为它是目前最好的 SpaceXSI 模型，前端、动画、WebGPU、数据分析和数理模拟都强，而且很快。",
+    "2138751939575746665": "Elon Musk 说 Grok 5 没有削弱协助 AI/SI 工作的能力，并称其在这方面全球第一。",
+    "2138763963684802683": "Matt Shumer 说，无论你以为 2027 年的 AI 会怎样，都再乘以 100；2026 只是热身。",
+    "2138764319924060214": "Peter Yang 对比 Grok 5 和 Opus 5.6，说其中一个直接拒绝干活。",
+    "2138769433577611699": "Guillermo Rauch 认为，第一个明确以帮助实现 RSI 为目标、而不是阻止它的模型家族，可能会定义这场 AI 竞赛。"
+  },
+  "hide": [
+    "2138629600372818354",
+    "2138612126964969930",
+    "2138460521330598397",
+    "2138674308386009437",
+    "2138682344882196642",
+    "2138645352857080246",
+    "2138604822605762664",
+    "2138496692752429453"
+  ],
+  "highlights": [
+    {
+      "excerpt": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Co …",
+      "handle": "thsottiaux",
+      "likes": 66346,
+      "name": "Tibo",
+      "post_id": "2138488687654748540",
+      "tags": [
+        "code",
+        "model"
+      ],
+      "text_zh": "产品/透明度：Tibo 为 12 月密集发布却缺少说明道歉，并承认用量额度重置由人工决定，这次是他本人关掉了限制；他还说，在宣布“年内最后一次重置”时，其实已经安排了下一次。",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540"
+    },
+    {
+      "excerpt": "🎙️ Today we are releasing the Qwen-Audio-4 series, with three specialized models for real-time speech, recognition, and synthesis.\n\nHighlights:\n- Live: A native full-duplex model for real-time voice interaction and agent …",
+      "handle": "Alibaba_Qwen",
+      "likes": 4630,
+      "name": "Qwen",
+      "post_id": "2138470285439598687",
+      "tags": [
+        "model",
+        "agent"
+      ],
+      "text_zh": "模型/语音：Qwen 发布 Qwen-Audio-4 系列，包括可边听边说、并与智能体协作的全双工实时语音模型，支持 153 种语言的多模态识别，以及可分别控制音色和说话风格、覆盖 138 种语言的语音合成。",
+      "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687"
+    },
+    {
+      "excerpt": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this wa …",
+      "handle": "thsottiaux",
+      "likes": 9677,
+      "name": "Tibo",
+      "post_id": "2138705110570336332",
+      "tags": [
+        "code"
+      ],
+      "text_zh": "工程/隐私：Tibo 说明，关闭 Codex 训练选项后，服务端不会用数据训练模型；但 6 月 Codex 应用的一个缺陷，会在一轮结束后把本地 Git 改动发到服务器，即使分析统计已关闭。该功能已停用，服务端会丢弃这些事件，并会审计其他设置是否也被绕过。",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332"
+    }
+  ],
+  "pin": [
+    "2138488687654748540",
+    "2138470285439598687",
+    "2138705110570336332"
+  ],
+  "summary_zh": [
+    "Tibo 为 12 月密集发布却不够透明道歉，并承认 Codex 用量重置由人工决定：这次是他关掉了限制，宣布“年内最后一次重置”时其实已安排下一次。",
+    "Qwen 发布 Qwen-Audio-4 系列，覆盖全双工实时语音、多语言识别和可控语音合成；Tibo 另说明 Codex 应用曾有缺陷，会在关闭分析统计后仍上传本地 Git 改动。",
+    "话题热度：Dan Koe +345.0%，Qwen 千问 +78.5%，monk mode·dopamine detox +37.9%，GLM 智谱 +29.9%，solopreneur +25.5%；MCP -13.0%，vibe coding -8.4%，Claude Code -8.2%。"
+  ],
+  "topics_zh": "话题：Dan Koe +345.0%，Qwen 千问 +78.5%，monk mode·dopamine detox +37.9%，GLM 智谱 +29.9%，solopreneur +25.5%，搞钱·副业 +15.2%；MCP -13.0%，vibe coding -8.4%，Claude Code -8.2%。"
+}

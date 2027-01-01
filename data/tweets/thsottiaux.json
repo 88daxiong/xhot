@@ -2,6 +2,48 @@
   "handle": "thsottiaux",
   "tweets": [
     {
+      "created_at": "2026-12-31T22:10:14.000Z",
+      "id": "2138759663550452084",
+      "lang": "",
+      "metrics": {
+        "bookmark": 271,
+        "impression": 508141,
+        "like": 10432,
+        "quote": 405,
+        "reply": 1342,
+        "retweet": 447
+      },
+      "url": "https://x.com/thsottiaux/status/2138759663550452084"
+    },
+    {
+      "created_at": "2026-12-31T18:33:28.000Z",
+      "id": "2138705110570336332",
+      "lang": "",
+      "metrics": {
+        "bookmark": 2025,
+        "impression": 1052253,
+        "like": 9677,
+        "quote": 493,
+        "reply": 1425,
+        "retweet": 496
+      },
+      "url": "https://x.com/thsottiaux/status/2138705110570336332"
+    },
+    {
+      "created_at": "2026-12-31T04:13:28.000Z",
+      "id": "2138488687654748540",
+      "lang": "",
+      "metrics": {
+        "bookmark": 5894,
+        "impression": 7043101,
+        "like": 66346,
+        "quote": 2765,
+        "reply": 7241,
+        "retweet": 3026
+      },
+      "url": "https://x.com/thsottiaux/status/2138488687654748540"
+    },
+    {
       "created_at": "2026-12-30T01:37:03.000Z",
       "id": "2138086935554113935",
       "lang": "en",
@@ -2758,48 +2800,6 @@
         "retweet": 150
       },
       "url": "https://x.com/thsottiaux/status/2111566005684289735"
-    },
-    {
-      "created_at": "2026-10-17T16:31:45.000Z",
-      "id": "2111495392559067199",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 381,
-        "impression": 1215430,
-        "like": 5268,
-        "quote": 88,
-        "reply": 826,
-        "retweet": 90
-      },
-      "url": "https://x.com/thsottiaux/status/2111495392559067199"
-    },
-    {
-      "created_at": "2026-10-17T16:21:13.000Z",
-      "id": "2111492738025959922",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 60,
-        "impression": 659220,
-        "like": 2781,
-        "quote": 83,
-        "reply": 402,
-        "retweet": 46
-      },
-      "url": "https://x.com/thsottiaux/status/2111492738025959922"
-    },
-    {
-      "created_at": "2026-10-17T16:20:57.000Z",
-      "id": "2111492673890824348",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 526,
-        "impression": 1644918,
-        "like": 16392,
-        "quote": 823,
-        "reply": 1655,
-        "retweet": 638
-      },
-      "url": "https://x.com/thsottiaux/status/2111492673890824348"
     }
   ],
   "user_id": "1953337039510003712"

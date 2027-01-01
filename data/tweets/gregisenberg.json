@@ -2,6 +2,34 @@
   "handle": "gregisenberg",
   "tweets": [
     {
+      "created_at": "2026-12-31T19:38:21.000Z",
+      "id": "2138721438525751578",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1502,
+        "impression": 44438,
+        "like": 798,
+        "quote": 12,
+        "reply": 93,
+        "retweet": 63
+      },
+      "url": "https://x.com/gregisenberg/status/2138721438525751578"
+    },
+    {
+      "created_at": "2026-12-31T18:08:37.000Z",
+      "id": "2138698859706515649",
+      "lang": "",
+      "metrics": {
+        "bookmark": 437,
+        "impression": 26924,
+        "like": 270,
+        "quote": 1,
+        "reply": 35,
+        "retweet": 20
+      },
+      "url": "https://x.com/gregisenberg/status/2138698859706515649"
+    },
+    {
       "created_at": "2026-12-30T23:43:52.000Z",
       "id": "2138420837397188893",
       "lang": "",
@@ -2772,34 +2800,6 @@
         "retweet": 16
       },
       "url": "https://x.com/gregisenberg/status/2109999311110951151"
-    },
-    {
-      "created_at": "2026-10-12T23:06:17.000Z",
-      "id": "2109782740237181107",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 193,
-        "impression": 43909,
-        "like": 918,
-        "quote": 11,
-        "reply": 155,
-        "retweet": 54
-      },
-      "url": "https://x.com/gregisenberg/status/2109782740237181107"
-    },
-    {
-      "created_at": "2026-10-08T13:31:56.000Z",
-      "id": "2108188646973313195",
-      "lang": "zxx",
-      "metrics": {
-        "bookmark": 3076,
-        "impression": 125353,
-        "like": 1383,
-        "quote": 28,
-        "reply": 127,
-        "retweet": 145
-      },
-      "url": "https://x.com/gregisenberg/status/2108188646973313195"
     }
   ],
   "user_id": "14642331"

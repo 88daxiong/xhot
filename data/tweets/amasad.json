@@ -2,6 +2,62 @@
   "handle": "amasad",
   "tweets": [
     {
+      "created_at": "2026-12-31T22:27:04.000Z",
+      "id": "2138763898761490819",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 80,
+        "impression": 46088,
+        "like": 1015,
+        "quote": 10,
+        "reply": 65,
+        "retweet": 38
+      },
+      "url": "https://x.com/amasad/status/2138763898761490819"
+    },
+    {
+      "created_at": "2026-12-31T18:30:12.000Z",
+      "id": "2138704288365101503",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 194,
+        "impression": 54324,
+        "like": 1027,
+        "quote": 2,
+        "reply": 29,
+        "retweet": 50
+      },
+      "url": "https://x.com/amasad/status/2138704288365101503"
+    },
+    {
+      "created_at": "2026-12-31T17:08:54.000Z",
+      "id": "2138683828571169117",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 183,
+        "impression": 30796,
+        "like": 525,
+        "quote": 15,
+        "reply": 108,
+        "retweet": 41
+      },
+      "url": "https://x.com/amasad/status/2138683828571169117"
+    },
+    {
+      "created_at": "2026-12-31T16:58:09.000Z",
+      "id": "2138681123035373627",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 13,
+        "impression": 7773,
+        "like": 67,
+        "quote": 0,
+        "reply": 13,
+        "retweet": 7
+      },
+      "url": "https://x.com/amasad/status/2138681123035373627"
+    },
+    {
       "created_at": "2026-12-30T08:16:54.000Z",
       "id": "2138187559565971732",
       "lang": "en",
@@ -2744,48 +2800,6 @@
         "retweet": 29
       },
       "url": "https://x.com/amasad/status/2102799031038878172"
-    },
-    {
-      "created_at": "2026-09-22T20:04:51.000Z",
-      "id": "2102489320766800002",
-      "lang": "",
-      "metrics": {
-        "bookmark": 120,
-        "impression": 147369,
-        "like": 1224,
-        "quote": 3,
-        "reply": 125,
-        "retweet": 42
-      },
-      "url": "https://x.com/amasad/status/2102489320766800002"
-    },
-    {
-      "created_at": "2026-09-21T19:40:21.000Z",
-      "id": "2102120769232978174",
-      "lang": "",
-      "metrics": {
-        "bookmark": 517,
-        "impression": 145118,
-        "like": 881,
-        "quote": 5,
-        "reply": 59,
-        "retweet": 44
-      },
-      "url": "https://x.com/amasad/status/2102120769232978174"
-    },
-    {
-      "created_at": "2026-09-21T01:53:23.000Z",
-      "id": "2101852258468299182",
-      "lang": "",
-      "metrics": {
-        "bookmark": 234,
-        "impression": 100021,
-        "like": 2477,
-        "quote": 12,
-        "reply": 132,
-        "retweet": 52
-      },
-      "url": "https://x.com/amasad/status/2101852258468299182"
     }
   ],
   "user_id": "166138615"

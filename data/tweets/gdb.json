@@ -2,6 +2,20 @@
   "handle": "gdb",
   "tweets": [
     {
+      "created_at": "2026-12-31T10:18:52.000Z",
+      "id": "2138580643252744533",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1033,
+        "impression": 322582,
+        "like": 4809,
+        "quote": 24,
+        "reply": 213,
+        "retweet": 189
+      },
+      "url": "https://x.com/gdb/status/2138580643252744533"
+    },
+    {
       "created_at": "2026-12-30T20:37:52.000Z",
       "id": "2138374030289772571",
       "lang": "en",
@@ -2786,20 +2800,6 @@
         "retweet": 39
       },
       "url": "https://x.com/gdb/status/2098157918906384676"
-    },
-    {
-      "created_at": "2026-09-10T21:12:15.000Z",
-      "id": "2098157627838480705",
-      "lang": "",
-      "metrics": {
-        "bookmark": 557,
-        "impression": 433560,
-        "like": 2590,
-        "quote": 26,
-        "reply": 131,
-        "retweet": 129
-      },
-      "url": "https://x.com/gdb/status/2098157627838480705"
     }
   ],
   "user_id": "162124540"
