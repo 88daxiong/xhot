@@ -542,8 +542,8 @@
   // 4. Homepage Feed filter + Musk signal sorter (curated / bookmark rate / newest)
   var feedList = document.getElementById('feedList');
   if(feedList){
-    var state = { dom: 'all', person: 'all', sort: 'curated', q: '', limit: 20 };
-    var lastSort = 'curated';
+    var state = { dom: 'all', person: 'all', sort: 'new', q: '', limit: 20 };
+    var lastSort = 'new';
     var domBar = document.getElementById('domFilter');
     var pplBar = document.getElementById('peopleStrip');
     var sortBar = document.getElementById('feedSort');

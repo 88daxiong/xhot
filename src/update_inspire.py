@@ -6,7 +6,7 @@
   - 人工收录（origin=manual）只读不改、不删；自动条目（origin=auto）只追加。
   - 只收原作者自己发出的原帖：正文以「RT @」开头的转发直接排除；正文被截断（以 … 结尾）或找不到全文的不收。
   - 同一玩法（神经可塑性文章 + 让 AI 结合聊天记录自查）的改写，归入置顶条目的「同类变体」，不单独占卡。
-  - 识别范围（扩充后）：可直接使用的提示词、Skill、方法总结、技术长文。命中的原帖按组追加到 collections 里的「定时新收录」主题，页面默认折叠显示。
+  - 识别范围（扩充后）：可直接使用的提示词、Skill、方法总结、技术长文。命中的原帖只追加到 auto_candidates，确认后再上页面；不直接写入 collections / variants。
   - 同一玩法的改写（把一篇文章交给了解你的 AI、学习提示词清单、苏格拉底式追问）归入对应条目的同类变体。
   - 转述、翻译、搬运（转译、[译]、据说、整理了以下、有人分享 等）写入 auto_candidates，留给人工判断，不直接上页。
   - 线索帖（主帖只说「👇」而正文在回复里）、转发、截断文本不收。
@@ -268,26 +268,28 @@ def main() -> None:
             excluded += 1
             continue
         link = f"https://x.com/{h}/status/{pid}"
+        # 自动结果只进候选，确认后再上页面（不直接写入 variants / collections）
         if kind == "family":
-            d.setdefault("variants", []).append({
-                "post_id": pid, "author_name": h, "handle": h, "url": link,
-                "created_bj": bj(ca), "changed": angle(t), "text": t, "post_kind": "original", "origin": "auto",
+            d.setdefault("auto_candidates", []).append({
+                "post_id": pid, "handle": h, "url": link, "created_bj": bj(ca),
+                "excerpt": t[:160], "origin": "auto",
+                "note": "疑似置顶提示词的同类变体，需人工确认后再上页",
+                "full_text": t, "kind": kind, "changed": angle(t),
             })
-            _NEW_INSPIRE_IDS.append("insp-" + str(pid))
-            added_var += 1
+            added_cand += 1
             continue
         if kind in ("article_play", "inspire"):
             host = find_variant_host(d, kind, t)
-            if host is not None:
-                if not isinstance(host.get("variants"), list):
-                    host["variants"] = []
-                host["variants"].append({
-                    "post_id": pid, "author_name": h, "handle": h, "url": link, "created_bj": bj(ca),
-                    "changed": "同一玩法的改写（定时收录）", "text": t, "post_kind": "original", "origin": "auto",
-                })
-                _NEW_INSPIRE_IDS.append("insp-" + str(pid))
-                added_var += 1
-                continue
+            note = "同一玩法改写，需人工确认后再挂到对应条目" if host is not None else "可直接使用的提示词/方法，需人工确认后再上页"
+            d.setdefault("auto_candidates", []).append({
+                "post_id": pid, "handle": h, "url": link, "created_bj": bj(ca),
+                "excerpt": t[:160], "origin": "auto", "note": note,
+                "full_text": t, "kind": kind,
+                "type": "提示词" if PROMPT_RX.search(t) else ("Skill" if re.search(r"skill", t, re.I) else "方法"),
+                "title": title_of(t),
+            })
+            added_cand += 1
+            continue
         if kind in ("retell", "weak"):
             if kind == "weak" and not (SELF_GROUP_RX.search(t) or FRAME_GROUP_RX.search(t) or PROMPT_RX.search(t)):
                 continue
@@ -297,23 +299,24 @@ def main() -> None:
             })
             added_cand += 1
             continue
+        # self_old 等其余可上页候选
         g = "self" if kind in ("article_play", "self_old") else group_of(t)
-        append_auto(d, g, {
-            "id": f"insp-{pid}", "group": g, "topic": AUTO_TOPIC,
+        d.setdefault("auto_candidates", []).append({
+            "post_id": pid, "handle": h, "url": link, "created_bj": bj(ca),
+            "excerpt": t[:160], "origin": "auto",
+            "note": "定时识别到的方法/提示词，需人工确认后再上页",
+            "full_text": t, "kind": kind, "group": g,
             "type": "提示词" if PROMPT_RX.search(t) else ("Skill" if re.search(r"skill", t, re.I) else "方法"),
-            "title": title_of(t), "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
-            "author_name": h, "handle": h, "post_id": pid, "url": link, "created_bj": bj(ca),
-            "post_kind": "original", "text": t, "origin": "auto",
+            "title": title_of(t),
         })
-        _NEW_INSPIRE_IDS.append("insp-" + str(pid))
-        added_auto += 1
+        added_cand += 1
     d["auto_checked"] = checked
 
     if manual_before != manual_snapshot(d):
         raise SystemExit("ABORT: inspire 人工收录被改动")
-    changed = added_var or added_auto or added_cand or excluded or len(checked) != len(d.get("auto_checked") or [])
-    print(f"inspire: 新增同类变体 {added_var}，定时新收录 {added_auto}，待人工判断候选 {added_cand}，排除 {excluded}，同类变体共 {len(d.get('variants', []))}")
-    if (added_var or added_auto or added_cand or excluded or checked) and not a.dry_run:
+    changed = added_cand or excluded or len(checked) != len(d.get("auto_checked") or [])
+    print(f"inspire: 新增候选 {added_cand}（自动结果只进候选），排除 {excluded}，变体仍为人工/既有 {len(d.get('variants', []))}")
+    if (added_cand or excluded or checked) and not a.dry_run:
         DATA.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         _record_inspire_added(_NEW_INSPIRE_IDS)
 

@@ -173,6 +173,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 import deepread  # 人物「深度阅读」页面
 BJ_TZ = _tz(_td(hours=8))
 TODAY_BJ = os.environ.get("XHOT_TODAY") or _dt.now(BJ_TZ).date().isoformat()
+YESTERDAY_BJ = (_dt.now(BJ_TZ).date() - __import__("datetime").timedelta(days=1)).isoformat()
 ADDED_DATES = load_json("data/added_dates.json", {}) or {}
 REPO_ADDED = {str(k).lower(): str(v) for k, v in (ADDED_DATES.get("repos") or {}).items()}
 INSPIRE_ADDED = {str(k).lower(): str(v) for k, v in (ADDED_DATES.get("inspire") or {}).items()}
@@ -307,6 +308,17 @@ for d in DAILIES:
                 ZH_TRANS[pid] = str(h["excerpt_zh"]).strip()
             if h.get("text_zh") and pid not in GISTS:
                 GISTS[pid] = str(h["text_zh"]).strip()
+
+# 补充中文要点（data/gists_supplement.json），不覆盖已有 gist
+_GIST_SUP = load_json("data/gists_supplement.json", {}) or {}
+if isinstance(_GIST_SUP, dict):
+    _gmap = _GIST_SUP.get("gists") if isinstance(_GIST_SUP.get("gists"), dict) else {
+        k: v for k, v in _GIST_SUP.items() if isinstance(v, str) and re.fullmatch(r"\d{6,}", str(k))
+    }
+    for _pid, _g in (_gmap or {}).items():
+        _pid, _g = str(_pid), str(_g or "").strip()
+        if _g and _pid not in GISTS:
+            GISTS[_pid] = _g
 
 weekly_files = sorted(glob.glob(str(ROOT / "data/weekly/*.json")))
 WEEKLY = load_json(os.path.relpath(weekly_files[-1], ROOT), {}) if weekly_files else {}
@@ -869,6 +881,48 @@ def metric_bar_html(likes: int, bms: int = 0, bmr: float = 0.0, rts: int = 0, vi
     return "".join(parts)
 
 
+
+def zh_gist_from_text(text: str, limit: int = 72) -> str:
+    """从中文原文抽一句要点；英文原文不在这里硬翻。"""
+    t = re.sub(r"https?://\S+", "", str(text or "")).strip()
+    t = re.sub(r"\s+", " ", t)
+    if not t or not re.search(r"[一-鿿]", t):
+        return ""
+    parts = re.split(r"(?<=[。！？!?；;])\s*", t)
+    cand = next((x.strip() for x in parts if len(x.strip()) >= 8), t)
+    cand = re.sub(r"^[@#]\S+\s*", "", cand).strip()
+    if len(cand) > limit:
+        cut = cand[:limit]
+        sp = max(cut.rfind("，"), cut.rfind("。"), cut.rfind("；"), cut.rfind(" "))
+        cand = (cut[:sp] if sp >= 24 else cut).rstrip("，,;；、 ") + "…"
+    return cand
+
+
+def post_is_rt(excerpt: str) -> bool:
+    return str(excerpt or "").lstrip().startswith("RT @")
+
+
+def topic_keywords(title: str, stance: str = "") -> list[str]:
+    blob = f"{title} {stance}"
+    words = re.findall(r"[A-Za-z][A-Za-z0-9_+-]{2,}|[一-鿿]{2,}", blob)
+    stop = {"the", "and", "for", "with", "that", "this", "from", "are", "agent", "agents"}
+    out = []
+    for w in words:
+        wl = w.lower()
+        if wl in stop:
+            continue
+        if w not in out:
+            out.append(w)
+    return out[:12]
+
+
+def post_matches_topic(excerpt: str, gist: str, keys: list[str]) -> bool:
+    if not keys:
+        return True
+    blob = f"{excerpt} {gist}".lower()
+    return any(k.lower() in blob for k in keys)
+
+
 def build_home() -> str:
     summary = LATEST_DAILY.get("summary_zh") or []
     brief_html = ""
@@ -896,7 +950,11 @@ def build_home() -> str:
         acc = ACCS.get(u, {"handle": h.get("handle", u), "name": h.get("name", u), "domains": ["ai"]})
         url = h.get("url") or f"https://x.com/{x_username(acc, u)}/status/{pid}"
         sig = sig_by_url.get(url, {})
-        why = sig.get("why_it_matters") or ""
+        why = str(sig.get("why_it_matters") or "").strip()
+        takeaway = str(h.get("text_zh") or "").strip()
+        # 与卡片要点完全相同或高度复述时不再重复「为什么重要」
+        if why and takeaway and (why == takeaway or why in takeaway or takeaway in why):
+            why = ""
         ex_orig = str(h.get("excerpt") or "").strip()
         ex_zh = str(h.get("excerpt_zh") or ZH_TRANS.get(pid) or "").strip()
         orig_en = is_english(ex_orig)
@@ -916,7 +974,7 @@ def build_home() -> str:
         ord_seq += 1
 
         cards_html.append(
-            f'<article class="feed-row" data-ord="{ord_seq}" data-ts="{esc(SITE_DATE)}" data-bm="{bms}" data-bmr="{bmr}" '
+            f'<article class="feed-row" data-ord="{ord_seq}" data-ts="{esc(SITE_DATE)}T23:59:59+08:00" data-bm="{bms}" data-bmr="{bmr}" '
             f'data-dom="{" ".join(doms)}" data-person="{esc(u)}" data-core="1" data-co="{"1" if is_co else "0"}" data-q="{esc(q_blob)}">'
             f'<div class="card-head">{avatar_html(u, acc.get("name", u), "")}'
             f'<div class="who"><a class="who-name" href="p/{esc(u)}.html">{esc(acc.get("name", u))} <span class="badge pick">今日必看</span>{today_tag(SITE_DATE == TODAY_BJ)}{bm_badge}</a>'
@@ -965,9 +1023,27 @@ def build_home() -> str:
         if len(selected_feed) >= 60:
             break
 
-    selected_feed.sort(key=lambda p: (1 if p["gist"] else 0, p["bmr"] if p["bm"] >= 50 else 0, p["ts"][:10]), reverse=True)
+    # 默认今天优先：先按北京日新旧，再按时间；高收藏旧帖单独成块，不占默认前排
+    def _day_rank(p):
+        d = bj_day(p["ts"])
+        if d == TODAY_BJ:
+            return 2
+        if d == YESTERDAY_BJ:
+            return 1
+        return 0
 
-    for idx, p in enumerate(selected_feed):
+    selected_feed.sort(key=lambda p: (_day_rank(p), p["ts"]), reverse=True)
+    recent_feed = [p for p in selected_feed if _day_rank(p) > 0]
+    older_feed = [p for p in selected_feed if _day_rank(p) == 0]
+    high_bm_old = [
+        p for p in older_feed
+        if (p["bm"] >= 100 and p["bmr"] >= 0.8) or (p["bm"] >= 200 and p["bmr"] >= 0.5)
+    ][:12]
+    high_bm_ids = {p["id"] for p in high_bm_old}
+    # 主列表：今天/昨天 + 其余非高收藏旧帖（仍可供「精选/高收藏率」切换）
+    main_feed = recent_feed + [p for p in older_feed if p["id"] not in high_bm_ids]
+
+    for idx, p in enumerate(main_feed):
         u = p["u"]
         active_handles.append(u)
         acc = ACCS.get(u, {"handle": u, "name": u, "domains": ["ai"]})
@@ -1000,6 +1076,47 @@ def build_home() -> str:
             f'<button type="button" class="btn" data-copy="{esc(copy_txt)}">复制</button>'
             f'<a class="btn subtle" href="{safe_url(url)}" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a>'
             f"</div></div></article>"
+        )
+
+    # 近期高收藏（昨天以前）：单独区块，避免挤占今天默认视野
+    bm_section_html = ""
+    if high_bm_old:
+        bm_cards = []
+        for idx, p in enumerate(high_bm_old):
+            u = p["u"]
+            active_handles.append(u)
+            acc = ACCS.get(u, {"handle": u, "name": u, "domains": ["ai"]})
+            ep = ENT_PEOPLE.get(u, {})
+            is_core = (u in CORE_VIP) or (ep.get("tier") == "core")
+            is_co = u in COMPANIES
+            doms = acc.get("domains") or ["ai"]
+            url = f"https://x.com/{x_username(acc, u)}/status/{p['id']}"
+            headline = p["gist"] if p["gist"] else ""
+            date_short = bj_day(p["ts"])[5:10]
+            bm_badge = '<span class="badge bm">高收藏率</span>' if (p["bm"] >= 100 and p["bmr"] >= 0.8) else ""
+            copy_txt = f"{acc.get('name', u)} (@{x_username(acc, u)}): {headline or p['excerpt']}\n{url}"
+            q_blob = f"{acc.get('name','')} {acc.get('handle','')} {headline} {p['excerpt']}".lower()
+            orig_block = render_orig_box(f"bm-orig-{idx}", p["excerpt"], p["is_en"], p["zh_trans"], full_id=str(p["id"]), full_url=url)
+            bm_cards.append(
+                f'<article class="feed-row" data-ord="{1000 + idx}" data-ts="{esc(p["ts"])}" data-bm="{p["bm"]}" data-bmr="{p["bmr"]}" '
+                f'data-dom="{" ".join(doms)}" data-person="{esc(u)}" data-core="{"1" if is_core else "0"}" data-co="{"1" if is_co else "0"}" data-q="{esc(q_blob)}">'
+                f'<div class="card-head">{avatar_html(u, acc.get("name", u), "")}'
+                f'<div class="who"><a class="who-name" href="p/{esc(u)}.html">{esc(acc.get("name", u))}{bm_badge}</a>'
+                f'<span class="who-sub">@{esc(x_username(acc, u))} · {esc(date_short)}</span></div>'
+                f'<div class="card-meta">{dom_badges(doms, is_co)}</div></div>'
+                + (f'<p class="card-takeaway">{esc(headline)}</p>' if headline else "")
+                + orig_block
+                + f'<div class="card-foot"><div class="metrics">{metric_bar_html(p["like"], p["bm"], p["bmr"], p["rt"], p["view"])}</div>'
+                f'<div class="actions">'
+                f'<a class="btn" href="p/{esc(u)}.html">站内主页</a>'
+                f'<button type="button" class="btn" data-copy="{esc(copy_txt)}">复制</button>'
+                f'<a class="btn subtle" href="{safe_url(url)}" target="_blank" rel="noopener noreferrer">X 原帖 ↗</a>'
+                f"</div></div></article>"
+            )
+        bm_section_html = (
+            f'<details class="bm-archive" open>'
+            f'<summary><span>近期高收藏</span><small>昨天以前 · {len(high_bm_old)} 条 · 不占今天默认前排</small></summary>'
+            f'<div class="sheet" id="bmList">{"".join(bm_cards)}</div></details>'
         )
 
     present_set = set(active_handles)
@@ -1066,13 +1183,14 @@ def build_home() -> str:
         f'<button type="button" data-dom="money">搞钱</button>'
         f'<button type="button" data-dom="growth">成长</button></div>'
         f'<div class="seg" id="feedSort" role="group" aria-label="排序方式">'
-        f'<button type="button" class="on" data-sort="curated">精选</button>'
-        f'<button type="button" data-sort="bm">高收藏率</button>'
-        f'<button type="button" data-sort="new">最新</button></div>'
+        f'<button type="button" class="on" data-sort="new">最新</button>'
+        f'<button type="button" data-sort="curated">精选</button>'
+        f'<button type="button" data-sort="bm">高收藏率</button></div>'
         f'<input type="search" id="feedSearch" class="search-in" placeholder="过滤观点、人名、公司、关键词…" autocomplete="off">'
         f"</div>"
         f'<div class="sheet" id="feedList">{"".join(cards_html)}</div>'
         f'<div class="empty" id="feedEmpty" hidden>当前筛选条件下没有观点，试试切回「全部」。</div>'
+        f"{bm_section_html}"
         f"</div>"
         f'<aside class="side-rail" id="homeRail" aria-label="开源与 Skill 速查">'
         f'<section class="rail-box" id="railOss">'
@@ -1280,7 +1398,7 @@ def build_inspire_pane() -> str:
     if recent:
         recent_html = f'<div class="list-sheet insp-recent-list">{"".join(_insp_row(it, show_added=True) for it in recent)}</div>'
     else:
-        recent_html = '<p class="insp-none">近 7 天没有新收录的启发，直接看下面的精华区。</p>'
+        recent_html = '<p class="insp-none">近 7 天没有新确认上页的启发；自动识别的条目在候选池，确认前不展示。下面是精华区。</p>'
     arch_html = ""
     if older:
         by_month = {}
@@ -1295,18 +1413,18 @@ def build_inspire_pane() -> str:
             )
         arch_html = (
             f'<details class="insp-more insp-archive"><summary>往期存档 <small>{len(older)} 条</small>'
-            f'<span class="insp-note">收录超过 7 天的定时收录，按月份分组，点开再看</span></summary>'
+            f'<span class="insp-note">人工确认后上页、且收录超过 7 天的条目，按月份分组</span></summary>'
             f'{"".join(months)}</details>'
         )
     else:
         arch_html = (
             '<details class="insp-more insp-archive"><summary>往期存档 <small>0 条</small>'
-            '<span class="insp-note">定时收录超过 7 天后会按月份归档到这里</span></summary></details>'
+            '<span class="insp-note">确认上页的条目超过 7 天后会归档到这里；自动候选不在此展示</span></summary></details>'
         )
     today_hint = f" · 今天 +{today_n}" if today_n else ""
     return (
         f'<section class="insp-pane" data-tab-pane="inspire" hidden>'
-        f'<p class="insp-criteria">「启发」每天早上随刷新自动收录（只收原作者原帖）。收录标准：有明确来源、能直接拿来用。同一玩法的改写收进「同类变体」，不单独占卡。</p>'
+        f'<p class="insp-criteria">「启发」每天早上随刷新识别候选（只收原作者原帖），确认后再上页。页面上的精华区仍是人工整理；自动结果默认不直接展示。</p>'
         f'<h2 class="sec-label insp-sec insp-layer" id="inspire-recent"><span>最近新增</span><small>近 7 天（{_eh(RECENT_FROM_BJ)} 起）· {len(recent)} 条{today_hint} · 按收录时间倒序</small></h2>'
         f'{recent_html}'
         f'<h2 class="sec-label insp-sec insp-layer" id="inspire-picks"><span>精华区</span><small>长期复用 · 人工整理</small></h2>'
@@ -1406,7 +1524,7 @@ def build_weapons() -> str:
 
     body = (
         f'<div class="page-head"><div><h1 class="page-title">武器库</h1>'
-        f'<p class="page-desc">{full_cnt} 个工程级 Skill 置顶；点「使用 / 阅读」可切换 Claude Code / Codex / Cursor 落盘路径并一键复制终端写入命令。</p></div>'
+        f'<p class="page-desc">共 {len(SKILLS)} 个 Skill，其中 {full_cnt} 个全文置顶；点「使用 / 阅读」可切换 Claude Code / Codex / Cursor 落盘路径并一键复制终端写入命令。</p></div>'
         f'<span class="meta-pill">{len(SKILLS)} Skills · {len(PROMPTS_V)} Verified · {len(CANDIDATES_V3)} 候选 · <a href="../history/index.html" class="arch-link">时间归档 ({len(DAILIES)} 期) →</a></span></div>'
         f'<div data-filter-root data-default-tab="skills" data-cand-src="../assets/prompts_candidate_v3.json">'
         f'<div class="toolbar">'
@@ -1607,7 +1725,29 @@ def build_deep() -> str:
             src_url = d.get("source_url", "")
             ep = ENT_PEOPLE.get(u, {})
             bullets = ep.get("week_bullets") or (WEEKLY_PEOPLE.get(u, {}).get("bullets") or [])
-            local_posts = sorted([p for p in FEED_POSTS if p["u"] == u], key=lambda x: x["ts"], reverse=True)[:3]
+            src_pid = ""
+            m_src = re.search(r"/status/(\d+)", str(src_url or ""))
+            if m_src:
+                src_pid = m_src.group(1)
+            keys = topic_keywords(str(t.get("topic_title") or ""), str(d.get("stance") or ""))
+            cand_posts = [p for p in FEED_POSTS if p["u"] == u and not post_is_rt(p["excerpt"])]
+            # 优先：议题原帖 > 命中议题词的原帖 > 最近原帖；转发与无关帖不进依据
+            ranked = []
+            for p in cand_posts:
+                score = 0
+                if src_pid and p["id"] == src_pid:
+                    score += 100
+                if post_matches_topic(p["excerpt"], p.get("gist") or "", keys):
+                    score += 10
+                if score <= 0 and src_pid:
+                    continue  # 有明确原帖时，不拿无关发言充数
+                if score <= 0:
+                    # 无明确原帖时，只留最近且尽量短列表
+                    score = 1
+                ranked.append((score, p["ts"], p))
+            ranked.sort(key=lambda x: (x[0], x[1]), reverse=True)
+            local_posts = [p for _, __, p in ranked[:3]]
+            # 若过滤后为空，不强行塞转发/无关帖
 
             ev_parts = []
             if bullets:
@@ -1625,7 +1765,7 @@ def build_deep() -> str:
                     + f'<p class="orig-txt"{lang_attr}>{esc(post_full_text(str(lp["id"]), lp["excerpt"]))}</p></div>'
                 )
             if not ev_parts:
-                ev_parts.append('<div class="local-ev-item">站内近期未抓到该账号的独立原帖，可直接查看其站内档案或前往 X 原帖。</div>')
+                ev_parts.append('<div class="local-ev-item">站内近期未抓到与该议题相关的独立原帖（已排除转发与无关帖），可直接查看其站内档案或前往 X 原帖。</div>')
 
             ev_parts.append(
                 f'<div class="actions ev-foot">'
@@ -1656,10 +1796,18 @@ def build_deep() -> str:
             f'{"".join(deb_rows)}</article>'
         )
 
+    dr_banner = (
+        '<aside class="dr-banner" aria-label="深度阅读入口">'
+        '<div class="dr-banner-main"><strong>深度阅读</strong>'
+        '<span>卡兹克等作者的长文目录、中文整理与可复制提示词</span></div>'
+        '<a class="btn accent" href="../people/read/index.html">进入深度阅读 →</a>'
+        '</aside>'
+    )
     body = (
         f'<div class="page-head"><div><h1 class="page-title">深解</h1>'
         f'<p class="page-desc">深度周报、一线实战与核心议题交锋——全部支持站内直接阅读依据与原文，非必要不跳出站外。</p></div>'
-        f'<span class="meta-pill">{len(REPORTS)} 篇报告 · {len(ENT.get("topics",[]))} 个议题 · <a href="../history/index.html" class="arch-link">时间归档 ({len(DAILIES)} 期) →</a></span></div>'
+        f'<span class="meta-pill">{len(REPORTS)} 篇报告 · {len(ENT.get("topics",[]))} 个议题 · <a href="../history/index.html" class="arch-link">时间归档 ({len(DAILIES)} 期) →</a> · <a href="../people/read/index.html" class="arch-link">深度阅读 →</a></span></div>'
+        f"{dr_banner}"
         f'<div data-filter-root data-default-tab="reports">'
         f'<div class="toolbar"><div class="seg" data-tabs role="tablist">'
         f'<button type="button" class="on" data-tab="reports">深度报告 <small>{len(REPORTS)}</small>{("<em class=\"tab-delta\">最新 " + esc(latest["slug"]) + "</em>") if latest else ""}{("<em class=\"tab-delta\">本周新</em>") if latest and in_recent(REPORT_DAYS.get(latest["slug"], "")) else ""}</button>'
@@ -1705,6 +1853,11 @@ def build_person_page(u: str) -> str:
     is_co = u in COMPANIES
     posts = [p for p in FEED_POSTS if p["u"] == u]
     posts.sort(key=lambda x: x["ts"], reverse=True)
+    low_note = ""
+    if len(posts) <= 2:
+        low_note = (
+            f'<p class="person-low">近 30 天站内收录很少（{len(posts)} 条）。可能发帖少、改名未对齐，或暂未抓到原创发言。</p>'
+        )
 
     b_html = ""
     if bullets:
@@ -1723,6 +1876,10 @@ def build_person_page(u: str) -> str:
     for idx, p in enumerate(posts[:40]):
         url = f"https://x.com/{x_handle}/status/{p['id']}"
         headline = p["gist"] if p["gist"] else ""
+        if not headline and not p["is_en"]:
+            headline = zh_gist_from_text(post_full_text(str(p["id"]), p["excerpt"]))
+        elif not headline and p.get("zh_trans"):
+            headline = zh_gist_from_text(p["zh_trans"])
         orig_block = render_orig_box(f"p-orig-{idx}", p["excerpt"], p["is_en"], p["zh_trans"], full_id=str(p["id"]), full_url=url)
         bm_badge = '<span class="badge bm">高收藏率</span>' if (p["bm"] >= 100 and p["bmr"] >= 0.8) else ""
         p_rows.append(
@@ -1747,7 +1904,7 @@ def build_person_page(u: str) -> str:
         f'<p class="page-desc">@{esc(x_handle)} · {fmt_num(acc.get("followers", 0))} 粉丝' + (f' (<span class="delta-up">+{fmt_num(FOLLOWER_DELTA[u])} 近期净增</span>)' if FOLLOWER_DELTA.get(u, 0) >= 100 else '') + f' · 近 30 天收录 {len(posts)} 条</p></div></div>'
         f'<div class="actions">{dom_badges(doms, is_co)}'
         f'<a class="btn" href="https://x.com/{esc(x_handle)}" target="_blank" rel="noopener noreferrer">X 主页 ↗</a></div></div>'
-        f"{b_html}"
+        f"{low_note}{b_html}"
         f'<h2 class="sec-label"><span>近 30 天站内观点流（共 {len(posts)} 条）</span><a class="btn" href="../people/index.html">← 返回人物与公司</a></h2>'
         f'<div class="sheet">{"".join(p_rows)}</div>'
     )
@@ -1950,6 +2107,87 @@ def build_search_index():
                 "u": f"history/index.html#{dt}",
                 "q": f"{dt} 历史 归档 {str(d.get('summary_zh') or '')[:120]}".lower(),
             })
+    # 深度阅读
+    idx.append({
+        "t": "深度阅读 · 作者长文目录与中文整理",
+        "k": "深度阅读",
+        "u": "people/read/index.html",
+        "q": "深度阅读 deepread 长文 卡兹克 khazix dan koe 整理 提示词",
+    })
+    try:
+        dr_people = deepread.load_people()
+    except Exception:
+        dr_people = []
+    for person in dr_people or []:
+        slug = person.get("slug") or ""
+        name = person.get("name") or slug
+        idx.append({
+            "t": f"深度阅读 · {name}",
+            "k": "深度阅读",
+            "u": f"people/read/{slug}/index.html",
+            "q": f"深度阅读 {name} {slug} {person.get('handle','')} {person.get('one_liner','')}".lower(),
+        })
+        for art in (person.get("articles") or [])[:80]:
+            title = art.get("title_zh") or art.get("title") or ""
+            if not title:
+                continue
+            idx.append({
+                "t": f"{title}",
+                "k": "深度阅读",
+                "u": f"people/read/{slug}/{art.get('id')}.html",
+                "q": f"深度阅读 {name} {title} {art.get('title','')}".lower(),
+            })
+    # 启发（仅已上页的人工整理 / 非待补充自动条目）
+    idx.append({
+        "t": "武器库 · 启发",
+        "k": "启发",
+        "u": "prompts/index.html#inspire-picks",
+        "q": "启发 inspire 提示词 方法 思考框架 武器库",
+    })
+    if INSPIRE:
+        pin = INSPIRE.get("pinned") or {}
+        if pin.get("title"):
+            idx.append({
+                "t": f"启发置顶 · {pin.get('title')}",
+                "k": "启发",
+                "u": "prompts/index.html#inspire-picks",
+                "q": f"启发 {pin.get('title')} {pin.get('prompt','')[:80]}".lower(),
+            })
+        for m in INSPIRE.get("methods") or []:
+            if m.get("origin") == "auto" and "说明待人工补充" in str(m.get("insight") or ""):
+                continue
+            title = m.get("title") or ""
+            if title:
+                iid = m.get("id") or ""
+                idx.append({
+                    "t": f"启发 · {title}",
+                    "k": "启发",
+                    "u": f"prompts/index.html#{iid}" if iid else "prompts/index.html#inspire-picks",
+                    "q": f"启发 {title} {m.get('insight','')} {m.get('source_label','')}".lower(),
+                })
+        for fr in INSPIRE.get("frames") or []:
+            title = fr.get("title") or fr.get("name") or ""
+            if title:
+                idx.append({
+                    "t": f"启发框架 · {title}",
+                    "k": "启发",
+                    "u": "prompts/index.html#inspire-picks",
+                    "q": f"启发 框架 {title} {fr.get('mechanism','')}".lower(),
+                })
+        for c in INSPIRE.get("collections") or []:
+            for it in c.get("items") or []:
+                if it.get("origin") == "auto" and "说明待人工补充" in str(it.get("insight") or ""):
+                    continue
+                title = it.get("title") or ""
+                if not title:
+                    continue
+                iid = it.get("id") or ""
+                idx.append({
+                    "t": f"启发 · {title}",
+                    "k": "启发",
+                    "u": f"prompts/index.html#{iid}" if iid else "prompts/index.html#inspire-picks",
+                    "q": f"启发 {title} {it.get('insight','')} {c.get('topic','')}".lower(),
+                })
     return idx
 
 
