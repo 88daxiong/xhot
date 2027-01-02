@@ -2,6 +2,90 @@
   "handle": "hubermanlab",
   "tweets": [
     {
+      "created_at": "2027-01-01T01:40:56.000Z",
+      "id": "2138812686117011894",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 142,
+        "impression": 129927,
+        "like": 4028,
+        "quote": 5,
+        "reply": 132,
+        "retweet": 77
+      },
+      "url": "https://x.com/hubermanlab/status/2138812686117011894"
+    },
+    {
+      "created_at": "2027-01-01T01:31:32.000Z",
+      "id": "2138810320911294879",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 118,
+        "impression": 57765,
+        "like": 264,
+        "quote": 2,
+        "reply": 7,
+        "retweet": 11
+      },
+      "url": "https://x.com/hubermanlab/status/2138810320911294879"
+    },
+    {
+      "created_at": "2027-01-01T01:28:53.000Z",
+      "id": "2138809656218943976",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 16527,
+        "like": 30,
+        "quote": 0,
+        "reply": 0,
+        "retweet": 0
+      },
+      "url": "https://x.com/hubermanlab/status/2138809656218943976"
+    },
+    {
+      "created_at": "2027-01-01T01:27:13.000Z",
+      "id": "2138809235765186714",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 3,
+        "impression": 3205,
+        "like": 30,
+        "quote": 1,
+        "reply": 1,
+        "retweet": 1
+      },
+      "url": "https://x.com/hubermanlab/status/2138809235765186714"
+    },
+    {
+      "created_at": "2027-01-01T01:26:03.000Z",
+      "id": "2138808941668647300",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 24,
+        "impression": 64831,
+        "like": 466,
+        "quote": 4,
+        "reply": 22,
+        "retweet": 22
+      },
+      "url": "https://x.com/hubermanlab/status/2138808941668647300"
+    },
+    {
+      "created_at": "2027-01-01T01:08:27.000Z",
+      "id": "2138804510747468044",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 105,
+        "impression": 60190,
+        "like": 405,
+        "quote": 1,
+        "reply": 13,
+        "retweet": 8
+      },
+      "url": "https://x.com/hubermanlab/status/2138804510747468044"
+    },
+    {
       "created_at": "2026-12-31T19:50:35.000Z",
       "id": "2138724517270945976",
       "lang": "",
@@ -2716,90 +2800,6 @@
         "retweet": 34
       },
       "url": "https://x.com/hubermanlab/status/2109645273303806161"
-    },
-    {
-      "created_at": "2026-10-11T18:38:36.000Z",
-      "id": "2109352987827359756",
-      "lang": "",
-      "metrics": {
-        "bookmark": 307,
-        "impression": 123697,
-        "like": 2322,
-        "quote": 7,
-        "reply": 83,
-        "retweet": 107
-      },
-      "url": "https://x.com/hubermanlab/status/2109352987827359756"
-    },
-    {
-      "created_at": "2026-10-11T18:30:15.000Z",
-      "id": "2109350884668998043",
-      "lang": "",
-      "metrics": {
-        "bookmark": 32,
-        "impression": 123522,
-        "like": 559,
-        "quote": 2,
-        "reply": 25,
-        "retweet": 13
-      },
-      "url": "https://x.com/hubermanlab/status/2109350884668998043"
-    },
-    {
-      "created_at": "2026-10-11T17:55:16.000Z",
-      "id": "2109342083056275631",
-      "lang": "",
-      "metrics": {
-        "bookmark": 478,
-        "impression": 141602,
-        "like": 1039,
-        "quote": 4,
-        "reply": 40,
-        "retweet": 62
-      },
-      "url": "https://x.com/hubermanlab/status/2109342083056275631"
-    },
-    {
-      "created_at": "2026-10-11T17:46:51.000Z",
-      "id": "2109339963930366089",
-      "lang": "",
-      "metrics": {
-        "bookmark": 13,
-        "impression": 22500,
-        "like": 57,
-        "quote": 0,
-        "reply": 6,
-        "retweet": 0
-      },
-      "url": "https://x.com/hubermanlab/status/2109339963930366089"
-    },
-    {
-      "created_at": "2026-10-11T17:40:48.000Z",
-      "id": "2109338439225430319",
-      "lang": "",
-      "metrics": {
-        "bookmark": 128,
-        "impression": 94710,
-        "like": 658,
-        "quote": 4,
-        "reply": 31,
-        "retweet": 19
-      },
-      "url": "https://x.com/hubermanlab/status/2109338439225430319"
-    },
-    {
-      "created_at": "2026-10-10T01:13:43.000Z",
-      "id": "2108727645626306805",
-      "lang": "",
-      "metrics": {
-        "bookmark": 0,
-        "impression": 20762,
-        "like": 24,
-        "quote": 0,
-        "reply": 8,
-        "retweet": 4
-      },
-      "url": "https://x.com/hubermanlab/status/2108727645626306805"
     }
   ],
   "user_id": "4416456732"

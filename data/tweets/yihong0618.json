@@ -2,6 +2,20 @@
   "handle": "yihong0618",
   "tweets": [
     {
+      "created_at": "2027-01-01T04:52:33.000Z",
+      "id": "2138860910651592882",
+      "lang": "zh",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 2302,
+        "like": 26,
+        "quote": 0,
+        "reply": 2,
+        "retweet": 1
+      },
+      "url": "https://x.com/yihong0618/status/2138860910651592882"
+    },
+    {
       "created_at": "2026-12-31T13:12:10.000Z",
       "id": "2138624252182151299",
       "lang": "",
@@ -2786,20 +2800,6 @@
         "retweet": 2
       },
       "url": "https://x.com/yihong0618/status/2127423077906833669"
-    },
-    {
-      "created_at": "2026-11-30T14:09:21.000Z",
-      "id": "2127404618829488366",
-      "lang": "",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 7801,
-        "like": 89,
-        "quote": 0,
-        "reply": 21,
-        "retweet": 2
-      },
-      "url": "https://x.com/yihong0618/status/2127404618829488366"
     }
   ],
   "user_id": "1017648622668795904"

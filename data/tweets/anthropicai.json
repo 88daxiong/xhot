@@ -2,6 +2,34 @@
   "handle": "anthropicai",
   "tweets": [
     {
+      "created_at": "2027-01-01T02:24:48.000Z",
+      "id": "2138823726552809906",
+      "lang": "",
+      "metrics": {
+        "bookmark": 227,
+        "impression": 503701,
+        "like": 609,
+        "quote": 31,
+        "reply": 148,
+        "retweet": 56
+      },
+      "url": "https://x.com/AnthropicAI/status/2138823726552809906"
+    },
+    {
+      "created_at": "2027-01-01T02:24:48.000Z",
+      "id": "2138823724597948788",
+      "lang": "",
+      "metrics": {
+        "bookmark": 6303,
+        "impression": 6697182,
+        "like": 12524,
+        "quote": 2956,
+        "reply": 6683,
+        "retweet": 1239
+      },
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788"
+    },
+    {
       "created_at": "2026-12-23T21:17:06.000Z",
       "id": "2135847190467641383",
       "lang": "",

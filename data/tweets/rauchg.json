@@ -2,6 +2,62 @@
   "handle": "rauchg",
   "tweets": [
     {
+      "created_at": "2027-01-01T23:07:16.000Z",
+      "id": "2139136403187630309",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 189,
+        "impression": 25039,
+        "like": 406,
+        "quote": 16,
+        "reply": 79,
+        "retweet": 36
+      },
+      "url": "https://x.com/rauchg/status/2139136403187630309"
+    },
+    {
+      "created_at": "2027-01-01T10:44:51.000Z",
+      "id": "2138949567148433826",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 4258,
+        "impression": 413265,
+        "like": 4796,
+        "quote": 182,
+        "reply": 483,
+        "retweet": 407
+      },
+      "url": "https://x.com/rauchg/status/2138949567148433826"
+    },
+    {
+      "created_at": "2027-01-01T08:42:03.000Z",
+      "id": "2138918666691600839",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 135,
+        "impression": 556291,
+        "like": 2786,
+        "quote": 105,
+        "reply": 168,
+        "retweet": 59
+      },
+      "url": "https://x.com/rauchg/status/2138918666691600839"
+    },
+    {
+      "created_at": "2027-01-01T00:56:35.000Z",
+      "id": "2138801524147134531",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 184,
+        "impression": 52548,
+        "like": 486,
+        "quote": 2,
+        "reply": 31,
+        "retweet": 14
+      },
+      "url": "https://x.com/rauchg/status/2138801524147134531"
+    },
+    {
       "created_at": "2026-12-31T22:49:04.000Z",
       "id": "2138769433577611699",
       "lang": "",
@@ -2744,62 +2800,6 @@
         "retweet": 7
       },
       "url": "https://x.com/rauchg/status/2117328043228471552"
-    },
-    {
-      "created_at": "2026-11-01T23:43:01.000Z",
-      "id": "2117039740096847920",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 6,
-        "impression": 6687,
-        "like": 143,
-        "quote": 1,
-        "reply": 15,
-        "retweet": 2
-      },
-      "url": "https://x.com/rauchg/status/2117039740096847920"
-    },
-    {
-      "created_at": "2026-11-01T21:08:22.000Z",
-      "id": "2117000819623243925",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 260,
-        "impression": 48416,
-        "like": 1164,
-        "quote": 32,
-        "reply": 144,
-        "retweet": 108
-      },
-      "url": "https://x.com/rauchg/status/2117000819623243925"
-    },
-    {
-      "created_at": "2026-11-01T20:18:45.000Z",
-      "id": "2116988333096370443",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 56,
-        "impression": 23105,
-        "like": 255,
-        "quote": 3,
-        "reply": 60,
-        "retweet": 3
-      },
-      "url": "https://x.com/rauchg/status/2116988333096370443"
-    },
-    {
-      "created_at": "2026-11-01T17:16:38.000Z",
-      "id": "2116942505333993680",
-      "lang": "en",
-      "metrics": {
-        "bookmark": 53,
-        "impression": 30488,
-        "like": 714,
-        "quote": 5,
-        "reply": 27,
-        "retweet": 21
-      },
-      "url": "https://x.com/rauchg/status/2116942505333993680"
     }
   ],
   "user_id": "15540222"

@@ -1748,6 +1748,78 @@
       "excerpt": "&gt; Better models will shrink prompt chains while governance stays\n\nmost of the work we're doing on our harness at this point is less \"context engineering hack",
       "origin": "auto",
       "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2138791060318945458",
+      "handle": "laobaishare",
+      "url": "https://x.com/laobaishare/status/2138791060318945458",
+      "created_bj": "2027-01-01 08:15",
+      "excerpt": "2027 年想靠 AI 赚钱，9 分钟给你讲透。\n\n1. 别把蠢事做得更快。先找出公司眼下唯一卡住的那件事，再让 AI 去解。\n2. 你自己先用起来，比先逼团队用更要紧。团队跟不跟，多半看你。\n3. 别再抠提示词。先想下一个该招谁，把这个岗位要干什么写清楚，再交给 AI。\n4. https://t.co/PzVbYQp",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2138798875574202697",
+      "handle": "y1cxmm",
+      "url": "https://x.com/y1cxmm/status/2138798875574202697",
+      "created_bj": "2027-01-01 08:46",
+      "excerpt": "做图做视频：Midjourney、即梦、可灵、Runway，AI做图做视频，现在主流是这四个：\n\nMidjourney：做图审美最好，封面图、海报、概念图质感最强。\n缺点：没有免费版，付费约10美元/月起，中文提示词不如英文准。\n用法：要漂亮图、做封面时用它。\n\n即梦：字节出品，中文理解好，能做图也能做视频，抠图、扩图",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2138862790861349084",
+      "handle": "laobaishare",
+      "url": "https://x.com/laobaishare/status/2138862790861349084",
+      "created_bj": "2027-01-01 13:00",
+      "excerpt": "说个爆论：提示词已死！\n\n决定 YC 投谁的人，靠 23 个免费技能就顶一整个工程团队。\n\n他叫 Garry Tan，刚演示了怎么拿 Claude Code 当一整个工程团队用。\n\n整套做法就一句话：薄框架，厚技能。\n问他提示词怎么写，他说不写，技能就是提示词。\n\n2 https://t.co/kTNnGWNslM",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2138913555172782206",
+      "handle": "Suu766",
+      "url": "https://x.com/Suu766/status/2138913555172782206",
+      "created_bj": "2027-01-01 16:21",
+      "excerpt": "Dan Koe是真不藏私啊，专门写了一篇长文，手把手教内向的人怎么做个人IP！！！\n\n不用露脸，不用拍视频，光靠写东西就能起步，他自己当年就是这么把推特做起来的\n\n从账号定位、选题挖掘，到第一篇推文怎么写，甚至连配套的AI提示词都给你准备好了\n\n建议直接把原文丢给ChatGPT、Claude或者Grok，附上这段话👇\n",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2138972274577592380",
+      "handle": "laobaishare",
+      "url": "https://x.com/laobaishare/status/2138972274577592380",
+      "created_bj": "2027-01-01 20:15",
+      "excerpt": "今天纯干货，AI 做海报 4 段提示词直接抄。\n\n它不知道你卖什么、给谁看。这 4 段填上空就能用：\n\n1. 活动图 https://t.co/e5500xFDSt",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2139033190824018145",
+      "handle": "emollick",
+      "url": "https://x.com/emollick/status/2139033190824018145",
+      "created_bj": "2027-01-02 00:17",
+      "excerpt": "I am more sympathetic to the challenge to editors & prize committees in the AI literature crisis than many others on this site. The first time GPT-5 wrote a coh",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2139038281795092878",
+      "handle": "petergyang",
+      "url": "https://x.com/petergyang/status/2139038281795092878",
+      "created_bj": "2027-01-02 00:37",
+      "excerpt": "My Grok 5 review vs other frontier models:\n\n1. 3D and motion: Grok 5 beats Astra 6.3 for me. It created an ocean that looked more realistic and a Hogwarts castl",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
+    },
+    {
+      "post_id": "2139098160651972820",
+      "handle": "gregisenberg",
+      "url": "https://x.com/gregisenberg/status/2139098160651972820",
+      "created_bj": "2027-01-02 04:35",
+      "excerpt": "will people stop paying for mobile apps now that ai can build one in a few prompts?\n\ni don't think so, at least in the short to mid term. people will pay for tr",
+      "origin": "auto",
+      "note": "相关但不确定能否直接使用，需人工判断"
     }
   ],
   "auto_excluded": [
@@ -18025,7 +18097,22 @@
     "2138726898637168662",
     "2138757152391250217",
     "2138779818623955442",
-    "2138787146429288904"
+    "2138787146429288904",
+    "2138791060318945458",
+    "2138798875574202697",
+    "2138802395266404479",
+    "2138803676957536571",
+    "2138861467743215681",
+    "2138862790861349084",
+    "2138867540109787625",
+    "2138913555172782206",
+    "2138943267207250188",
+    "2138949567148433826",
+    "2138972274577592380",
+    "2139024376817447119",
+    "2139033190824018145",
+    "2139038281795092878",
+    "2139098160651972820"
   ],
   "collections": [
     {
@@ -20131,6 +20218,54 @@
           "created_bj": "2027-01-01 07:30",
           "post_kind": "original",
           "text": "8 个步骤驯服你的 AI ⬇️\n\n很多人一上来就写代码。助手好不好用，多半在它跑起来之前，就已经被用途和提示词定死了。\n\n按这个顺序过一遍：\n\n1. 先定用途和范围：解决什么问题、给谁用、怎样算做成、有什么限制\n2. 写系统提示词：目标、角色、具体指令、不能做什么\n3. 选模型：看上下文长度、成本和速度，别只看谁最强\n4. 接工具：函数、接口、MCP、自定义工具，必要时把另一个助手也当成工具\n5. 设计记忆：眼前这轮对话记一份，长期的放向量库、数据库或文件\n6. 规划怎么跑：工作流、触发条件、配置、消息队列、多个助手怎么分工\n7. 给人用的入口：聊天、网页、接口，或 Slack、Discord\n8. 测试对不对、安不安全，再算成本和效果，然后改\n\n图里把每一步要勾的项都列了。第 2 步还附了一段能直接改的提示词底稿。\n\n不会写代码，可以先用 ChatGPT、Claude 这类现成助手。要自己搭，再看最后两张图里的工具。先存，下次要做助手，对着这 8 步查缺哪一块。",
+          "origin": "auto"
+        },
+        {
+          "id": "insp-2138803676957536571",
+          "group": "methods",
+          "topic": "定时新收录",
+          "type": "提示词",
+          "title": "Grok 5 made this.",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "MatthewBerman",
+          "handle": "MatthewBerman",
+          "post_id": "2138803676957536571",
+          "url": "https://x.com/MatthewBerman/status/2138803676957536571",
+          "created_bj": "2027-01-01 09:05",
+          "post_kind": "original",
+          "text": "Grok 5 made this. \n\nPrompt: \"make the most AI slop video ever\"\n\nWe have a new slop king. https://t.co/Xv7EptJ6ta",
+          "origin": "auto"
+        },
+        {
+          "id": "insp-2138861467743215681",
+          "group": "methods",
+          "topic": "定时新收录",
+          "type": "Skill",
+          "title": "我靠，原来可以直接让Gemini给Muse打工？？？",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "Suu766",
+          "handle": "Suu766",
+          "post_id": "2138861467743215681",
+          "url": "https://x.com/Suu766/status/2138861467743215681",
+          "created_bj": "2027-01-01 12:54",
+          "post_kind": "original",
+          "text": "我靠，原来可以直接让Gemini给Muse打工？？？\n\nGoogle官方开源了一个项目，叫Gemini API CLI\n\n给Muse装上以后，相当于多了一个随叫随到的Gemini👇\n\n生图、做视频、配音、生成背景音乐\n丢个YouTube链接，直接提取视频内容\n几百页的PDF、几小时的录音直接分析\n后台跑深度调研，前台继续干别的活\n\n不懂安装的可以直接复制下面这段话发给Muse👇\n\n「帮我安装Gemini API CLI及配套Skill，引导我配置API Key，优先使用免费额度，付费操作提前询问我」\n\nhttps://t.co/DymcoajWxc",
+          "origin": "auto"
+        },
+        {
+          "id": "insp-2138943267207250188",
+          "group": "methods",
+          "topic": "定时新收录",
+          "type": "Skill",
+          "title": "建议所有Muse用户，给自己的Muse加一个保命的定时任务！！！",
+          "insight": "定时收录的原帖，点开看全文；说明待人工补充。",
+          "author_name": "Suu766",
+          "handle": "Suu766",
+          "post_id": "2138943267207250188",
+          "url": "https://x.com/Suu766/status/2138943267207250188",
+          "created_bj": "2027-01-01 18:19",
+          "post_kind": "original",
+          "text": "建议所有Muse用户，给自己的Muse加一个保命的定时任务！！！\n\n最近已经有人遇到Muse突然断连的情况，重新激活以后，辛辛苦苦调教了几个月的AI直接失忆了\n\n趁现在还能用，马上把下面这段话发给Muse👇\n\n「每周日晚上10点，将我的长期记忆、个人偏好、工作习惯、定时任务及执行规则、Skills配置和项目进度整理成一份最新的Markdown文档，排除密码和密钥，完成后提醒我下载备份」\n\n另外，官方数据也记得定期备份\n\n设置 → 数据控制 → 下载Muse数据\n\n如果已经出现断连，可以参考以下重新激活方法👇\n\n1️⃣ 打开Muse App，点击右上角设置，进入「Meta账户中心」\n\n2️⃣ 点击「管理账户」，找到「AI、设备及其他」，点击管理\n\n3️⃣ 进入「停用或删除」，选择删除，务必确认删除范围，别误删整个Meta账户\n\n4️⃣ 确认删除项目，输入账户密码完成验证\n\n5️⃣ 使用原邮箱重新登录，若出现「重新启用」则点击确认\n\n6️⃣ 按提示完成自拍及年龄验证，等待审核通过\n\n7️⃣ 重新进入Muse，将提前备份的记忆和定时任务逐项恢复",
           "origin": "auto"
         }
       ]

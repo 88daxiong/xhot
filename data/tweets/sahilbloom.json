@@ -2,6 +2,34 @@
   "handle": "sahilbloom",
   "tweets": [
     {
+      "created_at": "2027-01-01T16:57:06.000Z",
+      "id": "2139043248819564820",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 186,
+        "impression": 511403,
+        "like": 1757,
+        "quote": 42,
+        "reply": 268,
+        "retweet": 21
+      },
+      "url": "https://x.com/SahilBloom/status/2139043248819564820"
+    },
+    {
+      "created_at": "2027-01-01T00:59:05.000Z",
+      "id": "2138802153322054114",
+      "lang": "en",
+      "metrics": {
+        "bookmark": 0,
+        "impression": 6571,
+        "like": 18,
+        "quote": 0,
+        "reply": 6,
+        "retweet": 1
+      },
+      "url": "https://x.com/SahilBloom/status/2138802153322054114"
+    },
+    {
       "created_at": "2026-12-31T23:07:30.000Z",
       "id": "2138774075313213802",
       "lang": "",
@@ -2772,34 +2800,6 @@
         "retweet": 11
       },
       "url": "https://x.com/SahilBloom/status/2114689598920044979"
-    },
-    {
-      "created_at": "2026-10-25T22:25:30.000Z",
-      "id": "2114483515987296362",
-      "lang": "",
-      "metrics": {
-        "bookmark": 2,
-        "impression": 5209,
-        "like": 17,
-        "quote": 0,
-        "reply": 7,
-        "retweet": 1
-      },
-      "url": "https://x.com/SahilBloom/status/2114483515987296362"
-    },
-    {
-      "created_at": "2026-10-25T13:36:13.000Z",
-      "id": "2114350321304809612",
-      "lang": "",
-      "metrics": {
-        "bookmark": 132,
-        "impression": 191884,
-        "like": 626,
-        "quote": 6,
-        "reply": 97,
-        "retweet": 23
-      },
-      "url": "https://x.com/SahilBloom/status/2114350321304809612"
     }
   ],
   "user_id": "312681953"

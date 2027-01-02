@@ -1,0 +1,95 @@
+{
+  "changelog": [],
+  "date": "2027-01-02",
+  "followers_zh": "涨粉：Tibo +19126、Elon Musk +10115、Anthropic +5614、Dan Koe +5523、OpenAI +4305、Sam Altman +3376。",
+  "gists": {
+    "2138799379628908825": "Matthew Berman 认为，前沿模型之间更多竞争，是阻止一些公司变得很奇怪的最好办法。",
+    "2138800497696063608": "Matthew Berman 说 Grok 5 的表达很好，说话像人。",
+    "2138805081932001443": "Tibo 向欧洲和亚洲的用户拜年，并宣布开年做一次完整的用量重置。",
+    "2138812686117011894": "Andrew Huberman 回顾 2026 最后一天的晨间散步、锻炼和与家人相处，并祝大家 2027 再见。",
+    "2138817984827396131": "Gary Vaynerchuk 祝大家 2027 新年快乐。",
+    "2138818750690537968": "Jeremy Howard 三次要求 Opus 5.6 删掉解析器里一个用不到的条件分支，模型每次都说做了，实际却没有删掉。",
+    "2138823724597948788": "Anthropic 工程负责人 Rahul Patil 为两起隐私事件和沟通迟缓道歉，并承诺公布隐私原则、审计供应商与数据收集。",
+    "2138832658750939422": "Amjad Masad 说，外界花了两周才发现 Anthropic 试图隐藏的算力倍数，他对此看多。",
+    "2138871308331160024": "swyx 说，他随口给旧金山自己所在的街区起的名字，被纽约时报直接沿用成了正式叫法，却没有注明出处。",
+    "2138893070368436303": "Greg Brockman 祝新年快乐，并重申确保 AGI 造福全人类的使命在 2027 年更加重要。",
+    "2138893422538969549": "Logan Kilpatrick 发帖只写了“2027”。",
+    "2138899035448611061": "Elon Musk 祝贺 2027 新年快乐，并说这一年会很精彩。",
+    "2138918666691600839": "Guillermo Rauch 祝新年快乐，并说准备起飞。",
+    "2138945895425032494": "Tibo 转发一段视频：Elon 在回答会给孩子什么职业建议前停顿了 15 秒。",
+    "2138949567148433826": "Guillermo Rauch 预测 2027：软件会被持续重写，企业转向个人软件和智能体部署平台，AI harness 会大幅变化，持续自我改进循环会决定组织价值。",
+    "2138987704654450961": "levelsio 说，很快离开欧洲也要先付钱。",
+    "2138998930754896065": "Tim Ferriss 分享一个舒适区挑战：学会目光对视。",
+    "2139009942917206120": "Gary Vaynerchuk 祝大家 2027 年过得精彩。",
+    "2139023333794455703": "Elon Musk 只写了“Troubling”，并附了一条链接。",
+    "2139023338425168339": "Alex Hormozi 发帖说：2027，赢下来。",
+    "2139025558944231577": "Greg Isenberg 分享如何搭建覆盖内容、软件、销售和支持等场景的 AI 智能体工厂。",
+    "2139038281795092878": "Peter Yang 评测 Grok 5：3D 与动态、编码找 bug 和原型设计上优于对比模型，玩笑和写作仍是 Neon 更好，并认为它现在是要被超越的模型。",
+    "2139040597667389831": "NVIDIA AI 表示要把这股劲头带进 2027。",
+    "2139042819691958735": "Matt Shumer 说他提前测试了 Grok 5，认为它毫无疑问属于前三，并且很有理由被认为是当前世界第一。",
+    "2139043248819564820": "Sahil Bloom 在 1 月 1 日绕跑道跑了 36 英里，用时 4 小时 25 分 59 秒。",
+    "2139062860126855247": "GitHub 建议新年一开始就更新 MIT License。",
+    "2139081262040260828": "Greg Isenberg 说 Grok 5 非常好，并分享如何用 Grok 5 和 Grok Bot 经营一人公司。",
+    "2139093060927811896": "Matt Shumer 说，Grok 5 是他在 Spawn 上做游戏用过的最好模型。"
+  },
+  "hide": [
+    "2138899035448611061",
+    "2138893422538969549",
+    "2139040597667389831",
+    "2138812686117011894",
+    "2138817984827396131",
+    "2138918666691600839",
+    "2139009942917206120",
+    "2139023338425168339"
+  ],
+  "highlights": [
+    {
+      "excerpt": "Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a tough process, and we’…",
+      "handle": "AnthropicAI",
+      "likes": 12524,
+      "name": "Anthropic",
+      "post_id": "2138823724597948788",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "隐私/工程：Anthropic 工程负责人 Rahul Patil 为过去一周披露的两起隐私事件道歉，承认沟通太慢；接下来会公布可被追责的隐私原则，审计供应商关系和自身数据收集，并加大相关投入。",
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788"
+    },
+    {
+      "excerpt": "2027 predictions ▫️ *A lot* of software will be (re)written. Continuously ▫️ We will come out of the other side of the cyberwar much stronger ▫️ Perfect software will become feasible. Unhackable, ultra-fast, bug-free, s…",
+      "handle": "rauchg",
+      "likes": 4796,
+      "name": "Guillermo Rauch",
+      "post_id": "2138949567148433826",
+      "tags": [
+        "agent",
+        "code"
+      ],
+      "text_zh": "架构/预测：Guillermo Rauch 列出 2027 年判断：软件会被持续重写，企业会大规模采用“个人软件”，标准 AI harness 会变得不再静态低效，能跑通持续自我改进循环的组织会更有价值。",
+      "url": "https://x.com/rauchg/status/2138949567148433826"
+    },
+    {
+      "excerpt": "My Grok 5 review vs other frontier models: 1. 3D and motion: Grok 5 beats Astra 6.3 for me. It created an ocean that looked more realistic and a Hogwarts castle that was more accurate to the films/TV show, even though A…",
+      "handle": "petergyang",
+      "likes": 1111,
+      "name": "Peter Yang",
+      "post_id": "2139038281795092878",
+      "tags": [
+        "model"
+      ],
+      "text_zh": "模型/评测：Peter Yang 对比 Grok 5 与其他前沿模型：3D 与动态、找 bug、原型完整度上 Grok 5 更强，玩笑和文笔仍是 Neon 更好；他认为 Grok 5 已是当前要被超越的模型。",
+      "url": "https://x.com/petergyang/status/2139038281795092878"
+    }
+  ],
+  "pin": [
+    "2138823724597948788",
+    "2138949567148433826",
+    "2139038281795092878"
+  ],
+  "summary_zh": [
+    "Anthropic 工程负责人 Rahul Patil 为过去一周的两起隐私事件道歉，承认对外沟通太慢，并承诺公布隐私原则、审计供应商和自身数据收集。",
+    "Guillermo Rauch 给出 2027 预测：软件会被持续重写，企业会转向个人软件和智能体部署平台；Peter Yang 的对比评测则认为 Grok 5 在 3D、找 bug 和原型完整度上已经领先。",
+    "话题热度：Dan Koe +307.6%，monk mode·dopamine detox +95.9%，solopreneur +19.0%，搞钱·副业 +6.2%；Gemini -43.3%，Opus 5.5 -26.9%，Kimi -22.3%，MCP -19.9%。"
+  ],
+  "topics_zh": "话题：Dan Koe +307.6%，monk mode·dopamine detox +95.9%，solopreneur +19.0%，搞钱·副业 +6.2%，GLM 智谱 +2.7%，Qwen 千问 +1.8%；Gemini -43.3%，Opus 5.5 -26.9%，Kimi -22.3%，MCP -19.9%。"
+}

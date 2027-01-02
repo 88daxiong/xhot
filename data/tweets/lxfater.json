@@ -2,6 +2,20 @@
   "handle": "lxfater",
   "tweets": [
     {
+      "created_at": "2027-01-01T02:42:10.000Z",
+      "id": "2138828097554395497",
+      "lang": "",
+      "metrics": {
+        "bookmark": 1,
+        "impression": 3327,
+        "like": 4,
+        "quote": 0,
+        "reply": 11,
+        "retweet": 0
+      },
+      "url": "https://x.com/lxfater/status/2138828097554395497"
+    },
+    {
       "created_at": "2026-12-31T15:23:47.000Z",
       "id": "2138657378266718232",
       "lang": "",
@@ -2786,20 +2800,6 @@
         "retweet": 0
       },
       "url": "https://x.com/lxfater/status/2128423729092776355"
-    },
-    {
-      "created_at": "2026-12-03T09:25:08.000Z",
-      "id": "2128420259661267422",
-      "lang": "ja",
-      "metrics": {
-        "bookmark": 3,
-        "impression": 2159,
-        "like": 4,
-        "quote": 0,
-        "reply": 2,
-        "retweet": 0
-      },
-      "url": "https://x.com/lxfater/status/2128420259661267422"
     }
   ],
   "user_id": "452072245"
